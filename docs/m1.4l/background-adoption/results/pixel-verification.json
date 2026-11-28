@@ -1,0 +1,65 @@
+{
+ "original": {
+  "width": 1672,
+  "height": 941
+ },
+ "chrome": "(…)Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+ "results": {
+  "lab-background.png": {
+   "libvips": {
+    "width": 1672,
+    "height": 941,
+    "sameSize": true,
+    "differingPixels": 0,
+    "maxChannelDelta": 0
+   },
+   "chrome": {
+    "mime": "image/png",
+    "width": 1672,
+    "height": 941,
+    "decodeMs": 14,
+    "origDecodeMs": 14,
+    "defaultColour": {
+     "differingPixels": 0,
+     "maxChannelDelta": 0
+    },
+    "noColourConversion": {
+     "differingPixels": 0,
+     "maxChannelDelta": 0
+    },
+    "asImgElement": {
+     "differingPixels": 0,
+     "maxChannelDelta": 0
+    }
+   }
+  },
+  "lab-background.webp": {
+   "libvips": {
+    "width": 1672,
+    "height": 941,
+    "sameSize": true,
+    "differingPixels": 0,
+    "maxChannelDelta": 0
+   },
+   "chrome": {
+    "mime": "image/webp",
+    "width": 1672,
+    "height": 941,
+    "decodeMs": 33,
+    "origDecodeMs": 14,
+    "defaultColour": {
+     "differingPixels": 0,
+     "maxChannelDelta": 0
+    },
+    "noColourConversion": {
+     "differingPixels": 0,
+     "maxChannelDelta": 0
+    },
+    "asImgElement": {
+     "differingPixels": 0,
+     "maxChannelDelta": 0
+    }
+   }
+  }
+ }
+}

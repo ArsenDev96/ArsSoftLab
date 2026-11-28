@@ -1,0 +1,23 @@
+## Resting cases: M1.4S.3 baseline captures (028d160 build) vs this production build (PICTURE/SOURCE lines excluded)
+home-1648            fingerprint identical (598 el)  pixels: max 0 over2 0 over12 0
+home-1920            fingerprint identical (598 el)  pixels: max 0 over2 0 over12 0
+home-exp-1648        fingerprint identical (598 el)  pixels: max 0 over2 0 over12 0
+v2-full-1648         fingerprint identical (1084 el)  pixels: max 0 over2 0 over12 0
+v2-full-1920         fingerprint identical (1084 el)  pixels: max 0 over2 0 over12 0
+v2-full-exp-1648     fingerprint identical (1084 el)  pixels: max 0 over2 0 over12 0
+v2-lite-1648         fingerprint identical (357 el)  pixels: max 0 over2 0 over12 0
+v2-lite-exp-1648     fingerprint identical (357 el)  pixels: max 0 over2 0 over12 0
+v2-mobile-390        fingerprint identical (1084 el)  pixels: max 0 over2 0 over12 0
+v2-mobile-exp-390    fingerprint identical (1084 el)  pixels: max 0 over2 0 over12 0
+
+## Station hover states (reduced motion, frozen): M1.4S.3 baseline screenshots vs this build
+hover engineering  pixels: max 66 over2 11779 over12 1820
+hover educational  pixels: max 1 over2 0 over12 0
+hover creative     pixels: max 0 over2 0 over12 0
+hover experience   pixels: max 0 over2 0 over12 0
+hover playground   pixels: max 0 over2 0 over12 0
+
+## Engineering hover: the second baseline capture of M1.4S.3's noise run vs this build
+baseline (noise-run capture 2) vs this build, capture 1: max 0 over2 0 over12 0
+baseline (noise-run capture 2) vs this build, capture 2: max 0 over2 0 over12 0
+this build capture 1 vs capture 2: max 0 over2 0 over12 0

@@ -1,4 +1,5 @@
 import type { CSSProperties } from "react";
+import { preload } from "react-dom";
 import { SCENE, u } from "@/lib/scene";
 import { ArcadeScreen } from "./ArcadeScreen";
 import { BOOST_STROKES } from "./ChargeLine";
@@ -18,7 +19,8 @@ import { V2_ENVIRONMENT, V2_OBJECTS, V2_PLAYGROUND_SCREEN, type V2Object } from 
  * M1.4D (experimental, /lab-v2 only): the lab assembled from independent
  * layers instead of the approved plate.
  *
- *   environment   public/scene/v2/environment/lab-background.png (no stations)
+ *   environment   public/scene/v2/environment/lab-background.png (no stations); served as its
+ *                 pixel-identical lossless WebP where supported (M1.4S.3, V2_ENVIRONMENT_WEBP)
  *   shadows       one soft contact ellipse under each base (.lab-v2-shadow);
  *                 floor-anchored, so Playground's stays put when it lifts
  *   objects       the five stations and the central A, back to front, each
@@ -351,19 +353,33 @@ const PG_LITE_CSS =
   `.pga-cycle{transition:none!important}.lab-arcade[data-arcade="playground"]{transition:opacity 150ms ease!important}`;
 
 /**
+ * M1.4S.3: the environment as lossless WebP, decoded pixel-identical to V2_ENVIRONMENT (the original PNG, kept with its
+ * C2PA credentials) and 25 % smaller (docs/m1.4l/BACKGROUND-OPTIMIZATION-ADOPTION.md). A browser that cannot decode
+ * WebP skips the <source> and loads the PNG through the <img>, which the gate awaits either way.
+ */
+const V2_ENVIRONMENT_WEBP = "/scene/v2/environment/lab-background.webp";
+
+/**
  * M1.4K.4 / M1.4K.5A `lite`: all five stations in lite mode (each station's own lite CSS, and PG_LITE_CSS).
  */
 export function SceneV2({ floorTone = false, lite = false }: { floorTone?: boolean; lite?: boolean } = {}) {
+  // React preloads a plain <img>, but not one inside <picture> (the browser picks the file). Preloaded here instead,
+  // typed: a browser without WebP skips this preload, so neither browser downloads the background twice.
+  preload(V2_ENVIRONMENT_WEBP, { as: "image", type: "image/webp" });
   return (
     <div className="absolute inset-0" data-scene-variant="v2">
-      {/* eslint-disable-next-line @next/next/no-img-element -- the environment at the scene's own geometry */}
-      <img
-        src={V2_ENVIRONMENT}
-        alt="A cinematic stone laboratory at dusk: snow-capped mountains through tall arched windows, five stone platforms arranged around a glowing A monogram."
-        draggable={false}
-        data-gate=""
-        className="absolute inset-0 h-full w-full max-w-none select-none"
-      />
+      {/* display: contents, so the <img> keeps its own box exactly as before. */}
+      <picture className="contents">
+        <source type="image/webp" srcSet={V2_ENVIRONMENT_WEBP} />
+        {/* eslint-disable-next-line @next/next/no-img-element -- the environment at the scene's own geometry */}
+        <img
+          src={V2_ENVIRONMENT}
+          alt="A cinematic stone laboratory at dusk: snow-capped mountains through tall arched windows, five stone platforms arranged around a glowing A monogram."
+          draggable={false}
+          data-gate=""
+          className="absolute inset-0 h-full w-full max-w-none select-none"
+        />
+      </picture>
       {/* M1.4G: the floor's tone (optional), rings and reflections, contact shadows. The hub carries its approved contact. */}
       {floorTone && <FloorTone />}
       <FloorLayer src={`${M14H4}/floor-light.png`} name="light" blend="plus-lighter" />

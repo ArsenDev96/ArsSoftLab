@@ -1,0 +1,245 @@
+{
+ "route": "/lab-v2",
+ "collectedAt": "2026-11-28T12:34:53.230Z",
+ "files": {
+  "/scene/v2/m14g/floor-mask.png": {
+   "rest": true,
+   "restOpacity": 1,
+   "hover": [
+    "engineering",
+    "educational",
+    "creative",
+    "experience",
+    "playground"
+   ]
+  },
+  "/scene/v2/m14h2/educational-wave.png": {
+   "rest": true,
+   "restOpacity": 1,
+   "hover": [
+    "engineering",
+    "educational",
+    "creative",
+    "experience",
+    "playground"
+   ]
+  },
+  "/scene/v2/m14h2/educational-crest.png": {
+   "rest": false,
+   "restOpacity": 0,
+   "hover": [
+    "educational"
+   ]
+  },
+  "/scene/v2/m14h2/educational-light.png": {
+   "rest": false,
+   "restOpacity": 0,
+   "hover": [
+    "educational"
+   ]
+  },
+  "/scene/v2/m14h2/educational-ring-core.png": {
+   "rest": false,
+   "restOpacity": 0,
+   "hover": [
+    "educational"
+   ]
+  },
+  "/scene/v2/m14h1/engineering-screen-mask.png": {
+   "rest": true,
+   "restOpacity": 1,
+   "hover": [
+    "engineering",
+    "educational",
+    "creative",
+    "experience",
+    "playground"
+   ]
+  },
+  "/scene/v2/m14h1/engineering-chart.png": {
+   "rest": false,
+   "restOpacity": 0,
+   "hover": [
+    "engineering"
+   ]
+  },
+  "/scene/v2/m14h3/creative-sunrise.png": {
+   "rest": true,
+   "restOpacity": 1,
+   "hover": [
+    "engineering",
+    "educational",
+    "creative",
+    "experience",
+    "playground"
+   ]
+  },
+  "/scene/v2/m14h3/creative-crest.png": {
+   "rest": false,
+   "restOpacity": 0,
+   "hover": [
+    "creative"
+   ]
+  },
+  "/scene/v2/m14h3/creative-glints.png": {
+   "rest": false,
+   "restOpacity": 0,
+   "hover": [
+    "creative"
+   ]
+  },
+  "/scene/v2/m14h4/experience-reveal.png": {
+   "rest": true,
+   "restOpacity": 1,
+   "hover": [
+    "engineering",
+    "educational",
+    "creative",
+    "experience",
+    "playground"
+   ]
+  },
+  "/scene/v2/m14h4/experience-light.png": {
+   "rest": false,
+   "restOpacity": 0,
+   "hover": [
+    "experience"
+   ]
+  },
+  "/scene/activation/lines/educational-route-wide.png": {
+   "rest": true,
+   "restOpacity": 1,
+   "hover": [
+    "engineering",
+    "educational"
+   ]
+  },
+  "/scene/activation/lines/educational-route-glow.png": {
+   "rest": true,
+   "restOpacity": 1,
+   "hover": [
+    "engineering",
+    "educational"
+   ]
+  },
+  "/scene/activation/lines/educational-route.png": {
+   "rest": true,
+   "restOpacity": 1,
+   "hover": [
+    "engineering",
+    "educational"
+   ]
+  },
+  "/scene/activation/lines/engineering-route-wide.png": {
+   "rest": true,
+   "restOpacity": 1,
+   "hover": [
+    "engineering"
+   ]
+  },
+  "/scene/activation/lines/engineering-route-glow.png": {
+   "rest": true,
+   "restOpacity": 1,
+   "hover": [
+    "engineering"
+   ]
+  },
+  "/scene/activation/lines/engineering-route.png": {
+   "rest": true,
+   "restOpacity": 1,
+   "hover": [
+    "engineering"
+   ]
+  },
+  "/scene/v2/m14e1/playground-route-wide.png": {
+   "rest": true,
+   "restOpacity": 1,
+   "hover": [
+    "engineering",
+    "educational",
+    "creative",
+    "experience",
+    "playground"
+   ]
+  },
+  "/scene/v2/m14e1/playground-route-glow.png": {
+   "rest": true,
+   "restOpacity": 1,
+   "hover": [
+    "engineering",
+    "educational",
+    "creative",
+    "experience",
+    "playground"
+   ]
+  },
+  "/scene/v2/m14e1/playground-route-core.png": {
+   "rest": true,
+   "restOpacity": 1,
+   "hover": [
+    "engineering",
+    "educational",
+    "creative",
+    "experience",
+    "playground"
+   ]
+  },
+  "/scene/activation/lines/creative-route-wide.png": {
+   "rest": true,
+   "restOpacity": 1,
+   "hover": [
+    "engineering",
+    "educational",
+    "creative"
+   ]
+  },
+  "/scene/activation/lines/creative-route-glow.png": {
+   "rest": true,
+   "restOpacity": 1,
+   "hover": [
+    "engineering",
+    "educational",
+    "creative"
+   ]
+  },
+  "/scene/activation/lines/creative-route.png": {
+   "rest": true,
+   "restOpacity": 1,
+   "hover": [
+    "engineering",
+    "educational",
+    "creative"
+   ]
+  },
+  "/scene/activation/lines/experience-route-wide.png": {
+   "rest": true,
+   "restOpacity": 1,
+   "hover": [
+    "engineering",
+    "educational",
+    "creative",
+    "experience"
+   ]
+  },
+  "/scene/activation/lines/experience-route-glow.png": {
+   "rest": true,
+   "restOpacity": 1,
+   "hover": [
+    "engineering",
+    "educational",
+    "creative",
+    "experience"
+   ]
+  },
+  "/scene/activation/lines/experience-route.png": {
+   "rest": true,
+   "restOpacity": 1,
+   "hover": [
+    "engineering",
+    "educational",
+    "creative",
+    "experience"
+   ]
+  }
+ }
+}

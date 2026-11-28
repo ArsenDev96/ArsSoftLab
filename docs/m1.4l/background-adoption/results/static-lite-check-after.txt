@@ -1,0 +1,7 @@
+$ npm run static-lite:check   (after --write)
+
+> arssoftlab@0.1.0 static-lite:check
+> node scripts/static-lite/check.mjs
+
+Lite's static images are current (6 images, 197 sources, baked at 028d160).
+exit 0

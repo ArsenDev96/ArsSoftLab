@@ -1,0 +1,67 @@
+{
+ "route": "/lab-v2",
+ "net": "12-70",
+ "collectedAt": "2026-11-28T13:32:44.118Z",
+ "results": [
+  {
+   "trial": 0,
+   "gateOpenMs": 4235,
+   "bgBytesAtOpen": 1935807,
+   "bgBytesAtEarlyShot": 2290946,
+   "bgTotal": 2290946,
+   "bgCompleteAtOpen": false,
+   "height": 928,
+   "rowsDiffering": 0,
+   "firstDifferingRow": null,
+   "meanDiff": 0
+  },
+  {
+   "trial": 1,
+   "gateOpenMs": 4230,
+   "bgBytesAtOpen": 1995807,
+   "bgBytesAtEarlyShot": 2290946,
+   "bgTotal": 2290946,
+   "bgCompleteAtOpen": false,
+   "height": 928,
+   "rowsDiffering": 0,
+   "firstDifferingRow": null,
+   "meanDiff": 0
+  },
+  {
+   "trial": 2,
+   "gateOpenMs": 4233,
+   "bgBytesAtOpen": 1809807,
+   "bgBytesAtEarlyShot": 2226152,
+   "bgTotal": 2290946,
+   "bgCompleteAtOpen": false,
+   "height": 928,
+   "rowsDiffering": 201,
+   "firstDifferingRow": 727,
+   "meanDiff": 24.52
+  },
+  {
+   "trial": 3,
+   "gateOpenMs": 4201,
+   "bgBytesAtOpen": 1758807,
+   "bgBytesAtEarlyShot": 2170652,
+   "bgTotal": 2290946,
+   "bgCompleteAtOpen": false,
+   "height": 928,
+   "rowsDiffering": 212,
+   "firstDifferingRow": 716,
+   "meanDiff": 25.29
+  },
+  {
+   "trial": 4,
+   "gateOpenMs": 4206,
+   "bgBytesAtOpen": 1916307,
+   "bgBytesAtEarlyShot": 2290946,
+   "bgTotal": 2290946,
+   "bgCompleteAtOpen": false,
+   "height": 928,
+   "rowsDiffering": 0,
+   "firstDifferingRow": null,
+   "meanDiff": 0
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
   "$comment": "Lite flattened scene (LabSceneStatic): the six images in public/scene/static-lite/, baked from the layered Lite scene. Written by scripts/static-lite/bake.py (assets) and check.mjs --write (sources, commit). Do not edit by hand.",
   "source": {
-    "commit": "63fb64fa0c230b82c25a1b5f7d2d6374a029c826",
+    "commit": "028d160a7f1082ff51a6bf71b11c8319057dedc8",
     "renderer": "layered Lite scene, /lab-v2?render=lite&lite=layered (development only), untoned floor, at rest and with each station hovered",
     "viewport": "1672x941",
     "bakedOn": "2026-11-27",
@@ -80,7 +80,7 @@
     "components/lab/MaskedLight.tsx": "e8003fd2469f1cec267d63d56e3a2cadbe9d33cd284a1f0b8454830caa7f8631",
     "components/lab/PlatformPower.tsx": "ba0f9d62dfaea4916c519a69afb03d56a05b4d6189ae2d5317d0d95ef948d4e8",
     "components/lab/SceneImage.tsx": "3e59eb3d2acc2cc1919e4b3d82776c036148e1ea611ff8791f8888442c3d0753",
-    "components/lab/SceneV2.tsx": "4826791b188b343fc97fa1801a241e1d365afc31a195fedf3ff1b82ca0abf21b",
+    "components/lab/SceneV2.tsx": "7e6f9248d01051c2f0a0c9517784d71678c59baca7057ecc79bea4300ffd0350",
     "components/lab/arcade-game.ts": "cefa2dbc81078e685bb5f1a432212dda9ce6f212e31309f796616d181976f706",
     "components/lab/charge-routes.ts": "b49096c22ef566231d43bb9e33c8294791ddc42e7b0c8fb05cad1c92404cb01f",
     "components/lab/creative-v2.ts": "7618419fc032522e01901f87edbf599adaa013331cc305801a5b34f80055660a",
@@ -107,6 +107,7 @@
     "public/scene/v2/connections/experience.png": "60f17024f69e155c3736c5908e455d35f21db94a58ba7254c1856781a1bb4243",
     "public/scene/v2/connections/playground.png": "45b02c7337ddd20ca3c1614a8fdceba732cbeb1465c15d921e5ea1837ae9144f",
     "public/scene/v2/environment/lab-background.png": "a51718f6b118dc796715c2b73174ffb1c7dd7fce517af3863a52a11163d1c4fe",
+    "public/scene/v2/environment/lab-background.webp": "cc2a3f07e3cfdb4a0910f4987fb6a666c73ba1d73b2230e4aac005c5e2d34b3a",
     "public/scene/v2/hub/central-a.png": "a3d4c85734ece4aeaec265e500f39fce1b259803e925c93f1c41f15dbddc5ea7",
     "public/scene/v2/m14e/fg-plant.png": "224b1ded734c1afe7031c60bf75a3d70ce7e62b8f2fce130bded5a2c21e9b25e",
     "public/scene/v2/m14e/fg-steam.png": "fefbbe31dccbbf3c4145b70cb968d07a9d05b634098d38aa1a6b28569afe52b1",

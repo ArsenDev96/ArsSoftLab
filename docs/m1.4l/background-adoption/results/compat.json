@@ -1,0 +1,427 @@
+{
+ "base": "http://localhost:3107",
+ "results": [
+  {
+   "case": "supported",
+   "throttled": "none",
+   "shown": {
+    "currentSrc": "/scene/v2/environment/lab-background.webp",
+    "inPicture": true,
+    "sourceType": "image/webp",
+    "preloads": [
+     {
+      "href": "/scene/v2/environment/lab-background.webp",
+      "type": "image/webp"
+     }
+    ],
+    "naturalSize": "1672x941"
+   },
+   "backgroundRequests": [
+    {
+     "url": "/scene/v2/environment/lab-background.webp",
+     "initiator": "parser",
+     "priority": "Low",
+     "status": 200,
+     "mimeType": "image/webp",
+     "cacheControl": "public, max-age=86400",
+     "fromCache": false,
+     "bytes": 1714108
+    }
+   ],
+   "timing": {
+    "envLoaded": 276,
+    "envLoadedSrc": "/scene/v2/environment/lab-background.webp",
+    "envDecodeResolved": 388,
+    "gateOpened": 424,
+    "gateAfterSelectedImageDecoded": true,
+    "envError": null
+   },
+   "errors": []
+  },
+  {
+   "case": "unsupported",
+   "throttled": "none",
+   "htmlTypeAttributesRewritten": 2,
+   "shown": {
+    "currentSrc": "/scene/v2/environment/lab-background.png",
+    "inPicture": true,
+    "sourceType": "image/x-m14s3-unsupported",
+    "preloads": [
+     {
+      "href": "/scene/v2/environment/lab-background.webp",
+      "type": "image/x-m14s3-unsupported"
+     }
+    ],
+    "naturalSize": "1672x941"
+   },
+   "backgroundRequests": [
+    {
+     "url": "/scene/v2/environment/lab-background.png",
+     "initiator": "parser",
+     "priority": "Medium",
+     "status": 200,
+     "mimeType": "image/png",
+     "cacheControl": "public, max-age=86400",
+     "fromCache": false,
+     "bytes": 2291235
+    }
+   ],
+   "timing": {
+    "envLoaded": 223,
+    "envLoadedSrc": "/scene/v2/environment/lab-background.png",
+    "envDecodeResolved": 359,
+    "gateOpened": 401,
+    "gateAfterSelectedImageDecoded": true,
+    "envError": null
+   },
+   "errors": []
+  },
+  {
+   "case": "supported",
+   "throttled": "none",
+   "shown": {
+    "currentSrc": "/scene/v2/environment/lab-background.webp",
+    "inPicture": true,
+    "sourceType": "image/webp",
+    "preloads": [
+     {
+      "href": "/scene/v2/environment/lab-background.webp",
+      "type": "image/webp"
+     }
+    ],
+    "naturalSize": "1672x941"
+   },
+   "backgroundRequests": [
+    {
+     "url": "/scene/v2/environment/lab-background.webp",
+     "initiator": "parser",
+     "priority": "Low",
+     "status": 200,
+     "mimeType": "image/webp",
+     "cacheControl": "public, max-age=86400",
+     "fromCache": false,
+     "bytes": 1714108
+    }
+   ],
+   "timing": {
+    "envLoaded": 220,
+    "envLoadedSrc": "/scene/v2/environment/lab-background.webp",
+    "envDecodeResolved": 326,
+    "gateOpened": 359,
+    "gateAfterSelectedImageDecoded": true,
+    "envError": null
+   },
+   "errors": []
+  },
+  {
+   "case": "client-nav",
+   "throttled": "none",
+   "shown": {
+    "currentSrc": "/scene/v2/environment/lab-background.webp",
+    "inPicture": true,
+    "sourceType": "image/webp",
+    "preloads": [
+     {
+      "href": "/scene/v2/environment/lab-background.webp",
+      "type": "image/webp"
+     }
+    ],
+    "naturalSize": "1672x941"
+   },
+   "backgroundRequests": [
+    {
+     "url": "/scene/v2/environment/lab-background.webp",
+     "initiator": "script",
+     "priority": "Low",
+     "status": 200,
+     "mimeType": "image/webp",
+     "cacheControl": "public, max-age=86400",
+     "fromCache": false,
+     "bytes": 1714108
+    }
+   ],
+   "timing": {
+    "envLoaded": 201,
+    "envLoadedSrc": "/scene/v2/environment/lab-background.webp",
+    "envDecodeResolved": 266,
+    "gateOpened": 356,
+    "gateAfterSelectedImageDecoded": true,
+    "envError": null
+   },
+   "errors": []
+  },
+  {
+   "trial": 0,
+   "case": "supported",
+   "throttled": "12 Mbps / 70 ms",
+   "shown": {
+    "currentSrc": "/scene/v2/environment/lab-background.webp",
+    "inPicture": true,
+    "sourceType": "image/webp",
+    "preloads": [
+     {
+      "href": "/scene/v2/environment/lab-background.webp",
+      "type": "image/webp"
+     }
+    ],
+    "naturalSize": "1672x941"
+   },
+   "backgroundRequests": [
+    {
+     "url": "/scene/v2/environment/lab-background.webp",
+     "initiator": "parser",
+     "priority": "Low",
+     "finalPriority": "High",
+     "status": 200,
+     "mimeType": "image/webp",
+     "cacheControl": "public, max-age=86400",
+     "fromCache": false,
+     "bytes": 1714108
+    }
+   ],
+   "timing": {
+    "envLoaded": 5092,
+    "envLoadedSrc": "/scene/v2/environment/lab-background.webp",
+    "envDecodeResolved": 5144,
+    "gateOpened": 4224,
+    "gateAfterSelectedImageDecoded": false,
+    "envError": null
+   },
+   "errors": []
+  },
+  {
+   "trial": 0,
+   "case": "unsupported",
+   "throttled": "12 Mbps / 70 ms",
+   "htmlTypeAttributesRewritten": 2,
+   "shown": {
+    "currentSrc": "/scene/v2/environment/lab-background.png",
+    "inPicture": true,
+    "sourceType": "image/x-m14s3-unsupported",
+    "preloads": [
+     {
+      "href": "/scene/v2/environment/lab-background.webp",
+      "type": "image/x-m14s3-unsupported"
+     }
+    ],
+    "naturalSize": "1672x941"
+   },
+   "backgroundRequests": [
+    {
+     "url": "/scene/v2/environment/lab-background.png",
+     "initiator": "parser",
+     "priority": "Medium",
+     "status": 200,
+     "mimeType": "image/png",
+     "cacheControl": "public, max-age=86400",
+     "fromCache": false,
+     "finalPriority": "High",
+     "bytes": 2291235
+    }
+   ],
+   "timing": {
+    "envLoaded": 4594,
+    "envLoadedSrc": "/scene/v2/environment/lab-background.png",
+    "envDecodeResolved": 4597,
+    "gateOpened": 4340,
+    "gateAfterSelectedImageDecoded": false,
+    "envError": null
+   },
+   "errors": []
+  },
+  {
+   "trial": 1,
+   "case": "supported",
+   "throttled": "12 Mbps / 70 ms",
+   "shown": {
+    "currentSrc": "/scene/v2/environment/lab-background.webp",
+    "inPicture": true,
+    "sourceType": "image/webp",
+    "preloads": [
+     {
+      "href": "/scene/v2/environment/lab-background.webp",
+      "type": "image/webp"
+     }
+    ],
+    "naturalSize": "1672x941"
+   },
+   "backgroundRequests": [
+    {
+     "url": "/scene/v2/environment/lab-background.webp",
+     "initiator": "parser",
+     "priority": "Low",
+     "status": 200,
+     "mimeType": "image/webp",
+     "cacheControl": "public, max-age=86400",
+     "fromCache": false,
+     "finalPriority": "High",
+     "bytes": 1714108
+    }
+   ],
+   "timing": {
+    "envLoaded": 4768,
+    "envLoadedSrc": "/scene/v2/environment/lab-background.webp",
+    "envDecodeResolved": 4777,
+    "gateOpened": 4210,
+    "gateAfterSelectedImageDecoded": false,
+    "envError": null
+   },
+   "errors": []
+  },
+  {
+   "trial": 1,
+   "case": "unsupported",
+   "throttled": "12 Mbps / 70 ms",
+   "htmlTypeAttributesRewritten": 2,
+   "shown": {
+    "currentSrc": "/scene/v2/environment/lab-background.png",
+    "inPicture": true,
+    "sourceType": "image/x-m14s3-unsupported",
+    "preloads": [
+     {
+      "href": "/scene/v2/environment/lab-background.webp",
+      "type": "image/x-m14s3-unsupported"
+     }
+    ],
+    "naturalSize": "1672x941"
+   },
+   "backgroundRequests": [
+    {
+     "url": "/scene/v2/environment/lab-background.png",
+     "initiator": "parser",
+     "priority": "Medium",
+     "status": 200,
+     "mimeType": "image/png",
+     "cacheControl": "public, max-age=86400",
+     "fromCache": false,
+     "finalPriority": "High",
+     "bytes": 2291235
+    }
+   ],
+   "timing": {
+    "envLoaded": 4720,
+    "envLoadedSrc": "/scene/v2/environment/lab-background.png",
+    "envDecodeResolved": 4724,
+    "gateOpened": 4363,
+    "gateAfterSelectedImageDecoded": false,
+    "envError": null
+   },
+   "errors": []
+  },
+  {
+   "trial": 2,
+   "case": "supported",
+   "throttled": "12 Mbps / 70 ms",
+   "shown": {
+    "currentSrc": "/scene/v2/environment/lab-background.webp",
+    "inPicture": true,
+    "sourceType": "image/webp",
+    "preloads": [
+     {
+      "href": "/scene/v2/environment/lab-background.webp",
+      "type": "image/webp"
+     }
+    ],
+    "naturalSize": "1672x941"
+   },
+   "backgroundRequests": [
+    {
+     "url": "/scene/v2/environment/lab-background.webp",
+     "initiator": "parser",
+     "priority": "Low",
+     "status": 200,
+     "mimeType": "image/webp",
+     "cacheControl": "public, max-age=86400",
+     "fromCache": false,
+     "finalPriority": "High",
+     "bytes": 1714108
+    }
+   ],
+   "timing": {
+    "envLoaded": 4898,
+    "envLoadedSrc": "/scene/v2/environment/lab-background.webp",
+    "envDecodeResolved": 4909,
+    "gateOpened": 4208,
+    "gateAfterSelectedImageDecoded": false,
+    "envError": null
+   },
+   "errors": []
+  },
+  {
+   "trial": 2,
+   "case": "unsupported",
+   "throttled": "12 Mbps / 70 ms",
+   "htmlTypeAttributesRewritten": 2,
+   "shown": {
+    "currentSrc": "/scene/v2/environment/lab-background.png",
+    "inPicture": true,
+    "sourceType": "image/x-m14s3-unsupported",
+    "preloads": [
+     {
+      "href": "/scene/v2/environment/lab-background.webp",
+      "type": "image/x-m14s3-unsupported"
+     }
+    ],
+    "naturalSize": "1672x941"
+   },
+   "backgroundRequests": [
+    {
+     "url": "/scene/v2/environment/lab-background.png",
+     "initiator": "parser",
+     "priority": "Medium",
+     "status": 200,
+     "mimeType": "image/png",
+     "cacheControl": "public, max-age=86400",
+     "fromCache": false,
+     "finalPriority": "High",
+     "bytes": 2291235
+    }
+   ],
+   "timing": {
+    "envLoaded": 5707,
+    "envLoadedSrc": "/scene/v2/environment/lab-background.png",
+    "envDecodeResolved": 5723,
+    "gateOpened": 4320,
+    "gateAfterSelectedImageDecoded": false,
+    "envError": null
+   },
+   "errors": []
+  }
+ ],
+ "screenshots": {
+  "playgroundRegion": {
+   "x0": 1000,
+   "y0": 240,
+   "x1": 1440,
+   "y1": 620
+  },
+  "supportedVsUnsupported": {
+   "size": "1648x928",
+   "differingPixels": 0,
+   "maxChannelDelta": 0,
+   "bbox": null,
+   "differingOutsidePlayground": 0
+  },
+  "supportedVsSupported": {
+   "size": "1648x928",
+   "differingPixels": 40303,
+   "maxChannelDelta": 66,
+   "bbox": [
+    1042,
+    263,
+    1418,
+    604
+   ],
+   "differingOutsidePlayground": 0
+  },
+  "backgroundOnly": {
+   "supportedVsUnsupported": {
+    "size": "1648x928",
+    "differingPixels": 0,
+    "maxChannelDelta": 0,
+    "bbox": null,
+    "differingOutsidePlayground": 0
+   }
+  }
+ }
+}
