@@ -41,10 +41,11 @@ export function LabHero({ projectPages }: { projectPages?: Partial<Record<Projec
           >
             {HERO.lines.map((line, i) => (
               <span key={line} className="block">
-                {line}
+                {/* M1.4Z: the last line's space is part of its text ("and "), not a text node of its own: Chrome's
+                    accessibility tree drops a whitespace-only node, which made the heading's name "…tools andideas." */}
+                {i === HERO.lines.length - 1 ? `${line} ` : line}
                 {i === HERO.lines.length - 1 ? (
                   <>
-                    {" "}
                     <span
                       className="font-medium"
                       style={{

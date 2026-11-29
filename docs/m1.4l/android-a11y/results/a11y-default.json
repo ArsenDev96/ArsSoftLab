@@ -1,0 +1,3767 @@
+{
+ "label": "default",
+ "method": "Chrome DevTools on the phone: Accessibility.getFullAXTree, rendered-page geometry, Input.dispatchKeyEvent. Automated; not TalkBack, not a human keyboard user.",
+ "states": {
+  "rest": {
+   "state": {
+    "url": "/lab-v2",
+    "station": null,
+    "sheet": null,
+    "menuOpen": false,
+    "live": []
+   },
+   "focus": {
+    "el": "body"
+   },
+   "ax": {
+    "interactive": [
+     {
+      "role": "link",
+      "name": "Skip to lab stations"
+     },
+     {
+      "role": "link",
+      "name": "Arsen Manukyan — ArsSoftLab home"
+     },
+     {
+      "role": "button",
+      "name": "Menu",
+      "expanded": false
+     },
+     {
+      "role": "button",
+      "name": "Engineering",
+      "expanded": false
+     },
+     {
+      "role": "button",
+      "name": "Educational",
+      "expanded": false
+     },
+     {
+      "role": "button",
+      "name": "Playground",
+      "expanded": false
+     },
+     {
+      "role": "button",
+      "name": "Creative Studio",
+      "expanded": false
+     },
+     {
+      "role": "button",
+      "name": "Experience",
+      "expanded": false
+     }
+    ],
+    "unnamedInteractive": [],
+    "duplicateNames": [],
+    "headings": [
+     "h1: Explore my world of products, tools andideas."
+    ],
+    "images": [
+     "A cinematic stone laboratory at dusk: snow-capped mountains through tall arched windows, five stone platforms arranged a"
+    ],
+    "landmarks": [
+     "banner: ",
+     "main: ",
+     "region: Explore my world of products, tools andideas.",
+     "navigation: Lab stations"
+    ],
+    "liveText": [],
+    "cinematicExposed": 0,
+    "count": 37
+   },
+   "tree": [
+    {
+     "depth": 0,
+     "role": "RootWebArea",
+     "name": "Lab v2 (experimental)",
+     "focusable": true
+    },
+    {
+     "depth": 1,
+     "role": "link",
+     "name": "Skip to lab stations",
+     "focusable": true
+    },
+    {
+     "depth": 2,
+     "role": "StaticText",
+     "name": "Skip to lab stations"
+    },
+    {
+     "depth": 1,
+     "role": "banner",
+     "name": ""
+    },
+    {
+     "depth": 2,
+     "role": "link",
+     "name": "Arsen Manukyan — ArsSoftLab home",
+     "focusable": true
+    },
+    {
+     "depth": 3,
+     "role": "StaticText",
+     "name": "Arsen Manukyan"
+    },
+    {
+     "depth": 2,
+     "role": "button",
+     "name": "Menu",
+     "focusable": true,
+     "expanded": false
+    },
+    {
+     "depth": 3,
+     "role": "StaticText",
+     "name": "Menu"
+    },
+    {
+     "depth": 1,
+     "role": "main",
+     "name": ""
+    },
+    {
+     "depth": 5,
+     "role": "image",
+     "name": "A cinematic stone laboratory at dusk: snow-capped mountains through tall arched windows, five stone platforms arranged a"
+    },
+    {
+     "depth": 2,
+     "role": "region",
+     "name": "Explore my world of products, tools andideas."
+    },
+    {
+     "depth": 3,
+     "role": "paragraph",
+     "name": ""
+    },
+    {
+     "depth": 4,
+     "role": "StaticText",
+     "name": "INSIDE MY LAB"
+    },
+    {
+     "depth": 3,
+     "role": "heading",
+     "name": "Explore my world of products, tools andideas.",
+     "level": 1
+    },
+    {
+     "depth": 4,
+     "role": "StaticText",
+     "name": "Explore my world"
+    },
+    {
+     "depth": 4,
+     "role": "StaticText",
+     "name": "of products, tools"
+    },
+    {
+     "depth": 4,
+     "role": "StaticText",
+     "name": "and"
+    },
+    {
+     "depth": 4,
+     "role": "StaticText",
+     "name": "ideas."
+    },
+    {
+     "depth": 2,
+     "role": "navigation",
+     "name": "Lab stations"
+    },
+    {
+     "depth": 3,
+     "role": "list",
+     "name": ""
+    },
+    {
+     "depth": 4,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 5,
+     "role": "button",
+     "name": "Engineering",
+     "focusable": true,
+     "expanded": false
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "Engineering"
+    },
+    {
+     "depth": 4,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 5,
+     "role": "button",
+     "name": "Educational",
+     "focusable": true,
+     "expanded": false
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "Educational"
+    },
+    {
+     "depth": 4,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 5,
+     "role": "button",
+     "name": "Playground",
+     "focusable": true,
+     "expanded": false
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "Playground"
+    },
+    {
+     "depth": 4,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 5,
+     "role": "button",
+     "name": "Creative Studio",
+     "focusable": true,
+     "expanded": false
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "Creative Studio"
+    },
+    {
+     "depth": 4,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 5,
+     "role": "button",
+     "name": "Experience",
+     "focusable": true,
+     "expanded": false
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "Experience"
+    },
+    {
+     "depth": 2,
+     "role": "paragraph",
+     "name": "",
+     "live": "polite"
+    },
+    {
+     "depth": 2,
+     "role": "alert",
+     "name": "",
+     "live": "assertive"
+    }
+   ],
+   "targets": {
+    "rows": [
+     {
+      "el": "a",
+      "name": "Skip to lab stations",
+      "box": [
+       -1,
+       -1,
+       24,
+       16
+      ],
+      "ok44": false,
+      "hitsItself": false
+     },
+     {
+      "el": "a",
+      "name": "Arsen Manukyan — ArsSoftLab home",
+      "box": [
+       14,
+       8,
+       154,
+       44
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button",
+      "name": "Menu",
+      "box": [
+       306,
+       8,
+       44,
+       44
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button[engineering]",
+      "name": "Engineering",
+      "box": [
+       14,
+       623,
+       63.2,
+       56
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button[educational]",
+      "name": "Educational",
+      "box": [
+       81.2,
+       623,
+       63.2,
+       56
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button[playground]",
+      "name": "Playground",
+      "box": [
+       148.4,
+       623,
+       63.2,
+       56
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button[creative]",
+      "name": "Creative StudioCreative",
+      "box": [
+       215.6,
+       623,
+       63.2,
+       56
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button[experience]",
+      "name": "Experience",
+      "box": [
+       282.8,
+       623,
+       63.2,
+       56
+      ],
+      "ok44": true,
+      "hitsItself": true
+     }
+    ],
+    "under44": [
+     [
+      "a",
+      "Skip to lab stations",
+      24,
+      16
+     ]
+    ],
+    "notOnTop": [
+     "Skip to lab stations"
+    ],
+    "overlaps": [
+     [
+      "Skip to lab stations",
+      "Arsen Manukyan — ArsSoftLab home",
+      9,
+      7
+     ]
+    ]
+   },
+   "layout": {
+    "clipped": [
+     [
+      "a",
+      "Skip to lab stations",
+      140,
+      24,
+      23
+     ]
+    ],
+    "sheet": null,
+    "dockLabels": [
+     [
+      "Engineering",
+      57,
+      63,
+      true
+     ],
+     [
+      "Educational",
+      56,
+      63,
+      true
+     ],
+     [
+      "Playground",
+      54,
+      63,
+      true
+     ],
+     [
+      "Creative StudioCreative",
+      41,
+      63,
+      true
+     ],
+     [
+      "Experience",
+      53,
+      63,
+      true
+     ]
+    ],
+    "horizontalScroll": false,
+    "dock": [
+     619,
+     683
+    ],
+    "header": [
+     0,
+     60
+    ]
+   },
+   "env": {
+    "innerWidth": 360,
+    "innerHeight": 691,
+    "dpr": 2,
+    "visualViewport": [
+     360,
+     691,
+     1
+    ],
+    "rootFontSize": "16px",
+    "bodyFontSize": "16px",
+    "reducedMotion": false,
+    "stationMode": true,
+    "scrollWidth": 360,
+    "scrollHeight": 691
+   }
+  },
+  "engineering": {
+   "state": {
+    "url": "/lab-v2?station=engineering",
+    "station": "engineering",
+    "sheet": "Engineering",
+    "menuOpen": false,
+    "live": [
+     "Engineering selected. Developer tools and production engineering. Press Escape or Back to Lab to return."
+    ]
+   },
+   "focus": {
+    "el": "h2#station-engineering-panel-title",
+    "name": "Engineering",
+    "focusVisible": false,
+    "outline": "none",
+    "boxShadow": false,
+    "inView": true,
+    "box": [
+     28,
+     433,
+     304,
+     30
+    ]
+   },
+   "ax": {
+    "interactive": [
+     {
+      "role": "link",
+      "name": "Skip to lab stations"
+     },
+     {
+      "role": "link",
+      "name": "Arsen Manukyan — ArsSoftLab home"
+     },
+     {
+      "role": "button",
+      "name": "Menu",
+      "expanded": false
+     },
+     {
+      "role": "button",
+      "name": "SQLOrbit",
+      "pressed": "false"
+     },
+     {
+      "role": "button",
+      "name": "TableRefresh",
+      "pressed": "false"
+     },
+     {
+      "role": "button",
+      "name": "Back to Lab",
+      "keyshortcuts": "Escape"
+     },
+     {
+      "role": "button",
+      "name": "Engineering",
+      "expanded": true
+     },
+     {
+      "role": "button",
+      "name": "Educational",
+      "expanded": false
+     },
+     {
+      "role": "button",
+      "name": "Playground",
+      "expanded": false
+     },
+     {
+      "role": "button",
+      "name": "Creative Studio",
+      "expanded": false
+     },
+     {
+      "role": "button",
+      "name": "Experience",
+      "expanded": false
+     }
+    ],
+    "unnamedInteractive": [],
+    "duplicateNames": [],
+    "headings": [
+     "h2: Engineering",
+     "h3: Projects"
+    ],
+    "images": [
+     "Engineering, lit, in the stone laboratory."
+    ],
+    "landmarks": [
+     "banner: ",
+     "main: ",
+     "region: Explore my world of products, tools andideas.",
+     "region: Engineering",
+     "navigation: Lab stations"
+    ],
+    "liveText": [],
+    "cinematicExposed": 0,
+    "count": 49
+   },
+   "tree": [
+    {
+     "depth": 0,
+     "role": "RootWebArea",
+     "name": "Lab v2 (experimental)",
+     "focusable": true,
+     "focused": true
+    },
+    {
+     "depth": 1,
+     "role": "link",
+     "name": "Skip to lab stations",
+     "focusable": true
+    },
+    {
+     "depth": 2,
+     "role": "StaticText",
+     "name": "Skip to lab stations"
+    },
+    {
+     "depth": 1,
+     "role": "banner",
+     "name": ""
+    },
+    {
+     "depth": 2,
+     "role": "link",
+     "name": "Arsen Manukyan — ArsSoftLab home",
+     "focusable": true
+    },
+    {
+     "depth": 3,
+     "role": "StaticText",
+     "name": "Arsen Manukyan"
+    },
+    {
+     "depth": 2,
+     "role": "button",
+     "name": "Menu",
+     "focusable": true,
+     "expanded": false
+    },
+    {
+     "depth": 3,
+     "role": "StaticText",
+     "name": "Menu"
+    },
+    {
+     "depth": 1,
+     "role": "main",
+     "name": ""
+    },
+    {
+     "depth": 5,
+     "role": "image",
+     "name": "Engineering, lit, in the stone laboratory."
+    },
+    {
+     "depth": 2,
+     "role": "region",
+     "name": "Explore my world of products, tools andideas."
+    },
+    {
+     "depth": 3,
+     "role": "paragraph",
+     "name": ""
+    },
+    {
+     "depth": 4,
+     "role": "StaticText",
+     "name": "INSIDE MY LAB"
+    },
+    {
+     "depth": 3,
+     "role": "region",
+     "name": "Engineering"
+    },
+    {
+     "depth": 4,
+     "role": "heading",
+     "name": "Engineering",
+     "focusable": true,
+     "focused": true,
+     "level": 2
+    },
+    {
+     "depth": 5,
+     "role": "StaticText",
+     "name": "Engineering"
+    },
+    {
+     "depth": 4,
+     "role": "paragraph",
+     "name": ""
+    },
+    {
+     "depth": 5,
+     "role": "StaticText",
+     "name": "Developer tools and production engineering."
+    },
+    {
+     "depth": 4,
+     "role": "heading",
+     "name": "Projects",
+     "level": 3
+    },
+    {
+     "depth": 5,
+     "role": "StaticText",
+     "name": "Projects"
+    },
+    {
+     "depth": 4,
+     "role": "list",
+     "name": ""
+    },
+    {
+     "depth": 5,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 6,
+     "role": "button",
+     "name": "SQLOrbit",
+     "focusable": true,
+     "pressed": "false"
+    },
+    {
+     "depth": 7,
+     "role": "StaticText",
+     "name": "SQLOrbit"
+    },
+    {
+     "depth": 5,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 6,
+     "role": "button",
+     "name": "TableRefresh",
+     "focusable": true,
+     "pressed": "false"
+    },
+    {
+     "depth": 7,
+     "role": "StaticText",
+     "name": "TableRefresh"
+    },
+    {
+     "depth": 4,
+     "role": "button",
+     "name": "Back to Lab",
+     "focusable": true,
+     "keyshortcuts": "Escape"
+    },
+    {
+     "depth": 5,
+     "role": "StaticText",
+     "name": "Back to Lab"
+    },
+    {
+     "depth": 2,
+     "role": "navigation",
+     "name": "Lab stations"
+    },
+    {
+     "depth": 3,
+     "role": "list",
+     "name": ""
+    },
+    {
+     "depth": 4,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 5,
+     "role": "button",
+     "name": "Engineering",
+     "focusable": true,
+     "expanded": true
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "Engineering"
+    },
+    {
+     "depth": 4,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 5,
+     "role": "button",
+     "name": "Educational",
+     "focusable": true,
+     "expanded": false
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "Educational"
+    },
+    {
+     "depth": 4,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 5,
+     "role": "button",
+     "name": "Playground",
+     "focusable": true,
+     "expanded": false
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "Playground"
+    },
+    {
+     "depth": 4,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 5,
+     "role": "button",
+     "name": "Creative Studio",
+     "focusable": true,
+     "expanded": false
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "Creative Studio"
+    },
+    {
+     "depth": 4,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 5,
+     "role": "button",
+     "name": "Experience",
+     "focusable": true,
+     "expanded": false
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "Experience"
+    },
+    {
+     "depth": 2,
+     "role": "paragraph",
+     "name": "",
+     "live": "polite"
+    },
+    {
+     "depth": 3,
+     "role": "StaticText",
+     "name": "Engineering selected. Developer tools and production engineering. Press Escape or Back to Lab to return."
+    },
+    {
+     "depth": 2,
+     "role": "alert",
+     "name": "",
+     "live": "assertive"
+    }
+   ],
+   "targets": {
+    "rows": [
+     {
+      "el": "a",
+      "name": "Skip to lab stations",
+      "box": [
+       -1,
+       -1,
+       24,
+       16
+      ],
+      "ok44": false,
+      "hitsItself": false
+     },
+     {
+      "el": "a",
+      "name": "Arsen Manukyan — ArsSoftLab home",
+      "box": [
+       14,
+       8,
+       154,
+       44
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button",
+      "name": "Menu",
+      "box": [
+       306,
+       8,
+       44,
+       44
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button",
+      "name": "SQLOrbit",
+      "box": [
+       22,
+       496,
+       82,
+       44
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button",
+      "name": "TableRefresh",
+      "box": [
+       106.1,
+       496,
+       108.1,
+       44
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button",
+      "name": "Back to LabEsc",
+      "box": [
+       28,
+       559,
+       106.3,
+       44
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button[engineering]",
+      "name": "Engineering",
+      "box": [
+       14,
+       623,
+       63.2,
+       56
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button[educational]",
+      "name": "Educational",
+      "box": [
+       81.2,
+       623,
+       63.2,
+       56
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button[playground]",
+      "name": "Playground",
+      "box": [
+       148.4,
+       623,
+       63.2,
+       56
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button[creative]",
+      "name": "Creative StudioCreative",
+      "box": [
+       215.6,
+       623,
+       63.2,
+       56
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button[experience]",
+      "name": "Experience",
+      "box": [
+       282.8,
+       623,
+       63.2,
+       56
+      ],
+      "ok44": true,
+      "hitsItself": true
+     }
+    ],
+    "under44": [
+     [
+      "a",
+      "Skip to lab stations",
+      24,
+      16
+     ]
+    ],
+    "notOnTop": [
+     "Skip to lab stations"
+    ],
+    "overlaps": [
+     [
+      "Skip to lab stations",
+      "Arsen Manukyan — ArsSoftLab home",
+      9,
+      7
+     ]
+    ]
+   },
+   "layout": {
+    "clipped": [
+     [
+      "a",
+      "Skip to lab stations",
+      140,
+      24,
+      23
+     ],
+     [
+      "h3",
+      "Projects",
+      57,
+      1,
+      28
+     ],
+     [
+      "p",
+      "Engineering selected. Developer tools an",
+      742,
+      1,
+      0
+     ]
+    ],
+    "sheet": {
+     "top": 415,
+     "bottom": 609,
+     "clientHeight": 194,
+     "scrollHeight": 194,
+     "scrolls": false,
+     "backToLab": [
+      559,
+      603
+     ],
+     "backToLabInSheet": true,
+     "backToLabReachable": true,
+     "clearOfDock": true,
+     "clearOfHeader": true
+    },
+    "dockLabels": [
+     [
+      "Engineering",
+      57,
+      63,
+      true
+     ],
+     [
+      "Educational",
+      56,
+      63,
+      true
+     ],
+     [
+      "Playground",
+      54,
+      63,
+      true
+     ],
+     [
+      "Creative StudioCreative",
+      41,
+      63,
+      true
+     ],
+     [
+      "Experience",
+      53,
+      63,
+      true
+     ]
+    ],
+    "horizontalScroll": false,
+    "dock": [
+     619,
+     683
+    ],
+    "header": [
+     0,
+     60
+    ]
+   },
+   "env": {
+    "innerWidth": 360,
+    "innerHeight": 691,
+    "dpr": 2,
+    "visualViewport": [
+     360,
+     691,
+     1
+    ],
+    "rootFontSize": "16px",
+    "bodyFontSize": "16px",
+    "reducedMotion": false,
+    "stationMode": true,
+    "scrollWidth": 360,
+    "scrollHeight": 691
+   }
+  },
+  "engineering-sqlorbit": {
+   "state": {
+    "url": "/lab-v2?station=engineering&project=sqlorbit",
+    "station": "engineering",
+    "sheet": "Engineering",
+    "menuOpen": false,
+    "live": [
+     "SQLOrbit selected. A Node.js developer tool for identifying slow, repeated, and N+1 SQL queries."
+    ]
+   },
+   "focus": {
+    "el": "button",
+    "name": "SQLOrbit",
+    "focusVisible": false,
+    "outline": "none",
+    "boxShadow": false,
+    "inView": true,
+    "box": [
+     22,
+     400,
+     82,
+     44
+    ]
+   },
+   "ax": {
+    "interactive": [
+     {
+      "role": "link",
+      "name": "Skip to lab stations"
+     },
+     {
+      "role": "link",
+      "name": "Arsen Manukyan — ArsSoftLab home"
+     },
+     {
+      "role": "button",
+      "name": "Menu",
+      "expanded": false
+     },
+     {
+      "role": "button",
+      "name": "SQLOrbit",
+      "pressed": "true"
+     },
+     {
+      "role": "button",
+      "name": "TableRefresh",
+      "pressed": "false"
+     },
+     {
+      "role": "link",
+      "name": "Open project SQLOrbit"
+     },
+     {
+      "role": "button",
+      "name": "Back to Lab",
+      "keyshortcuts": "Escape"
+     },
+     {
+      "role": "button",
+      "name": "Engineering",
+      "expanded": true
+     },
+     {
+      "role": "button",
+      "name": "Educational",
+      "expanded": false
+     },
+     {
+      "role": "button",
+      "name": "Playground",
+      "expanded": false
+     },
+     {
+      "role": "button",
+      "name": "Creative Studio",
+      "expanded": false
+     },
+     {
+      "role": "button",
+      "name": "Experience",
+      "expanded": false
+     }
+    ],
+    "unnamedInteractive": [],
+    "duplicateNames": [],
+    "headings": [
+     "h2: Engineering",
+     "h3: Projects"
+    ],
+    "images": [
+     "Engineering, lit, in the stone laboratory."
+    ],
+    "landmarks": [
+     "banner: ",
+     "main: ",
+     "region: Explore my world of products, tools andideas.",
+     "region: Engineering",
+     "navigation: Lab stations"
+    ],
+    "liveText": [],
+    "cinematicExposed": 0,
+    "count": 54
+   },
+   "tree": [
+    {
+     "depth": 0,
+     "role": "RootWebArea",
+     "name": "Lab v2 (experimental)",
+     "focusable": true,
+     "focused": true
+    },
+    {
+     "depth": 1,
+     "role": "link",
+     "name": "Skip to lab stations",
+     "focusable": true
+    },
+    {
+     "depth": 2,
+     "role": "StaticText",
+     "name": "Skip to lab stations"
+    },
+    {
+     "depth": 1,
+     "role": "banner",
+     "name": ""
+    },
+    {
+     "depth": 2,
+     "role": "link",
+     "name": "Arsen Manukyan — ArsSoftLab home",
+     "focusable": true
+    },
+    {
+     "depth": 3,
+     "role": "StaticText",
+     "name": "Arsen Manukyan"
+    },
+    {
+     "depth": 2,
+     "role": "button",
+     "name": "Menu",
+     "focusable": true,
+     "expanded": false
+    },
+    {
+     "depth": 3,
+     "role": "StaticText",
+     "name": "Menu"
+    },
+    {
+     "depth": 1,
+     "role": "main",
+     "name": ""
+    },
+    {
+     "depth": 5,
+     "role": "image",
+     "name": "Engineering, lit, in the stone laboratory."
+    },
+    {
+     "depth": 2,
+     "role": "region",
+     "name": "Explore my world of products, tools andideas."
+    },
+    {
+     "depth": 3,
+     "role": "paragraph",
+     "name": ""
+    },
+    {
+     "depth": 4,
+     "role": "StaticText",
+     "name": "INSIDE MY LAB"
+    },
+    {
+     "depth": 3,
+     "role": "region",
+     "name": "Engineering"
+    },
+    {
+     "depth": 4,
+     "role": "heading",
+     "name": "Engineering",
+     "focusable": true,
+     "level": 2
+    },
+    {
+     "depth": 5,
+     "role": "StaticText",
+     "name": "Engineering"
+    },
+    {
+     "depth": 4,
+     "role": "paragraph",
+     "name": ""
+    },
+    {
+     "depth": 5,
+     "role": "StaticText",
+     "name": "Developer tools and production engineering."
+    },
+    {
+     "depth": 4,
+     "role": "heading",
+     "name": "Projects",
+     "level": 3
+    },
+    {
+     "depth": 5,
+     "role": "StaticText",
+     "name": "Projects"
+    },
+    {
+     "depth": 4,
+     "role": "list",
+     "name": ""
+    },
+    {
+     "depth": 5,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 6,
+     "role": "button",
+     "name": "SQLOrbit",
+     "focusable": true,
+     "focused": true,
+     "pressed": "true"
+    },
+    {
+     "depth": 7,
+     "role": "StaticText",
+     "name": "SQLOrbit"
+    },
+    {
+     "depth": 5,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 6,
+     "role": "button",
+     "name": "TableRefresh",
+     "focusable": true,
+     "pressed": "false"
+    },
+    {
+     "depth": 7,
+     "role": "StaticText",
+     "name": "TableRefresh"
+    },
+    {
+     "depth": 4,
+     "role": "link",
+     "name": "Open project SQLOrbit",
+     "focusable": true
+    },
+    {
+     "depth": 5,
+     "role": "StaticText",
+     "name": "Open project"
+    },
+    {
+     "depth": 5,
+     "role": "StaticText",
+     "name": "SQLOrbit"
+    },
+    {
+     "depth": 5,
+     "role": "paragraph",
+     "name": ""
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "A Node.js developer tool for identifying slow, repeated, and N+1 SQL queries."
+    },
+    {
+     "depth": 4,
+     "role": "button",
+     "name": "Back to Lab",
+     "focusable": true,
+     "keyshortcuts": "Escape"
+    },
+    {
+     "depth": 5,
+     "role": "StaticText",
+     "name": "Back to Lab"
+    },
+    {
+     "depth": 2,
+     "role": "navigation",
+     "name": "Lab stations"
+    },
+    {
+     "depth": 3,
+     "role": "list",
+     "name": ""
+    },
+    {
+     "depth": 4,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 5,
+     "role": "button",
+     "name": "Engineering",
+     "focusable": true,
+     "expanded": true
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "Engineering"
+    },
+    {
+     "depth": 4,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 5,
+     "role": "button",
+     "name": "Educational",
+     "focusable": true,
+     "expanded": false
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "Educational"
+    },
+    {
+     "depth": 4,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 5,
+     "role": "button",
+     "name": "Playground",
+     "focusable": true,
+     "expanded": false
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "Playground"
+    },
+    {
+     "depth": 4,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 5,
+     "role": "button",
+     "name": "Creative Studio",
+     "focusable": true,
+     "expanded": false
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "Creative Studio"
+    },
+    {
+     "depth": 4,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 5,
+     "role": "button",
+     "name": "Experience",
+     "focusable": true,
+     "expanded": false
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "Experience"
+    },
+    {
+     "depth": 2,
+     "role": "paragraph",
+     "name": "",
+     "live": "polite"
+    },
+    {
+     "depth": 3,
+     "role": "StaticText",
+     "name": "SQLOrbit selected. A Node.js developer tool for identifying slow, repeated, and N+1 SQL queries."
+    },
+    {
+     "depth": 2,
+     "role": "alert",
+     "name": "",
+     "live": "assertive"
+    }
+   ],
+   "targets": {
+    "rows": [
+     {
+      "el": "a",
+      "name": "Skip to lab stations",
+      "box": [
+       -1,
+       -1,
+       24,
+       16
+      ],
+      "ok44": false,
+      "hitsItself": false
+     },
+     {
+      "el": "a",
+      "name": "Arsen Manukyan — ArsSoftLab home",
+      "box": [
+       14,
+       8,
+       154,
+       44
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button",
+      "name": "Menu",
+      "box": [
+       306,
+       8,
+       44,
+       44
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button",
+      "name": "SQLOrbit",
+      "box": [
+       22,
+       400,
+       82,
+       44
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button",
+      "name": "TableRefresh",
+      "box": [
+       106.1,
+       400,
+       108.1,
+       44
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "a",
+      "name": "Open project SQLOrbit",
+      "box": [
+       41,
+       450,
+       102.5,
+       44
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button",
+      "name": "Back to LabEsc",
+      "box": [
+       28,
+       559,
+       106.3,
+       44
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button[engineering]",
+      "name": "Engineering",
+      "box": [
+       14,
+       623,
+       63.2,
+       56
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button[educational]",
+      "name": "Educational",
+      "box": [
+       81.2,
+       623,
+       63.2,
+       56
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button[playground]",
+      "name": "Playground",
+      "box": [
+       148.4,
+       623,
+       63.2,
+       56
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button[creative]",
+      "name": "Creative StudioCreative",
+      "box": [
+       215.6,
+       623,
+       63.2,
+       56
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button[experience]",
+      "name": "Experience",
+      "box": [
+       282.8,
+       623,
+       63.2,
+       56
+      ],
+      "ok44": true,
+      "hitsItself": true
+     }
+    ],
+    "under44": [
+     [
+      "a",
+      "Skip to lab stations",
+      24,
+      16
+     ]
+    ],
+    "notOnTop": [
+     "Skip to lab stations"
+    ],
+    "overlaps": [
+     [
+      "Skip to lab stations",
+      "Arsen Manukyan — ArsSoftLab home",
+      9,
+      7
+     ]
+    ]
+   },
+   "layout": {
+    "clipped": [
+     [
+      "a",
+      "Skip to lab stations",
+      140,
+      24,
+      23
+     ],
+     [
+      "h3",
+      "Projects",
+      57,
+      1,
+      28
+     ],
+     [
+      "p",
+      "SQLOrbit selected. A Node.js developer t",
+      679,
+      1,
+      0
+     ]
+    ],
+    "sheet": {
+     "top": 319,
+     "bottom": 609,
+     "clientHeight": 290,
+     "scrollHeight": 290,
+     "scrolls": false,
+     "backToLab": [
+      559,
+      603
+     ],
+     "backToLabInSheet": true,
+     "backToLabReachable": true,
+     "clearOfDock": true,
+     "clearOfHeader": true
+    },
+    "dockLabels": [
+     [
+      "Engineering",
+      57,
+      63,
+      true
+     ],
+     [
+      "Educational",
+      56,
+      63,
+      true
+     ],
+     [
+      "Playground",
+      54,
+      63,
+      true
+     ],
+     [
+      "Creative StudioCreative",
+      41,
+      63,
+      true
+     ],
+     [
+      "Experience",
+      53,
+      63,
+      true
+     ]
+    ],
+    "horizontalScroll": false,
+    "dock": [
+     619,
+     683
+    ],
+    "header": [
+     0,
+     60
+    ]
+   },
+   "env": {
+    "innerWidth": 360,
+    "innerHeight": 691,
+    "dpr": 2,
+    "visualViewport": [
+     360,
+     691,
+     1
+    ],
+    "rootFontSize": "16px",
+    "bodyFontSize": "16px",
+    "reducedMotion": false,
+    "stationMode": true,
+    "scrollWidth": 360,
+    "scrollHeight": 691
+   }
+  },
+  "educational-arimap": {
+   "state": {
+    "url": "/lab-v2?station=educational&project=arimap",
+    "station": "educational",
+    "sheet": "Educational",
+    "menuOpen": false,
+    "live": [
+     "AriMap selected. An interactive geography-learning game built around exploration, lessons, and challenges."
+    ]
+   },
+   "focus": {
+    "el": "button",
+    "name": "AriMap",
+    "focusVisible": false,
+    "outline": "none",
+    "boxShadow": false,
+    "inView": true,
+    "box": [
+     22,
+     450,
+     67,
+     44
+    ]
+   },
+   "ax": {
+    "interactive": [
+     {
+      "role": "link",
+      "name": "Skip to lab stations"
+     },
+     {
+      "role": "link",
+      "name": "Arsen Manukyan — ArsSoftLab home"
+     },
+     {
+      "role": "button",
+      "name": "Menu",
+      "expanded": false
+     },
+     {
+      "role": "button",
+      "name": "AriMap",
+      "pressed": "true"
+     },
+     {
+      "role": "button",
+      "name": "Armat",
+      "pressed": "false"
+     },
+     {
+      "role": "link",
+      "name": "Open project AriMap"
+     },
+     {
+      "role": "button",
+      "name": "Back to Lab",
+      "keyshortcuts": "Escape"
+     },
+     {
+      "role": "button",
+      "name": "Engineering",
+      "expanded": false
+     },
+     {
+      "role": "button",
+      "name": "Educational",
+      "expanded": true
+     },
+     {
+      "role": "button",
+      "name": "Playground",
+      "expanded": false
+     },
+     {
+      "role": "button",
+      "name": "Creative Studio",
+      "expanded": false
+     },
+     {
+      "role": "button",
+      "name": "Experience",
+      "expanded": false
+     }
+    ],
+    "unnamedInteractive": [],
+    "duplicateNames": [],
+    "headings": [
+     "h2: Educational",
+     "h3: Projects"
+    ],
+    "images": [
+     "Educational, lit, in the stone laboratory."
+    ],
+    "landmarks": [
+     "banner: ",
+     "main: ",
+     "region: Explore my world of products, tools andideas.",
+     "region: Educational",
+     "navigation: Lab stations"
+    ],
+    "liveText": [],
+    "cinematicExposed": 0,
+    "count": 54
+   },
+   "tree": [
+    {
+     "depth": 0,
+     "role": "RootWebArea",
+     "name": "Lab v2 (experimental)",
+     "focusable": true,
+     "focused": true
+    },
+    {
+     "depth": 1,
+     "role": "link",
+     "name": "Skip to lab stations",
+     "focusable": true
+    },
+    {
+     "depth": 2,
+     "role": "StaticText",
+     "name": "Skip to lab stations"
+    },
+    {
+     "depth": 1,
+     "role": "banner",
+     "name": ""
+    },
+    {
+     "depth": 2,
+     "role": "link",
+     "name": "Arsen Manukyan — ArsSoftLab home",
+     "focusable": true
+    },
+    {
+     "depth": 3,
+     "role": "StaticText",
+     "name": "Arsen Manukyan"
+    },
+    {
+     "depth": 2,
+     "role": "button",
+     "name": "Menu",
+     "focusable": true,
+     "expanded": false
+    },
+    {
+     "depth": 3,
+     "role": "StaticText",
+     "name": "Menu"
+    },
+    {
+     "depth": 1,
+     "role": "main",
+     "name": ""
+    },
+    {
+     "depth": 5,
+     "role": "image",
+     "name": "Educational, lit, in the stone laboratory."
+    },
+    {
+     "depth": 2,
+     "role": "region",
+     "name": "Explore my world of products, tools andideas."
+    },
+    {
+     "depth": 3,
+     "role": "paragraph",
+     "name": ""
+    },
+    {
+     "depth": 4,
+     "role": "StaticText",
+     "name": "INSIDE MY LAB"
+    },
+    {
+     "depth": 3,
+     "role": "region",
+     "name": "Educational"
+    },
+    {
+     "depth": 4,
+     "role": "heading",
+     "name": "Educational",
+     "focusable": true,
+     "level": 2
+    },
+    {
+     "depth": 5,
+     "role": "StaticText",
+     "name": "Educational"
+    },
+    {
+     "depth": 4,
+     "role": "paragraph",
+     "name": ""
+    },
+    {
+     "depth": 5,
+     "role": "StaticText",
+     "name": "Interactive learning experiences and tools."
+    },
+    {
+     "depth": 4,
+     "role": "heading",
+     "name": "Projects",
+     "level": 3
+    },
+    {
+     "depth": 5,
+     "role": "StaticText",
+     "name": "Projects"
+    },
+    {
+     "depth": 4,
+     "role": "list",
+     "name": ""
+    },
+    {
+     "depth": 5,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 6,
+     "role": "button",
+     "name": "AriMap",
+     "focusable": true,
+     "focused": true,
+     "pressed": "true"
+    },
+    {
+     "depth": 7,
+     "role": "StaticText",
+     "name": "AriMap"
+    },
+    {
+     "depth": 5,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 6,
+     "role": "button",
+     "name": "Armat",
+     "focusable": true,
+     "pressed": "false"
+    },
+    {
+     "depth": 7,
+     "role": "StaticText",
+     "name": "Armat"
+    },
+    {
+     "depth": 4,
+     "role": "link",
+     "name": "Open project AriMap",
+     "focusable": true
+    },
+    {
+     "depth": 5,
+     "role": "StaticText",
+     "name": "Open project"
+    },
+    {
+     "depth": 5,
+     "role": "StaticText",
+     "name": "AriMap"
+    },
+    {
+     "depth": 5,
+     "role": "paragraph",
+     "name": ""
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "An interactive geography-learning game built around exploration, lessons, and challenges."
+    },
+    {
+     "depth": 4,
+     "role": "button",
+     "name": "Back to Lab",
+     "focusable": true,
+     "keyshortcuts": "Escape"
+    },
+    {
+     "depth": 5,
+     "role": "StaticText",
+     "name": "Back to Lab"
+    },
+    {
+     "depth": 2,
+     "role": "navigation",
+     "name": "Lab stations"
+    },
+    {
+     "depth": 3,
+     "role": "list",
+     "name": ""
+    },
+    {
+     "depth": 4,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 5,
+     "role": "button",
+     "name": "Engineering",
+     "focusable": true,
+     "expanded": false
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "Engineering"
+    },
+    {
+     "depth": 4,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 5,
+     "role": "button",
+     "name": "Educational",
+     "focusable": true,
+     "expanded": true
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "Educational"
+    },
+    {
+     "depth": 4,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 5,
+     "role": "button",
+     "name": "Playground",
+     "focusable": true,
+     "expanded": false
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "Playground"
+    },
+    {
+     "depth": 4,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 5,
+     "role": "button",
+     "name": "Creative Studio",
+     "focusable": true,
+     "expanded": false
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "Creative Studio"
+    },
+    {
+     "depth": 4,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 5,
+     "role": "button",
+     "name": "Experience",
+     "focusable": true,
+     "expanded": false
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "Experience"
+    },
+    {
+     "depth": 2,
+     "role": "paragraph",
+     "name": "",
+     "live": "polite"
+    },
+    {
+     "depth": 3,
+     "role": "StaticText",
+     "name": "AriMap selected. An interactive geography-learning game built around exploration, lessons, and challenges."
+    },
+    {
+     "depth": 2,
+     "role": "alert",
+     "name": "",
+     "live": "assertive"
+    }
+   ],
+   "targets": {
+    "rows": [
+     {
+      "el": "a",
+      "name": "Skip to lab stations",
+      "box": [
+       -1,
+       -1,
+       24,
+       16
+      ],
+      "ok44": false,
+      "hitsItself": false
+     },
+     {
+      "el": "a",
+      "name": "Arsen Manukyan — ArsSoftLab home",
+      "box": [
+       14,
+       8,
+       154,
+       44
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button",
+      "name": "Menu",
+      "box": [
+       306,
+       8,
+       44,
+       44
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button",
+      "name": "AriMap",
+      "box": [
+       22,
+       450,
+       67,
+       44
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button",
+      "name": "Armat",
+      "box": [
+       91.1,
+       450,
+       60.1,
+       44
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "a",
+      "name": "Open project AriMap",
+      "box": [
+       174.2,
+       450,
+       102.5,
+       44
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button",
+      "name": "Back to LabEsc",
+      "box": [
+       28,
+       559,
+       106.3,
+       44
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button[engineering]",
+      "name": "Engineering",
+      "box": [
+       14,
+       623,
+       63.2,
+       56
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button[educational]",
+      "name": "Educational",
+      "box": [
+       81.2,
+       623,
+       63.2,
+       56
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button[playground]",
+      "name": "Playground",
+      "box": [
+       148.4,
+       623,
+       63.2,
+       56
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button[creative]",
+      "name": "Creative StudioCreative",
+      "box": [
+       215.6,
+       623,
+       63.2,
+       56
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button[experience]",
+      "name": "Experience",
+      "box": [
+       282.8,
+       623,
+       63.2,
+       56
+      ],
+      "ok44": true,
+      "hitsItself": true
+     }
+    ],
+    "under44": [
+     [
+      "a",
+      "Skip to lab stations",
+      24,
+      16
+     ]
+    ],
+    "notOnTop": [
+     "Skip to lab stations"
+    ],
+    "overlaps": [
+     [
+      "Skip to lab stations",
+      "Arsen Manukyan — ArsSoftLab home",
+      9,
+      7
+     ]
+    ]
+   },
+   "layout": {
+    "clipped": [
+     [
+      "a",
+      "Skip to lab stations",
+      140,
+      24,
+      23
+     ],
+     [
+      "h3",
+      "Projects",
+      57,
+      1,
+      28
+     ],
+     [
+      "p",
+      "AriMap selected. An interactive geograph",
+      761,
+      1,
+      0
+     ]
+    ],
+    "sheet": {
+     "top": 369,
+     "bottom": 609,
+     "clientHeight": 240,
+     "scrollHeight": 240,
+     "scrolls": false,
+     "backToLab": [
+      559,
+      603
+     ],
+     "backToLabInSheet": true,
+     "backToLabReachable": true,
+     "clearOfDock": true,
+     "clearOfHeader": true
+    },
+    "dockLabels": [
+     [
+      "Engineering",
+      57,
+      63,
+      true
+     ],
+     [
+      "Educational",
+      56,
+      63,
+      true
+     ],
+     [
+      "Playground",
+      54,
+      63,
+      true
+     ],
+     [
+      "Creative StudioCreative",
+      41,
+      63,
+      true
+     ],
+     [
+      "Experience",
+      53,
+      63,
+      true
+     ]
+    ],
+    "horizontalScroll": false,
+    "dock": [
+     619,
+     683
+    ],
+    "header": [
+     0,
+     60
+    ]
+   },
+   "env": {
+    "innerWidth": 360,
+    "innerHeight": 691,
+    "dpr": 2,
+    "visualViewport": [
+     360,
+     691,
+     1
+    ],
+    "rootFontSize": "16px",
+    "bodyFontSize": "16px",
+    "reducedMotion": false,
+    "stationMode": true,
+    "scrollWidth": 360,
+    "scrollHeight": 691
+   }
+  },
+  "menu": {
+   "state": {
+    "url": "/lab-v2",
+    "station": null,
+    "sheet": null,
+    "menuOpen": true,
+    "live": []
+   },
+   "focus": {
+    "el": "button",
+    "name": "Menu",
+    "focusVisible": false,
+    "outline": "none",
+    "boxShadow": true,
+    "inView": true,
+    "box": [
+     306,
+     8,
+     44,
+     44
+    ]
+   },
+   "ax": {
+    "interactive": [
+     {
+      "role": "link",
+      "name": "Skip to lab stations"
+     },
+     {
+      "role": "link",
+      "name": "Arsen Manukyan — ArsSoftLab home"
+     },
+     {
+      "role": "button",
+      "name": "Menu",
+      "expanded": true
+     },
+     {
+      "role": "link",
+      "name": "Lab"
+     },
+     {
+      "role": "link",
+      "name": "Projects"
+     },
+     {
+      "role": "link",
+      "name": "Experience"
+     },
+     {
+      "role": "link",
+      "name": "About"
+     },
+     {
+      "role": "link",
+      "name": "Let’s Talk"
+     },
+     {
+      "role": "button",
+      "name": "Engineering",
+      "expanded": false
+     },
+     {
+      "role": "button",
+      "name": "Educational",
+      "expanded": false
+     },
+     {
+      "role": "button",
+      "name": "Playground",
+      "expanded": false
+     },
+     {
+      "role": "button",
+      "name": "Creative Studio",
+      "expanded": false
+     },
+     {
+      "role": "button",
+      "name": "Experience",
+      "expanded": false
+     }
+    ],
+    "unnamedInteractive": [],
+    "duplicateNames": [],
+    "headings": [
+     "h1: Explore my world of products, tools andideas."
+    ],
+    "images": [
+     "A cinematic stone laboratory at dusk: snow-capped mountains through tall arched windows, five stone platforms arranged a"
+    ],
+    "landmarks": [
+     "banner: ",
+     "navigation: Primary",
+     "main: ",
+     "region: Explore my world of products, tools andideas.",
+     "navigation: Lab stations"
+    ],
+    "liveText": [],
+    "cinematicExposed": 0,
+    "count": 54
+   },
+   "tree": [
+    {
+     "depth": 0,
+     "role": "RootWebArea",
+     "name": "Lab v2 (experimental)",
+     "focusable": true,
+     "focused": true
+    },
+    {
+     "depth": 1,
+     "role": "link",
+     "name": "Skip to lab stations",
+     "focusable": true
+    },
+    {
+     "depth": 2,
+     "role": "StaticText",
+     "name": "Skip to lab stations"
+    },
+    {
+     "depth": 1,
+     "role": "banner",
+     "name": ""
+    },
+    {
+     "depth": 2,
+     "role": "link",
+     "name": "Arsen Manukyan — ArsSoftLab home",
+     "focusable": true
+    },
+    {
+     "depth": 3,
+     "role": "StaticText",
+     "name": "Arsen Manukyan"
+    },
+    {
+     "depth": 2,
+     "role": "button",
+     "name": "Menu",
+     "focusable": true,
+     "focused": true,
+     "expanded": true
+    },
+    {
+     "depth": 3,
+     "role": "StaticText",
+     "name": "Menu"
+    },
+    {
+     "depth": 2,
+     "role": "navigation",
+     "name": "Primary"
+    },
+    {
+     "depth": 3,
+     "role": "list",
+     "name": ""
+    },
+    {
+     "depth": 4,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 5,
+     "role": "link",
+     "name": "Lab",
+     "focusable": true
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "Lab"
+    },
+    {
+     "depth": 4,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 5,
+     "role": "link",
+     "name": "Projects",
+     "focusable": true
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "Projects"
+    },
+    {
+     "depth": 4,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 5,
+     "role": "link",
+     "name": "Experience",
+     "focusable": true
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "Experience"
+    },
+    {
+     "depth": 4,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 5,
+     "role": "link",
+     "name": "About",
+     "focusable": true
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "About"
+    },
+    {
+     "depth": 4,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 5,
+     "role": "link",
+     "name": "Let’s Talk",
+     "focusable": true
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "Let’s Talk"
+    },
+    {
+     "depth": 1,
+     "role": "main",
+     "name": ""
+    },
+    {
+     "depth": 5,
+     "role": "image",
+     "name": "A cinematic stone laboratory at dusk: snow-capped mountains through tall arched windows, five stone platforms arranged a"
+    },
+    {
+     "depth": 2,
+     "role": "region",
+     "name": "Explore my world of products, tools andideas."
+    },
+    {
+     "depth": 3,
+     "role": "paragraph",
+     "name": ""
+    },
+    {
+     "depth": 4,
+     "role": "StaticText",
+     "name": "INSIDE MY LAB"
+    },
+    {
+     "depth": 3,
+     "role": "heading",
+     "name": "Explore my world of products, tools andideas.",
+     "level": 1
+    },
+    {
+     "depth": 4,
+     "role": "StaticText",
+     "name": "Explore my world"
+    },
+    {
+     "depth": 4,
+     "role": "StaticText",
+     "name": "of products, tools"
+    },
+    {
+     "depth": 4,
+     "role": "StaticText",
+     "name": "and"
+    },
+    {
+     "depth": 4,
+     "role": "StaticText",
+     "name": "ideas."
+    },
+    {
+     "depth": 2,
+     "role": "navigation",
+     "name": "Lab stations"
+    },
+    {
+     "depth": 3,
+     "role": "list",
+     "name": ""
+    },
+    {
+     "depth": 4,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 5,
+     "role": "button",
+     "name": "Engineering",
+     "focusable": true,
+     "expanded": false
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "Engineering"
+    },
+    {
+     "depth": 4,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 5,
+     "role": "button",
+     "name": "Educational",
+     "focusable": true,
+     "expanded": false
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "Educational"
+    },
+    {
+     "depth": 4,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 5,
+     "role": "button",
+     "name": "Playground",
+     "focusable": true,
+     "expanded": false
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "Playground"
+    },
+    {
+     "depth": 4,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 5,
+     "role": "button",
+     "name": "Creative Studio",
+     "focusable": true,
+     "expanded": false
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "Creative Studio"
+    },
+    {
+     "depth": 4,
+     "role": "listitem",
+     "name": "",
+     "level": 1
+    },
+    {
+     "depth": 5,
+     "role": "button",
+     "name": "Experience",
+     "focusable": true,
+     "expanded": false
+    },
+    {
+     "depth": 6,
+     "role": "StaticText",
+     "name": "Experience"
+    },
+    {
+     "depth": 2,
+     "role": "paragraph",
+     "name": "",
+     "live": "polite"
+    },
+    {
+     "depth": 2,
+     "role": "alert",
+     "name": "",
+     "live": "assertive"
+    }
+   ],
+   "targets": {
+    "rows": [
+     {
+      "el": "a",
+      "name": "Skip to lab stations",
+      "box": [
+       -1,
+       -1,
+       24,
+       16
+      ],
+      "ok44": false,
+      "hitsItself": false
+     },
+     {
+      "el": "a",
+      "name": "Arsen Manukyan — ArsSoftLab home",
+      "box": [
+       14,
+       8,
+       154,
+       44
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button",
+      "name": "Menu",
+      "box": [
+       306,
+       8,
+       44,
+       44
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "a",
+      "name": "Lab",
+      "box": [
+       96,
+       60,
+       248,
+       44
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "a",
+      "name": "Projects",
+      "box": [
+       96,
+       104,
+       248,
+       44
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "a",
+      "name": "Experience",
+      "box": [
+       96,
+       148,
+       248,
+       44
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "a",
+      "name": "About",
+      "box": [
+       96,
+       192,
+       248,
+       44
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "a",
+      "name": "Let’s Talk",
+      "box": [
+       96,
+       245,
+       248,
+       44
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button[engineering]",
+      "name": "Engineering",
+      "box": [
+       14,
+       623,
+       63.2,
+       56
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button[educational]",
+      "name": "Educational",
+      "box": [
+       81.2,
+       623,
+       63.2,
+       56
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button[playground]",
+      "name": "Playground",
+      "box": [
+       148.4,
+       623,
+       63.2,
+       56
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button[creative]",
+      "name": "Creative StudioCreative",
+      "box": [
+       215.6,
+       623,
+       63.2,
+       56
+      ],
+      "ok44": true,
+      "hitsItself": true
+     },
+     {
+      "el": "button[experience]",
+      "name": "Experience",
+      "box": [
+       282.8,
+       623,
+       63.2,
+       56
+      ],
+      "ok44": true,
+      "hitsItself": true
+     }
+    ],
+    "under44": [
+     [
+      "a",
+      "Skip to lab stations",
+      24,
+      16
+     ]
+    ],
+    "notOnTop": [
+     "Skip to lab stations"
+    ],
+    "overlaps": [
+     [
+      "Skip to lab stations",
+      "Arsen Manukyan — ArsSoftLab home",
+      9,
+      7
+     ]
+    ]
+   },
+   "layout": {
+    "clipped": [
+     [
+      "a",
+      "Skip to lab stations",
+      140,
+      24,
+      23
+     ]
+    ],
+    "sheet": null,
+    "dockLabels": [
+     [
+      "Engineering",
+      57,
+      63,
+      true
+     ],
+     [
+      "Educational",
+      56,
+      63,
+      true
+     ],
+     [
+      "Playground",
+      54,
+      63,
+      true
+     ],
+     [
+      "Creative StudioCreative",
+      41,
+      63,
+      true
+     ],
+     [
+      "Experience",
+      53,
+      63,
+      true
+     ]
+    ],
+    "horizontalScroll": false,
+    "dock": [
+     619,
+     683
+    ],
+    "header": [
+     0,
+     60
+    ]
+   },
+   "env": {
+    "innerWidth": 360,
+    "innerHeight": 691,
+    "dpr": 2,
+    "visualViewport": [
+     360,
+     691,
+     1
+    ],
+    "rootFontSize": "16px",
+    "bodyFontSize": "16px",
+    "reducedMotion": false,
+    "stationMode": true,
+    "scrollWidth": 360,
+    "scrollHeight": 691
+   }
+  }
+ },
+ "env": {
+  "innerWidth": 360,
+  "innerHeight": 691,
+  "dpr": 2,
+  "visualViewport": [
+   360,
+   691,
+   1
+  ],
+  "rootFontSize": "16px",
+  "bodyFontSize": "16px",
+  "reducedMotion": false,
+  "stationMode": true,
+  "scrollWidth": 360,
+  "scrollHeight": 691
+ },
+ "keyboard": {
+  "tabOrder": [
+   {
+    "el": "a",
+    "name": "Skip to lab stations",
+    "focusVisible": true,
+    "outline": "2px solid rgb(255, 197, 108)",
+    "boxShadow": false,
+    "inView": true,
+    "box": [
+     12,
+     12,
+     116,
+     20
+    ]
+   },
+   {
+    "el": "a",
+    "name": "Arsen Manukyan — ArsSoftLab home",
+    "focusVisible": true,
+    "outline": "2px solid rgb(255, 197, 108)",
+    "boxShadow": false,
+    "inView": true,
+    "box": [
+     14,
+     8,
+     154,
+     44
+    ]
+   },
+   {
+    "el": "button",
+    "name": "Menu",
+    "focusVisible": true,
+    "outline": "2px solid rgb(255, 197, 108)",
+    "boxShadow": true,
+    "inView": true,
+    "box": [
+     306,
+     8,
+     44,
+     44
+    ]
+   },
+   {
+    "el": "button[engineering]",
+    "name": "Engineering",
+    "focusVisible": true,
+    "outline": "2px solid rgb(255, 197, 108)",
+    "boxShadow": false,
+    "inView": true,
+    "box": [
+     14,
+     623,
+     63,
+     56
+    ]
+   },
+   {
+    "el": "button[educational]",
+    "name": "Educational",
+    "focusVisible": true,
+    "outline": "2px solid rgb(255, 197, 108)",
+    "boxShadow": false,
+    "inView": true,
+    "box": [
+     81,
+     623,
+     63,
+     56
+    ]
+   },
+   {
+    "el": "button[playground]",
+    "name": "Playground",
+    "focusVisible": true,
+    "outline": "2px solid rgb(255, 197, 108)",
+    "boxShadow": false,
+    "inView": true,
+    "box": [
+     148,
+     623,
+     63,
+     56
+    ]
+   },
+   {
+    "el": "button[creative]",
+    "name": "Creative StudioCreative",
+    "focusVisible": true,
+    "outline": "2px solid rgb(255, 197, 108)",
+    "boxShadow": false,
+    "inView": true,
+    "box": [
+     216,
+     623,
+     63,
+     56
+    ]
+   },
+   {
+    "el": "button[experience]",
+    "name": "Experience",
+    "focusVisible": true,
+    "outline": "2px solid rgb(255, 197, 108)",
+    "boxShadow": false,
+    "inView": true,
+    "box": [
+     283,
+     623,
+     63,
+     56
+    ]
+   },
+   {
+    "el": "body"
+   },
+   {
+    "el": "a",
+    "name": "Skip to lab stations",
+    "focusVisible": true,
+    "outline": "2px solid rgb(255, 197, 108)",
+    "boxShadow": false,
+    "inView": true,
+    "box": [
+     12,
+     12,
+     116,
+     20
+    ]
+   },
+   {
+    "el": "a",
+    "name": "Arsen Manukyan — ArsSoftLab home",
+    "focusVisible": true,
+    "outline": "2px solid rgb(255, 197, 108)",
+    "boxShadow": false,
+    "inView": true,
+    "box": [
+     14,
+     8,
+     154,
+     44
+    ]
+   },
+   {
+    "el": "button",
+    "name": "Menu",
+    "focusVisible": true,
+    "outline": "2px solid rgb(255, 197, 108)",
+    "boxShadow": true,
+    "inView": true,
+    "box": [
+     306,
+     8,
+     44,
+     44
+    ]
+   },
+   {
+    "el": "button[engineering]",
+    "name": "Engineering",
+    "focusVisible": true,
+    "outline": "2px solid rgb(255, 197, 108)",
+    "boxShadow": false,
+    "inView": true,
+    "box": [
+     14,
+     623,
+     63,
+     56
+    ]
+   },
+   {
+    "el": "button[educational]",
+    "name": "Educational",
+    "focusVisible": true,
+    "outline": "2px solid rgb(255, 197, 108)",
+    "boxShadow": false,
+    "inView": true,
+    "box": [
+     81,
+     623,
+     63,
+     56
+    ]
+   },
+   {
+    "el": "button[playground]",
+    "name": "Playground",
+    "focusVisible": true,
+    "outline": "2px solid rgb(255, 197, 108)",
+    "boxShadow": false,
+    "inView": true,
+    "box": [
+     148,
+     623,
+     63,
+     56
+    ]
+   },
+   {
+    "el": "button[creative]",
+    "name": "Creative StudioCreative",
+    "focusVisible": true,
+    "outline": "2px solid rgb(255, 197, 108)",
+    "boxShadow": false,
+    "inView": true,
+    "box": [
+     216,
+     623,
+     63,
+     56
+    ]
+   }
+  ],
+  "skipLinkFocused": {
+   "state": {
+    "url": "/lab-v2",
+    "station": null,
+    "sheet": null,
+    "menuOpen": false,
+    "live": []
+   },
+   "focus": {
+    "el": "a",
+    "name": "Skip to lab stations",
+    "focusVisible": true,
+    "outline": "2px solid rgb(255, 197, 108)",
+    "boxShadow": false,
+    "inView": true,
+    "box": [
+     12,
+     12,
+     116,
+     20
+    ]
+   }
+  },
+  "afterSkipLink": {
+   "state": {
+    "url": "/lab-v2",
+    "station": null,
+    "sheet": null,
+    "menuOpen": false,
+    "live": []
+   },
+   "focus": {
+    "el": "button[engineering]",
+    "name": "Engineering",
+    "focusVisible": true,
+    "outline": "2px solid rgb(255, 197, 108)",
+    "boxShadow": false,
+    "inView": true,
+    "box": [
+     14,
+     623,
+     63,
+     56
+    ]
+   }
+  },
+  "enterOnDock": {
+   "state": {
+    "url": "/lab-v2?station=engineering",
+    "station": "engineering",
+    "sheet": "Engineering",
+    "menuOpen": false,
+    "live": [
+     "Engineering selected. Developer tools and production engineering. Press Escape or Back to Lab to return."
+    ]
+   },
+   "focus": {
+    "el": "h2#station-engineering-panel-title",
+    "name": "Engineering",
+    "focusVisible": true,
+    "outline": "none",
+    "boxShadow": false,
+    "inView": true,
+    "box": [
+     28,
+     433,
+     304,
+     30
+    ]
+   }
+  },
+  "panelOrder": [
+   {
+    "state": {
+     "url": "/lab-v2?station=engineering",
+     "station": "engineering",
+     "sheet": "Engineering",
+     "menuOpen": false,
+     "live": [
+      "Engineering selected. Developer tools and production engineering. Press Escape or Back to Lab to return."
+     ]
+    },
+    "focus": {
+     "el": "button",
+     "name": "SQLOrbit",
+     "focusVisible": true,
+     "outline": "2px solid rgb(255, 197, 108)",
+     "boxShadow": false,
+     "inView": true,
+     "box": [
+      22,
+      496,
+      82,
+      44
+     ]
+    }
+   },
+   {
+    "state": {
+     "url": "/lab-v2?station=engineering",
+     "station": "engineering",
+     "sheet": "Engineering",
+     "menuOpen": false,
+     "live": [
+      "Engineering selected. Developer tools and production engineering. Press Escape or Back to Lab to return."
+     ]
+    },
+    "focus": {
+     "el": "button",
+     "name": "TableRefresh",
+     "focusVisible": true,
+     "outline": "2px solid rgb(255, 197, 108)",
+     "boxShadow": false,
+     "inView": true,
+     "box": [
+      106,
+      496,
+      108,
+      44
+     ]
+    }
+   },
+   {
+    "state": {
+     "url": "/lab-v2?station=engineering",
+     "station": "engineering",
+     "sheet": "Engineering",
+     "menuOpen": false,
+     "live": [
+      "Engineering selected. Developer tools and production engineering. Press Escape or Back to Lab to return."
+     ]
+    },
+    "focus": {
+     "el": "button",
+     "name": "Back to LabEsc",
+     "focusVisible": true,
+     "outline": "2px solid rgb(255, 197, 108)",
+     "boxShadow": false,
+     "inView": true,
+     "box": [
+      28,
+      559,
+      106,
+      44
+     ]
+    }
+   },
+   {
+    "state": {
+     "url": "/lab-v2?station=engineering&project=sqlorbit",
+     "station": "engineering",
+     "sheet": "Engineering",
+     "menuOpen": false,
+     "live": [
+      "SQLOrbit selected. A Node.js developer tool for identifying slow, repeated, and N+1 SQL queries."
+     ]
+    },
+    "focus": {
+     "el": "button",
+     "name": "TableRefresh",
+     "focusVisible": true,
+     "outline": "2px solid rgb(255, 197, 108)",
+     "boxShadow": false,
+     "inView": true,
+     "box": [
+      106,
+      400,
+      108,
+      44
+     ]
+    }
+   },
+   {
+    "state": {
+     "url": "/lab-v2?station=engineering&project=sqlorbit",
+     "station": "engineering",
+     "sheet": "Engineering",
+     "menuOpen": false,
+     "live": [
+      "SQLOrbit selected. A Node.js developer tool for identifying slow, repeated, and N+1 SQL queries."
+     ]
+    },
+    "focus": {
+     "el": "a",
+     "name": "Open project SQLOrbit",
+     "focusVisible": true,
+     "outline": "2px solid rgb(255, 197, 108)",
+     "boxShadow": false,
+     "inView": true,
+     "box": [
+      41,
+      450,
+      102,
+      44
+     ]
+    }
+   },
+   {
+    "state": {
+     "url": "/lab-v2?station=engineering&project=sqlorbit",
+     "station": "engineering",
+     "sheet": "Engineering",
+     "menuOpen": false,
+     "live": [
+      "SQLOrbit selected. A Node.js developer tool for identifying slow, repeated, and N+1 SQL queries."
+     ]
+    },
+    "focus": {
+     "el": "button",
+     "name": "Back to LabEsc",
+     "focusVisible": true,
+     "outline": "2px solid rgb(255, 197, 108)",
+     "boxShadow": false,
+     "inView": true,
+     "box": [
+      28,
+      559,
+      106,
+      44
+     ]
+    }
+   }
+  ],
+  "enterOnProject": {
+   "state": {
+    "url": "/lab-v2?station=engineering&project=sqlorbit",
+    "station": "engineering",
+    "sheet": "Engineering",
+    "menuOpen": false,
+    "live": [
+     "SQLOrbit selected. A Node.js developer tool for identifying slow, repeated, and N+1 SQL queries."
+    ]
+   },
+   "focus": {
+    "el": "button",
+    "name": "SQLOrbit",
+    "focusVisible": true,
+    "outline": "2px solid rgb(255, 197, 108)",
+    "boxShadow": false,
+    "inView": true,
+    "box": [
+     22,
+     400,
+     82,
+     44
+    ]
+   }
+  },
+  "escapeInPanel": {
+   "state": {
+    "url": "/lab-v2",
+    "station": null,
+    "sheet": null,
+    "menuOpen": false,
+    "live": []
+   },
+   "focus": {
+    "el": "button[engineering]",
+    "name": "Engineering",
+    "focusVisible": true,
+    "outline": "2px solid rgb(255, 197, 108)",
+    "boxShadow": false,
+    "inView": true,
+    "box": [
+     14,
+     623,
+     63,
+     56
+    ]
+   }
+  },
+  "nextAfterEscape": {
+   "state": {
+    "url": "/lab-v2",
+    "station": null,
+    "sheet": null,
+    "menuOpen": false,
+    "live": []
+   },
+   "focus": {
+    "el": "button[educational]",
+    "name": "Educational",
+    "focusVisible": true,
+    "outline": "2px solid rgb(255, 197, 108)",
+    "boxShadow": false,
+    "inView": true,
+    "box": [
+     81,
+     623,
+     63,
+     56
+    ]
+   }
+  },
+  "spaceOnDock": {
+   "state": {
+    "url": "/lab-v2?station=educational",
+    "station": "educational",
+    "sheet": "Educational",
+    "menuOpen": false,
+    "live": [
+     "Educational selected. Interactive learning experiences and tools. Press Escape or Back to Lab to return."
+    ]
+   },
+   "focus": {
+    "el": "h2#station-educational-panel-title",
+    "name": "Educational",
+    "focusVisible": true,
+    "outline": "none",
+    "boxShadow": false,
+    "inView": true,
+    "box": [
+     28,
+     433,
+     304,
+     30
+    ]
+   }
+  },
+  "enterOnBackToLab": {
+   "state": {
+    "url": "/lab-v2",
+    "station": null,
+    "sheet": null,
+    "menuOpen": false,
+    "live": []
+   },
+   "focus": {
+    "el": "button[educational]",
+    "name": "Educational",
+    "focusVisible": true,
+    "outline": "2px solid rgb(255, 197, 108)",
+    "boxShadow": false,
+    "inView": true,
+    "box": [
+     81,
+     623,
+     63,
+     56
+    ]
+   }
+  },
+  "menuByEnter": {
+   "state": {
+    "url": "/lab-v2",
+    "station": null,
+    "sheet": null,
+    "menuOpen": true,
+    "live": []
+   },
+   "focus": {
+    "el": "button",
+    "name": "Menu",
+    "focusVisible": true,
+    "outline": "2px solid rgb(255, 197, 108)",
+    "boxShadow": true,
+    "inView": true,
+    "box": [
+     306,
+     8,
+     44,
+     44
+    ]
+   }
+  },
+  "menuFirstTab": {
+   "state": {
+    "url": "/lab-v2",
+    "station": null,
+    "sheet": null,
+    "menuOpen": true,
+    "live": []
+   },
+   "focus": {
+    "el": "a",
+    "name": "Lab",
+    "focusVisible": true,
+    "outline": "2px solid rgb(255, 197, 108)",
+    "boxShadow": false,
+    "inView": true,
+    "box": [
+     96,
+     60,
+     248,
+     44
+    ]
+   }
+  },
+  "escapeInMenu": {
+   "state": {
+    "url": "/lab-v2",
+    "station": null,
+    "sheet": null,
+    "menuOpen": false,
+    "live": []
+   },
+   "focus": {
+    "el": "button",
+    "name": "Menu",
+    "focusVisible": true,
+    "outline": "2px solid rgb(255, 197, 108)",
+    "boxShadow": true,
+    "inView": true,
+    "box": [
+     306,
+     8,
+     44,
+     44
+    ]
+   }
+  }
+ },
+ "consoleErrors": []
+}

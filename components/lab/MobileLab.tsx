@@ -25,9 +25,17 @@ import { StationIcon } from "./StationIcon";
  *                   titles do); the selected station's existing panel opens as a sheet above it. The in-scene labels
  *                   are hidden, and the camera and the off-screen spotlight are held still.
  *
- * Keep STATION_MODE_QUERY and COMPACT_QUERY in step with globals.css.
+ *   landscape phone (M1.4Z) wider than 5:4 but at most 1023 px wide and 500 px tall, where the scene's in-scene
+ *                   labels are 10-12 px tall: the same dock, along the bottom, selects the stations, and the
+ *                   selected station's panel opens as a sheet beside the station. The scene (Cinematic or Static
+ *                   Lite) and its camera are unchanged. docs/m1.4l/ANDROID-ACCESSIBILITY-FIXES.md.
+ *
+ * Keep STATION_MODE_QUERY, LANDSCAPE_PHONE_QUERY and COMPACT_QUERY in step with globals.css.
  */
 export const STATION_MODE_QUERY = "(max-aspect-ratio: 5/4)";
+export const LANDSCAPE_PHONE_QUERY = "(max-width: 1023.98px) and (max-height: 500px) and (min-aspect-ratio: 5001/4000)";
+/** Where the dock is shown. */
+const DOCK_QUERY = `${STATION_MODE_QUERY}, ${LANDSCAPE_PHONE_QUERY}`;
 
 /** Dock order (left to right). */
 const DOCK_ORDER: readonly ZoneId[] = ["engineering", "educational", "playground", "creative", "experience"];
@@ -40,13 +48,14 @@ export function LabStationDock() {
   const buttons = useRef<Partial<Record<ZoneId, HTMLButtonElement | null>>>({});
 
   // Back to the lab (Back to Lab, Escape, the dock button again, browser Back): in station mode the in-scene title
-  // that LabState returns focus to is hidden, so focus goes to the station's dock button instead. This runs before
-  // LabState's own effect (child first), which then finds focus placed and leaves it.
+  // that LabState returns focus to is hidden, so focus goes to the station's dock button instead; on a landscape phone
+  // (M1.4Z) the dock is the way stations are chosen, so focus returns there too. This runs before LabState's own
+  // effect (child first), which then finds focus placed and leaves it.
   const shown = useRef(station);
   useEffect(() => {
     const was = shown.current;
     shown.current = station;
-    if (station || !was || !window.matchMedia(STATION_MODE_QUERY).matches) return;
+    if (station || !was || !window.matchMedia(DOCK_QUERY).matches) return;
     const active = document.activeElement;
     if (!active || active === document.body || active.closest("[data-station-panel]")) buttons.current[was]?.focus({ preventScroll: true });
   }, [station]);

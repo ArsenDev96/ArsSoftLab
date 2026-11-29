@@ -1,0 +1,925 @@
+{
+ "method": "physical phone, Android 'Remove animations' on, Chrome restarted; DevTools touch events (automation)",
+ "stations": [
+  {
+   "id": "engineering",
+   "maxViews": 2,
+   "animationsSeen": [
+    "lab-dock-button:background-color",
+    "lab-hero-heading:opacity",
+    "lab-hero-heading:visibility",
+    "lab-station-info:opacity",
+    "lab-dock-button:box-shadow",
+    "lab-dock-button:color",
+    "lab-dock-icon:opacity"
+   ],
+   "samples": [
+    {
+     "t": 0,
+     "views": 1,
+     "running": [
+      "lab-dock-button:background-color"
+     ]
+    },
+    {
+     "t": 57,
+     "views": 1,
+     "running": [
+      "lab-dock-button:background-color"
+     ]
+    },
+    {
+     "t": 108,
+     "views": 1,
+     "running": [
+      "lab-dock-button:background-color"
+     ]
+    },
+    {
+     "t": 159,
+     "views": 1,
+     "running": [
+      "lab-dock-button:background-color"
+     ]
+    },
+    {
+     "t": 212,
+     "views": 1,
+     "running": [
+      "lab-dock-button:background-color"
+     ]
+    },
+    {
+     "t": 292,
+     "views": 2,
+     "running": [
+      "lab-hero-heading:opacity",
+      "lab-hero-heading:visibility",
+      "lab-station-info:opacity",
+      "lab-dock-button:background-color",
+      "lab-dock-button:box-shadow",
+      "lab-dock-button:color",
+      "lab-dock-icon:opacity"
+     ]
+    },
+    {
+     "t": 344,
+     "views": 1,
+     "running": [
+      "lab-hero-heading:opacity",
+      "lab-hero-heading:visibility",
+      "lab-station-info:opacity",
+      "lab-dock-button:background-color",
+      "lab-dock-button:box-shadow",
+      "lab-dock-button:color",
+      "lab-dock-icon:opacity"
+     ]
+    },
+    {
+     "t": 395,
+     "views": 1,
+     "running": [
+      "lab-hero-heading:opacity",
+      "lab-hero-heading:visibility",
+      "lab-station-info:opacity",
+      "lab-dock-button:background-color",
+      "lab-dock-button:box-shadow",
+      "lab-dock-button:color",
+      "lab-dock-icon:opacity"
+     ]
+    },
+    {
+     "t": 448,
+     "views": 1,
+     "running": [
+      "lab-hero-heading:opacity",
+      "lab-hero-heading:visibility",
+      "lab-station-info:opacity",
+      "lab-dock-button:background-color",
+      "lab-dock-button:box-shadow",
+      "lab-dock-button:color",
+      "lab-dock-icon:opacity"
+     ]
+    },
+    {
+     "t": 500,
+     "views": 1,
+     "running": [
+      "lab-hero-heading:opacity",
+      "lab-hero-heading:visibility",
+      "lab-dock-button:background-color",
+      "lab-dock-button:box-shadow",
+      "lab-dock-button:color",
+      "lab-dock-icon:opacity"
+     ]
+    },
+    {
+     "t": 551,
+     "views": 1,
+     "running": [
+      "lab-hero-heading:opacity",
+      "lab-hero-heading:visibility"
+     ]
+    }
+   ],
+   "steady": {
+    "url": "/lab-v2?station=engineering",
+    "station": "engineering",
+    "sheet": "Engineering",
+    "views": 1,
+    "sprite": "engineering",
+    "canvases": 0,
+    "running": [],
+    "menuOpen": false
+   },
+   "applied": {
+    "view": "0s / delay 0s",
+    "sheet": "0.15s, 0s / delay 0s, 0s",
+    "heading": "0.28s, 0s / delay 0s, 0.28s",
+    "dockButton": "0.22s, 0.22s, 0.22s / delay 0s, 0s, 0s"
+   }
+  },
+  {
+   "id": "educational",
+   "maxViews": 1,
+   "animationsSeen": [
+    "lab-hero-heading:opacity",
+    "lab-hero-heading:visibility",
+    "lab-station-info:opacity",
+    "lab-dock-button:box-shadow",
+    "lab-dock-button:color",
+    "lab-dock-icon:opacity"
+   ],
+   "samples": [
+    {
+     "t": 0,
+     "views": 1,
+     "running": [
+      "lab-hero-heading:opacity",
+      "lab-hero-heading:visibility",
+      "lab-station-info:opacity",
+      "lab-dock-button:box-shadow",
+      "lab-dock-button:color",
+      "lab-dock-icon:opacity"
+     ]
+    },
+    {
+     "t": 51,
+     "views": 1,
+     "running": [
+      "lab-hero-heading:opacity",
+      "lab-hero-heading:visibility",
+      "lab-station-info:opacity",
+      "lab-dock-button:box-shadow",
+      "lab-dock-button:color",
+      "lab-dock-icon:opacity"
+     ]
+    },
+    {
+     "t": 102,
+     "views": 1,
+     "running": [
+      "lab-hero-heading:opacity",
+      "lab-hero-heading:visibility",
+      "lab-station-info:opacity",
+      "lab-dock-button:box-shadow",
+      "lab-dock-button:color",
+      "lab-dock-icon:opacity"
+     ]
+    },
+    {
+     "t": 152,
+     "views": 1,
+     "running": [
+      "lab-hero-heading:opacity",
+      "lab-hero-heading:visibility",
+      "lab-dock-button:box-shadow",
+      "lab-dock-button:color",
+      "lab-dock-icon:opacity"
+     ]
+    },
+    {
+     "t": 203,
+     "views": 1,
+     "running": [
+      "lab-hero-heading:opacity",
+      "lab-hero-heading:visibility"
+     ]
+    },
+    {
+     "t": 253,
+     "views": 1,
+     "running": []
+    },
+    {
+     "t": 304,
+     "views": 1,
+     "running": []
+    },
+    {
+     "t": 355,
+     "views": 1,
+     "running": []
+    },
+    {
+     "t": 406,
+     "views": 1,
+     "running": []
+    },
+    {
+     "t": 457,
+     "views": 1,
+     "running": []
+    },
+    {
+     "t": 508,
+     "views": 1,
+     "running": []
+    },
+    {
+     "t": 559,
+     "views": 1,
+     "running": []
+    }
+   ],
+   "steady": {
+    "url": "/lab-v2?station=educational",
+    "station": "educational",
+    "sheet": "Educational",
+    "views": 1,
+    "sprite": "educational",
+    "canvases": 0,
+    "running": [],
+    "menuOpen": false
+   },
+   "applied": {
+    "view": "0s / delay 0s",
+    "sheet": "0.15s, 0s / delay 0s, 0s",
+    "heading": "0.28s, 0s / delay 0s, 0.28s",
+    "dockButton": "0.22s, 0.22s, 0.22s / delay 0s, 0s, 0s"
+   }
+  },
+  {
+   "id": "playground",
+   "maxViews": 1,
+   "animationsSeen": [
+    "lab-hero-heading:opacity",
+    "lab-hero-heading:visibility",
+    "lab-station-info:opacity",
+    "lab-dock-button:box-shadow",
+    "lab-dock-button:color",
+    "lab-dock-icon:opacity"
+   ],
+   "samples": [
+    {
+     "t": 0,
+     "views": 1,
+     "running": [
+      "lab-hero-heading:opacity",
+      "lab-hero-heading:visibility",
+      "lab-station-info:opacity",
+      "lab-dock-button:box-shadow",
+      "lab-dock-button:color",
+      "lab-dock-icon:opacity"
+     ]
+    },
+    {
+     "t": 51,
+     "views": 1,
+     "running": [
+      "lab-hero-heading:opacity",
+      "lab-hero-heading:visibility",
+      "lab-station-info:opacity",
+      "lab-dock-button:box-shadow",
+      "lab-dock-button:color",
+      "lab-dock-icon:opacity"
+     ]
+    },
+    {
+     "t": 105,
+     "views": 1,
+     "running": [
+      "lab-hero-heading:opacity",
+      "lab-hero-heading:visibility",
+      "lab-station-info:opacity",
+      "lab-dock-button:box-shadow",
+      "lab-dock-button:color",
+      "lab-dock-icon:opacity"
+     ]
+    },
+    {
+     "t": 156,
+     "views": 1,
+     "running": [
+      "lab-hero-heading:opacity",
+      "lab-hero-heading:visibility",
+      "lab-dock-button:box-shadow",
+      "lab-dock-button:color",
+      "lab-dock-icon:opacity"
+     ]
+    },
+    {
+     "t": 207,
+     "views": 1,
+     "running": [
+      "lab-hero-heading:opacity",
+      "lab-hero-heading:visibility"
+     ]
+    },
+    {
+     "t": 259,
+     "views": 1,
+     "running": []
+    },
+    {
+     "t": 309,
+     "views": 1,
+     "running": []
+    },
+    {
+     "t": 360,
+     "views": 1,
+     "running": []
+    },
+    {
+     "t": 411,
+     "views": 1,
+     "running": []
+    },
+    {
+     "t": 462,
+     "views": 1,
+     "running": []
+    },
+    {
+     "t": 513,
+     "views": 1,
+     "running": []
+    },
+    {
+     "t": 565,
+     "views": 1,
+     "running": []
+    }
+   ],
+   "steady": {
+    "url": "/lab-v2?station=playground",
+    "station": "playground",
+    "sheet": "Playground",
+    "views": 1,
+    "sprite": "playground",
+    "canvases": 0,
+    "running": [],
+    "menuOpen": false
+   },
+   "applied": {
+    "view": "0s / delay 0s",
+    "sheet": "0.15s, 0s / delay 0s, 0s",
+    "heading": "0.28s, 0s / delay 0s, 0.28s",
+    "dockButton": "0.22s, 0.22s, 0.22s / delay 0s, 0s, 0s"
+   }
+  },
+  {
+   "id": "creative",
+   "maxViews": 1,
+   "animationsSeen": [
+    "lab-hero-heading:opacity",
+    "lab-hero-heading:visibility",
+    "lab-station-info:opacity",
+    "lab-dock-button:box-shadow",
+    "lab-dock-button:color",
+    "lab-dock-icon:opacity"
+   ],
+   "samples": [
+    {
+     "t": 0,
+     "views": 1,
+     "running": [
+      "lab-hero-heading:opacity",
+      "lab-hero-heading:visibility",
+      "lab-station-info:opacity",
+      "lab-dock-button:box-shadow",
+      "lab-dock-button:color",
+      "lab-dock-icon:opacity"
+     ]
+    },
+    {
+     "t": 51,
+     "views": 1,
+     "running": [
+      "lab-hero-heading:opacity",
+      "lab-hero-heading:visibility",
+      "lab-station-info:opacity",
+      "lab-dock-button:box-shadow",
+      "lab-dock-button:color",
+      "lab-dock-icon:opacity"
+     ]
+    },
+    {
+     "t": 103,
+     "views": 1,
+     "running": [
+      "lab-hero-heading:opacity",
+      "lab-hero-heading:visibility",
+      "lab-station-info:opacity",
+      "lab-dock-button:box-shadow",
+      "lab-dock-button:color",
+      "lab-dock-icon:opacity"
+     ]
+    },
+    {
+     "t": 154,
+     "views": 1,
+     "running": [
+      "lab-hero-heading:opacity",
+      "lab-hero-heading:visibility",
+      "lab-dock-button:box-shadow",
+      "lab-dock-button:color",
+      "lab-dock-icon:opacity"
+     ]
+    },
+    {
+     "t": 205,
+     "views": 1,
+     "running": [
+      "lab-hero-heading:opacity",
+      "lab-hero-heading:visibility"
+     ]
+    },
+    {
+     "t": 256,
+     "views": 1,
+     "running": []
+    },
+    {
+     "t": 306,
+     "views": 1,
+     "running": []
+    },
+    {
+     "t": 357,
+     "views": 1,
+     "running": []
+    },
+    {
+     "t": 408,
+     "views": 1,
+     "running": []
+    },
+    {
+     "t": 459,
+     "views": 1,
+     "running": []
+    },
+    {
+     "t": 510,
+     "views": 1,
+     "running": []
+    },
+    {
+     "t": 561,
+     "views": 1,
+     "running": []
+    }
+   ],
+   "steady": {
+    "url": "/lab-v2?station=creative",
+    "station": "creative",
+    "sheet": "Creative Studio",
+    "views": 1,
+    "sprite": "creative",
+    "canvases": 0,
+    "running": [],
+    "menuOpen": false
+   },
+   "applied": {
+    "view": "0s / delay 0s",
+    "sheet": "0.15s, 0s / delay 0s, 0s",
+    "heading": "0.28s, 0s / delay 0s, 0.28s",
+    "dockButton": "0.22s, 0.22s, 0.22s / delay 0s, 0s, 0s"
+   }
+  },
+  {
+   "id": "experience",
+   "maxViews": 1,
+   "animationsSeen": [
+    "lab-hero-heading:opacity",
+    "lab-hero-heading:visibility",
+    "lab-station-info:opacity",
+    "lab-dock-button:box-shadow",
+    "lab-dock-button:color",
+    "lab-dock-icon:opacity"
+   ],
+   "samples": [
+    {
+     "t": 0,
+     "views": 1,
+     "running": [
+      "lab-hero-heading:opacity",
+      "lab-hero-heading:visibility",
+      "lab-station-info:opacity",
+      "lab-dock-button:box-shadow",
+      "lab-dock-button:color",
+      "lab-dock-icon:opacity"
+     ]
+    },
+    {
+     "t": 53,
+     "views": 1,
+     "running": [
+      "lab-hero-heading:opacity",
+      "lab-hero-heading:visibility",
+      "lab-station-info:opacity",
+      "lab-dock-button:box-shadow",
+      "lab-dock-button:color",
+      "lab-dock-icon:opacity"
+     ]
+    },
+    {
+     "t": 104,
+     "views": 1,
+     "running": [
+      "lab-hero-heading:opacity",
+      "lab-hero-heading:visibility",
+      "lab-station-info:opacity",
+      "lab-dock-button:box-shadow",
+      "lab-dock-button:color",
+      "lab-dock-icon:opacity"
+     ]
+    },
+    {
+     "t": 161,
+     "views": 1,
+     "running": [
+      "lab-hero-heading:opacity",
+      "lab-hero-heading:visibility",
+      "lab-dock-button:box-shadow",
+      "lab-dock-button:color",
+      "lab-dock-icon:opacity"
+     ]
+    },
+    {
+     "t": 211,
+     "views": 1,
+     "running": [
+      "lab-hero-heading:opacity",
+      "lab-hero-heading:visibility"
+     ]
+    },
+    {
+     "t": 262,
+     "views": 1,
+     "running": []
+    },
+    {
+     "t": 313,
+     "views": 1,
+     "running": []
+    },
+    {
+     "t": 364,
+     "views": 1,
+     "running": []
+    },
+    {
+     "t": 415,
+     "views": 1,
+     "running": []
+    },
+    {
+     "t": 466,
+     "views": 1,
+     "running": []
+    },
+    {
+     "t": 517,
+     "views": 1,
+     "running": []
+    },
+    {
+     "t": 568,
+     "views": 1,
+     "running": []
+    }
+   ],
+   "steady": {
+    "url": "/lab-v2?station=experience",
+    "station": "experience",
+    "sheet": "Experience",
+    "views": 1,
+    "sprite": "experience",
+    "canvases": 0,
+    "running": [],
+    "menuOpen": false
+   },
+   "applied": {
+    "view": "0s / delay 0s",
+    "sheet": "0.15s, 0s / delay 0s, 0s",
+    "heading": "0.28s, 0s / delay 0s, 0.28s",
+    "dockButton": "0.22s, 0.22s, 0.22s / delay 0s, 0s, 0s"
+   }
+  }
+ ],
+ "reducedMotion": true,
+ "initial": {
+  "url": "/lab-v2",
+  "station": null,
+  "sheet": null,
+  "views": 1,
+  "sprite": null,
+  "canvases": 0,
+  "running": [],
+  "menuOpen": false
+ },
+ "appliedAtRest": {
+  "view": "0s / delay 0s",
+  "sheet": "0.15s, 0s / delay 0s, 0.15s",
+  "heading": "0.4s, 0s / delay 0.22s, 0s",
+  "dockButton": "0.22s, 0.22s, 0.22s / delay 0s, 0s, 0s"
+ },
+ "project": {
+  "samples": [
+   {
+    "t": 0,
+    "views": 1,
+    "running": []
+   },
+   {
+    "t": 51,
+    "views": 1,
+    "running": []
+   },
+   {
+    "t": 101,
+    "views": 1,
+    "running": []
+   },
+   {
+    "t": 152,
+    "views": 1,
+    "running": []
+   },
+   {
+    "t": 203,
+    "views": 1,
+    "running": []
+   },
+   {
+    "t": 254,
+    "views": 1,
+    "running": []
+   },
+   {
+    "t": 305,
+    "views": 1,
+    "running": []
+   },
+   {
+    "t": 356,
+    "views": 1,
+    "running": []
+   },
+   {
+    "t": 407,
+    "views": 1,
+    "running": []
+   },
+   {
+    "t": 457,
+    "views": 1,
+    "running": []
+   },
+   {
+    "t": 508,
+    "views": 1,
+    "running": []
+   },
+   {
+    "t": 560,
+    "views": 1,
+    "running": []
+   }
+  ],
+  "steady": {
+   "url": "/lab-v2?station=engineering&project=sqlorbit",
+   "station": "engineering",
+   "sheet": "Engineering",
+   "views": 1,
+   "sprite": "engineering",
+   "canvases": 0,
+   "running": [],
+   "menuOpen": false
+  }
+ },
+ "menuOpen": {
+  "samples": [
+   {
+    "t": 0,
+    "views": 1,
+    "running": []
+   },
+   {
+    "t": 51,
+    "views": 1,
+    "running": []
+   },
+   {
+    "t": 102,
+    "views": 1,
+    "running": []
+   },
+   {
+    "t": 153,
+    "views": 1,
+    "running": []
+   },
+   {
+    "t": 204,
+    "views": 1,
+    "running": []
+   },
+   {
+    "t": 255,
+    "views": 1,
+    "running": []
+   },
+   {
+    "t": 306,
+    "views": 1,
+    "running": []
+   },
+   {
+    "t": 357,
+    "views": 1,
+    "running": []
+   },
+   {
+    "t": 408,
+    "views": 1,
+    "running": []
+   },
+   {
+    "t": 459,
+    "views": 1,
+    "running": []
+   },
+   {
+    "t": 510,
+    "views": 1,
+    "running": []
+   },
+   {
+    "t": 562,
+    "views": 1,
+    "running": []
+   }
+  ],
+  "steady": {
+   "url": "/lab-v2?station=engineering&project=sqlorbit",
+   "station": "engineering",
+   "sheet": "Engineering",
+   "views": 1,
+   "sprite": "engineering",
+   "canvases": 0,
+   "running": [],
+   "menuOpen": true
+  }
+ },
+ "backToLab": {
+  "samples": [
+   {
+    "t": 0,
+    "views": 1,
+    "running": [
+     "lab-hero-heading:opacity",
+     "lab-station-info:opacity",
+     "lab-station-info:visibility",
+     "lab-dock-button:box-shadow",
+     "lab-dock-button:color",
+     "lab-dock-icon:opacity"
+    ]
+   },
+   {
+    "t": 53,
+    "views": 1,
+    "running": [
+     "lab-hero-heading:opacity",
+     "lab-station-info:opacity",
+     "lab-station-info:visibility",
+     "lab-dock-button:box-shadow",
+     "lab-dock-button:color",
+     "lab-dock-icon:opacity"
+    ]
+   },
+   {
+    "t": 104,
+    "views": 1,
+    "running": [
+     "lab-hero-heading:opacity",
+     "lab-station-info:opacity",
+     "lab-station-info:visibility",
+     "lab-dock-button:box-shadow",
+     "lab-dock-button:color",
+     "lab-dock-icon:opacity"
+    ]
+   },
+   {
+    "t": 155,
+    "views": 1,
+    "running": [
+     "lab-hero-heading:opacity",
+     "lab-dock-button:box-shadow",
+     "lab-dock-button:color",
+     "lab-dock-icon:opacity"
+    ]
+   },
+   {
+    "t": 206,
+    "views": 1,
+    "running": [
+     "lab-hero-heading:opacity"
+    ]
+   },
+   {
+    "t": 256,
+    "views": 1,
+    "running": [
+     "lab-hero-heading:opacity"
+    ]
+   },
+   {
+    "t": 308,
+    "views": 1,
+    "running": [
+     "lab-hero-heading:opacity"
+    ]
+   },
+   {
+    "t": 359,
+    "views": 1,
+    "running": [
+     "lab-hero-heading:opacity"
+    ]
+   },
+   {
+    "t": 411,
+    "views": 1,
+    "running": [
+     "lab-hero-heading:opacity"
+    ]
+   },
+   {
+    "t": 462,
+    "views": 1,
+    "running": [
+     "lab-hero-heading:opacity"
+    ]
+   },
+   {
+    "t": 514,
+    "views": 1,
+    "running": [
+     "lab-hero-heading:opacity"
+    ]
+   },
+   {
+    "t": 567,
+    "views": 1,
+    "running": [
+     "lab-hero-heading:opacity"
+    ]
+   }
+  ],
+  "steady": {
+   "url": "/lab-v2",
+   "station": null,
+   "sheet": null,
+   "views": 1,
+   "sprite": null,
+   "canvases": 0,
+   "running": [],
+   "menuOpen": false
+  }
+ },
+ "historyBack": {
+  "url": "/lab-v2",
+  "station": null,
+  "sheet": null,
+  "views": 1,
+  "sprite": null,
+  "canvases": 0,
+  "running": [],
+  "menuOpen": false
+ },
+ "historyForward": {
+  "url": "/lab-v2?station=playground",
+  "station": "playground",
+  "sheet": "Playground",
+  "views": 1,
+  "sprite": "playground",
+  "canvases": 0,
+  "running": [],
+  "menuOpen": false
+ },
+ "errors": []
+}

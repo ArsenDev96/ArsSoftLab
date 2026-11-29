@@ -30,6 +30,14 @@ const ACCENT_DOT: Record<StationAccent, string> = {
   violet: "bg-violet-glow shadow-[0_0_10px_rgb(229_124_243/0.6)]",
 };
 
+/**
+ * M1.4Z: a touch target at least 44 CSS px tall below 1024 px (docs/m1.4l/ANDROID-ACCESSIBILITY-FIXES.md). An invisible
+ * ::before, centred on the link and as wide as it, takes the taps around it; the link's look, size, layout and focus
+ * ring don't change. Desktop (lg and up) has none.
+ */
+const TOUCH_44 =
+  "relative max-lg:before:absolute max-lg:before:inset-x-0 max-lg:before:top-1/2 max-lg:before:h-11 max-lg:before:-translate-y-1/2";
+
 export function ProjectDetail({ project, view }: { project: Project & { detail: Detail }; view: string }) {
   const { detail } = project;
   const zone = getZone(project.zone);
@@ -174,7 +182,7 @@ function Backdrop() {
 function CompactHeader({ labHref }: { labHref: string }) {
   return (
     <header className="relative z-30 flex items-center justify-between gap-4 px-6 pt-5 sm:px-10 lg:hidden">
-      <Link href="/" aria-label={`${SITE.owner} — ${SITE.brand} home`} className="flex items-center gap-3 rounded-lg">
+      <Link href="/" aria-label={`${SITE.owner} — ${SITE.brand} home`} className={`${TOUCH_44} flex items-center gap-3 rounded-lg`}>
         <Monogram className="h-9 w-[37.5px] shrink-0" />
         <span className="flex flex-col">
           <span className="text-[17px] leading-none font-[460] text-lab-text">{SITE.owner}</span>
@@ -183,7 +191,7 @@ function CompactHeader({ labHref }: { labHref: string }) {
       </Link>
       <Link
         href={labHref}
-        className="lab-transition rounded-full px-4 py-2 text-[14px] leading-none text-lab-text shadow-[inset_0_0_0_1px_rgb(255_255_255/0.22)] hover:bg-white/5"
+        className={`${TOUCH_44} lab-transition rounded-full px-4 py-2 text-[14px] leading-none text-lab-text shadow-[inset_0_0_0_1px_rgb(255_255_255/0.22)] hover:bg-white/5`}
       >
         Lab
       </Link>
@@ -195,7 +203,7 @@ function BackLink({ href }: { href: string }) {
   return (
     <Link
       href={href}
-      className="lab-transition inline-flex items-center gap-2.5 rounded-md text-[15px] text-lab-muted hover:text-amber-glow"
+      className={`${TOUCH_44} lab-transition inline-flex items-center gap-2.5 rounded-md text-[15px] text-lab-muted hover:text-amber-glow`}
     >
       <svg
         viewBox="0 0 24 24"
@@ -507,7 +515,8 @@ function ScreenCaption({ item: m, index: i }: { item: NonNullable<Detail["media"
 /** Only links that exist (none yet for SQLOrbit). External ones open in a new tab and say so. */
 function Links({ items }: { items: NonNullable<Detail["links"]> }) {
   return (
-    <ul className="flex flex-wrap gap-x-8 gap-y-4">
+    // M1.4Z: below lg, wrapped rows are 20 px apart (not 16), so their 44 px touch targets don't overlap.
+    <ul className="flex flex-wrap gap-x-8 gap-y-4 max-lg:gap-y-5">
       {items.map((l) => {
         const external = /^https?:\/\//.test(l.href);
         return (
@@ -515,7 +524,7 @@ function Links({ items }: { items: NonNullable<Detail["links"]> }) {
             <a
               href={l.href}
               {...(external ? { target: "_blank", rel: "noopener noreferrer" } : null)}
-              className="lab-transition inline-flex items-center gap-2 rounded-md text-[16px] text-amber-glow underline decoration-amber/40 underline-offset-[6px] hover:text-lab-text"
+              className={`${TOUCH_44} lab-transition inline-flex items-center gap-2 rounded-md text-[16px] text-amber-glow underline decoration-amber/40 underline-offset-[6px] hover:text-lab-text`}
             >
               {l.label}
               {external ? <span className="sr-only"> (opens in a new tab)</span> : null}

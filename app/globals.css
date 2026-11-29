@@ -797,16 +797,25 @@ div:has(> .lab-camera) {
     position: static;
   }
 
-  /* The selected station's panel, as a sheet above the dock. */
+  /* The selected station's panel, as a sheet above the dock (its look: the next block). */
   [data-lab-mobile] .lab-station-info {
-    --u: 1px;
     top: auto;
     left: var(--lab-col-pad);
     right: var(--lab-col-pad);
     bottom: 0;
-    width: auto !important;
     /* Clear of the eyebrow, which stays at the top. */
     max-height: calc(100% - 30px);
+  }
+}
+
+/* The station sheet: in station mode and (M1.4Z) on landscape phones, the
+   selected station's panel as a dark sheet at 1 px per reference px, with
+   44 px touch targets. Where it sits: the station-mode block above, the
+   landscape block below. */
+@media (max-aspect-ratio: 5/4), (max-width: 1023.98px) and (max-height: 500px) and (min-aspect-ratio: 5001/4000) {
+  [data-lab-mobile] .lab-station-info {
+    --u: 1px;
+    width: auto !important;
     overflow-y: auto;
     overscroll-behavior: contain;
     padding: 18px 18px 6px;
@@ -848,6 +857,76 @@ div:has(> .lab-camera) {
   /* No Escape key to hint at on touch screens. */
   [data-lab-mobile] .lab-station-info kbd {
     display: none;
+  }
+}
+
+/* M1.4Z landscape phones: wider than 5:4, at most 1023 px wide and 500 px
+   tall (docs/m1.4l/ANDROID-ACCESSIBILITY-FIXES.md). The scene, its camera
+   and its in-scene labels are unchanged, but the labels are 10-12 px tall
+   there: the station dock, in one row along the bottom, selects the stations
+   (the "Explore the Lab" cue it replaces is hidden), and the selected
+   station's panel opens as the station sheet below the header, on the side
+   away from the station. Keep in step with LANDSCAPE_PHONE_QUERY (MobileLab). */
+@media (max-width: 1023.98px) and (max-height: 500px) and (min-aspect-ratio: 5001/4000) {
+  [data-lab-mobile] {
+    --lab-top: calc(60px + env(safe-area-inset-top, 0px));
+    --lab-start: max(10px, env(safe-area-inset-left, 0px));
+    --lab-end: max(10px, env(safe-area-inset-right, 0px));
+    /* The dock (52 px), its gap above, and its distance from the bottom edge. */
+    --lab-dock-space: calc(60px + max(6px, env(safe-area-inset-bottom, 0px)));
+  }
+  [data-lab-mobile] .lab-explore {
+    display: none;
+  }
+  [data-lab-mobile] .lab-dock {
+    position: absolute;
+    z-index: 30;
+    left: var(--lab-start);
+    right: var(--lab-end);
+    bottom: max(6px, env(safe-area-inset-bottom, 0px));
+    display: block;
+    max-width: 600px;
+    margin-inline: auto;
+  }
+  /* One row: the icon beside the name, 44 px tall. */
+  [data-lab-mobile] .lab-dock-button {
+    min-height: 44px;
+    flex-direction: row;
+    gap: 7px;
+    padding: 0 4px;
+  }
+
+  /* The hero box reaches from the top to the dock, and its padding keeps the
+     eyebrow and heading exactly where they were; the panels anchor to it. */
+  [data-lab-mobile] #lab-intro {
+    left: 0 !important;
+    top: 0 !important;
+    right: 0;
+    bottom: var(--lab-dock-space);
+    padding: calc(var(--u) * 119) 0 0 calc(var(--u) * 121);
+  }
+  [data-lab-mobile] #lab-intro > div {
+    position: static;
+  }
+  [data-lab-mobile] .lab-station-info {
+    top: calc(var(--lab-top) + 2px);
+    right: auto;
+    bottom: auto;
+    left: var(--lab-start);
+    /* Wide enough for two project names and Open project on one row at 844 px. */
+    width: min(380px, 46vw) !important;
+    max-height: calc(100% - var(--lab-top) - 2px);
+    padding-top: 14px;
+  }
+  /* A little smaller than in portrait: the sheet has 160-270 px of height here. */
+  [data-lab-mobile] .lab-station-info > h2 {
+    font-size: 23px !important;
+    line-height: 27px !important;
+  }
+  /* Engineering and Creative Studio stand on the left of the scene: their sheets open on the right. */
+  [data-lab-mobile] .lab-station-info:is([data-station-panel="engineering"], [data-station-panel="creative"]) {
+    right: var(--lab-end);
+    left: auto;
   }
 }
 /* Below 360 px: a narrower margin and tighter dock, so the full names fit a
@@ -923,11 +1002,12 @@ div:has(> .lab-camera) {
   white-space: nowrap;
 }
 /* "Creative Studio": in full from 520 px; below that "Creative" is shown and
-   the full name stays the accessible name (visually hidden, not removed). */
+   the full name stays the accessible name (visually hidden, not removed).
+   M1.4Z: on landscape phones (one-row dock) the short name below 640 px. */
 .lab-dock-short {
   display: none;
 }
-@media (max-width: 519.98px) {
+@media (max-width: 519.98px), (max-width: 639.98px) and (max-height: 500px) and (min-aspect-ratio: 5001/4000) {
   .lab-dock-full {
     position: absolute;
     width: 1px;

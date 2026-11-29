@@ -278,7 +278,9 @@ export function LabStateProvider({ children, initial = LAB_HOME }: { children: R
   const announcement = sel.station
     ? sel.project
       ? `${getProject(sel.project).name} selected. ${projectSummary(sel.project)}`
-      : `${getZone(sel.station).title} selected. ${getZone(sel.station).summary} Press Escape or Back to Lab to return.`
+      : // M1.4Z: no "Press Escape" (not every device has one); the panel's Back to Lab says how to return, and its
+        // aria-keyshortcuts="Escape" still tells keyboard and screen-reader users about the key.
+        `${getZone(sel.station).title} selected. ${getZone(sel.station).summary}`
     : sel.returning
       ? "Back in the lab."
       : "";
