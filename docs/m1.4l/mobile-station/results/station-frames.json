@@ -1,0 +1,35 @@
+{
+ "note": "Candidate portrait framings (scene px, aspect about 1.15:1) around each station hotspot, used for the previews and size estimates in MOBILE-STATION-EXPERIENCE-AUDIT.md. Not final.",
+ "frames": {
+  "engineering": {
+   "x": 186,
+   "y": 242,
+   "w": 490,
+   "h": 426
+  },
+  "educational": {
+   "x": 599,
+   "y": 169,
+   "w": 470,
+   "h": 409
+  },
+  "playground": {
+   "x": 989,
+   "y": 219,
+   "w": 458,
+   "h": 398
+  },
+  "creative": {
+   "x": 0,
+   "y": 383,
+   "w": 603,
+   "h": 524
+  },
+  "experience": {
+   "x": 1008,
+   "y": 339,
+   "w": 664,
+   "h": 577
+  }
+ }
+}

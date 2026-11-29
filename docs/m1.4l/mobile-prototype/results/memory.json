@@ -1,0 +1,245 @@
+{
+ "method": "tab parked on about:blank for 10 s before each load; dumpsys meminfo (MB)",
+ "rounds": [
+  {
+   "baseline-cinematic": {
+    "gpuIdle": {
+     "pss": 105,
+     "graphics": 18
+    },
+    "afterLoad": {
+     "gpu": {
+      "pss": 406,
+      "graphics": 306
+     },
+     "renderer": {
+      "pss": 105,
+      "graphics": 0
+     }
+    },
+    "afterStations": {
+     "gpu": {
+      "pss": 468,
+      "graphics": 356
+     },
+     "renderer": {
+      "pss": 136,
+      "graphics": 0
+     }
+    }
+   },
+   "baseline-lite": {
+    "gpuIdle": {
+     "pss": 105,
+     "graphics": 17
+    },
+    "afterLoad": {
+     "gpu": {
+      "pss": 134,
+      "graphics": 45
+     },
+     "renderer": {
+      "pss": 140,
+      "graphics": 0
+     }
+    },
+    "afterStations": {
+     "gpu": {
+      "pss": 150,
+      "graphics": 58
+     },
+     "renderer": {
+      "pss": 86,
+      "graphics": 0
+     }
+    }
+   },
+   "prototype": {
+    "gpuIdle": {
+     "pss": 104,
+     "graphics": 17
+    },
+    "afterLoad": {
+     "gpu": {
+      "pss": 133,
+      "graphics": 45
+     },
+     "renderer": {
+      "pss": 93,
+      "graphics": 0
+     }
+    },
+    "afterStations": {
+     "gpu": {
+      "pss": 164,
+      "graphics": 72
+     },
+     "renderer": {
+      "pss": 79,
+      "graphics": 0
+     }
+    }
+   }
+  },
+  {
+   "baseline-lite": {
+    "gpuIdle": {
+     "pss": 103,
+     "graphics": 17
+    },
+    "afterLoad": {
+     "gpu": {
+      "pss": 132,
+      "graphics": 45
+     },
+     "renderer": {
+      "pss": 89,
+      "graphics": 0
+     }
+    },
+    "afterStations": {
+     "gpu": {
+      "pss": 151,
+      "graphics": 59
+     },
+     "renderer": {
+      "pss": 90,
+      "graphics": 0
+     }
+    }
+   },
+   "prototype": {
+    "gpuIdle": {
+     "pss": 103,
+     "graphics": 17
+    },
+    "afterLoad": {
+     "gpu": {
+      "pss": 132,
+      "graphics": 45
+     },
+     "renderer": {
+      "pss": 77,
+      "graphics": 0
+     }
+    },
+    "afterStations": {
+     "gpu": {
+      "pss": 163,
+      "graphics": 70
+     },
+     "renderer": {
+      "pss": 83,
+      "graphics": 0
+     }
+    }
+   },
+   "baseline-cinematic": {
+    "gpuIdle": {
+     "pss": 103,
+     "graphics": 18
+    },
+    "afterLoad": {
+     "gpu": {
+      "pss": 406,
+      "graphics": 307
+     },
+     "renderer": {
+      "pss": 199,
+      "graphics": 0
+     }
+    },
+    "afterStations": {
+     "gpu": {
+      "pss": 468,
+      "graphics": 357
+     },
+     "renderer": {
+      "pss": 141,
+      "graphics": 0
+     }
+    }
+   }
+  },
+  {
+   "prototype": {
+    "gpuIdle": {
+     "pss": 106,
+     "graphics": 18
+    },
+    "afterLoad": {
+     "gpu": {
+      "pss": 135,
+      "graphics": 45
+     },
+     "renderer": {
+      "pss": 145,
+      "graphics": 0
+     }
+    },
+    "afterStations": {
+     "gpu": {
+      "pss": 162,
+      "graphics": 67
+     },
+     "renderer": {
+      "pss": 89,
+      "graphics": 0
+     }
+    }
+   },
+   "baseline-cinematic": {
+    "gpuIdle": {
+     "pss": 104,
+     "graphics": 18
+    },
+    "afterLoad": {
+     "gpu": {
+      "pss": 407,
+      "graphics": 306
+     },
+     "renderer": {
+      "pss": 198,
+      "graphics": 0
+     }
+    },
+    "afterStations": {
+     "gpu": {
+      "pss": 477,
+      "graphics": 359
+     },
+     "renderer": {
+      "pss": 146,
+      "graphics": 0
+     }
+    }
+   },
+   "baseline-lite": {
+    "gpuIdle": {
+     "pss": 109,
+     "graphics": 18
+    },
+    "afterLoad": {
+     "gpu": {
+      "pss": 135,
+      "graphics": 45
+     },
+     "renderer": {
+      "pss": 145,
+      "graphics": 0
+     }
+    },
+    "afterStations": {
+     "gpu": {
+      "pss": 157,
+      "graphics": 61
+     },
+     "renderer": {
+      "pss": 89,
+      "graphics": 0
+     }
+    }
+   }
+  }
+ ]
+}

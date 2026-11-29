@@ -1,0 +1,240 @@
+{
+ "phoneLoad": {
+  "requests": 16,
+  "kb": 1865,
+  "scene": [
+   "/scene/static-lite/plate.webp"
+  ],
+  "sceneKb": 1619,
+  "renderer": "station",
+  "cinematic": false,
+  "canvases": 0,
+  "views": 1,
+  "running": [],
+  "selector": "none",
+  "cookie": "lab-layout=station"
+ },
+ "phoneStations": [
+  {
+   "id": "engineering",
+   "loaded": {
+    "requests": 1,
+    "kb": 168,
+    "scene": [
+     "/scene/static-lite/on-engineering.webp"
+    ],
+    "sceneKb": 168
+   },
+   "at100ms": {
+    "views": 2,
+    "running": 8
+   },
+   "at1s": {
+    "views": 1,
+    "running": []
+   },
+   "at3s": {
+    "views": 1,
+    "running": [],
+    "canvases": 0,
+    "cinematic": false
+   }
+  },
+  {
+   "id": "educational",
+   "loaded": {
+    "requests": 1,
+    "kb": 143,
+    "scene": [
+     "/scene/static-lite/on-educational.webp"
+    ],
+    "sceneKb": 143
+   },
+   "at100ms": {
+    "views": 2,
+    "running": 8
+   },
+   "at1s": {
+    "views": 1,
+    "running": []
+   },
+   "at3s": {
+    "views": 1,
+    "running": [],
+    "canvases": 0,
+    "cinematic": false
+   }
+  },
+  {
+   "id": "playground",
+   "loaded": {
+    "requests": 1,
+    "kb": 134,
+    "scene": [
+     "/scene/static-lite/on-playground.webp"
+    ],
+    "sceneKb": 134
+   },
+   "at100ms": {
+    "views": 2,
+    "running": 8
+   },
+   "at1s": {
+    "views": 1,
+    "running": []
+   },
+   "at3s": {
+    "views": 1,
+    "running": [],
+    "canvases": 0,
+    "cinematic": false
+   }
+  },
+  {
+   "id": "creative",
+   "loaded": {
+    "requests": 1,
+    "kb": 245,
+    "scene": [
+     "/scene/static-lite/on-creative.webp"
+    ],
+    "sceneKb": 245
+   },
+   "at100ms": {
+    "views": 2,
+    "running": 8
+   },
+   "at1s": {
+    "views": 1,
+    "running": []
+   },
+   "at3s": {
+    "views": 1,
+    "running": [],
+    "canvases": 0,
+    "cinematic": false
+   }
+  },
+  {
+   "id": "experience",
+   "loaded": {
+    "requests": 1,
+    "kb": 269,
+    "scene": [
+     "/scene/static-lite/on-experience.webp"
+    ],
+    "sceneKb": 269
+   },
+   "at100ms": {
+    "views": 2,
+    "running": 8
+   },
+   "at1s": {
+    "views": 1,
+    "running": []
+   },
+   "at3s": {
+    "views": 1,
+    "running": [],
+    "canvases": 0,
+    "cinematic": false
+   }
+  }
+ ],
+ "phoneAfterAll": {
+  "renderer": "station",
+  "cinematic": false,
+  "canvases": 0,
+  "views": 1,
+  "running": [],
+  "selector": "none",
+  "cookie": "lab-layout=station"
+ },
+ "phoneLandscape": {
+  "renderer": "cinematic",
+  "cinematic": true,
+  "canvases": 1,
+  "views": 0,
+  "running": [],
+  "selector": "flex",
+  "cookie": "lab-layout=scene",
+  "loaded": {
+   "requests": 96
+  }
+ },
+ "phonePortraitAgain": {
+  "renderer": "station",
+  "cinematic": false,
+  "canvases": 0,
+  "views": 1,
+  "running": [],
+  "selector": "none",
+  "cookie": "lab-layout=station"
+ },
+ "phoneErrors": [],
+ "phoneLiteLoad": {
+  "requests": 16,
+  "kb": 1865,
+  "scene": [
+   "/scene/static-lite/plate.webp"
+  ],
+  "sceneKb": 1619,
+  "renderer": "station",
+  "cinematic": false,
+  "canvases": 0,
+  "views": 1,
+  "running": [],
+  "selector": "none",
+  "cookie": "lab-layout=station",
+  "errors": []
+ },
+ "fallback768": {
+  "first": {
+   "requests": 110,
+   "kb": 7028,
+   "scene": 95,
+   "sceneKb": 6713,
+   "renderer": "station",
+   "cinematic": false,
+   "canvases": 0,
+   "views": 1,
+   "running": [],
+   "selector": "none",
+   "cookie": "lab-layout=station"
+  },
+  "second": {
+   "requests": 15,
+   "kb": 1864,
+   "scene": [
+    "/scene/static-lite/plate.webp"
+   ],
+   "sceneKb": 1619,
+   "renderer": "station",
+   "cinematic": false,
+   "canvases": 0,
+   "views": 1,
+   "running": [],
+   "selector": "none",
+   "cookie": "lab-layout=station"
+  },
+  "errors": []
+ },
+ "desktopCinematic": {
+  "renderer": "cinematic",
+  "canvases": 1,
+  "requests": 110,
+  "kb": 5410,
+  "sceneFiles": 94,
+  "cookie": "lab-layout=scene",
+  "errors": []
+ },
+ "desktopLite": {
+  "renderer": "lite",
+  "canvases": 0,
+  "requests": 22,
+  "kb": 2830,
+  "sceneFiles": 6,
+  "cookie": "lab-layout=scene",
+  "errors": []
+ }
+}

@@ -1,0 +1,3324 @@
+{
+ "method": "DevTools touch into Chrome on the phone; CPU from /proc; frames from rAF in the page; memory from dumpsys meminfo",
+ "runs": [
+  {
+   "baseline-cinematic": {
+    "load": {
+     "fcp": 304,
+     "lcp": 736,
+     "loadEvent": 1001,
+     "renderer": "cinematic",
+     "url": "/lab-v2",
+     "sceneReadyMs": 970,
+     "all": {
+      "requests": 110,
+      "kb": 5415
+     },
+     "images": {
+      "requests": 94,
+      "kb": 5094
+     },
+     "scene": {
+      "requests": 94,
+      "kb": 5094
+     },
+     "sceneFiles": [
+      "/scene/activation/core.png",
+      "/scene/v2/stations/playground.png",
+      "/scene/v2/m14e1/playground-strip-off.png",
+      "/scene/v2/m14h1/engineering-body.png",
+      "/scene/v2/m14f1/engineering.png",
+      "/scene/v2/m14h1/engineering-body-light.png",
+      "/scene/v2/m14h1/engineering-chart-light.png",
+      "/scene/v2/m14e/hub.png",
+      "/scene/v2/m14e/hub-light.png",
+      "/scene/v2/m14f/creative.png",
+      "/scene/v2/m14g1/creative-light.png",
+      "/scene/v2/environment/lab-background.webp",
+      "/scene/v2/m14e/fg-steam.png",
+      "/scene/v2/m14f/experience.png",
+      "/scene/v2/m14f/experience-light.png",
+      "/scene/v2/m14i2/m14h4-floor-light.png",
+      "/scene/v2/m14i2/m14h1-engineering-floor.png",
+      "/scene/v2/m14i2/m14h2-educational-floor.png",
+      "/scene/v2/m14i2/m14h2-educational-floor-cyan.png",
+      "/scene/v2/m14i2/m14j3-creative-floor-rest.png",
+      "/scene/v2/m14i2/m14j3-creative-floor-edge.png",
+      "/scene/v2/m14i2/m14h3-creative-floor-top.png",
+      "/scene/v2/m14i2/m14j4-experience-floor-rest.png",
+      "/scene/v2/m14i2/m14j4-experience-floor-lit-rest.png",
+      "/scene/v2/m14i2/m14j4-experience-floor-edge.png",
+      "/scene/v2/m14i2/m14h4-experience-floor-top.png",
+      "/scene/v2/m14i2/m14g1-playground-ring.png",
+      "/scene/v2/m14i2/m14g1-playground-ring-lit.png",
+      "/scene/v2/m14i2/m14g1-playground-occlusion.png",
+      "/scene/v2/m14i2/m14g1-playground-reflection.png",
+      "/scene/v2/m14i2/m14g1-playground-reflection-lit.png",
+      "/scene/v2/m14i2/m14g-contact.png",
+      "/scene/v2/m14i2/m14h2-educational-body.png",
+      "/scene/v2/m14i2/m14h2-educational-globe.png",
+      "/scene/v2/m14i2/m14h2-educational-orbit.png",
+      "/scene/v2/m14i2/m14f1-educational.png",
+      "/scene/v2/m14i2/m14f1-educational-light.png",
+      "/scene/v2/m14i2/m14h2-educational-globe-light.png",
+      "/scene/v2/m14i2/m14h2-educational-orbit-light.png",
+      "/scene/v2/m14i2/m14h2-educational-strip-floor.png",
+      "/scene/v2/m14i2/m14h2-educational-strip-off.png",
+      "/scene/v2/m14i2/m14h2-educational-strip-light.png",
+      "/scene/v2/m14i2/m14h2-educational-base.png",
+      "/scene/v2/m14i2/m14h2-educational-flare.png",
+      "/scene/v2/m14i2/m14h1-engineering-strip-floor.png",
+      "/scene/v2/m14i2/m14h1-engineering-strip-off.png",
+      "/scene/v2/m14i2/m14h1-engineering-strip-light.png",
+      "/scene/v2/m14i2/m14h1-engineering-screen-bars.png",
+      "/scene/v2/m14i2/m14h1-engineering-chart.png",
+      "/scene/v2/m14i2/m14j3-creative-fill.png",
+      "/scene/v2/m14i2/m14j3-creative-light-spill.png",
+      "/scene/v2/m14i2/m14j3-creative-light-edge.png",
+      "/scene/v2/m14i2/m14h3-creative-strip-off.png",
+      "/scene/v2/m14i2/m14j3-creative-fill-off.png",
+      "/scene/v2/m14i2/m14h3-creative-strip-light.png",
+      "/scene/v2/m14i2/m14h3-creative-standby.png",
+      "/scene/v2/m14i2/m14h3-creative-warm.png",
+      "/scene/v2/m14i2/m14h3-creative-highlights.png",
+      "/scene/v2/m14i2/m14j4-experience-light-spill.png",
+      "/scene/v2/m14i2/m14j4-experience-light-edge.png",
+      "/scene/v2/m14i2/m14h4-experience-strip-off.png",
+      "/scene/v2/m14i2/m14h4-experience-strip-light.png",
+      "/scene/v2/m14i2/m14h4-experience-standby.png",
+      "/scene/v2/m14i2/m14j3-creative-steam.png",
+      "/scene/v2/m14i2/m14j3-creative-books.png",
+      "/scene/v2/m14i2/m14e-fg-table.png",
+      "/scene/v2/m14i2/m14e-fg-plant.png",
+      "/scene/v2/m14g/floor-mask.png",
+      "/scene/v2/m14h2/educational-wave.png",
+      "/scene/v2/m14h2/educational-crest.png",
+      "/scene/v2/m14h2/educational-light.png",
+      "/scene/v2/m14h2/educational-ring-core.png",
+      "/scene/v2/m14h1/engineering-screen-mask.png",
+      "/scene/v2/m14h1/engineering-chart.png",
+      "/scene/v2/m14h3/creative-sunrise.png",
+      "/scene/v2/m14h3/creative-crest.png",
+      "/scene/v2/m14h3/creative-glints.png",
+      "/scene/v2/m14h4/experience-reveal.png",
+      "/scene/v2/m14h4/experience-light.png",
+      "/scene/activation/lines/educational-route-wide.png",
+      "/scene/activation/lines/educational-route-glow.png",
+      "/scene/activation/lines/educational-route.png",
+      "/scene/activation/lines/engineering-route-wide.png",
+      "/scene/activation/lines/engineering-route-glow.png",
+      "/scene/activation/lines/engineering-route.png",
+      "/scene/v2/m14e1/playground-route-wide.png",
+      "/scene/v2/m14e1/playground-route-glow.png",
+      "/scene/v2/m14e1/playground-route-core.png",
+      "/scene/activation/lines/creative-route-wide.png",
+      "/scene/activation/lines/creative-route-glow.png",
+      "/scene/activation/lines/creative-route.png",
+      "/scene/activation/lines/experience-route-wide.png",
+      "/scene/activation/lines/experience-route-glow.png",
+      "/scene/activation/lines/experience-route.png"
+     ]
+    },
+    "memoryAfterLoad": {
+     "renderer": {
+      "totalPssMB": 93,
+      "graphicsMB": 0
+     },
+     "gpu": {
+      "totalPssMB": 520,
+      "graphicsMB": 427
+     }
+    },
+    "mounted": {
+     "nodes": 1152,
+     "sceneImages": 125,
+     "canvases": 1
+    },
+    "rest": {
+     "anims": {
+      "running": 0,
+      "inScene": 0,
+      "infinite": 0,
+      "names": {},
+      "canvases": 1
+     },
+     "idleNoProbe": {
+      "ms": 3008,
+      "cpuPctOfOneCore": {
+       "renderer": 0,
+       "gpu": 1,
+       "browser": 61
+      },
+      "frames": null,
+      "longFrames": {
+       "count": 0,
+       "maxMs": 0,
+       "blockingMs": 0
+      }
+     },
+     "work": {
+      "ms": 3017,
+      "cpuPctOfOneCore": {
+       "renderer": 19,
+       "gpu": 6,
+       "browser": 63
+      },
+      "frames": {
+       "frames": 181,
+       "fps": 60.1,
+       "p95": 16.7,
+       "max": 16.8,
+       "over50": 0,
+       "over100": 0
+      },
+      "longFrames": {
+       "count": 0,
+       "maxMs": 0,
+       "blockingMs": 0
+      }
+     }
+    },
+    "stations": {
+     "engineering": {
+      "url": "?station=engineering",
+      "tapToPaintMs": 496,
+      "transition": {
+       "ms": 3041,
+       "cpuPctOfOneCore": {
+        "renderer": 39,
+        "gpu": 87,
+        "browser": 59
+       },
+       "frames": {
+        "frames": 80,
+        "fps": 26.1,
+        "p95": 116.5,
+        "max": 748.3,
+        "over50": 8,
+        "over100": 4
+       },
+       "longFrames": {
+        "count": 8,
+        "maxMs": 763,
+        "blockingMs": 78
+       },
+       "animsAt400ms": {
+        "running": 54,
+        "inScene": 46,
+        "infinite": 1,
+        "names": {
+         "--el-on": 4,
+         "--elh": 4,
+         "--pw": 8,
+         "--eb10-on": 1,
+         "--eh": 1,
+         "--eb2-on": 1,
+         "--eo-on": 1,
+         "--eb1-on": 1,
+         "--eb6-on": 1,
+         "--ef-on": 1,
+         "--ep1-on": 1,
+         "--eb3-on": 1,
+         "--es-on": 1,
+         "--eb5-on": 1,
+         "--eb7-on": 1,
+         "--eb4-on": 1,
+         "--eb0-on": 1,
+         "--ed-on": 1,
+         "--eb9-on": 1,
+         "--ep2-on": 1,
+         "--eb8-on": 1,
+         "--ep0-on": 1,
+         "visibility": 7,
+         "opacity": 7,
+         "transform": 1,
+         "background-color": 1,
+         "box-shadow": 1,
+         "color": 1,
+         "eng-shimmer": 1
+        },
+        "canvases": 1
+       }
+      },
+      "animsAfter3s": {
+       "running": 1,
+       "inScene": 1,
+       "infinite": 1,
+       "names": {
+        "eng-shimmer": 1
+       },
+       "canvases": 1
+      },
+      "steady": {
+       "anims": {
+        "running": 1,
+        "inScene": 1,
+        "infinite": 1,
+        "names": {
+         "eng-shimmer": 1
+        },
+        "canvases": 1
+       },
+       "work": {
+        "ms": 3014,
+        "cpuPctOfOneCore": {
+         "renderer": 40,
+         "gpu": 8,
+         "browser": 60
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "framing": {
+       "views": 0,
+       "sheetTop": 415
+      }
+     },
+     "educational": {
+      "url": "?station=educational",
+      "tapToPaintMs": 256,
+      "transition": {
+       "ms": 3061,
+       "cpuPctOfOneCore": {
+        "renderer": 39,
+        "gpu": 119,
+        "browser": 51
+       },
+       "frames": {
+        "frames": 91,
+        "fps": 35.8,
+        "p95": 99.7,
+        "max": 183,
+        "over50": 7,
+        "over100": 4
+       },
+       "longFrames": {
+        "count": 8,
+        "maxMs": 579,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 31,
+        "inScene": 29,
+        "infinite": 1,
+        "names": {
+         "--gs-on": 2,
+         "--gh": 2,
+         "--go-on": 2,
+         "--dl-on": 4,
+         "--dl-h": 4,
+         "visibility": 12,
+         "opacity": 3,
+         "transform": 1,
+         "edu-shimmer": 1
+        },
+        "canvases": 1
+       }
+      },
+      "animsAfter3s": {
+       "running": 1,
+       "inScene": 1,
+       "infinite": 1,
+       "names": {
+        "edu-shimmer": 1
+       },
+       "canvases": 1
+      },
+      "steady": {
+       "anims": {
+        "running": 1,
+        "inScene": 1,
+        "infinite": 1,
+        "names": {
+         "edu-shimmer": 1
+        },
+        "canvases": 1
+       },
+       "work": {
+        "ms": 3014,
+        "cpuPctOfOneCore": {
+         "renderer": 41,
+         "gpu": 95,
+         "browser": 52
+        },
+        "frames": {
+         "frames": 137,
+         "fps": 45.2,
+         "p95": 49.9,
+         "max": 66.5,
+         "over50": 1,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 2,
+         "maxMs": 52,
+         "blockingMs": 0
+        }
+       }
+      },
+      "framing": {
+       "views": 0,
+       "sheetTop": 415
+      }
+     },
+     "playground": {
+      "url": "?station=playground",
+      "tapToPaintMs": 232,
+      "transition": {
+       "ms": 3044,
+       "cpuPctOfOneCore": {
+        "renderer": 40,
+        "gpu": 93,
+        "browser": 53
+       },
+       "frames": {
+        "frames": 117,
+        "fps": 46.2,
+        "p95": 16.7,
+        "max": 266,
+        "over50": 4,
+        "over100": 3
+       },
+       "longFrames": {
+        "count": 5,
+        "maxMs": 535,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 24,
+        "inScene": 17,
+        "infinite": 0,
+        "names": {
+         "--pglh": 3,
+         "--pgl-on": 3,
+         "--lp": 4,
+         "transform": 2,
+         "--pgah": 1,
+         "--pga-on": 1,
+         "opacity": 6,
+         "visibility": 1,
+         "box-shadow": 1,
+         "color": 1,
+         "web-animation": 1
+        },
+        "canvases": 1
+       }
+      },
+      "animsAfter3s": {
+       "running": 1,
+       "inScene": 1,
+       "infinite": 0,
+       "names": {
+        "web-animation": 1
+       },
+       "canvases": 1
+      },
+      "steady": {
+       "anims": {
+        "running": 1,
+        "inScene": 1,
+        "infinite": 0,
+        "names": {
+         "web-animation": 1
+        },
+        "canvases": 1
+       },
+       "work": {
+        "ms": 3026,
+        "cpuPctOfOneCore": {
+         "renderer": 43,
+         "gpu": 60,
+         "browser": 54
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "framing": {
+       "views": 0,
+       "sheetTop": 415
+      }
+     },
+     "creative": {
+      "url": "?station=creative",
+      "tapToPaintMs": 192,
+      "transition": {
+       "ms": 3046,
+       "cpuPctOfOneCore": {
+        "renderer": 23,
+        "gpu": 51,
+        "browser": 49
+       },
+       "frames": {
+        "frames": 132,
+        "fps": 50.8,
+        "p95": 49.9,
+        "max": 116.4,
+        "over50": 3,
+        "over100": 1
+       },
+       "longFrames": {
+        "count": 5,
+        "maxMs": 490,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 25,
+        "inScene": 23,
+        "infinite": 0,
+        "names": {
+         "--cg-on": 2,
+         "--ch": 2,
+         "--cs-on": 2,
+         "--cl-on": 4,
+         "--cl-h": 4,
+         "--pw": 4,
+         "opacity": 6,
+         "transform": 1
+        },
+        "canvases": 1
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "inScene": 0,
+       "infinite": 0,
+       "names": {},
+       "canvases": 1
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {},
+        "canvases": 1
+       },
+       "work": {
+        "ms": 3009,
+        "cpuPctOfOneCore": {
+         "renderer": 12,
+         "gpu": 4,
+         "browser": 38
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "framing": {
+       "views": 0,
+       "sheetTop": 415
+      }
+     },
+     "experience": {
+      "url": "?station=experience",
+      "tapToPaintMs": 216,
+      "transition": {
+       "ms": 3031,
+       "cpuPctOfOneCore": {
+        "renderer": 30,
+        "gpu": 62,
+        "browser": 57
+       },
+       "frames": {
+        "frames": 123,
+        "fps": 44.7,
+        "p95": 66.5,
+        "max": 133,
+        "over50": 7,
+        "over100": 4
+       },
+       "longFrames": {
+        "count": 8,
+        "maxMs": 341,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 18,
+        "inScene": 16,
+        "infinite": 0,
+        "names": {
+         "--xh": 2,
+         "--xs-on": 2,
+         "--xl-h": 3,
+         "--xl-on": 3,
+         "opacity": 7,
+         "transform": 1
+        },
+        "canvases": 1
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "inScene": 0,
+       "infinite": 0,
+       "names": {},
+       "canvases": 1
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {},
+        "canvases": 1
+       },
+       "work": {
+        "ms": 3016,
+        "cpuPctOfOneCore": {
+         "renderer": 20,
+         "gpu": 6,
+         "browser": 63
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "framing": {
+       "views": 0,
+       "sheetTop": 415
+      }
+     }
+    },
+    "memoryAfterStations": {
+     "renderer": {
+      "totalPssMB": 138,
+      "graphicsMB": 0
+     },
+     "gpu": {
+      "totalPssMB": 553,
+      "graphicsMB": 426
+     }
+    }
+   },
+   "prototype": {
+    "load": {
+     "fcp": 404,
+     "lcp": 404,
+     "loadEvent": 266,
+     "renderer": "station",
+     "url": "/lab-v2",
+     "sceneReadyMs": 209,
+     "all": {
+      "requests": 15,
+      "kb": 1864
+     },
+     "images": {
+      "requests": 1,
+      "kb": 1619
+     },
+     "scene": {
+      "requests": 1,
+      "kb": 1619
+     },
+     "sceneFiles": [
+      "/scene/static-lite/plate.webp"
+     ]
+    },
+    "memoryAfterLoad": {
+     "renderer": {
+      "totalPssMB": 144,
+      "graphicsMB": 0
+     },
+     "gpu": {
+      "totalPssMB": 274,
+      "graphicsMB": 165
+     }
+    },
+    "mounted": {
+     "nodes": 315,
+     "sceneImages": 1,
+     "canvases": 0
+    },
+    "rest": {
+     "anims": {
+      "running": 0,
+      "inScene": 0,
+      "infinite": 0,
+      "names": {},
+      "canvases": 0
+     },
+     "idleNoProbe": {
+      "ms": 3001,
+      "cpuPctOfOneCore": {
+       "renderer": 7,
+       "gpu": 0,
+       "browser": 64
+      },
+      "frames": null,
+      "longFrames": {
+       "count": 0,
+       "maxMs": 0,
+       "blockingMs": 0
+      }
+     },
+     "work": {
+      "ms": 3015,
+      "cpuPctOfOneCore": {
+       "renderer": 17,
+       "gpu": 6,
+       "browser": 62
+      },
+      "frames": {
+       "frames": 180,
+       "fps": 60.1,
+       "p95": 16.7,
+       "max": 16.8,
+       "over50": 0,
+       "over100": 0
+      },
+      "longFrames": {
+       "count": 0,
+       "maxMs": 0,
+       "blockingMs": 0
+      }
+     }
+    },
+    "stations": {
+     "engineering": {
+      "url": "?station=engineering",
+      "tapToPaintMs": 248,
+      "transition": {
+       "ms": 3029,
+       "cpuPctOfOneCore": {
+        "renderer": 25,
+        "gpu": 28,
+        "browser": 62
+       },
+       "frames": {
+        "frames": 180,
+        "fps": 59.8,
+        "p95": 16.7,
+        "max": 33.4,
+        "over50": 0,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 2,
+        "maxMs": 94,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 2,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {
+         "opacity": 1,
+         "transform": 1
+        },
+        "canvases": 0
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "inScene": 0,
+       "infinite": 0,
+       "names": {},
+       "canvases": 0
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {},
+        "canvases": 0
+       },
+       "work": {
+        "ms": 3012,
+        "cpuPctOfOneCore": {
+         "renderer": 19,
+         "gpu": 7,
+         "browser": 66
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "framing": {
+       "views": 1,
+       "station": "engineering",
+       "sprite": "engineering",
+       "box": [
+        0,
+        146,
+        360,
+        357
+       ],
+       "sheetTop": 415,
+       "scenePxPerCssPx": 1.133,
+       "inView": true
+      }
+     },
+     "educational": {
+      "url": "?station=educational",
+      "tapToPaintMs": 200,
+      "transition": {
+       "ms": 3042,
+       "cpuPctOfOneCore": {
+        "renderer": 22,
+        "gpu": 28,
+        "browser": 61
+       },
+       "frames": {
+        "frames": 183,
+        "fps": 60.1,
+        "p95": 16.7,
+        "max": 16.8,
+        "over50": 0,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 1,
+        "maxMs": 66,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 2,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {
+         "opacity": 1,
+         "transform": 1
+        },
+        "canvases": 0
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "inScene": 0,
+       "infinite": 0,
+       "names": {},
+       "canvases": 0
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {},
+        "canvases": 0
+       },
+       "work": {
+        "ms": 3006,
+        "cpuPctOfOneCore": {
+         "renderer": 18,
+         "gpu": 7,
+         "browser": 63
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "framing": {
+       "views": 1,
+       "station": "educational",
+       "sprite": "educational",
+       "box": [
+        0,
+        125,
+        360,
+        378
+       ],
+       "sheetTop": 415,
+       "scenePxPerCssPx": 0.994,
+       "inView": true
+      }
+     },
+     "playground": {
+      "url": "?station=playground",
+      "tapToPaintMs": 192,
+      "transition": {
+       "ms": 3030,
+       "cpuPctOfOneCore": {
+        "renderer": 23,
+        "gpu": 29,
+        "browser": 61
+       },
+       "frames": {
+        "frames": 181,
+        "fps": 59.8,
+        "p95": 16.7,
+        "max": 33.2,
+        "over50": 0,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 1,
+        "maxMs": 64,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 2,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {
+         "opacity": 1,
+         "transform": 1
+        },
+        "canvases": 0
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "inScene": 0,
+       "infinite": 0,
+       "names": {},
+       "canvases": 0
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {},
+        "canvases": 0
+       },
+       "work": {
+        "ms": 3025,
+        "cpuPctOfOneCore": {
+         "renderer": 19,
+         "gpu": 7,
+         "browser": 65
+        },
+        "frames": {
+         "frames": 182,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "framing": {
+       "views": 1,
+       "station": "playground",
+       "sprite": "playground",
+       "box": [
+        0,
+        113,
+        360,
+        390
+       ],
+       "sheetTop": 415,
+       "scenePxPerCssPx": 0.961,
+       "inView": true
+      }
+     },
+     "creative": {
+      "url": "?station=creative",
+      "tapToPaintMs": 184,
+      "transition": {
+       "ms": 3041,
+       "cpuPctOfOneCore": {
+        "renderer": 21,
+        "gpu": 29,
+        "browser": 58
+       },
+       "frames": {
+        "frames": 182,
+        "fps": 59.8,
+        "p95": 16.7,
+        "max": 33.2,
+        "over50": 0,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 0,
+        "maxMs": 0,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 2,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {
+         "opacity": 1,
+         "transform": 1
+        },
+        "canvases": 0
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "inScene": 0,
+       "infinite": 0,
+       "names": {},
+       "canvases": 0
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {},
+        "canvases": 0
+       },
+       "work": {
+        "ms": 3008,
+        "cpuPctOfOneCore": {
+         "renderer": 18,
+         "gpu": 6,
+         "browser": 63
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "framing": {
+       "views": 1,
+       "station": "creative",
+       "sprite": "creative",
+       "box": [
+        0,
+        145,
+        360,
+        358
+       ],
+       "sheetTop": 415,
+       "scenePxPerCssPx": 1.239,
+       "inView": true
+      }
+     },
+     "experience": {
+      "url": "?station=experience",
+      "tapToPaintMs": 216,
+      "transition": {
+       "ms": 3041,
+       "cpuPctOfOneCore": {
+        "renderer": 20,
+        "gpu": 28,
+        "browser": 57
+       },
+       "frames": {
+        "frames": 182,
+        "fps": 59.8,
+        "p95": 16.7,
+        "max": 33.2,
+        "over50": 0,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 1,
+        "maxMs": 76,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 2,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {
+         "opacity": 1,
+         "transform": 1
+        },
+        "canvases": 0
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "inScene": 0,
+       "infinite": 0,
+       "names": {},
+       "canvases": 0
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {},
+        "canvases": 0
+       },
+       "work": {
+        "ms": 3024,
+        "cpuPctOfOneCore": {
+         "renderer": 19,
+         "gpu": 7,
+         "browser": 64
+        },
+        "frames": {
+         "frames": 182,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "framing": {
+       "views": 1,
+       "station": "experience",
+       "sprite": "experience",
+       "box": [
+        0,
+        110,
+        360,
+        328
+       ],
+       "sheetTop": 415,
+       "scenePxPerCssPx": 1.317,
+       "inView": true
+      }
+     }
+    },
+    "memoryAfterStations": {
+     "renderer": {
+      "totalPssMB": 81,
+      "graphicsMB": 0
+     },
+     "gpu": {
+      "totalPssMB": 286,
+      "graphicsMB": 177
+     }
+    }
+   },
+   "baseline-lite": {
+    "load": {
+     "fcp": 340,
+     "lcp": 340,
+     "loadEvent": 293,
+     "renderer": "lite",
+     "url": "/lab-v2?render=lite",
+     "sceneReadyMs": 168,
+     "all": {
+      "requests": 20,
+      "kb": 2825
+     },
+     "images": {
+      "requests": 6,
+      "kb": 2578
+     },
+     "scene": {
+      "requests": 6,
+      "kb": 2578
+     },
+     "sceneFiles": [
+      "/scene/static-lite/plate.webp",
+      "/scene/static-lite/on-engineering.webp",
+      "/scene/static-lite/on-educational.webp",
+      "/scene/static-lite/on-playground.webp",
+      "/scene/static-lite/on-creative.webp",
+      "/scene/static-lite/on-experience.webp"
+     ]
+    },
+    "memoryAfterLoad": {
+     "renderer": {
+      "totalPssMB": 95,
+      "graphicsMB": 0
+     },
+     "gpu": {
+      "totalPssMB": 272,
+      "graphicsMB": 165
+     }
+    },
+    "mounted": {
+     "nodes": 406,
+     "sceneImages": 6,
+     "canvases": 0
+    },
+    "rest": {
+     "anims": {
+      "running": 0,
+      "inScene": 0,
+      "infinite": 0,
+      "names": {},
+      "canvases": 0
+     },
+     "idleNoProbe": {
+      "ms": 3013,
+      "cpuPctOfOneCore": {
+       "renderer": 0,
+       "gpu": 0,
+       "browser": 64
+      },
+      "frames": null,
+      "longFrames": {
+       "count": 0,
+       "maxMs": 0,
+       "blockingMs": 0
+      }
+     },
+     "work": {
+      "ms": 3012,
+      "cpuPctOfOneCore": {
+       "renderer": 17,
+       "gpu": 6,
+       "browser": 62
+      },
+      "frames": {
+       "frames": 181,
+       "fps": 60.1,
+       "p95": 16.7,
+       "max": 16.8,
+       "over50": 0,
+       "over100": 0
+      },
+      "longFrames": {
+       "count": 0,
+       "maxMs": 0,
+       "blockingMs": 0
+      }
+     }
+    },
+    "stations": {
+     "engineering": {
+      "url": "?station=engineering&render=lite",
+      "tapToPaintMs": 248,
+      "transition": {
+       "ms": 3044,
+       "cpuPctOfOneCore": {
+        "renderer": 22,
+        "gpu": 29,
+        "browser": 60
+       },
+       "frames": {
+        "frames": 179,
+        "fps": 59.8,
+        "p95": 16.7,
+        "max": 33.3,
+        "over50": 0,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 1,
+        "maxMs": 93,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 2,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {
+         "opacity": 1,
+         "transform": 1
+        },
+        "canvases": 0
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "inScene": 0,
+       "infinite": 0,
+       "names": {},
+       "canvases": 0
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {},
+        "canvases": 0
+       },
+       "work": {
+        "ms": 3025,
+        "cpuPctOfOneCore": {
+         "renderer": 19,
+         "gpu": 7,
+         "browser": 67
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "framing": {
+       "views": 0,
+       "sheetTop": 415
+      }
+     },
+     "educational": {
+      "url": "?station=educational&render=lite",
+      "tapToPaintMs": 216,
+      "transition": {
+       "ms": 3037,
+       "cpuPctOfOneCore": {
+        "renderer": 21,
+        "gpu": 28,
+        "browser": 60
+       },
+       "frames": {
+        "frames": 182,
+        "fps": 59.8,
+        "p95": 16.7,
+        "max": 33.3,
+        "over50": 0,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 1,
+        "maxMs": 58,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 2,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {
+         "opacity": 1,
+         "transform": 1
+        },
+        "canvases": 0
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "inScene": 0,
+       "infinite": 0,
+       "names": {},
+       "canvases": 0
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {},
+        "canvases": 0
+       },
+       "work": {
+        "ms": 3033,
+        "cpuPctOfOneCore": {
+         "renderer": 20,
+         "gpu": 6,
+         "browser": 57
+        },
+        "frames": {
+         "frames": 182,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "framing": {
+       "views": 0,
+       "sheetTop": 415
+      }
+     },
+     "playground": {
+      "url": "?station=playground&render=lite",
+      "tapToPaintMs": 232,
+      "transition": {
+       "ms": 3041,
+       "cpuPctOfOneCore": {
+        "renderer": 29,
+        "gpu": 29,
+        "browser": 61
+       },
+       "frames": {
+        "frames": 183,
+        "fps": 59.8,
+        "p95": 16.7,
+        "max": 33.4,
+        "over50": 0,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 1,
+        "maxMs": 78,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 2,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {
+         "opacity": 1,
+         "transform": 1
+        },
+        "canvases": 0
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "inScene": 0,
+       "infinite": 0,
+       "names": {},
+       "canvases": 0
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {},
+        "canvases": 0
+       },
+       "work": {
+        "ms": 3010,
+        "cpuPctOfOneCore": {
+         "renderer": 18,
+         "gpu": 7,
+         "browser": 62
+        },
+        "frames": {
+         "frames": 180,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "framing": {
+       "views": 0,
+       "sheetTop": 415
+      }
+     },
+     "creative": {
+      "url": "?station=creative&render=lite",
+      "tapToPaintMs": 232,
+      "transition": {
+       "ms": 3027,
+       "cpuPctOfOneCore": {
+        "renderer": 21,
+        "gpu": 27,
+        "browser": 60
+       },
+       "frames": {
+        "frames": 181,
+        "fps": 59.8,
+        "p95": 16.7,
+        "max": 33.3,
+        "over50": 0,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 1,
+        "maxMs": 64,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 2,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {
+         "opacity": 1,
+         "transform": 1
+        },
+        "canvases": 0
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "inScene": 0,
+       "infinite": 0,
+       "names": {},
+       "canvases": 0
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {},
+        "canvases": 0
+       },
+       "work": {
+        "ms": 3014,
+        "cpuPctOfOneCore": {
+         "renderer": 19,
+         "gpu": 7,
+         "browser": 65
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "framing": {
+       "views": 0,
+       "sheetTop": 415
+      }
+     },
+     "experience": {
+      "url": "?station=experience&render=lite",
+      "tapToPaintMs": 216,
+      "transition": {
+       "ms": 3029,
+       "cpuPctOfOneCore": {
+        "renderer": 23,
+        "gpu": 30,
+        "browser": 62
+       },
+       "frames": {
+        "frames": 182,
+        "fps": 60.1,
+        "p95": 16.7,
+        "max": 16.8,
+        "over50": 0,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 1,
+        "maxMs": 64,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 2,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {
+         "opacity": 1,
+         "transform": 1
+        },
+        "canvases": 0
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "inScene": 0,
+       "infinite": 0,
+       "names": {},
+       "canvases": 0
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {},
+        "canvases": 0
+       },
+       "work": {
+        "ms": 3023,
+        "cpuPctOfOneCore": {
+         "renderer": 19,
+         "gpu": 7,
+         "browser": 67
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "framing": {
+       "views": 0,
+       "sheetTop": 415
+      }
+     }
+    },
+    "memoryAfterStations": {
+     "renderer": {
+      "totalPssMB": 79,
+      "graphicsMB": 0
+     },
+     "gpu": {
+      "totalPssMB": 284,
+      "graphicsMB": 173
+     }
+    }
+   },
+   "prototype-lite-load": {
+    "load": {
+     "fcp": 384,
+     "lcp": 384,
+     "loadEvent": 272,
+     "renderer": "station",
+     "url": "/lab-v2?render=lite",
+     "sceneReadyMs": 191,
+     "all": {
+      "requests": 15,
+      "kb": 1864
+     },
+     "images": {
+      "requests": 1,
+      "kb": 1619
+     },
+     "scene": {
+      "requests": 1,
+      "kb": 1619
+     },
+     "sceneFiles": [
+      "/scene/static-lite/plate.webp"
+     ]
+    }
+   }
+  },
+  {
+   "prototype": {
+    "load": {
+     "fcp": 340,
+     "lcp": 340,
+     "loadEvent": 223,
+     "renderer": "station",
+     "url": "/lab-v2",
+     "sceneReadyMs": 145,
+     "all": {
+      "requests": 15,
+      "kb": 1864
+     },
+     "images": {
+      "requests": 1,
+      "kb": 1619
+     },
+     "scene": {
+      "requests": 1,
+      "kb": 1619
+     },
+     "sceneFiles": [
+      "/scene/static-lite/plate.webp"
+     ]
+    },
+    "memoryAfterLoad": {
+     "renderer": {
+      "totalPssMB": 90,
+      "graphicsMB": 0
+     },
+     "gpu": {
+      "totalPssMB": 149,
+      "graphicsMB": 49
+     }
+    },
+    "mounted": {
+     "nodes": 315,
+     "sceneImages": 1,
+     "canvases": 0
+    },
+    "rest": {
+     "anims": {
+      "running": 0,
+      "inScene": 0,
+      "infinite": 0,
+      "names": {},
+      "canvases": 0
+     },
+     "idleNoProbe": {
+      "ms": 3011,
+      "cpuPctOfOneCore": {
+       "renderer": 0,
+       "gpu": 0,
+       "browser": 61
+      },
+      "frames": null,
+      "longFrames": {
+       "count": 0,
+       "maxMs": 0,
+       "blockingMs": 0
+      }
+     },
+     "work": {
+      "ms": 3018,
+      "cpuPctOfOneCore": {
+       "renderer": 18,
+       "gpu": 7,
+       "browser": 66
+      },
+      "frames": {
+       "frames": 181,
+       "fps": 60.1,
+       "p95": 16.7,
+       "max": 16.8,
+       "over50": 0,
+       "over100": 0
+      },
+      "longFrames": {
+       "count": 0,
+       "maxMs": 0,
+       "blockingMs": 0
+      }
+     }
+    },
+    "stations": {
+     "engineering": {
+      "url": "?station=engineering",
+      "tapToPaintMs": 232,
+      "transition": {
+       "ms": 3041,
+       "cpuPctOfOneCore": {
+        "renderer": 22,
+        "gpu": 29,
+        "browser": 62
+       },
+       "frames": {
+        "frames": 181,
+        "fps": 59.8,
+        "p95": 16.7,
+        "max": 33.2,
+        "over50": 0,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 1,
+        "maxMs": 98,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 2,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {
+         "opacity": 1,
+         "transform": 1
+        },
+        "canvases": 0
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "inScene": 0,
+       "infinite": 0,
+       "names": {},
+       "canvases": 0
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {},
+        "canvases": 0
+       },
+       "work": {
+        "ms": 3018,
+        "cpuPctOfOneCore": {
+         "renderer": 17,
+         "gpu": 6,
+         "browser": 60
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "framing": {
+       "views": 1,
+       "station": "engineering",
+       "sprite": "engineering",
+       "box": [
+        0,
+        146,
+        360,
+        357
+       ],
+       "sheetTop": 415,
+       "scenePxPerCssPx": 1.133,
+       "inView": true
+      }
+     },
+     "educational": {
+      "url": "?station=educational",
+      "tapToPaintMs": 200,
+      "transition": {
+       "ms": 3030,
+       "cpuPctOfOneCore": {
+        "renderer": 22,
+        "gpu": 28,
+        "browser": 63
+       },
+       "frames": {
+        "frames": 182,
+        "fps": 59.8,
+        "p95": 16.7,
+        "max": 33.4,
+        "over50": 0,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 1,
+        "maxMs": 58,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 2,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {
+         "opacity": 1,
+         "transform": 1
+        },
+        "canvases": 0
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "inScene": 0,
+       "infinite": 0,
+       "names": {},
+       "canvases": 0
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {},
+        "canvases": 0
+       },
+       "work": {
+        "ms": 3021,
+        "cpuPctOfOneCore": {
+         "renderer": 23,
+         "gpu": 7,
+         "browser": 64
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "framing": {
+       "views": 1,
+       "station": "educational",
+       "sprite": "educational",
+       "box": [
+        0,
+        125,
+        360,
+        378
+       ],
+       "sheetTop": 415,
+       "scenePxPerCssPx": 0.994,
+       "inView": true
+      }
+     },
+     "playground": {
+      "url": "?station=playground",
+      "tapToPaintMs": 200,
+      "transition": {
+       "ms": 3037,
+       "cpuPctOfOneCore": {
+        "renderer": 25,
+        "gpu": 29,
+        "browser": 60
+       },
+       "frames": {
+        "frames": 181,
+        "fps": 59.5,
+        "p95": 16.7,
+        "max": 33.2,
+        "over50": 0,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 0,
+        "maxMs": 0,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 2,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {
+         "opacity": 1,
+         "transform": 1
+        },
+        "canvases": 0
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "inScene": 0,
+       "infinite": 0,
+       "names": {},
+       "canvases": 0
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {},
+        "canvases": 0
+       },
+       "work": {
+        "ms": 3024,
+        "cpuPctOfOneCore": {
+         "renderer": 19,
+         "gpu": 7,
+         "browser": 64
+        },
+        "frames": {
+         "frames": 182,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "framing": {
+       "views": 1,
+       "station": "playground",
+       "sprite": "playground",
+       "box": [
+        0,
+        113,
+        360,
+        390
+       ],
+       "sheetTop": 415,
+       "scenePxPerCssPx": 0.961,
+       "inView": true
+      }
+     },
+     "creative": {
+      "url": "?station=creative",
+      "tapToPaintMs": 200,
+      "transition": {
+       "ms": 3047,
+       "cpuPctOfOneCore": {
+        "renderer": 22,
+        "gpu": 28,
+        "browser": 61
+       },
+       "frames": {
+        "frames": 181,
+        "fps": 59.5,
+        "p95": 16.7,
+        "max": 33.3,
+        "over50": 0,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 0,
+        "maxMs": 0,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 2,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {
+         "opacity": 1,
+         "transform": 1
+        },
+        "canvases": 0
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "inScene": 0,
+       "infinite": 0,
+       "names": {},
+       "canvases": 0
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {},
+        "canvases": 0
+       },
+       "work": {
+        "ms": 3017,
+        "cpuPctOfOneCore": {
+         "renderer": 19,
+         "gpu": 7,
+         "browser": 67
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.7,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "framing": {
+       "views": 1,
+       "station": "creative",
+       "sprite": "creative",
+       "box": [
+        0,
+        145,
+        360,
+        358
+       ],
+       "sheetTop": 415,
+       "scenePxPerCssPx": 1.239,
+       "inView": true
+      }
+     },
+     "experience": {
+      "url": "?station=experience",
+      "tapToPaintMs": 216,
+      "transition": {
+       "ms": 3032,
+       "cpuPctOfOneCore": {
+        "renderer": 22,
+        "gpu": 29,
+        "browser": 60
+       },
+       "frames": {
+        "frames": 181,
+        "fps": 59.5,
+        "p95": 16.7,
+        "max": 33.3,
+        "over50": 0,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 1,
+        "maxMs": 60,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 2,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {
+         "opacity": 1,
+         "transform": 1
+        },
+        "canvases": 0
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "inScene": 0,
+       "infinite": 0,
+       "names": {},
+       "canvases": 0
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {},
+        "canvases": 0
+       },
+       "work": {
+        "ms": 3020,
+        "cpuPctOfOneCore": {
+         "renderer": 19,
+         "gpu": 7,
+         "browser": 66
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "framing": {
+       "views": 1,
+       "station": "experience",
+       "sprite": "experience",
+       "box": [
+        0,
+        110,
+        360,
+        328
+       ],
+       "sheetTop": 415,
+       "scenePxPerCssPx": 1.317,
+       "inView": true
+      }
+     }
+    },
+    "memoryAfterStations": {
+     "renderer": {
+      "totalPssMB": 78,
+      "graphicsMB": 0
+     },
+     "gpu": {
+      "totalPssMB": 160,
+      "graphicsMB": 59
+     }
+    }
+   },
+   "baseline-cinematic": {
+    "load": {
+     "fcp": 304,
+     "lcp": 720,
+     "loadEvent": 839,
+     "renderer": "cinematic",
+     "url": "/lab-v2",
+     "sceneReadyMs": 1005,
+     "all": {
+      "requests": 108,
+      "kb": 5405
+     },
+     "images": {
+      "requests": 94,
+      "kb": 5094
+     },
+     "scene": {
+      "requests": 94,
+      "kb": 5094
+     },
+     "sceneFiles": [
+      "/scene/activation/core.png",
+      "/scene/v2/stations/playground.png",
+      "/scene/v2/m14e1/playground-strip-off.png",
+      "/scene/v2/m14h1/engineering-body.png",
+      "/scene/v2/m14f1/engineering.png",
+      "/scene/v2/m14h1/engineering-body-light.png",
+      "/scene/v2/m14h1/engineering-chart-light.png",
+      "/scene/v2/m14e/hub.png",
+      "/scene/v2/m14e/hub-light.png",
+      "/scene/v2/m14f/creative.png",
+      "/scene/v2/m14g1/creative-light.png",
+      "/scene/v2/environment/lab-background.webp",
+      "/scene/v2/m14e/fg-steam.png",
+      "/scene/v2/m14f/experience.png",
+      "/scene/v2/m14f/experience-light.png",
+      "/scene/v2/m14i2/m14h4-floor-light.png",
+      "/scene/v2/m14i2/m14h1-engineering-floor.png",
+      "/scene/v2/m14i2/m14h2-educational-floor.png",
+      "/scene/v2/m14i2/m14h2-educational-floor-cyan.png",
+      "/scene/v2/m14i2/m14j3-creative-floor-rest.png",
+      "/scene/v2/m14i2/m14j3-creative-floor-edge.png",
+      "/scene/v2/m14i2/m14h3-creative-floor-top.png",
+      "/scene/v2/m14i2/m14j4-experience-floor-rest.png",
+      "/scene/v2/m14i2/m14j4-experience-floor-lit-rest.png",
+      "/scene/v2/m14i2/m14j4-experience-floor-edge.png",
+      "/scene/v2/m14i2/m14h4-experience-floor-top.png",
+      "/scene/v2/m14i2/m14g1-playground-ring.png",
+      "/scene/v2/m14i2/m14g1-playground-ring-lit.png",
+      "/scene/v2/m14i2/m14g1-playground-occlusion.png",
+      "/scene/v2/m14i2/m14g1-playground-reflection.png",
+      "/scene/v2/m14i2/m14g1-playground-reflection-lit.png",
+      "/scene/v2/m14i2/m14g-contact.png",
+      "/scene/v2/m14i2/m14h2-educational-body.png",
+      "/scene/v2/m14i2/m14h2-educational-globe.png",
+      "/scene/v2/m14i2/m14h2-educational-orbit.png",
+      "/scene/v2/m14i2/m14f1-educational.png",
+      "/scene/v2/m14i2/m14f1-educational-light.png",
+      "/scene/v2/m14i2/m14h2-educational-globe-light.png",
+      "/scene/v2/m14i2/m14h2-educational-orbit-light.png",
+      "/scene/v2/m14i2/m14h2-educational-strip-floor.png",
+      "/scene/v2/m14i2/m14h2-educational-strip-off.png",
+      "/scene/v2/m14i2/m14h2-educational-strip-light.png",
+      "/scene/v2/m14i2/m14h2-educational-base.png",
+      "/scene/v2/m14i2/m14h2-educational-flare.png",
+      "/scene/v2/m14i2/m14h1-engineering-strip-floor.png",
+      "/scene/v2/m14i2/m14h1-engineering-strip-off.png",
+      "/scene/v2/m14i2/m14h1-engineering-strip-light.png",
+      "/scene/v2/m14i2/m14h1-engineering-screen-bars.png",
+      "/scene/v2/m14i2/m14h1-engineering-chart.png",
+      "/scene/v2/m14i2/m14j3-creative-fill.png",
+      "/scene/v2/m14i2/m14j3-creative-light-spill.png",
+      "/scene/v2/m14i2/m14j3-creative-light-edge.png",
+      "/scene/v2/m14i2/m14h3-creative-strip-off.png",
+      "/scene/v2/m14i2/m14j3-creative-fill-off.png",
+      "/scene/v2/m14i2/m14h3-creative-strip-light.png",
+      "/scene/v2/m14i2/m14h3-creative-standby.png",
+      "/scene/v2/m14i2/m14h3-creative-warm.png",
+      "/scene/v2/m14i2/m14h3-creative-highlights.png",
+      "/scene/v2/m14i2/m14j4-experience-light-spill.png",
+      "/scene/v2/m14i2/m14j4-experience-light-edge.png",
+      "/scene/v2/m14i2/m14h4-experience-strip-off.png",
+      "/scene/v2/m14i2/m14h4-experience-strip-light.png",
+      "/scene/v2/m14i2/m14h4-experience-standby.png",
+      "/scene/v2/m14i2/m14j3-creative-steam.png",
+      "/scene/v2/m14i2/m14j3-creative-books.png",
+      "/scene/v2/m14i2/m14e-fg-table.png",
+      "/scene/v2/m14i2/m14e-fg-plant.png",
+      "/scene/v2/m14g/floor-mask.png",
+      "/scene/v2/m14h2/educational-wave.png",
+      "/scene/v2/m14h2/educational-crest.png",
+      "/scene/v2/m14h2/educational-light.png",
+      "/scene/v2/m14h2/educational-ring-core.png",
+      "/scene/v2/m14h1/engineering-screen-mask.png",
+      "/scene/v2/m14h1/engineering-chart.png",
+      "/scene/v2/m14h3/creative-sunrise.png",
+      "/scene/v2/m14h3/creative-crest.png",
+      "/scene/v2/m14h3/creative-glints.png",
+      "/scene/v2/m14h4/experience-reveal.png",
+      "/scene/v2/m14h4/experience-light.png",
+      "/scene/activation/lines/educational-route-wide.png",
+      "/scene/activation/lines/educational-route-glow.png",
+      "/scene/activation/lines/educational-route.png",
+      "/scene/activation/lines/engineering-route-wide.png",
+      "/scene/activation/lines/engineering-route-glow.png",
+      "/scene/activation/lines/engineering-route.png",
+      "/scene/v2/m14e1/playground-route-wide.png",
+      "/scene/v2/m14e1/playground-route-glow.png",
+      "/scene/v2/m14e1/playground-route-core.png",
+      "/scene/activation/lines/creative-route-wide.png",
+      "/scene/activation/lines/creative-route-glow.png",
+      "/scene/activation/lines/creative-route.png",
+      "/scene/activation/lines/experience-route-wide.png",
+      "/scene/activation/lines/experience-route-glow.png",
+      "/scene/activation/lines/experience-route.png"
+     ]
+    },
+    "memoryAfterLoad": {
+     "renderer": {
+      "totalPssMB": 205,
+      "graphicsMB": 0
+     },
+     "gpu": {
+      "totalPssMB": 417,
+      "graphicsMB": 311
+     }
+    },
+    "mounted": {
+     "nodes": 1152,
+     "sceneImages": 125,
+     "canvases": 1
+    },
+    "rest": {
+     "anims": {
+      "running": 0,
+      "inScene": 0,
+      "infinite": 0,
+      "names": {},
+      "canvases": 1
+     },
+     "idleNoProbe": {
+      "ms": 3010,
+      "cpuPctOfOneCore": {
+       "renderer": 0,
+       "gpu": 1,
+       "browser": 66
+      },
+      "frames": null,
+      "longFrames": {
+       "count": 0,
+       "maxMs": 0,
+       "blockingMs": 0
+      }
+     },
+     "work": {
+      "ms": 3027,
+      "cpuPctOfOneCore": {
+       "renderer": 19,
+       "gpu": 6,
+       "browser": 66
+      },
+      "frames": {
+       "frames": 182,
+       "fps": 60.1,
+       "p95": 16.7,
+       "max": 16.8,
+       "over50": 0,
+       "over100": 0
+      },
+      "longFrames": {
+       "count": 0,
+       "maxMs": 0,
+       "blockingMs": 0
+      }
+     }
+    },
+    "stations": {
+     "engineering": {
+      "url": "?station=engineering",
+      "tapToPaintMs": 216,
+      "transition": {
+       "ms": 3061,
+       "cpuPctOfOneCore": {
+        "renderer": 36,
+        "gpu": 62,
+        "browser": 58
+       },
+       "frames": {
+        "frames": 118,
+        "fps": 51,
+        "p95": 16.8,
+        "max": 216.2,
+        "over50": 2,
+        "over100": 1
+       },
+       "longFrames": {
+        "count": 5,
+        "maxMs": 796,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 25,
+        "inScene": 23,
+        "infinite": 1,
+        "names": {
+         "--el-on": 4,
+         "--elh": 4,
+         "--eb10-on": 1,
+         "--eh": 1,
+         "--eb7-on": 1,
+         "--ed-on": 1,
+         "--eb9-on": 1,
+         "--eb8-on": 1,
+         "visibility": 6,
+         "opacity": 3,
+         "transform": 1,
+         "eng-shimmer": 1
+        },
+        "canvases": 1
+       }
+      },
+      "animsAfter3s": {
+       "running": 1,
+       "inScene": 1,
+       "infinite": 1,
+       "names": {
+        "eng-shimmer": 1
+       },
+       "canvases": 1
+      },
+      "steady": {
+       "anims": {
+        "running": 1,
+        "inScene": 1,
+        "infinite": 1,
+        "names": {
+         "eng-shimmer": 1
+        },
+        "canvases": 1
+       },
+       "work": {
+        "ms": 3016,
+        "cpuPctOfOneCore": {
+         "renderer": 37,
+         "gpu": 6,
+         "browser": 64
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "framing": {
+       "views": 0,
+       "sheetTop": 415
+      }
+     },
+     "educational": {
+      "url": "?station=educational",
+      "tapToPaintMs": 232,
+      "transition": {
+       "ms": 3057,
+       "cpuPctOfOneCore": {
+        "renderer": 40,
+        "gpu": 115,
+        "browser": 51
+       },
+       "frames": {
+        "frames": 93,
+        "fps": 37.6,
+        "p95": 83.2,
+        "max": 166.4,
+        "over50": 7,
+        "over100": 4
+       },
+       "longFrames": {
+        "count": 9,
+        "maxMs": 636,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 31,
+        "inScene": 29,
+        "infinite": 1,
+        "names": {
+         "--gs-on": 2,
+         "--gh": 2,
+         "--go-on": 2,
+         "--dl-on": 4,
+         "--dl-h": 4,
+         "visibility": 12,
+         "opacity": 3,
+         "transform": 1,
+         "edu-shimmer": 1
+        },
+        "canvases": 1
+       }
+      },
+      "animsAfter3s": {
+       "running": 1,
+       "inScene": 1,
+       "infinite": 1,
+       "names": {
+        "edu-shimmer": 1
+       },
+       "canvases": 1
+      },
+      "steady": {
+       "anims": {
+        "running": 1,
+        "inScene": 1,
+        "infinite": 1,
+        "names": {
+         "edu-shimmer": 1
+        },
+        "canvases": 1
+       },
+       "work": {
+        "ms": 3016,
+        "cpuPctOfOneCore": {
+         "renderer": 42,
+         "gpu": 93,
+         "browser": 53
+        },
+        "frames": {
+         "frames": 138,
+         "fps": 46,
+         "p95": 49.8,
+         "max": 49.9,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "framing": {
+       "views": 0,
+       "sheetTop": 415
+      }
+     },
+     "playground": {
+      "url": "?station=playground",
+      "tapToPaintMs": 200,
+      "transition": {
+       "ms": 3042,
+       "cpuPctOfOneCore": {
+        "renderer": 36,
+        "gpu": 89,
+        "browser": 53
+       },
+       "frames": {
+        "frames": 122,
+        "fps": 48.2,
+        "p95": 16.7,
+        "max": 249.5,
+        "over50": 3,
+        "over100": 2
+       },
+       "longFrames": {
+        "count": 4,
+        "maxMs": 536,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 24,
+        "inScene": 17,
+        "infinite": 0,
+        "names": {
+         "--pglh": 3,
+         "--pgl-on": 3,
+         "--lp": 4,
+         "transform": 2,
+         "--pgah": 1,
+         "--pga-on": 1,
+         "opacity": 6,
+         "visibility": 1,
+         "box-shadow": 1,
+         "color": 1,
+         "web-animation": 1
+        },
+        "canvases": 1
+       }
+      },
+      "animsAfter3s": {
+       "running": 1,
+       "inScene": 1,
+       "infinite": 0,
+       "names": {
+        "web-animation": 1
+       },
+       "canvases": 1
+      },
+      "steady": {
+       "anims": {
+        "running": 1,
+        "inScene": 1,
+        "infinite": 0,
+        "names": {
+         "web-animation": 1
+        },
+        "canvases": 1
+       },
+       "work": {
+        "ms": 3034,
+        "cpuPctOfOneCore": {
+         "renderer": 40,
+         "gpu": 57,
+         "browser": 50
+        },
+        "frames": {
+         "frames": 183,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "framing": {
+       "views": 0,
+       "sheetTop": 415
+      }
+     },
+     "creative": {
+      "url": "?station=creative",
+      "tapToPaintMs": 200,
+      "transition": {
+       "ms": 3065,
+       "cpuPctOfOneCore": {
+        "renderer": 26,
+        "gpu": 54,
+        "browser": 61
+       },
+       "frames": {
+        "frames": 133,
+        "fps": 50.9,
+        "p95": 33.3,
+        "max": 133,
+        "over50": 5,
+        "over100": 1
+       },
+       "longFrames": {
+        "count": 6,
+        "maxMs": 478,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 25,
+        "inScene": 23,
+        "infinite": 0,
+        "names": {
+         "--cg-on": 2,
+         "--ch": 2,
+         "--cs-on": 2,
+         "--cl-on": 4,
+         "--cl-h": 4,
+         "--pw": 4,
+         "opacity": 6,
+         "transform": 1
+        },
+        "canvases": 1
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "inScene": 0,
+       "infinite": 0,
+       "names": {},
+       "canvases": 1
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {},
+        "canvases": 1
+       },
+       "work": {
+        "ms": 3008,
+        "cpuPctOfOneCore": {
+         "renderer": 18,
+         "gpu": 6,
+         "browser": 57
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "framing": {
+       "views": 0,
+       "sheetTop": 415
+      }
+     },
+     "experience": {
+      "url": "?station=experience",
+      "tapToPaintMs": 224,
+      "transition": {
+       "ms": 3029,
+       "cpuPctOfOneCore": {
+        "renderer": 27,
+        "gpu": 61,
+        "browser": 58
+       },
+       "frames": {
+        "frames": 122,
+        "fps": 44.9,
+        "p95": 49.9,
+        "max": 199.6,
+        "over50": 6,
+        "over100": 3
+       },
+       "longFrames": {
+        "count": 7,
+        "maxMs": 357,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 18,
+        "inScene": 16,
+        "infinite": 0,
+        "names": {
+         "--xh": 2,
+         "--xs-on": 2,
+         "--xl-h": 3,
+         "--xl-on": 3,
+         "opacity": 7,
+         "transform": 1
+        },
+        "canvases": 1
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "inScene": 0,
+       "infinite": 0,
+       "names": {},
+       "canvases": 1
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {},
+        "canvases": 1
+       },
+       "work": {
+        "ms": 3020,
+        "cpuPctOfOneCore": {
+         "renderer": 21,
+         "gpu": 7,
+         "browser": 65
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "framing": {
+       "views": 0,
+       "sheetTop": 415
+      }
+     }
+    },
+    "memoryAfterStations": {
+     "renderer": {
+      "totalPssMB": 136,
+      "graphicsMB": 0
+     },
+     "gpu": {
+      "totalPssMB": 434,
+      "graphicsMB": 309
+     }
+    }
+   },
+   "baseline-lite": {
+    "load": {
+     "fcp": 392,
+     "lcp": 392,
+     "loadEvent": 341,
+     "renderer": "lite",
+     "url": "/lab-v2?render=lite",
+     "sceneReadyMs": 222,
+     "all": {
+      "requests": 20,
+      "kb": 2825
+     },
+     "images": {
+      "requests": 6,
+      "kb": 2578
+     },
+     "scene": {
+      "requests": 6,
+      "kb": 2578
+     },
+     "sceneFiles": [
+      "/scene/static-lite/plate.webp",
+      "/scene/static-lite/on-engineering.webp",
+      "/scene/static-lite/on-educational.webp",
+      "/scene/static-lite/on-playground.webp",
+      "/scene/static-lite/on-creative.webp",
+      "/scene/static-lite/on-experience.webp"
+     ]
+    },
+    "memoryAfterLoad": {
+     "renderer": {
+      "totalPssMB": 97,
+      "graphicsMB": 0
+     },
+     "gpu": {
+      "totalPssMB": 151,
+      "graphicsMB": 48
+     }
+    },
+    "mounted": {
+     "nodes": 406,
+     "sceneImages": 6,
+     "canvases": 0
+    },
+    "rest": {
+     "anims": {
+      "running": 0,
+      "inScene": 0,
+      "infinite": 0,
+      "names": {},
+      "canvases": 0
+     },
+     "idleNoProbe": {
+      "ms": 3008,
+      "cpuPctOfOneCore": {
+       "renderer": 0,
+       "gpu": 0,
+       "browser": 63
+      },
+      "frames": null,
+      "longFrames": {
+       "count": 0,
+       "maxMs": 0,
+       "blockingMs": 0
+      }
+     },
+     "work": {
+      "ms": 3019,
+      "cpuPctOfOneCore": {
+       "renderer": 18,
+       "gpu": 7,
+       "browser": 66
+      },
+      "frames": {
+       "frames": 181,
+       "fps": 60.1,
+       "p95": 16.7,
+       "max": 16.8,
+       "over50": 0,
+       "over100": 0
+      },
+      "longFrames": {
+       "count": 0,
+       "maxMs": 0,
+       "blockingMs": 0
+      }
+     }
+    },
+    "stations": {
+     "engineering": {
+      "url": "?station=engineering&render=lite",
+      "tapToPaintMs": 256,
+      "transition": {
+       "ms": 3040,
+       "cpuPctOfOneCore": {
+        "renderer": 26,
+        "gpu": 28,
+        "browser": 61
+       },
+       "frames": {
+        "frames": 181,
+        "fps": 59.8,
+        "p95": 16.7,
+        "max": 33.4,
+        "over50": 0,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 1,
+        "maxMs": 96,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 2,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {
+         "opacity": 1,
+         "transform": 1
+        },
+        "canvases": 0
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "inScene": 0,
+       "infinite": 0,
+       "names": {},
+       "canvases": 0
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {},
+        "canvases": 0
+       },
+       "work": {
+        "ms": 3018,
+        "cpuPctOfOneCore": {
+         "renderer": 18,
+         "gpu": 6,
+         "browser": 64
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "framing": {
+       "views": 0,
+       "sheetTop": 415
+      }
+     },
+     "educational": {
+      "url": "?station=educational&render=lite",
+      "tapToPaintMs": 216,
+      "transition": {
+       "ms": 3037,
+       "cpuPctOfOneCore": {
+        "renderer": 22,
+        "gpu": 28,
+        "browser": 61
+       },
+       "frames": {
+        "frames": 182,
+        "fps": 59.8,
+        "p95": 16.7,
+        "max": 33.3,
+        "over50": 0,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 1,
+        "maxMs": 67,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 2,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {
+         "opacity": 1,
+         "transform": 1
+        },
+        "canvases": 0
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "inScene": 0,
+       "infinite": 0,
+       "names": {},
+       "canvases": 0
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {},
+        "canvases": 0
+       },
+       "work": {
+        "ms": 3022,
+        "cpuPctOfOneCore": {
+         "renderer": 18,
+         "gpu": 7,
+         "browser": 64
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "framing": {
+       "views": 0,
+       "sheetTop": 415
+      }
+     },
+     "playground": {
+      "url": "?station=playground&render=lite",
+      "tapToPaintMs": 200,
+      "transition": {
+       "ms": 3035,
+       "cpuPctOfOneCore": {
+        "renderer": 21,
+        "gpu": 29,
+        "browser": 60
+       },
+       "frames": {
+        "frames": 182,
+        "fps": 59.8,
+        "p95": 16.7,
+        "max": 33.2,
+        "over50": 0,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 1,
+        "maxMs": 58,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 2,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {
+         "opacity": 1,
+         "transform": 1
+        },
+        "canvases": 0
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "inScene": 0,
+       "infinite": 0,
+       "names": {},
+       "canvases": 0
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {},
+        "canvases": 0
+       },
+       "work": {
+        "ms": 3016,
+        "cpuPctOfOneCore": {
+         "renderer": 18,
+         "gpu": 7,
+         "browser": 63
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "framing": {
+       "views": 0,
+       "sheetTop": 415
+      }
+     },
+     "creative": {
+      "url": "?station=creative&render=lite",
+      "tapToPaintMs": 232,
+      "transition": {
+       "ms": 3039,
+       "cpuPctOfOneCore": {
+        "renderer": 23,
+        "gpu": 29,
+        "browser": 64
+       },
+       "frames": {
+        "frames": 182,
+        "fps": 59.8,
+        "p95": 16.7,
+        "max": 33.2,
+        "over50": 0,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 1,
+        "maxMs": 62,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 2,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {
+         "opacity": 1,
+         "transform": 1
+        },
+        "canvases": 0
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "inScene": 0,
+       "infinite": 0,
+       "names": {},
+       "canvases": 0
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {},
+        "canvases": 0
+       },
+       "work": {
+        "ms": 3023,
+        "cpuPctOfOneCore": {
+         "renderer": 19,
+         "gpu": 7,
+         "browser": 65
+        },
+        "frames": {
+         "frames": 182,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "framing": {
+       "views": 0,
+       "sheetTop": 415
+      }
+     },
+     "experience": {
+      "url": "?station=experience&render=lite",
+      "tapToPaintMs": 232,
+      "transition": {
+       "ms": 3039,
+       "cpuPctOfOneCore": {
+        "renderer": 21,
+        "gpu": 30,
+        "browser": 60
+       },
+       "frames": {
+        "frames": 181,
+        "fps": 59.8,
+        "p95": 16.7,
+        "max": 33.3,
+        "over50": 0,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 1,
+        "maxMs": 94,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 2,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {
+         "opacity": 1,
+         "transform": 1
+        },
+        "canvases": 0
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "inScene": 0,
+       "infinite": 0,
+       "names": {},
+       "canvases": 0
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "inScene": 0,
+        "infinite": 0,
+        "names": {},
+        "canvases": 0
+       },
+       "work": {
+        "ms": 3018,
+        "cpuPctOfOneCore": {
+         "renderer": 19,
+         "gpu": 7,
+         "browser": 66
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "framing": {
+       "views": 0,
+       "sheetTop": 415
+      }
+     }
+    },
+    "memoryAfterStations": {
+     "renderer": {
+      "totalPssMB": 82,
+      "graphicsMB": 0
+     },
+     "gpu": {
+      "totalPssMB": 157,
+      "graphicsMB": 53
+     }
+    }
+   },
+   "prototype-lite-load": {
+    "load": {
+     "fcp": 340,
+     "lcp": 340,
+     "loadEvent": 219,
+     "renderer": "station",
+     "url": "/lab-v2?render=lite",
+     "sceneReadyMs": 140,
+     "all": {
+      "requests": 15,
+      "kb": 1864
+     },
+     "images": {
+      "requests": 1,
+      "kb": 1619
+     },
+     "scene": {
+      "requests": 1,
+      "kb": 1619
+     },
+     "sceneFiles": [
+      "/scene/static-lite/plate.webp"
+     ]
+    }
+   }
+  }
+ ]
+}

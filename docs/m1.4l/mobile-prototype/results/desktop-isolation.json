@@ -1,0 +1,292 @@
+{
+ "cases": [
+  {
+   "name": "lab-cinematic-1648",
+   "path": "/lab-v2",
+   "size": "1648x928",
+   "renderer": [
+    "cinematic",
+    "cinematic"
+   ],
+   "elements": [
+    1086,
+    1086
+   ],
+   "fingerprintRowsDiffering": 3,
+   "imagesSame": true,
+   "preloadsSame": true,
+   "canvases": [
+    1,
+    1
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "cookieWritten": "lab-layout=scene"
+  },
+  {
+   "name": "lab-cinematic-selected-1648",
+   "path": "/lab-v2?station=engineering&project=sqlorbit",
+   "size": "1648x928",
+   "renderer": [
+    "cinematic",
+    "cinematic"
+   ],
+   "elements": [
+    1094,
+    1094
+   ],
+   "fingerprintRowsDiffering": 3,
+   "imagesSame": true,
+   "preloadsSame": true,
+   "canvases": [
+    1,
+    1
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "cookieWritten": "lab-layout=scene"
+  },
+  {
+   "name": "lab-lite-1648",
+   "path": "/lab-v2?render=lite",
+   "size": "1648x928",
+   "renderer": [
+    "lite",
+    "lite"
+   ],
+   "elements": [
+    357,
+    357
+   ],
+   "fingerprintRowsDiffering": 0,
+   "imagesSame": true,
+   "preloadsSame": true,
+   "canvases": [
+    0,
+    0
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "cookieWritten": "lab-layout=scene"
+  },
+  {
+   "name": "lab-lite-selected-1648",
+   "path": "/lab-v2?station=playground&project=aziz&render=lite",
+   "size": "1648x928",
+   "renderer": [
+    "lite",
+    "lite"
+   ],
+   "elements": [
+    365,
+    365
+   ],
+   "fingerprintRowsDiffering": 0,
+   "imagesSame": true,
+   "preloadsSame": true,
+   "canvases": [
+    0,
+    0
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "cookieWritten": "lab-layout=scene"
+  },
+  {
+   "name": "lab-cinematic-1366",
+   "path": "/lab-v2",
+   "size": "1366x768",
+   "renderer": [
+    "cinematic",
+    "cinematic"
+   ],
+   "elements": [
+    1086,
+    1086
+   ],
+   "fingerprintRowsDiffering": 3,
+   "imagesSame": true,
+   "preloadsSame": true,
+   "canvases": [
+    1,
+    1
+   ],
+   "pixelsDiffering": 27698,
+   "pixelsDifferingOutsideArcade": 24839,
+   "maxChannelDelta": 41,
+   "cookieWritten": "lab-layout=scene"
+  },
+  {
+   "name": "lab-cinematic-1920",
+   "path": "/lab-v2?station=playground",
+   "size": "1920x945",
+   "renderer": [
+    "cinematic",
+    "cinematic"
+   ],
+   "elements": [
+    1086,
+    1086
+   ],
+   "fingerprintRowsDiffering": 3,
+   "imagesSame": true,
+   "preloadsSame": true,
+   "canvases": [
+    1,
+    1
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "cookieWritten": "lab-layout=scene"
+  },
+  {
+   "name": "lab-landscape-compact-1024x768",
+   "path": "/lab-v2",
+   "size": "1024x768",
+   "renderer": [
+    "cinematic",
+    "cinematic"
+   ],
+   "elements": [
+    1086,
+    1086
+   ],
+   "fingerprintRowsDiffering": 3,
+   "imagesSame": true,
+   "preloadsSame": true,
+   "canvases": [
+    1,
+    1
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "cookieWritten": "lab-layout=scene"
+  },
+  {
+   "name": "lab-landscape-phone-844x390",
+   "path": "/lab-v2?render=lite",
+   "size": "844x390",
+   "renderer": [
+    "lite",
+    "lite"
+   ],
+   "elements": [
+    357,
+    357
+   ],
+   "fingerprintRowsDiffering": 0,
+   "imagesSame": true,
+   "preloadsSame": true,
+   "canvases": [
+    0,
+    0
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "cookieWritten": "lab-layout=scene"
+  },
+  {
+   "name": "home-1648",
+   "path": "/",
+   "size": "1648x928",
+   "renderer": [
+    "cinematic",
+    "cinematic"
+   ],
+   "elements": [
+    598,
+    598
+   ],
+   "fingerprintRowsDiffering": 0,
+   "imagesSame": true,
+   "preloadsSame": true,
+   "canvases": [
+    1,
+    1
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "cookieWritten": ""
+  },
+  {
+   "name": "home-selected-1648",
+   "path": "/?station=educational&project=arimap",
+   "size": "1648x928",
+   "renderer": [
+    "cinematic",
+    "cinematic"
+   ],
+   "elements": [
+    608,
+    608
+   ],
+   "fingerprintRowsDiffering": 0,
+   "imagesSame": true,
+   "preloadsSame": true,
+   "canvases": [
+    1,
+    1
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "cookieWritten": ""
+  },
+  {
+   "name": "home-390x844",
+   "path": "/",
+   "size": "390x844",
+   "renderer": [
+    "cinematic",
+    "cinematic"
+   ],
+   "elements": [
+    598,
+    598
+   ],
+   "fingerprintRowsDiffering": 0,
+   "imagesSame": true,
+   "preloadsSame": true,
+   "canvases": [
+    1,
+    1
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "cookieWritten": ""
+  },
+  {
+   "name": "project-sqlorbit-1648",
+   "path": "/lab-v2/projects/sqlorbit",
+   "size": "1648x928",
+   "renderer": [
+    null,
+    null
+   ],
+   "elements": [
+    184,
+    184
+   ],
+   "fingerprintRowsDiffering": 0,
+   "imagesSame": true,
+   "preloadsSame": true,
+   "canvases": [
+    0,
+    0
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "cookieWritten": ""
+  }
+ ]
+}

@@ -1,0 +1,1182 @@
+{
+ "method": "DevTools touch on the dock; Event Timing, LoAF, MutationObserver and rAF in the page",
+ "modes": {
+  "baseline-cinematic": {
+   "renderer": "cinematic",
+   "taps": [
+    {
+     "station": "engineering",
+     "round": 0,
+     "events": [
+      {
+       "name": "pointerdown",
+       "start": 0,
+       "handlers": 0,
+       "duration": 24
+      },
+      {
+       "name": "pointerup",
+       "start": 22,
+       "handlers": 1,
+       "duration": 16
+      },
+      {
+       "name": "click",
+       "start": 22,
+       "handlers": 113,
+       "duration": 232
+      }
+     ],
+     "click": {
+      "inputDelay": 30,
+      "handlers": 113,
+      "commitAfterClickStart": 142,
+      "nextFrameAfterHandlers": -124,
+      "toNextPaint": 232,
+      "presentationAfterHandlers": 89
+     },
+     "firstEventToNextPaint": 254,
+     "loaf": {
+      "scriptsMs": 112,
+      "renderStartAfterHandlers": 5,
+      "styleLayoutToEnd": 0,
+      "renderToEnd": 3,
+      "gpuAndDisplayAfterLoaf": 81,
+      "blocking": 81,
+      "topScripts": [
+       {
+        "invoker": "#document.onclick",
+        "type": "event-listener",
+        "duration": 112,
+        "forcedStyleAndLayout": 91,
+        "source": "/_next/static/chunks/092r-mewpaf3q.js fQ"
+       }
+      ]
+     },
+     "viewShownAfterClickStart": null
+    },
+    {
+     "station": "educational",
+     "round": 0,
+     "events": [
+      {
+       "name": "pointerdown",
+       "start": 0,
+       "handlers": 0,
+       "duration": 16
+      },
+      {
+       "name": "pointerup",
+       "start": 16,
+       "handlers": 1,
+       "duration": 16
+      },
+      {
+       "name": "click",
+       "start": 16,
+       "handlers": 106,
+       "duration": 248
+      }
+     ],
+     "click": {
+      "inputDelay": 39,
+      "handlers": 106,
+      "commitAfterClickStart": 145,
+      "nextFrameAfterHandlers": -126,
+      "toNextPaint": 248,
+      "presentationAfterHandlers": 103
+     },
+     "firstEventToNextPaint": 264,
+     "loaf": {
+      "scriptsMs": 106,
+      "renderStartAfterHandlers": 5,
+      "styleLayoutToEnd": 0,
+      "renderToEnd": 3,
+      "gpuAndDisplayAfterLoaf": 95,
+      "blocking": 71,
+      "topScripts": [
+       {
+        "invoker": "#document.onclick",
+        "type": "event-listener",
+        "duration": 106,
+        "forcedStyleAndLayout": 92,
+        "source": "/_next/static/chunks/092r-mewpaf3q.js fQ"
+       }
+      ]
+     },
+     "viewShownAfterClickStart": null
+    },
+    {
+     "station": "playground",
+     "round": 0,
+     "events": [
+      {
+       "name": "pointerdown",
+       "start": 0,
+       "handlers": 0,
+       "duration": 24
+      },
+      {
+       "name": "pointerup",
+       "start": 20,
+       "handlers": 0,
+       "duration": 16
+      },
+      {
+       "name": "click",
+       "start": 20,
+       "handlers": 99,
+       "duration": 784
+      }
+     ],
+     "click": {
+      "inputDelay": 26,
+      "handlers": 99,
+      "commitAfterClickStart": 125,
+      "nextFrameAfterHandlers": -103,
+      "toNextPaint": 784,
+      "presentationAfterHandlers": 659
+     },
+     "firstEventToNextPaint": 804,
+     "loaf": {
+      "scriptsMs": 98,
+      "renderStartAfterHandlers": 4,
+      "styleLayoutToEnd": 0,
+      "renderToEnd": 4,
+      "gpuAndDisplayAfterLoaf": 651,
+      "blocking": 61,
+      "topScripts": [
+       {
+        "invoker": "#document.onclick",
+        "type": "event-listener",
+        "duration": 98,
+        "forcedStyleAndLayout": 89,
+        "source": "/_next/static/chunks/092r-mewpaf3q.js fQ"
+       }
+      ]
+     },
+     "viewShownAfterClickStart": null
+    },
+    {
+     "station": "creative",
+     "round": 0,
+     "events": [
+      {
+       "name": "pointerdown",
+       "start": 0,
+       "handlers": 1,
+       "duration": 16
+      },
+      {
+       "name": "pointerup",
+       "start": 14,
+       "handlers": 0,
+       "duration": 16
+      },
+      {
+       "name": "click",
+       "start": 14,
+       "handlers": 92,
+       "duration": 208
+      }
+     ],
+     "click": {
+      "inputDelay": 30,
+      "handlers": 92,
+      "commitAfterClickStart": 122,
+      "nextFrameAfterHandlers": -101,
+      "toNextPaint": 208,
+      "presentationAfterHandlers": 86
+     },
+     "firstEventToNextPaint": 222,
+     "loaf": {
+      "scriptsMs": 92,
+      "renderStartAfterHandlers": 5,
+      "styleLayoutToEnd": 0,
+      "renderToEnd": 3,
+      "gpuAndDisplayAfterLoaf": 78,
+      "blocking": 64,
+      "topScripts": [
+       {
+        "invoker": "#document.onclick",
+        "type": "event-listener",
+        "duration": 92,
+        "forcedStyleAndLayout": 79,
+        "source": "/_next/static/chunks/092r-mewpaf3q.js fQ"
+       }
+      ]
+     },
+     "viewShownAfterClickStart": null
+    },
+    {
+     "station": "experience",
+     "round": 0,
+     "events": [
+      {
+       "name": "pointerdown",
+       "start": 0,
+       "handlers": 0,
+       "duration": 24
+      },
+      {
+       "name": "pointerup",
+       "start": 24,
+       "handlers": 0,
+       "duration": 16
+      },
+      {
+       "name": "click",
+       "start": 24,
+       "handlers": 98,
+       "duration": 216
+      }
+     ],
+     "click": {
+      "inputDelay": 25,
+      "handlers": 98,
+      "commitAfterClickStart": 122,
+      "nextFrameAfterHandlers": -100,
+      "toNextPaint": 216,
+      "presentationAfterHandlers": 94
+     },
+     "firstEventToNextPaint": 240,
+     "loaf": {
+      "scriptsMs": 97,
+      "renderStartAfterHandlers": 5,
+      "styleLayoutToEnd": 0,
+      "renderToEnd": 3,
+      "gpuAndDisplayAfterLoaf": 86,
+      "blocking": 58,
+      "topScripts": [
+       {
+        "invoker": "#document.onclick",
+        "type": "event-listener",
+        "duration": 97,
+        "forcedStyleAndLayout": 85,
+        "source": "/_next/static/chunks/092r-mewpaf3q.js fQ"
+       }
+      ]
+     },
+     "viewShownAfterClickStart": null
+    },
+    {
+     "station": "engineering",
+     "round": 1,
+     "events": [
+      {
+       "name": "pointerdown",
+       "start": 0,
+       "handlers": 0,
+       "duration": 24
+      },
+      {
+       "name": "click",
+       "start": 26,
+       "handlers": 112,
+       "duration": 192
+      }
+     ],
+     "click": {
+      "inputDelay": 27,
+      "handlers": 112,
+      "commitAfterClickStart": 138,
+      "nextFrameAfterHandlers": -118,
+      "toNextPaint": 192,
+      "presentationAfterHandlers": 54
+     },
+     "firstEventToNextPaint": 218,
+     "loaf": {
+      "scriptsMs": 112,
+      "renderStartAfterHandlers": 4,
+      "styleLayoutToEnd": 0,
+      "renderToEnd": 2,
+      "gpuAndDisplayAfterLoaf": 47,
+      "blocking": 74,
+      "topScripts": [
+       {
+        "invoker": "#document.onclick",
+        "type": "event-listener",
+        "duration": 112,
+        "forcedStyleAndLayout": 102,
+        "source": "/_next/static/chunks/092r-mewpaf3q.js fQ"
+       }
+      ]
+     },
+     "viewShownAfterClickStart": null
+    },
+    {
+     "station": "educational",
+     "round": 1,
+     "events": [
+      {
+       "name": "pointerdown",
+       "start": 0,
+       "handlers": 0,
+       "duration": 40
+      },
+      {
+       "name": "click",
+       "start": 38,
+       "handlers": 87,
+       "duration": 792
+      }
+     ],
+     "click": {
+      "inputDelay": 29,
+      "handlers": 87,
+      "commitAfterClickStart": 115,
+      "nextFrameAfterHandlers": -103,
+      "toNextPaint": 792,
+      "presentationAfterHandlers": 677
+     },
+     "firstEventToNextPaint": 830,
+     "loaf": {
+      "scriptsMs": 87,
+      "renderStartAfterHandlers": 5,
+      "styleLayoutToEnd": 0,
+      "renderToEnd": 3,
+      "gpuAndDisplayAfterLoaf": 669,
+      "blocking": 48,
+      "topScripts": [
+       {
+        "invoker": "#document.onclick",
+        "type": "event-listener",
+        "duration": 87,
+        "forcedStyleAndLayout": 76,
+        "source": "/_next/static/chunks/092r-mewpaf3q.js fQ"
+       }
+      ]
+     },
+     "viewShownAfterClickStart": null
+    },
+    {
+     "station": "playground",
+     "round": 1,
+     "events": [
+      {
+       "name": "pointerdown",
+       "start": 0,
+       "handlers": 0,
+       "duration": 16
+      },
+      {
+       "name": "click",
+       "start": 17,
+       "handlers": 92,
+       "duration": 192
+      }
+     ],
+     "click": {
+      "inputDelay": 35,
+      "handlers": 92,
+      "commitAfterClickStart": 127,
+      "nextFrameAfterHandlers": -107,
+      "toNextPaint": 192,
+      "presentationAfterHandlers": 65
+     },
+     "firstEventToNextPaint": 209,
+     "loaf": {
+      "scriptsMs": 91,
+      "renderStartAfterHandlers": 6,
+      "styleLayoutToEnd": 0,
+      "renderToEnd": 3,
+      "gpuAndDisplayAfterLoaf": 56,
+      "blocking": 57,
+      "topScripts": [
+       {
+        "invoker": "#document.onclick",
+        "type": "event-listener",
+        "duration": 91,
+        "forcedStyleAndLayout": 78,
+        "source": "/_next/static/chunks/092r-mewpaf3q.js fQ"
+       }
+      ]
+     },
+     "viewShownAfterClickStart": null
+    },
+    {
+     "station": "creative",
+     "round": 1,
+     "events": [
+      {
+       "name": "pointerdown",
+       "start": 0,
+       "handlers": 0,
+       "duration": 32
+      },
+      {
+       "name": "click",
+       "start": 31,
+       "handlers": 91,
+       "duration": 168
+      }
+     ],
+     "click": {
+      "inputDelay": 21,
+      "handlers": 91,
+      "commitAfterClickStart": 112,
+      "nextFrameAfterHandlers": -94,
+      "toNextPaint": 168,
+      "presentationAfterHandlers": 56
+     },
+     "firstEventToNextPaint": 199,
+     "loaf": {
+      "scriptsMs": 91,
+      "renderStartAfterHandlers": 5,
+      "styleLayoutToEnd": 0,
+      "renderToEnd": 2,
+      "gpuAndDisplayAfterLoaf": 49,
+      "blocking": 61,
+      "topScripts": [
+       {
+        "invoker": "#document.onclick",
+        "type": "event-listener",
+        "duration": 91,
+        "forcedStyleAndLayout": 77,
+        "source": "/_next/static/chunks/092r-mewpaf3q.js fQ"
+       }
+      ]
+     },
+     "viewShownAfterClickStart": null
+    },
+    {
+     "station": "experience",
+     "round": 1,
+     "events": [
+      {
+       "name": "pointerdown",
+       "start": 0,
+       "handlers": 0,
+       "duration": 24
+      },
+      {
+       "name": "click",
+       "start": 24,
+       "handlers": 86,
+       "duration": 152
+      }
+     ],
+     "click": {
+      "inputDelay": 20,
+      "handlers": 86,
+      "commitAfterClickStart": 106,
+      "nextFrameAfterHandlers": -87,
+      "toNextPaint": 152,
+      "presentationAfterHandlers": 46
+     },
+     "firstEventToNextPaint": 176,
+     "loaf": {
+      "scriptsMs": 86,
+      "renderStartAfterHandlers": 5,
+      "styleLayoutToEnd": 0,
+      "renderToEnd": 2,
+      "gpuAndDisplayAfterLoaf": 39,
+      "blocking": 53,
+      "topScripts": [
+       {
+        "invoker": "#document.onclick",
+        "type": "event-listener",
+        "duration": 86,
+        "forcedStyleAndLayout": 76,
+        "source": "/_next/static/chunks/092r-mewpaf3q.js fQ"
+       }
+      ]
+     },
+     "viewShownAfterClickStart": null
+    }
+   ],
+   "median": {
+    "toNextPaint": 216,
+    "firstEventToNextPaint": 240,
+    "inputDelay": 29,
+    "handlers": 98,
+    "presentationAfterHandlers": 89,
+    "nextFrameAfterHandlers": -103,
+    "loafScripts": 97,
+    "loafRenderToEnd": 3,
+    "gpuAndDisplayAfterLoaf": 81,
+    "viewShownAfterClickStart": null,
+    "tapsWithLoaf": 10,
+    "taps": 10
+   }
+  },
+  "baseline-lite": {
+   "renderer": "lite",
+   "taps": [
+    {
+     "station": "engineering",
+     "round": 0,
+     "events": [
+      {
+       "name": "pointerdown",
+       "start": 0,
+       "handlers": 1,
+       "duration": 24
+      },
+      {
+       "name": "click",
+       "start": 22,
+       "handlers": 22,
+       "duration": 232
+      }
+     ],
+     "click": {
+      "inputDelay": 25,
+      "handlers": 22,
+      "commitAfterClickStart": 47,
+      "nextFrameAfterHandlers": -27,
+      "toNextPaint": 232,
+      "presentationAfterHandlers": 185
+     },
+     "firstEventToNextPaint": 254,
+     "loaf": null,
+     "viewShownAfterClickStart": null
+    },
+    {
+     "station": "educational",
+     "round": 0,
+     "events": [
+      {
+       "name": "pointerdown",
+       "start": 0,
+       "handlers": 0,
+       "duration": 24
+      },
+      {
+       "name": "click",
+       "start": 28,
+       "handlers": 23,
+       "duration": 216
+      }
+     ],
+     "click": {
+      "inputDelay": 27,
+      "handlers": 23,
+      "commitAfterClickStart": 50,
+      "nextFrameAfterHandlers": -32,
+      "toNextPaint": 216,
+      "presentationAfterHandlers": 166
+     },
+     "firstEventToNextPaint": 244,
+     "loaf": null,
+     "viewShownAfterClickStart": null
+    },
+    {
+     "station": "playground",
+     "round": 0,
+     "events": [
+      {
+       "name": "pointerdown",
+       "start": 0,
+       "handlers": 0,
+       "duration": 16
+      },
+      {
+       "name": "click",
+       "start": 19,
+       "handlers": 24,
+       "duration": 216
+      }
+     ],
+     "click": {
+      "inputDelay": 27,
+      "handlers": 24,
+      "commitAfterClickStart": 51,
+      "nextFrameAfterHandlers": -32,
+      "toNextPaint": 216,
+      "presentationAfterHandlers": 165
+     },
+     "firstEventToNextPaint": 235,
+     "loaf": null,
+     "viewShownAfterClickStart": null
+    },
+    {
+     "station": "creative",
+     "round": 0,
+     "events": [
+      {
+       "name": "pointerdown",
+       "start": 0,
+       "handlers": 1,
+       "duration": 24
+      },
+      {
+       "name": "click",
+       "start": 24,
+       "handlers": 19,
+       "duration": 232
+      }
+     ],
+     "click": {
+      "inputDelay": 21,
+      "handlers": 19,
+      "commitAfterClickStart": 40,
+      "nextFrameAfterHandlers": -23,
+      "toNextPaint": 232,
+      "presentationAfterHandlers": 192
+     },
+     "firstEventToNextPaint": 256,
+     "loaf": null,
+     "viewShownAfterClickStart": null
+    },
+    {
+     "station": "experience",
+     "round": 0,
+     "events": [
+      {
+       "name": "pointerdown",
+       "start": 0,
+       "handlers": 0,
+       "duration": 32
+      },
+      {
+       "name": "click",
+       "start": 27,
+       "handlers": 22,
+       "duration": 216
+      }
+     ],
+     "click": {
+      "inputDelay": 25,
+      "handlers": 22,
+      "commitAfterClickStart": 47,
+      "nextFrameAfterHandlers": -29,
+      "toNextPaint": 216,
+      "presentationAfterHandlers": 169
+     },
+     "firstEventToNextPaint": 243,
+     "loaf": null,
+     "viewShownAfterClickStart": null
+    },
+    {
+     "station": "engineering",
+     "round": 1,
+     "events": [
+      {
+       "name": "pointerdown",
+       "start": 0,
+       "handlers": 0,
+       "duration": 24
+      },
+      {
+       "name": "click",
+       "start": 21,
+       "handlers": 19,
+       "duration": 200
+      }
+     ],
+     "click": {
+      "inputDelay": 24,
+      "handlers": 19,
+      "commitAfterClickStart": 42,
+      "nextFrameAfterHandlers": -22,
+      "toNextPaint": 200,
+      "presentationAfterHandlers": 158
+     },
+     "firstEventToNextPaint": 221,
+     "loaf": null,
+     "viewShownAfterClickStart": null
+    },
+    {
+     "station": "educational",
+     "round": 1,
+     "events": [
+      {
+       "name": "pointerdown",
+       "start": 0,
+       "handlers": 0,
+       "duration": 24
+      },
+      {
+       "name": "pointerup",
+       "start": 24,
+       "handlers": 0,
+       "duration": 16
+      },
+      {
+       "name": "click",
+       "start": 24,
+       "handlers": 19,
+       "duration": 184
+      }
+     ],
+     "click": {
+      "inputDelay": 27,
+      "handlers": 19,
+      "commitAfterClickStart": 46,
+      "nextFrameAfterHandlers": -26,
+      "toNextPaint": 184,
+      "presentationAfterHandlers": 138
+     },
+     "firstEventToNextPaint": 208,
+     "loaf": null,
+     "viewShownAfterClickStart": null
+    },
+    {
+     "station": "playground",
+     "round": 1,
+     "events": [
+      {
+       "name": "pointerdown",
+       "start": 0,
+       "handlers": 0,
+       "duration": 24
+      },
+      {
+       "name": "pointerup",
+       "start": 20,
+       "handlers": 0,
+       "duration": 16
+      },
+      {
+       "name": "click",
+       "start": 20,
+       "handlers": 18,
+       "duration": 208
+      }
+     ],
+     "click": {
+      "inputDelay": 20,
+      "handlers": 18,
+      "commitAfterClickStart": 38,
+      "nextFrameAfterHandlers": -14,
+      "toNextPaint": 208,
+      "presentationAfterHandlers": 170
+     },
+     "firstEventToNextPaint": 228,
+     "loaf": null,
+     "viewShownAfterClickStart": null
+    },
+    {
+     "station": "creative",
+     "round": 1,
+     "events": [
+      {
+       "name": "pointerdown",
+       "start": 0,
+       "handlers": 0,
+       "duration": 16
+      },
+      {
+       "name": "pointerup",
+       "start": 20,
+       "handlers": 0,
+       "duration": 16
+      },
+      {
+       "name": "click",
+       "start": 20,
+       "handlers": 20,
+       "duration": 200
+      }
+     ],
+     "click": {
+      "inputDelay": 29,
+      "handlers": 20,
+      "commitAfterClickStart": 49,
+      "nextFrameAfterHandlers": -27,
+      "toNextPaint": 200,
+      "presentationAfterHandlers": 151
+     },
+     "firstEventToNextPaint": 220,
+     "loaf": null,
+     "viewShownAfterClickStart": null
+    },
+    {
+     "station": "experience",
+     "round": 1,
+     "events": [
+      {
+       "name": "pointerdown",
+       "start": 0,
+       "handlers": 0,
+       "duration": 16
+      },
+      {
+       "name": "click",
+       "start": 18,
+       "handlers": 20,
+       "duration": 200
+      }
+     ],
+     "click": {
+      "inputDelay": 26,
+      "handlers": 20,
+      "commitAfterClickStart": 45,
+      "nextFrameAfterHandlers": -26,
+      "toNextPaint": 200,
+      "presentationAfterHandlers": 155
+     },
+     "firstEventToNextPaint": 218,
+     "loaf": null,
+     "viewShownAfterClickStart": null
+    }
+   ],
+   "median": {
+    "toNextPaint": 216,
+    "firstEventToNextPaint": 235,
+    "inputDelay": 26,
+    "handlers": 20,
+    "presentationAfterHandlers": 166,
+    "nextFrameAfterHandlers": -26,
+    "loafScripts": null,
+    "loafRenderToEnd": null,
+    "gpuAndDisplayAfterLoaf": null,
+    "viewShownAfterClickStart": null,
+    "tapsWithLoaf": 0,
+    "taps": 10
+   }
+  },
+  "prototype": {
+   "renderer": "station",
+   "taps": [
+    {
+     "station": "engineering",
+     "round": 0,
+     "events": [
+      {
+       "name": "pointerdown",
+       "start": 0,
+       "handlers": 4,
+       "duration": 32
+      },
+      {
+       "name": "pointerup",
+       "start": 28,
+       "handlers": 0,
+       "duration": 16
+      },
+      {
+       "name": "click",
+       "start": 28,
+       "handlers": 30,
+       "duration": 232
+      }
+     ],
+     "click": {
+      "inputDelay": 23,
+      "handlers": 30,
+      "commitAfterClickStart": 52,
+      "nextFrameAfterHandlers": -32,
+      "toNextPaint": 232,
+      "presentationAfterHandlers": 179
+     },
+     "firstEventToNextPaint": 260,
+     "loaf": null,
+     "viewShownAfterClickStart": 85
+    },
+    {
+     "station": "educational",
+     "round": 0,
+     "events": [
+      {
+       "name": "pointerdown",
+       "start": 0,
+       "handlers": 3,
+       "duration": 16
+      },
+      {
+       "name": "pointerup",
+       "start": 17,
+       "handlers": 0,
+       "duration": 16
+      },
+      {
+       "name": "click",
+       "start": 17,
+       "handlers": 20,
+       "duration": 184
+      }
+     ],
+     "click": {
+      "inputDelay": 31,
+      "handlers": 20,
+      "commitAfterClickStart": 51,
+      "nextFrameAfterHandlers": -30,
+      "toNextPaint": 184,
+      "presentationAfterHandlers": 133
+     },
+     "firstEventToNextPaint": 201,
+     "loaf": null,
+     "viewShownAfterClickStart": 76
+    },
+    {
+     "station": "playground",
+     "round": 0,
+     "events": [
+      {
+       "name": "pointerdown",
+       "start": 0,
+       "handlers": 3,
+       "duration": 32
+      },
+      {
+       "name": "click",
+       "start": 33,
+       "handlers": 24,
+       "duration": 208
+      }
+     ],
+     "click": {
+      "inputDelay": 29,
+      "handlers": 24,
+      "commitAfterClickStart": 53,
+      "nextFrameAfterHandlers": -42,
+      "toNextPaint": 208,
+      "presentationAfterHandlers": 155
+     },
+     "firstEventToNextPaint": 241,
+     "loaf": null,
+     "viewShownAfterClickStart": 86
+    },
+    {
+     "station": "creative",
+     "round": 0,
+     "events": [
+      {
+       "name": "pointerdown",
+       "start": 0,
+       "handlers": 3,
+       "duration": 16
+      },
+      {
+       "name": "pointerup",
+       "start": 17,
+       "handlers": 0,
+       "duration": 16
+      },
+      {
+       "name": "click",
+       "start": 17,
+       "handlers": 27,
+       "duration": 200
+      }
+     ],
+     "click": {
+      "inputDelay": 29,
+      "handlers": 27,
+      "commitAfterClickStart": 55,
+      "nextFrameAfterHandlers": -36,
+      "toNextPaint": 200,
+      "presentationAfterHandlers": 145
+     },
+     "firstEventToNextPaint": 217,
+     "loaf": null,
+     "viewShownAfterClickStart": 88
+    },
+    {
+     "station": "experience",
+     "round": 0,
+     "events": [
+      {
+       "name": "pointerdown",
+       "start": 0,
+       "handlers": 3,
+       "duration": 32
+      },
+      {
+       "name": "pointerup",
+       "start": 26,
+       "handlers": 1,
+       "duration": 16
+      },
+      {
+       "name": "click",
+       "start": 26,
+       "handlers": 21,
+       "duration": 200
+      }
+     ],
+     "click": {
+      "inputDelay": 31,
+      "handlers": 21,
+      "commitAfterClickStart": 52,
+      "nextFrameAfterHandlers": -33,
+      "toNextPaint": 200,
+      "presentationAfterHandlers": 147
+     },
+     "firstEventToNextPaint": 226,
+     "loaf": null,
+     "viewShownAfterClickStart": 81
+    },
+    {
+     "station": "engineering",
+     "round": 1,
+     "events": [
+      {
+       "name": "pointerdown",
+       "start": 0,
+       "handlers": 0,
+       "duration": 24
+      },
+      {
+       "name": "click",
+       "start": 24,
+       "handlers": 25,
+       "duration": 200
+      }
+     ],
+     "click": {
+      "inputDelay": 27,
+      "handlers": 25,
+      "commitAfterClickStart": 52,
+      "nextFrameAfterHandlers": -35,
+      "toNextPaint": 200,
+      "presentationAfterHandlers": 148
+     },
+     "firstEventToNextPaint": 224,
+     "loaf": null,
+     "viewShownAfterClickStart": 60
+    },
+    {
+     "station": "educational",
+     "round": 1,
+     "events": [
+      {
+       "name": "pointerdown",
+       "start": 0,
+       "handlers": 1,
+       "duration": 24
+      },
+      {
+       "name": "click",
+       "start": 23,
+       "handlers": 24,
+       "duration": 200
+      }
+     ],
+     "click": {
+      "inputDelay": 25,
+      "handlers": 24,
+      "commitAfterClickStart": 49,
+      "nextFrameAfterHandlers": -31,
+      "toNextPaint": 200,
+      "presentationAfterHandlers": 151
+     },
+     "firstEventToNextPaint": 223,
+     "loaf": null,
+     "viewShownAfterClickStart": 101
+    },
+    {
+     "station": "playground",
+     "round": 1,
+     "events": [
+      {
+       "name": "pointerdown",
+       "start": 0,
+       "handlers": 1,
+       "duration": 24
+      },
+      {
+       "name": "pointerup",
+       "start": 26,
+       "handlers": 0,
+       "duration": 16
+      },
+      {
+       "name": "click",
+       "start": 26,
+       "handlers": 20,
+       "duration": 216
+      }
+     ],
+     "click": {
+      "inputDelay": 30,
+      "handlers": 20,
+      "commitAfterClickStart": 50,
+      "nextFrameAfterHandlers": -32,
+      "toNextPaint": 216,
+      "presentationAfterHandlers": 165
+     },
+     "firstEventToNextPaint": 242,
+     "loaf": null,
+     "viewShownAfterClickStart": 83
+    },
+    {
+     "station": "creative",
+     "round": 1,
+     "events": [
+      {
+       "name": "pointerdown",
+       "start": 0,
+       "handlers": 0,
+       "duration": 16
+      },
+      {
+       "name": "pointerup",
+       "start": 20,
+       "handlers": 0,
+       "duration": 16
+      },
+      {
+       "name": "click",
+       "start": 20,
+       "handlers": 22,
+       "duration": 200
+      }
+     ],
+     "click": {
+      "inputDelay": 25,
+      "handlers": 22,
+      "commitAfterClickStart": 47,
+      "nextFrameAfterHandlers": -26,
+      "toNextPaint": 200,
+      "presentationAfterHandlers": 153
+     },
+     "firstEventToNextPaint": 220,
+     "loaf": null,
+     "viewShownAfterClickStart": 89
+    },
+    {
+     "station": "experience",
+     "round": 1,
+     "events": [
+      {
+       "name": "pointerdown",
+       "start": 0,
+       "handlers": 1,
+       "duration": 24
+      },
+      {
+       "name": "pointerup",
+       "start": 22,
+       "handlers": 1,
+       "duration": 16
+      },
+      {
+       "name": "click",
+       "start": 22,
+       "handlers": 31,
+       "duration": 232
+      }
+     ],
+     "click": {
+      "inputDelay": 28,
+      "handlers": 31,
+      "commitAfterClickStart": 58,
+      "nextFrameAfterHandlers": -40,
+      "toNextPaint": 232,
+      "presentationAfterHandlers": 173
+     },
+     "firstEventToNextPaint": 254,
+     "loaf": null,
+     "viewShownAfterClickStart": 119
+    }
+   ],
+   "median": {
+    "toNextPaint": 200,
+    "firstEventToNextPaint": 226,
+    "inputDelay": 29,
+    "handlers": 24,
+    "presentationAfterHandlers": 153,
+    "nextFrameAfterHandlers": -32,
+    "loafScripts": null,
+    "loafRenderToEnd": null,
+    "gpuAndDisplayAfterLoaf": null,
+    "viewShownAfterClickStart": 86,
+    "tapsWithLoaf": 0,
+    "taps": 10
+   }
+  }
+ }
+}

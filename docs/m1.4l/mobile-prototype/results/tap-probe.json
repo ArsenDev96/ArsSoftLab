@@ -1,0 +1,239 @@
+{
+ "method": "DevTools touch; Event Timing (click) in the page; test-only listener and stylesheet added by this script",
+ "floor": {
+  "summary": {
+   "n": 10,
+   "under16": 0,
+   "total": 64,
+   "input": 19,
+   "handlers": 1,
+   "rest": 49
+  },
+  "taps": [
+   {
+    "input": 25,
+    "handlers": 1,
+    "rest": 54,
+    "total": 80
+   },
+   {
+    "input": 30,
+    "handlers": 1,
+    "rest": 50,
+    "total": 80
+   },
+   {
+    "input": 18,
+    "handlers": 1,
+    "rest": 53,
+    "total": 72
+   },
+   {
+    "input": 19,
+    "handlers": 1,
+    "rest": 44,
+    "total": 64
+   },
+   {
+    "input": 18,
+    "handlers": 1,
+    "rest": 45,
+    "total": 64
+   },
+   {
+    "input": 19,
+    "handlers": 1,
+    "rest": 52,
+    "total": 72
+   },
+   {
+    "input": 18,
+    "handlers": 1,
+    "rest": 45,
+    "total": 64
+   },
+   {
+    "input": 15,
+    "handlers": 0,
+    "rest": 49,
+    "total": 64
+   },
+   {
+    "input": 18,
+    "handlers": 1,
+    "rest": 45,
+    "total": 64
+   },
+   {
+    "input": 20,
+    "handlers": 1,
+    "rest": 43,
+    "total": 64
+   }
+  ]
+ },
+ "selectionAsBuilt": {
+  "summary": {
+   "n": 10,
+   "under16": 0,
+   "total": 200,
+   "input": 29,
+   "handlers": 23,
+   "rest": 149
+  },
+  "taps": [
+   {
+    "station": "engineering",
+    "input": 34,
+    "handlers": 32,
+    "rest": 166,
+    "total": 232
+   },
+   {
+    "station": "educational",
+    "input": 30,
+    "handlers": 16,
+    "rest": 138,
+    "total": 184
+   },
+   {
+    "station": "playground",
+    "input": 25,
+    "handlers": 20,
+    "rest": 139,
+    "total": 184
+   },
+   {
+    "station": "creative",
+    "input": 28,
+    "handlers": 22,
+    "rest": 198,
+    "total": 248
+   },
+   {
+    "station": "experience",
+    "input": 32,
+    "handlers": 17,
+    "rest": 135,
+    "total": 184
+   },
+   {
+    "station": "engineering",
+    "input": 25,
+    "handlers": 26,
+    "rest": 148,
+    "total": 200
+   },
+   {
+    "station": "educational",
+    "input": 18,
+    "handlers": 23,
+    "rest": 144,
+    "total": 184
+   },
+   {
+    "station": "playground",
+    "input": 30,
+    "handlers": 30,
+    "rest": 156,
+    "total": 216
+   },
+   {
+    "station": "creative",
+    "input": 25,
+    "handlers": 24,
+    "rest": 152,
+    "total": 200
+   },
+   {
+    "station": "experience",
+    "input": 29,
+    "handlers": 22,
+    "rest": 149,
+    "total": 200
+   }
+  ]
+ },
+ "selectionWithoutBackdropBlur": {
+  "summary": {
+   "n": 10,
+   "under16": 0,
+   "total": 184,
+   "input": 28,
+   "handlers": 27,
+   "rest": 131
+  },
+  "taps": [
+   {
+    "station": "engineering",
+    "input": 31,
+    "handlers": 29,
+    "rest": 108,
+    "total": 168
+   },
+   {
+    "station": "educational",
+    "input": 27,
+    "handlers": 24,
+    "rest": 149,
+    "total": 200
+   },
+   {
+    "station": "playground",
+    "input": 18,
+    "handlers": 21,
+    "rest": 129,
+    "total": 168
+   },
+   {
+    "station": "creative",
+    "input": 31,
+    "handlers": 27,
+    "rest": 126,
+    "total": 184
+   },
+   {
+    "station": "experience",
+    "input": 28,
+    "handlers": 28,
+    "rest": 128,
+    "total": 184
+   },
+   {
+    "station": "engineering",
+    "input": 19,
+    "handlers": 25,
+    "rest": 132,
+    "total": 176
+   },
+   {
+    "station": "educational",
+    "input": 21,
+    "handlers": 16,
+    "rest": 131,
+    "total": 168
+   },
+   {
+    "station": "playground",
+    "input": 29,
+    "handlers": 31,
+    "rest": 140,
+    "total": 200
+   },
+   {
+    "station": "creative",
+    "input": 29,
+    "handlers": 28,
+    "rest": 143,
+    "total": 200
+   },
+   {
+    "station": "experience",
+    "input": 22,
+    "handlers": 20,
+    "rest": 126,
+    "total": 168
+   }
+  ]
+ }
+}

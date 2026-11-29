@@ -1,0 +1,12 @@
+1. headers /lab-v2 desktop: IDENTICAL, no Set-Cookie
+2. desktop markup:
+   /                                            IDENTICAL
+   /?station=educational&project=arimap         IDENTICAL
+   /lab-v2                                      IDENTICAL
+   /lab-v2?render=lite                          IDENTICAL
+   /lab-v2?station=playground&project=aziz      IDENTICAL
+   /lab-v2?station=engineering&render=lite      IDENTICAL
+   /lab-v2/projects/sqlorbit                    IDENTICAL
+   /lab-v2/projects/arimap?render=lite          IDENTICAL
+3. phone first visit baseline: 699063 bytes; 146 distinct /scene/ refs; 14 image preloads
+3. phone first visit prototype: 60417 bytes; 1 distinct /scene/ refs /scene/static-lite/plate.webp; 0 image preloads

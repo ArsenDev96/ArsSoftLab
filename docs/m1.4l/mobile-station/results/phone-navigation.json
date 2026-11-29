@@ -1,0 +1,634 @@
+{
+ "method": "DevTools touch events into Chrome on the phone (automated, not human touch)",
+ "passed": 29,
+ "total": 29,
+ "results": [
+  {
+   "name": "lab loads in station mode: dock shown, no horizontal overflow, no zoom",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2",
+    "sheet": null,
+    "dockTop": 619,
+    "selectedDock": null,
+    "focus": "BODY",
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "dock: five buttons, each at least 44 x 44 CSS px and on top at its centre",
+   "ok": true,
+   "info": {
+    "targets": [
+     {
+      "id": "engineering",
+      "w": 63,
+      "h": 56,
+      "hitsItself": true
+     },
+     {
+      "id": "educational",
+      "w": 63,
+      "h": 56,
+      "hitsItself": true
+     },
+     {
+      "id": "playground",
+      "w": 63,
+      "h": 56,
+      "hitsItself": true
+     },
+     {
+      "id": "creative",
+      "w": 63,
+      "h": 56,
+      "hitsItself": true
+     },
+     {
+      "id": "experience",
+      "w": 63,
+      "h": 56,
+      "hitsItself": true
+     }
+    ]
+   }
+  },
+  {
+   "name": "compact header controls at least 44 CSS px tall",
+   "ok": true,
+   "info": {
+    "header": [
+     {
+      "label": "Arsen Manukyan — ArsSoft",
+      "w": 146,
+      "h": 44
+     },
+     {
+      "label": "Menu",
+      "w": 44,
+      "h": 44
+     }
+    ]
+   }
+  },
+  {
+   "name": "dock engineering: selected, URL, its panel open above the dock",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?station=engineering",
+    "sheet": {
+     "heading": "Engineering",
+     "top": 415,
+     "bottom": 609,
+     "scrollH": 194,
+     "clientH": 194
+    },
+    "dockTop": 619,
+    "selectedDock": "engineering",
+    "focus": "station-engineering-panel-title",
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "dock engineering again: back to the lab, focus on its dock button",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2",
+    "sheet": null,
+    "dockTop": 619,
+    "selectedDock": null,
+    "focus": "dock:engineering",
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "dock educational: selected, URL, its panel open above the dock",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?station=educational",
+    "sheet": {
+     "heading": "Educational",
+     "top": 415,
+     "bottom": 609,
+     "scrollH": 194,
+     "clientH": 194
+    },
+    "dockTop": 619,
+    "selectedDock": "educational",
+    "focus": "station-educational-panel-title",
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "dock educational again: back to the lab, focus on its dock button",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2",
+    "sheet": null,
+    "dockTop": 619,
+    "selectedDock": null,
+    "focus": "dock:educational",
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "dock playground: selected, URL, its panel open above the dock",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?station=playground",
+    "sheet": {
+     "heading": "Playground",
+     "top": 415,
+     "bottom": 609,
+     "scrollH": 194,
+     "clientH": 194
+    },
+    "dockTop": 619,
+    "selectedDock": "playground",
+    "focus": "station-playground-panel-title",
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "dock playground again: back to the lab, focus on its dock button",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2",
+    "sheet": null,
+    "dockTop": 619,
+    "selectedDock": null,
+    "focus": "dock:playground",
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "dock creative: selected, URL, its panel open above the dock",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?station=creative",
+    "sheet": {
+     "heading": "Creative Studio",
+     "top": 415,
+     "bottom": 609,
+     "scrollH": 194,
+     "clientH": 194
+    },
+    "dockTop": 619,
+    "selectedDock": "creative",
+    "focus": "station-creative-panel-title",
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "dock creative again: back to the lab, focus on its dock button",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2",
+    "sheet": null,
+    "dockTop": 619,
+    "selectedDock": null,
+    "focus": "dock:creative",
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "dock experience: selected, URL, its panel open above the dock",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?station=experience",
+    "sheet": {
+     "heading": "Experience",
+     "top": 415,
+     "bottom": 609,
+     "scrollH": 194,
+     "clientH": 194
+    },
+    "dockTop": 619,
+    "selectedDock": "experience",
+    "focus": "station-experience-panel-title",
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "dock experience again: back to the lab, focus on its dock button",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2",
+    "sheet": null,
+    "dockTop": 619,
+    "selectedDock": null,
+    "focus": "dock:experience",
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "panel content fits or scrolls inside the sheet",
+   "ok": true,
+   "info": {
+    "scrollH": 194,
+    "clientH": 194,
+    "overflows": false
+   }
+  },
+  {
+   "name": "project name: selects the project (URL)",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?station=engineering&project=sqlorbit",
+    "sheet": {
+     "heading": "Engineering",
+     "top": 319,
+     "bottom": 609,
+     "scrollH": 290,
+     "clientH": 290
+    },
+    "dockTop": 619,
+    "selectedDock": "engineering",
+    "focus": "BUTTON",
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "Open project link present",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "Open project: project page, no horizontal overflow, no zoom",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2/projects/sqlorbit",
+    "sheet": null,
+    "dockTop": null,
+    "selectedDock": null,
+    "focus": "BODY",
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "project page 'Back to the lab': the lab with the same station and project",
+   "ok": true,
+   "info": {
+    "backTxt": "Back to the lab",
+    "url": "/lab-v2?station=engineering&project=sqlorbit",
+    "sheet": {
+     "heading": "Engineering",
+     "top": 319,
+     "bottom": 609,
+     "scrollH": 290,
+     "clientH": 290
+    },
+    "dockTop": 619,
+    "selectedDock": "engineering",
+    "focus": "BODY",
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "browser Back: the project page again",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2/projects/sqlorbit"
+   }
+  },
+  {
+   "name": "browser Forward: the lab with the station panel",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?station=engineering&project=sqlorbit",
+    "sheet": {
+     "heading": "Engineering",
+     "top": 319,
+     "bottom": 609,
+     "scrollH": 290,
+     "clientH": 290
+    },
+    "dockTop": 619,
+    "selectedDock": "engineering",
+    "focus": "BODY",
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "Back to Lab button: panel closed, URL /lab-v2",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2",
+    "sheet": null,
+    "dockTop": 619,
+    "selectedDock": null,
+    "focus": "dock:engineering",
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "Lite selector: Static Lite renderer, URL ?render=lite",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?render=lite",
+    "sheet": null,
+    "dockTop": 619,
+    "selectedDock": null,
+    "focus": "INPUT",
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "Lite: dock selects Playground",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?station=playground&render=lite",
+    "sheet": {
+     "heading": "Playground",
+     "top": 415,
+     "bottom": 609,
+     "scrollH": 194,
+     "clientH": 194
+    },
+    "dockTop": 619,
+    "selectedDock": "playground",
+    "focus": "station-playground-panel-title",
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "Cinematic selector: back to Cinematic, station kept",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?station=playground",
+    "sheet": {
+     "heading": "Playground",
+     "top": 415,
+     "bottom": 609,
+     "scrollH": 194,
+     "clientH": 194
+    },
+    "dockTop": 619,
+    "selectedDock": "playground",
+    "focus": "INPUT",
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "deep link /lab-v2?station=experience",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?station=experience",
+    "sheet": {
+     "heading": "Experience",
+     "top": 415,
+     "bottom": 609,
+     "scrollH": 194,
+     "clientH": 194
+    },
+    "dockTop": 619,
+    "selectedDock": "experience",
+    "focus": "BODY",
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "deep link /lab-v2?station=engineering&render=lite",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?station=engineering&render=lite",
+    "sheet": {
+     "heading": "Engineering",
+     "top": 415,
+     "bottom": 609,
+     "scrollH": 194,
+     "clientH": 194
+    },
+    "dockTop": 619,
+    "selectedDock": "engineering",
+    "focus": "BODY",
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "deep link /lab-v2?station=educational&project=arimap",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?station=educational&project=arimap",
+    "sheet": {
+     "heading": "Educational",
+     "top": 369,
+     "bottom": 609,
+     "scrollH": 240,
+     "clientH": 240
+    },
+    "dockTop": 619,
+    "selectedDock": "educational",
+    "focus": "BODY",
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "compact menu opens with its entries",
+   "ok": true,
+   "info": {
+    "menu": [
+     {
+      "text": "Lab",
+      "href": "/"
+     },
+     {
+      "text": "Projects",
+      "href": "#lab-stations"
+     },
+     {
+      "text": "Experience",
+      "href": "#station-experience"
+     },
+     {
+      "text": "About",
+      "href": "#lab-intro"
+     },
+     {
+      "text": "Let’s Talk",
+      "href": "mailto:(site contact address)"
+     }
+    ]
+   }
+  },
+  {
+   "name": "menu Experience: opens the Experience station",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?station=experience",
+    "sheet": {
+     "heading": "Experience",
+     "top": 415,
+     "bottom": 609,
+     "scrollH": 194,
+     "clientH": 194
+    },
+    "dockTop": 619,
+    "selectedDock": "experience",
+    "focus": "station-experience-panel-title",
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  }
+ ]
+}

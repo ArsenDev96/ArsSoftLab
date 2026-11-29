@@ -973,3 +973,119 @@ div:has(> .lab-camera) {
   background: linear-gradient(90deg, #f6b05a, #ffe3a8, #f6b05a);
   box-shadow: 0 0 8px rgb(255 175 80 / 0.85);
 }
+
+/* ---------------------------------------------------------------------------
+   M1.4V mobile station view (prototype, /lab-v2 station mode only)
+   docs/m1.4l/MOBILE-STATION-PROTOTYPE.md. components/lab/MobileStationView.tsx
+   renders these classes, and only in station mode (LabRendererSwitch); the
+   homepage and the desktop scenes have none of them.
+
+   Each view places the plate (a 1672 x 941 stage, --k CSS px per scene px)
+   in its container (cq units):
+     rest     cover-scaled and centred: today's portrait composition.
+     station  the station's box (--bx --by --bw --bh) fitted to the free area,
+              from below the header and eyebrow (--mv-top) to the sheet's top
+              (--mv-reserve above the bottom), at most 1.5 px per scene px,
+              then clamped so the plate covers the width and the height down
+              to just under the sheet's top edge (--mv-underlap, 24 px unless a
+              station sets less). Below that the plate may end
+              (behind the sheet and the dock); it fades into the page colour.
+--------------------------------------------------------------------------- */
+.lab-mv {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  container-type: size;
+  background: var(--color-lab-ink);
+}
+.lab-mv-view {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: opacity 220ms ease;
+  --k: max(calc(100cqw / 1672), calc(100cqh / 941));
+  --tx: calc(50cqw - var(--k) * 836);
+  --ty: calc(50cqh - var(--k) * 470.5);
+}
+.lab-mv-view[data-shown] {
+  opacity: 1;
+}
+.lab-mv-view[data-mv-focus] {
+  --mv-top: calc(var(--lab-top, 60px) + 28px);
+  /* Until measured: the dock and a typical sheet. */
+  --mv-reserve: calc(var(--lab-dock-space, 82px) + 250px);
+  --mv-fh: calc(100cqh - var(--mv-top) - var(--mv-reserve));
+  --mv-cover: calc(100cqh - var(--mv-reserve) + var(--mv-underlap, 24px));
+  --k: clamp(
+    max(calc(100cqw / 1672), calc(var(--mv-cover) / 941)),
+    min(calc(100cqw / var(--bw)), calc(var(--mv-fh) / var(--bh))),
+    1.5px
+  );
+  --tx: clamp(calc(100cqw - var(--k) * 1672), calc(50cqw - var(--k) * (var(--bx) + var(--bw) / 2)), 0px);
+  --ty: clamp(
+    calc(var(--mv-cover) - var(--k) * 941),
+    calc(var(--mv-top) + var(--mv-fh) * var(--ay) - var(--k) * (var(--by) + var(--bh) * var(--ay))),
+    0px
+  );
+}
+.lab-mv-stage {
+  --u: var(--k);
+  position: absolute;
+  left: var(--tx);
+  top: var(--ty);
+  width: calc(var(--k) * 1672);
+  height: calc(var(--k) * 941);
+}
+.lab-mv-plate {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  user-select: none;
+}
+.lab-mv-sprite {
+  position: absolute;
+  max-width: none;
+  pointer-events: none;
+  user-select: none;
+}
+.lab-mv-box {
+  position: absolute;
+  visibility: hidden;
+  pointer-events: none;
+}
+.lab-mv-view[data-mv-focus] .lab-mv-stage::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: -1px;
+  height: 64px;
+  background: linear-gradient(rgb(7 8 10 / 0), var(--color-lab-ink));
+}
+/* A soft, still shade around the station: the room stays readable, the station leads. */
+.lab-mv-shade {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse calc(var(--k) * var(--bw) * 0.8) calc(var(--k) * var(--bh) * 1.05) at
+      calc(var(--tx) + var(--k) * (var(--bx) + var(--bw) / 2)) calc(var(--ty) + var(--k) * (var(--by) + var(--bh) / 2)),
+    rgb(4 5 7 / 0) 60%,
+    rgb(4 5 7 / 0.42) 100%
+  );
+}
+@media (prefers-reduced-motion: reduce) {
+  .lab-mv-view {
+    transition: none;
+  }
+}
+/* Station mode shows the same still view for either rendering mode, so the
+   Cinematic / Lite choice is hidden there. The mode stays in the URL and the
+   selector returns outside station mode (landscape, wider windows). */
+@media (max-aspect-ratio: 5/4) {
+  .lab-compact-header .lab-compact-mode {
+    display: none;
+  }
+}

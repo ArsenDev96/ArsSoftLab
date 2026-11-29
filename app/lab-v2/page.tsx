@@ -1,11 +1,16 @@
 import type { Metadata } from "next";
+import { cookies, headers } from "next/headers";
+import { userAgent } from "next/server";
 import { ExploreCue } from "@/components/lab/ExploreCue";
 import { HeaderStationLinks } from "@/components/lab/HeaderStationLinks";
 import { LabHero } from "@/components/lab/LabHero";
+import { LAB_LAYOUT_COOKIE } from "@/components/lab/lab-layout";
+import { LabRendererSwitch } from "@/components/lab/LabRendererSwitch";
 import { LabScene } from "@/components/lab/LabScene";
 import { LabSceneStatic } from "@/components/lab/LabSceneStatic";
 import { LabStateProvider } from "@/components/lab/LabState";
 import { LabCompactHeader, LabStationDock } from "@/components/lab/MobileLab";
+import { MobileStationScene } from "@/components/lab/MobileStationScene";
 import { RenderModeSelector } from "@/components/lab/RenderModeSelector";
 import { SiteHeader } from "@/components/ui/SiteHeader";
 import { PROJECT_PARAM, resolveLabLocation, STATION_PARAM } from "@/lib/lab-url";
@@ -18,6 +23,21 @@ export const metadata: Metadata = {
 };
 
 type SearchParams = Promise<Record<string, string | string[] | undefined>>;
+
+/**
+ * M1.4V: whether this request is probably in station mode (components/lab/lab-layout.ts). The browser's own last
+ * answer (the layout cookie) when it has one; on a first visit, the request's mobile flag: the Sec-CH-UA-Mobile client
+ * hint where the browser sends it, otherwise the user agent's device type. Tablets and desktops guess the scene. Only
+ * a guess: LabRendererSwitch follows the media query once the page runs.
+ */
+async function guessStationMode(): Promise<boolean> {
+  const layout = (await cookies()).get(LAB_LAYOUT_COOKIE)?.value;
+  if (layout === "station" || layout === "scene") return layout === "station";
+  const requestHeaders = await headers();
+  const mobileHint = requestHeaders.get("sec-ch-ua-mobile");
+  if (mobileHint) return mobileHint === "?1";
+  return userAgent({ headers: requestHeaders }).device.type === "mobile";
+}
 
 /**
  * M1.4D: the homepage's lab over the independent v2 layers (LabScene
@@ -38,6 +58,11 @@ export default async function LabV2Page({ searchParams }: { searchParams: Search
   // untoned floor. `?floor=approved` / `?floor=original` choose either explicitly in Cinematic. Static Lite has one,
   // untoned, floor: there `floor` has no effect, but stays in the URL (it applies again on switching to Cinematic).
   const floorTone = query.floor === "approved" ? true : query.floor === "original" ? false : !lite;
+  // M1.4V: in station mode (portrait), both modes show the mobile station view; the scene is left out of a response
+  // the server expects to be in station mode, so none of its artwork is referenced (LabRendererSwitch). The bake's
+  // layered source is always the scene.
+  const stationGuess = layeredLite ? false : await guessStationMode();
+  const scene = lite && !layeredLite ? <LabSceneStatic /> : <LabScene variant="v2" floorTone={floorTone} lite={lite} />;
 
   return (
     <>
@@ -59,7 +84,11 @@ export default async function LabV2Page({ searchParams }: { searchParams: Search
       {/* M1.4O: overflow-clip, not overflow-hidden, as on the homepage (docs/m1.4l/EXPERIENCE-SCROLL-FIX.md). */}
       <main data-lab-mobile="" className="relative h-svh w-full overflow-clip bg-lab-ink">
         <LabStateProvider initial={initial}>
-          {lite && !layeredLite ? <LabSceneStatic /> : <LabScene variant="v2" floorTone={floorTone} lite={lite} />}
+          {layeredLite ? (
+            scene
+          ) : (
+            <LabRendererSwitch serverStationMode={stationGuess} scene={stationGuess ? null : scene} station={<MobileStationScene />} />
+          )}
           {/* M1.4L.2: "Open project" links to the projects that have a page; the view parameters go with it. */}
           <LabHero projectPages={labV2ProjectPages(labViewQuery(query))} />
           <ExploreCue />

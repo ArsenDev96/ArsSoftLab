@@ -1,0 +1,52 @@
+M1.4V: server output and first-visit downloads (production builds: baseline cfe3505 on :3111, prototype on :3110)
+
+1. Response headers of /lab-v2 (desktop user agent), both builds
+   Cache-Control: private, no-cache, no-store, max-age=0, must-revalidate
+   Vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding
+   No Set-Cookie. Identical between the builds.
+
+2. Desktop markup (curl, desktop user agent, no cookie). The HTML with inline <script> bodies (the React payload)
+   removed and /_next/static/... file names normalised (the stylesheet's hash changes with globals.css):
+   /                                            IDENTICAL
+   /?station=educational&project=arimap         IDENTICAL
+   /lab-v2                                      IDENTICAL (15 preload links, 16 <img> in both)
+   /lab-v2?render=lite                          IDENTICAL
+   /lab-v2?station=playground&project=aziz      IDENTICAL
+   /lab-v2?station=engineering&render=lite      IDENTICAL
+   /lab-v2/projects/sqlorbit                    IDENTICAL
+   /lab-v2/projects/arimap?render=lite          IDENTICAL
+
+3. /lab-v2, Android user agent with sec-ch-ua-mobile: ?1, no cookie (a phone's first visit)
+   baseline   699,063 bytes; 146 distinct /scene/ references (Cinematic set); 14 image preloads
+   prototype   60,417 bytes; 1 /scene/ reference: /scene/static-lite/plate.webp
+
+4. Fallback path: a portrait window with no mobile hint (headless Chrome, desktop user agent, 768 x 1024)
+   first visit, no cookie        renderer "station" after hydration; 95 /scene/ requests (the Cinematic set the
+                                 server rendered, plus the plate); cookie lab-layout=station written
+   second visit, with the cookie renderer "station" from the server; 1 /scene/ request (the plate)
+
+5. Desktop capture noise (mv-desktop.mjs reported 27,698 differing pixels for lab-cinematic-1366 in one run)
+   Re-run, reduced motion, /lab-v2:
+   1648 x 928   baseline vs baseline: 0 fingerprint rows, 0 px   baseline vs prototype: 3 rows, 0 px
+   1366 x 768   baseline vs baseline: 0 fingerprint rows, 0 px   baseline vs prototype: 3 rows, 0 px
+   The 3 rows are the same three elements (edu-light, cre-glints, exp-light) whose computed background-image is
+   an absolute URL: http://localhost:3111/... against http://localhost:3110/... Same file, different server port.
+   The 27,698 px of the first run did not reproduce: time-based Cinematic light caught at a different moment.
+
+6. Framing fit across sizes (headless Chrome, development server, Android user agent, DPR 1). For each station:
+   selected from the dock, then its first project chosen. "ok" = the station's box is inside the width, below the
+   top edge and above the sheet's top (4 px tolerance).
+   320x568   all five ok, and ok with a project
+   360x560   all five ok, and ok with a project
+   360x691   all five ok, and ok with a project
+   390x844   all five ok, and ok with a project
+   430x932   all five ok, and ok with a project
+   768x1024  all five ok, and ok with a project
+   1024x1366 all five ok, and ok with a project
+
+7. Refinement (Experience framing), desktop isolation against the saved cfe3505 captures of item 5's first run
+   (results/desktop-isolation-refine.json): 11 of 12 cases 0 px. lab-cinematic-1366: 27,698 px (max delta 41) in that
+   pass; a second capture of the same refined build matched the saved baseline capture exactly (0 px) and differed
+   from the first run's prototype capture by the same 27,698 px. The 1366 x 768 Cinematic capture lands in one of two
+   states 27,698 px apart, from either build: time-based light, not the change.
+   Desktop /lab-v2 server markup of the refined build against cfe3505 (item 2's method): IDENTICAL.
