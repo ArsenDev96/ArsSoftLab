@@ -907,6 +907,14 @@ div:has(> .lab-camera) {
   opacity: 0.68;
   transition: opacity 220ms ease;
 }
+/* M1.4X: each icon (with its two drop-shadow glows) on its own compositing layer, so the selected button's repaint
+   under it doesn't re-rasterize the glows; the icon's opacity change becomes a compositor change. Same pixels;
+   ~20-30 ms less from tap to first paint on the POCO C85 (docs/m1.4l/MOBILE-UI-RENDERING-EXPERIMENT.md). */
+@media (max-aspect-ratio: 5/4) {
+  .lab-dock-icon {
+    will-change: opacity;
+  }
+}
 .lab-dock-label {
   max-width: 100%;
   font-size: clamp(10px, 2.9vw, 12px);

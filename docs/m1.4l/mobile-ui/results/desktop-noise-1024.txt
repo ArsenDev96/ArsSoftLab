@@ -1,0 +1,10 @@
+M1.4X: re-capture of the one desktop case that differed in desktop-isolation.json (28,036 px in that pass)
+
+Case: lab-landscape-compact-1024x768, /lab-v2, Cinematic, 1024 x 768 (wider than 5:4, so the M1.4X rule does not apply).
+Method: mv-desktop-noise.mjs's capture (headless Chrome on the computer, reduced motion), with this one case; the unchanged
+3aa5c96 build on :3111 (baseline) against the working-tree build with candidate A on :3110 (A). [differing px, max delta]
+
+round 1   baseline vs baseline [0,0]   A vs A [0,0]   baseline vs A [0,0] and [0,0]
+rounds 2-3: headless Chrome stalled on a capture; stopped after 8 minutes without output. Not repeated.
+
+Reading: the first pass's difference did not reproduce; it is the time-based Cinematic light seen in M1.4V sections 8 and 13.6.

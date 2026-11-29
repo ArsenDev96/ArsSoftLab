@@ -1,0 +1,421 @@
+{
+ "plan": "builtVisual",
+ "method": "see header",
+ "comparisons": {
+  "baseline-repeat": {
+   "rest": {
+    "dock": {
+     "px": 87040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "button": {
+     "px": 14112,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "header": {
+     "px": 86400,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "all": {
+     "px": 995040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    }
+   },
+   "engineering": {
+    "sheet": {
+     "px": 263840,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "dock": {
+     "px": 87040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "button": {
+     "px": 14112,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "header": {
+     "px": 86400,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "all": {
+     "px": 995040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    }
+   },
+   "engineering-project": {
+    "sheet": {
+     "px": 394400,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "dock": {
+     "px": 87040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "button": {
+     "px": 14112,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "header": {
+     "px": 86400,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "all": {
+     "px": 995040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    }
+   },
+   "menu": {
+    "dock": {
+     "px": 87040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "button": {
+     "px": 14112,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "header": {
+     "px": 86400,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "menu": {
+     "px": 250640,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "all": {
+     "px": 995040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    }
+   }
+  },
+  "A-undone": {
+   "rest": {
+    "dock": {
+     "px": 87040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "button": {
+     "px": 14112,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "header": {
+     "px": 86400,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "all": {
+     "px": 995040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    }
+   },
+   "engineering": {
+    "sheet": {
+     "px": 263840,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "dock": {
+     "px": 87040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "button": {
+     "px": 14112,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "header": {
+     "px": 86400,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "all": {
+     "px": 995040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    }
+   },
+   "engineering-project": {
+    "sheet": {
+     "px": 394400,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "dock": {
+     "px": 87040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "button": {
+     "px": 14112,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "header": {
+     "px": 86400,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "all": {
+     "px": 995040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    }
+   },
+   "menu": {
+    "dock": {
+     "px": 87040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "button": {
+     "px": 14112,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "header": {
+     "px": 86400,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "menu": {
+     "px": 250640,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "all": {
+     "px": 995040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    }
+   }
+  }
+ },
+ "regions": {
+  "rest": {
+   "sheet": null,
+   "dock": [
+    10,
+    619,
+    340,
+    64
+   ],
+   "button": [
+    14,
+    623,
+    63,
+    56
+   ],
+   "header": [
+    0,
+    0,
+    360,
+    60
+   ],
+   "menu": null,
+   "all": [
+    0,
+    0,
+    360,
+    691
+   ]
+  },
+  "engineering": {
+   "sheet": [
+    10,
+    415,
+    340,
+    194
+   ],
+   "dock": [
+    10,
+    619,
+    340,
+    64
+   ],
+   "button": [
+    14,
+    623,
+    63,
+    56
+   ],
+   "header": [
+    0,
+    0,
+    360,
+    60
+   ],
+   "menu": null,
+   "all": [
+    0,
+    0,
+    360,
+    691
+   ]
+  },
+  "engineering-project": {
+   "sheet": [
+    10,
+    319,
+    340,
+    290
+   ],
+   "dock": [
+    10,
+    619,
+    340,
+    64
+   ],
+   "button": [
+    14,
+    623,
+    63,
+    56
+   ],
+   "header": [
+    0,
+    0,
+    360,
+    60
+   ],
+   "menu": null,
+   "all": [
+    0,
+    0,
+    360,
+    691
+   ]
+  },
+  "menu": {
+   "sheet": null,
+   "dock": [
+    10,
+    619,
+    340,
+    64
+   ],
+   "button": [
+    14,
+    623,
+    63,
+    56
+   ],
+   "header": [
+    0,
+    0,
+    360,
+    60
+   ],
+   "menu": [
+    90,
+    54,
+    260,
+    241
+   ],
+   "all": [
+    0,
+    0,
+    360,
+    691
+   ]
+  }
+ }
+}
