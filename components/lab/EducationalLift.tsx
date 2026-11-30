@@ -184,23 +184,39 @@ const LENGTH = R.slice(1).reduce((s, p, i) => s + Math.hypot(p[0] - R[i][0], p[1
 const { box: LINE_BOX, parts: LINE_PARTS } = CONNECTION_LAYERS[ID];
 const END = R[R.length - 1];
 
+/**
+ * M1.4AB: the line's run under the hub's glass. The traced route starts at the dome's outer ring (y 533), 20 px short
+ * of the A, where Engineering's and Playground's start on the platform; under the glass (m14ab/hub-light.png: rings
+ * only, added light, nothing opaque) the floor showed no line, so the connection seemed to stop at the ring. It now
+ * runs on, straight down the route's own column, to `to` (y 556.5), behind the A: the A (m14e/hub.png: rows from 552
+ * opaque across the line's width, x 835-841) hides it from `edge` down, so it is seen to meet the A's apex.
+ * `pre` is how far it runs before the route's start: the charge windows reach that far back (ChargeLine), so it charges
+ * from the A behind the spark and drains back into it, on the same charge position, durations and delays as before.
+ */
+export const EDU_HUB_RUN = { to: 556.5, edge: { from: 552, to: 552.5 } } as const;
+export const EDU_HUB_PRE = +(EDU_HUB_RUN.to - R[0][1]).toFixed(2);
+
 export interface LineLook {
   color: string;
   width: number;
 }
 
 /**
- * M1.4AA: the stone's foot where the line meets it (m14f1/educational.png and m14h2/educational-body.png: rows to 495
+ * M1.4AA: the stone's foot where the line meets it (m14ab/educational.png and m14ab/educational-body.png, as m14f1/ and m14h2/: rows to 495
  * opaque, row 496 three quarters, 497 clear, flat across the line's width), so the connection is seen to run beneath
  * the platform: the front face hides everything of it above this edge, which rises with the stone (--dl). The route,
  * its length and so every timing stay as they were; only what is drawn above the edge is hidden.
  */
 export const EDU_FOOT_EDGE = { from: 496.5, to: 497 } as const;
 
-/** A mask (CSS) for an element whose top is at scene y `top`: clear above the stone's foot, opaque below it. */
-export function eduFootMask(top: number, lifts: boolean): CSSProperties {
-  const at = (y: number) => `calc(var(--u) * (${+(y - top).toFixed(2)}${lifts ? ` - ${L.rise} * var(--dl, 0)` : ""}))`;
-  const g = `linear-gradient(to bottom, transparent ${at(EDU_FOOT_EDGE.from)}, #000 ${at(EDU_FOOT_EDGE.to)})`;
+/**
+ * A mask (CSS) for an element whose top is at scene y `top`: clear above the stone's foot, opaque below it.
+ * M1.4AB `hub`: and clear again from the A's apex down (EDU_HUB_RUN.edge), which never moves.
+ */
+export function eduFootMask(top: number, lifts: boolean, hub = false): CSSProperties {
+  const at = (y: number, rises = lifts) => `calc(var(--u) * (${+(y - top).toFixed(2)}${rises ? ` - ${L.rise} * var(--dl, 0)` : ""}))`;
+  const apex = hub ? `, #000 ${at(EDU_HUB_RUN.edge.from, false)}, transparent ${at(EDU_HUB_RUN.edge.to, false)}` : "";
+  const g = `linear-gradient(to bottom, transparent ${at(EDU_FOOT_EDGE.from)}, #000 ${at(EDU_FOOT_EDGE.to)}${apex})`;
   return { maskImage: g, WebkitMaskImage: g, maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat" };
 }
 
@@ -217,7 +233,9 @@ export function eduFootMask(top: number, lifts: boolean): CSSProperties {
  * stone's foot, plus, raised, the 10 px that run on under the platform.
  */
 export function EducationalLine({ strokes }: { strokes: readonly LineLook[] }) {
-  const d = `${LINE_PARTS[0].path}L${(END[0] - LINE_BOX.x).toFixed(2)} ${(END[1] - LINE_BOX.y - L.rise).toFixed(2)}`;
+  // M1.4AB: from behind the A (EDU_HUB_RUN), up the route's own column to its start, then the route.
+  const hub = `M${(R[0][0] - LINE_BOX.x).toFixed(2)} ${(EDU_HUB_RUN.to - LINE_BOX.y).toFixed(2)}L`;
+  const d = `${hub}${LINE_PARTS[0].path.slice(1)}L${(END[0] - LINE_BOX.x).toFixed(2)} ${(END[1] - LINE_BOX.y - L.rise).toFixed(2)}`;
   return strokes.map((st, k) => (
     <path
       key={k}
@@ -227,7 +245,7 @@ export function EducationalLine({ strokes }: { strokes: readonly LineLook[] }) {
       strokeWidth={st.width}
       strokeLinecap="round"
       strokeLinejoin="round"
-      style={{ strokeDasharray: `calc((${LENGTH.toFixed(3)} + ${L.rise} * var(--dl, 0)) * 1px) 9999px` }}
+      style={{ strokeDasharray: `calc((${(LENGTH + EDU_HUB_PRE).toFixed(3)} + ${L.rise} * var(--dl, 0)) * 1px) 9999px` }}
     />
   ));
 }

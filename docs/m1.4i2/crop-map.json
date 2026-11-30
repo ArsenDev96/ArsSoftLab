@@ -317,8 +317,8 @@
    "lossless": true
   },
   {
-   "source": "/scene/v2/m14h1/engineering-strip-off.png",
-   "crop": "/scene/v2/m14i2/m14h1-engineering-strip-off.png",
+   "source": "/scene/v2/m14ab/engineering-strip-off.png",
+   "crop": "/scene/v2/m14i2/m14ab-engineering-strip-off.png",
    "canvas": [
     1672,
     941
@@ -342,8 +342,8 @@
     0.04
    ],
    "bytes": [
-    11696,
-    4808
+    11436,
+    4580
    ],
    "lossless": true
   },
@@ -472,8 +472,8 @@
    "lossless": true
   },
   {
-   "source": "/scene/v2/m14f1/educational.png",
-   "crop": "/scene/v2/m14i2/m14f1-educational.png",
+   "source": "/scene/v2/m14ab/educational.png",
+   "crop": "/scene/v2/m14i2/m14ab-educational.png",
    "canvas": [
     1672,
     941
@@ -497,8 +497,8 @@
     0.29
    ],
    "bytes": [
-    146451,
-    132416
+    146426,
+    132400
    ],
    "lossless": true
   },
@@ -534,8 +534,8 @@
    "lossless": true
   },
   {
-   "source": "/scene/v2/m14h2/educational-body.png",
-   "crop": "/scene/v2/m14i2/m14h2-educational-body.png",
+   "source": "/scene/v2/m14ab/educational-body.png",
+   "crop": "/scene/v2/m14i2/m14ab-educational-body.png",
    "canvas": [
     1672,
     941
@@ -559,8 +559,8 @@
     0.29
    ],
    "bytes": [
-    117648,
-    102931
+    117594,
+    102909
    ],
    "lossless": true
   },
@@ -720,8 +720,8 @@
    "lossless": true
   },
   {
-   "source": "/scene/v2/m14h2/educational-strip-off.png",
-   "crop": "/scene/v2/m14i2/m14h2-educational-strip-off.png",
+   "source": "/scene/v2/m14ab/educational-strip-off.png",
+   "crop": "/scene/v2/m14i2/m14ab-educational-strip-off.png",
    "canvas": [
     1672,
     941
@@ -738,15 +738,15 @@
     "w": 313,
     "h": 47
    },
-   "alpha_coverage_pct": 0.205,
-   "visible_px": 3231,
+   "alpha_coverage_pct": 0.22,
+   "visible_px": 3457,
    "decoded_mb": [
     6.002,
     0.062
    ],
    "bytes": [
-    14005,
-    6865
+    14499,
+    7266
    ],
    "lossless": true
   },
@@ -937,8 +937,8 @@
    "lossless": true
   },
   {
-   "source": "/scene/v2/m14h3/creative-strip-off.png",
-   "crop": "/scene/v2/m14i2/m14h3-creative-strip-off.png",
+   "source": "/scene/v2/m14aa/creative-strip-off.png",
+   "crop": "/scene/v2/m14i2/m14aa-creative-strip-off.png",
    "canvas": [
     1672,
     941
@@ -962,8 +962,8 @@
     0.076
    ],
    "bytes": [
-    13484,
-    6467
+    13130,
+    6187
    ],
    "lossless": true
   },
@@ -1557,8 +1557,8 @@
    "lossless": true
   },
   {
-   "source": "/scene/v2/m14h4/experience-strip-off.png",
-   "crop": "/scene/v2/m14i2/m14h4-experience-strip-off.png",
+   "source": "/scene/v2/m14aa/experience-strip-off.png",
+   "crop": "/scene/v2/m14i2/m14aa-experience-strip-off.png",
    "canvas": [
     1672,
     941
@@ -1582,8 +1582,8 @@
     0.121
    ],
    "bytes": [
-    15509,
-    8362
+    15343,
+    8262
    ],
    "lossless": true
   },

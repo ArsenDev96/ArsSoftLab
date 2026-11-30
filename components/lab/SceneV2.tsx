@@ -239,9 +239,11 @@ function PlaygroundRing() {
  * No connection is in any of them (cut from the line-free plate).
  */
 const M14E = "/scene/v2/m14e";
+// M1.4AB: the light with its rings whole where Educational's connection now runs under them (scripts/m14ab-scene-cleanup.py);
+// under its own path, as files under /scene/v2 are never replaced in place (M1.4R). The original stays at m14e/.
 const HUB = [
   { src: `${M14E}/hub.png`, light: false },
-  { src: `${M14E}/hub-light.png`, light: true },
+  { src: "/scene/v2/m14ab/hub-light.png", light: true },
 ];
 const FOREGROUND = [
   { id: "table", src: `${M14E}/fg-table.png`, light: false },

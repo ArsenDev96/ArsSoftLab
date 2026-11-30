@@ -43,21 +43,21 @@ SOURCES = [
     "/scene/v2/m14e/fg-plant.png",
     # Engineering
     "/scene/v2/m14h1/engineering-strip-floor.png",
-    "/scene/v2/m14h1/engineering-strip-off.png",
+    "/scene/v2/m14ab/engineering-strip-off.png",  # M1.4AB (was m14h1/)
     "/scene/v2/m14h1/engineering-strip-light.png",
     "/scene/v2/m14h1/engineering-screen-bars.png",
     "/scene/v2/m14h1/engineering-chart.png",
     "/scene/v2/m14h1/engineering-floor.png",
     # Educational
-    "/scene/v2/m14f1/educational.png",
+    "/scene/v2/m14ab/educational.png",  # M1.4AB (was m14f1/educational.png)
     "/scene/v2/m14f1/educational-light.png",
-    "/scene/v2/m14h2/educational-body.png",
+    "/scene/v2/m14ab/educational-body.png",  # M1.4AB (was m14h2/)
     "/scene/v2/m14h2/educational-globe.png",
     "/scene/v2/m14h2/educational-globe-light.png",
     "/scene/v2/m14h2/educational-orbit.png",
     "/scene/v2/m14h2/educational-orbit-light.png",
     "/scene/v2/m14h2/educational-strip-floor.png",
-    "/scene/v2/m14h2/educational-strip-off.png",
+    "/scene/v2/m14ab/educational-strip-off.png",  # M1.4AB (was m14h2/)
     "/scene/v2/m14h2/educational-strip-light.png",
     "/scene/v2/m14h2/educational-base.png",
     "/scene/v2/m14h2/educational-flare.png",
@@ -65,7 +65,7 @@ SOURCES = [
     "/scene/v2/m14h2/educational-floor-cyan.png",
     # Creative Studio
     "/scene/v2/m14h3/creative-strip-floor.png",
-    "/scene/v2/m14h3/creative-strip-off.png",
+    "/scene/v2/m14aa/creative-strip-off.png",  # M1.4AA, moved in M1.4AB (was m14h3/)
     "/scene/v2/m14h3/creative-strip-light.png",
     "/scene/v2/m14h3/creative-standby.png",
     "/scene/v2/m14h3/creative-warm.png",
@@ -87,7 +87,7 @@ SOURCES = [
     "/scene/v2/m14j4/experience-floor-rest.png",
     "/scene/v2/m14j4/experience-floor-lit-rest.png",
     # Experience
-    "/scene/v2/m14h4/experience-strip-off.png",
+    "/scene/v2/m14aa/experience-strip-off.png",  # M1.4AA, moved in M1.4AB (was m14h4/)
     "/scene/v2/m14h4/experience-strip-light.png",
     "/scene/v2/m14h4/experience-standby.png",
     "/scene/v2/m14h4/experience-floor.png",

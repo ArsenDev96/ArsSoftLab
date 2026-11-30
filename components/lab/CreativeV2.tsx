@@ -43,6 +43,11 @@ import { cycleCss, cycleReducedCss } from "./station-cycle";
 const M14H3 = "/scene/v2/m14h3";
 const M14F = "/scene/v2/m14f";
 const M14G1 = "/scene/v2/m14g1";
+/**
+ * M1.4AA's repaired unpowered strip, under its own path (moved there in M1.4AB: files under /scene/v2 are cached for a
+ * day in production and never replaced in place, M1.4R); the original is back at m14h3/creative-strip-off.png.
+ */
+const M14AA = "/scene/v2/m14aa";
 const ID = "creative";
 const ON = `:is([data-lab-hover="${ID}"],[data-lab-selected="${ID}"])`;
 
@@ -255,7 +260,7 @@ function Station({ lite }: { lite: boolean }) {
       {/* The strips: unpowered ahead of each front (PowerPart, the established fronts), a pulse riding it. */}
       {STRIP_PARTS.map((k) => (
         <PowerPart key={`off-${k}`} id={ID} index={k} side="dim" className="cre-rise">
-          <Frame src={`${M14H3}/creative-strip-off.png`} box={PLATFORM_POWER[ID].parts[k].box} />
+          <Frame src={`${M14AA}/creative-strip-off.png`} box={PLATFORM_POWER[ID].parts[k].box} />
         </PowerPart>
       ))}
       {/* M1.4J.3: the left strip's end, which the second book hides at rest, unpowered until the front is there. */}

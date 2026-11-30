@@ -38,6 +38,11 @@ import { frameMask } from "./station-lift";
 
 const M14H2 = "/scene/v2/m14h2";
 const M14F1 = "/scene/v2/m14f1";
+/**
+ * M1.4AB: repaired artwork, under its own path. Files under /scene/v2 are cached for a day in production and never
+ * replaced in place (M1.4R, docs/m1.4l/SCENE-CACHE-PROTOTYPE.md); the originals stay where they were.
+ */
+const M14AB = "/scene/v2/m14ab";
 const ID = "educational";
 const ON = `:is([data-lab-hover="${ID}"],[data-lab-selected="${ID}"])`;
 
@@ -324,7 +329,7 @@ function Station({ lite }: { lite: boolean }) {
       {/* The station, while anything moves: body + globe + ring, summed in an isolated group (colour and alpha, so the
           room shows through the dimmed glass and no seam appears where the parts meet). */}
       <div data-edu-swap="anim" className="edu-rise absolute inset-0" style={{ isolation: "isolate", ...CLIP }}>
-        <Full src={`${M14H2}/educational-body.png`} name="body" />
+        <Full src={`${M14AB}/educational-body.png`} name="body" />
         <div data-edu="globe" data-edu-wave="" className="absolute inset-0" style={{ ...waveMask(`${M14H2}/educational-wave.png`, GLOBE_STANDBY), ...CLIP, mixBlendMode: "plus-lighter" }}>
           <Full src={`${M14H2}/educational-globe.png`} name="globe-image" />
         </div>
@@ -351,7 +356,7 @@ function Station({ lite }: { lite: boolean }) {
       </div>
       {/* Stable: the recovered station itself (M1.4F.1's files), exactly as before this milestone. M1.4J.2: its light
           rises with it, except for the corner strips' spill on the floor. */}
-      <Full src={`${M14F1}/educational.png`} name="station-stable" swap="stable" className="edu-rise" />
+      <Full src={`${M14AB}/educational.png`} name="station-stable" swap="stable" className="edu-rise" />
       <Full src={`${M14F1}/educational-light.png`} name="light-stable" add swap="stable" className="edu-rise" style={clipTo({ x: 648, y: 248, w: 376, h: LIGHT_SPLIT - 248 })} />
       {SHARES.flatMap((share) =>
         FLOOR_PARTS.map((_, k) => (
@@ -382,7 +387,7 @@ function Station({ lite }: { lite: boolean }) {
       {/* The strips: unpowered ahead of each front (PowerPart, the established fronts), a pulse riding it. */}
       {PARTS.map((k) => (
         <PowerPart key={`off-${k}`} id={ID} index={k} side="dim" className="edu-rise">
-          <Frame src={`${M14H2}/educational-strip-off.png`} box={PLATFORM_POWER[ID].parts[k].box} />
+          <Frame src={`${M14AB}/educational-strip-off.png`} box={PLATFORM_POWER[ID].parts[k].box} />
         </PowerPart>
       ))}
       {lite ? null : PARTS.map((k) => <Pulse key={`pulse-${k}`} index={k} />)}

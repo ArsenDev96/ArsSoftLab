@@ -5,7 +5,7 @@ import type { ZoneId } from "@/data/zones";
 import { SCENE, sceneRect, u, type SceneRect } from "@/lib/scene";
 import { useLabState } from "./LabState";
 import { GAME_DELAY_MS } from "./ArcadeScreen";
-import { chargeAnimations, chargeTransforms, currentChargeU, pgV2PoweredCss, segmentOffset, U_REST, uFull } from "./ChargeLine";
+import { chargeAnimations, chargeRestU, chargeTransforms, currentChargeU, pgV2PoweredCss, segmentOffset, U_REST, uFull } from "./ChargeLine";
 import { ACTIVATION, CHARGE_LINES, CORE_FLASH_BOX, ENERGY_BOX, SURGE_ARRIVE_MS, surgePath, surgeStations, type SurgePath } from "./scene-fx";
 import { eduFootMask } from "./EducationalLift";
 
@@ -374,7 +374,7 @@ export function EnergySurge({ variant = "plate", skip = NO_SKIP }: { variant?: "
         // M1.3E.3: the line behind the pulse charges part-way, then rises to
         // full once the pulse has landed, and holds there (a quick return
         // starts from where it was). Releasing cancels this with the windows.
-        const from = chargeFrom > U_REST ? 0.85 : POWER_TRAVEL;
+        const from = chargeFrom > chargeRestU(id) ? 0.85 : POWER_TRAVEL;
         for (const w of q(`[data-charge-window="${id}"][data-charge-kind="boost"], [data-charge-power="${id}"]`, document)) {
           add(w.animate([{ opacity: from }, { opacity: from, offset: until(travel, POWER_MS) }, { opacity: 1 }], { duration: travel + POWER_MS, easing: "ease-out", fill: "forwards" }));
         }
@@ -458,7 +458,9 @@ export function EnergySurge({ variant = "plate", skip = NO_SKIP }: { variant?: "
         }
         const lit = Math.min(1, Math.max(0, (from - U_REST) / (uFull(id) - U_REST)));
         const timing = { duration: 120 + CHARGE_DRAIN_MS * lit, delay: CHARGE_DRAIN_DELAY_MS, easing: "cubic-bezier(0.4, 0, 0.6, 1)", fill: "both" as const };
-        const drain = chargeAnimations(id, (p) => from + (U_REST - from) * p).map(({ el: node, frames }) => node.animate(frames, timing));
+        // M1.4AB: to the line's own rest (U_REST, or past a run before its start: chargeRestU); the duration as before.
+        const to = chargeRestU(id);
+        const drain = chargeAnimations(id, (p) => from + (to - from) * p).map(({ el: node, frames }) => node.animate(frames, timing));
         list.push(...drain);
         // Drained: drop the animations so the overlays are drawn exactly as at
         // idle again (a held animation keeps them on their own layers). A new

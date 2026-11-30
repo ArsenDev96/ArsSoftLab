@@ -1,0 +1,142 @@
+[
+ {
+  "size": "1648x928",
+  "path": "/lab-v2",
+  "elements": [
+   1100,
+   1100
+  ],
+  "differing": 8,
+  "owners": [
+   "educational:dim",
+   "educational:boost"
+  ],
+  "sample": [
+   {
+    "k": 665,
+    "before": "DIV|811|406|32|130|block|visible|1|matrix(1, 0, 0, 1, 0, 0)|none||educational:dim",
+    "after": "DIV|811|429|32|130|block|visible|1|matrix(1, 0, 0, 1, -23.1733, 0)|none||educational:dim"
+   },
+   {
+    "k": 666,
+    "before": "DIV|0|0|1649|928|block|visible|1|matrix(0.000418879, 1, -1, 0.000418879, 535.152, -811.5)|none||educational:dim",
+    "after": "DIV|0|0|1649|928|block|visible|1|matrix(0.000418879, 1, -1, 0.000418879, 558.328, -811.5)|none||educational:dim"
+   },
+   {
+    "k": 668,
+    "before": "path|827|445|0|80|inline|visible|1|none|none||educational:dim",
+    "after": "path|827|445|0|104|inline|visible|1|none|none||educational:dim"
+   },
+   {
+    "k": 669,
+    "before": "path|827|445|0|80|inline|visible|1|none|none||educational:dim",
+    "after": "path|827|445|0|104|inline|visible|1|none|none||educational:dim"
+   }
+  ]
+ },
+ {
+  "size": "1648x928",
+  "path": "/lab-v2?station=educational",
+  "elements": [
+   1100,
+   1100
+  ],
+  "differing": 6,
+  "owners": [
+   "educational:dim",
+   "educational:boost"
+  ],
+  "sample": [
+   {
+    "k": 665,
+    "before": "DIV|811|406|32|130|block|visible|0|matrix(1, 0, 0, 1, 0, 0)|none||educational:dim",
+    "after": "DIV|811|429|32|130|block|visible|0|matrix(1, 0, 0, 1, -23.1733, 0)|none||educational:dim"
+   },
+   {
+    "k": 666,
+    "before": "DIV|0|0|1649|928|block|visible|1|matrix(0.000418879, 1, -1, 0.000418879, 535.152, -811.5)|none||educational:dim",
+    "after": "DIV|0|0|1649|928|block|visible|1|matrix(0.000418879, 1, -1, 0.000418879, 558.328, -811.5)|none||educational:dim"
+   },
+   {
+    "k": 668,
+    "before": "path|827|445|0|80|inline|visible|1|none|none||educational:dim",
+    "after": "path|827|445|0|104|inline|visible|1|none|none||educational:dim"
+   },
+   {
+    "k": 669,
+    "before": "path|827|445|0|80|inline|visible|1|none|none||educational:dim",
+    "after": "path|827|445|0|104|inline|visible|1|none|none||educational:dim"
+   }
+  ]
+ },
+ {
+  "size": "1366x768",
+  "path": "/lab-v2",
+  "elements": [
+   1100,
+   1100
+  ],
+  "differing": 8,
+  "owners": [
+   "educational:dim",
+   "educational:boost"
+  ],
+  "sample": [
+   {
+    "k": 665,
+    "before": "DIV|672|336|26|107|block|visible|1|matrix(1, 0, 0, 1, 0, 0)|none||educational:dim",
+    "after": "DIV|672|355|26|107|block|visible|1|matrix(1, 0, 0, 1, -19.197, 0)|none||educational:dim"
+   },
+   {
+    "k": 666,
+    "before": "DIV|0|0|1366|769|block|visible|1|matrix(0.000418879, 1, -1, 0.000418879, 443.335, -672.276)|none||educational:dim",
+    "after": "DIV|0|0|1366|769|block|visible|1|matrix(0.000418879, 1, -1, 0.000418879, 462.534, -672.276)|none||educational:dim"
+   },
+   {
+    "k": 668,
+    "before": "path|685|368|0|67|inline|visible|1|none|none||educational:dim",
+    "after": "path|685|368|0|86|inline|visible|1|none|none||educational:dim"
+   },
+   {
+    "k": 669,
+    "before": "path|685|368|0|67|inline|visible|1|none|none||educational:dim",
+    "after": "path|685|368|0|86|inline|visible|1|none|none||educational:dim"
+   }
+  ]
+ },
+ {
+  "size": "1920x945",
+  "path": "/lab-v2?station=experience",
+  "elements": [
+   1100,
+   1100
+  ],
+  "differing": 8,
+  "owners": [
+   "educational:dim",
+   "educational:boost"
+  ],
+  "sample": [
+   {
+    "k": 665,
+    "before": "DIV|945|405|37|151|block|visible|1|matrix(1, 0, 0, 1, 0, 0)|none||educational:dim",
+    "after": "DIV|945|432|37|151|block|visible|1|matrix(1, 0, 0, 1, -26.9848, 0)|none||educational:dim"
+   },
+   {
+    "k": 666,
+    "before": "DIV|0|-68|1920|1081|block|visible|1|matrix(0.000418879, 1, -1, 0.000418879, 623.131, -944.927)|none||educational:dim",
+    "after": "DIV|0|-68|1920|1081|block|visible|1|matrix(0.000418879, 1, -1, 0.000418879, 650.117, -944.927)|none||educational:dim"
+   },
+   {
+    "k": 668,
+    "before": "path|963|451|0|94|inline|visible|1|none|none||educational:dim",
+    "after": "path|963|451|0|121|inline|visible|1|none|none||educational:dim"
+   },
+   {
+    "k": 669,
+    "before": "path|963|451|0|94|inline|visible|1|none|none||educational:dim",
+    "after": "path|963|451|0|121|inline|visible|1|none|none||educational:dim"
+   }
+  ]
+ }
+]

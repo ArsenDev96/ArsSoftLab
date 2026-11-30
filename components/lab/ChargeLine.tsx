@@ -2,7 +2,7 @@ import type { CSSProperties } from "react";
 import type { ZoneId } from "@/data/zones";
 import { SCENE, u, type SceneRect } from "@/lib/scene";
 import { CHARGE_EDGE, CHARGE_HALF, CHARGE_LEAD, CHARGE_LINES, type ChargeSegment } from "./scene-fx";
-import { EducationalLift, EducationalLine, eduFootMask } from "./EducationalLift";
+import { EDU_HUB_PRE, EducationalLift, EducationalLine, eduFootMask } from "./EducationalLift";
 import { EngineeringLift, EngineeringLinePart, isEngineeringLineEnd, type LineStroke } from "./EngineeringLift";
 import { LAB_LAYERED } from "./scene-25d";
 import { CONNECTION_LAYERS } from "./scene-25d-data";
@@ -45,12 +45,26 @@ function segGeometry(seg: ChargeSegment) {
   return { length, span, windowLength, angle: deg(seg.from, seg.to) };
 }
 
-/** Window offset of a part for route position u (front just behind u). */
-export function segmentOffset(seg: ChargeSegment, uPos: number, isLast: boolean, full: number) {
+/**
+ * Window offset of a part for route position u (front just behind u).
+ * M1.4AB `pre`: the part's line runs on this far before the route's start (/lab-v2 Educational: under the hub's glass to
+ * the A, EDU_HUB_PRE), so its front may sit that far back; 0 for every other part, as before.
+ */
+export function segmentOffset(seg: ChargeSegment, uPos: number, isLast: boolean, full: number, pre = 0) {
   const g = segGeometry(seg);
   if (isLast && uPos >= full) return g.span;
-  return Math.min(g.span, Math.max(0, uPos - seg.s0 + CHARGE_LEAD - CHARGE_EDGE / 2));
+  return Math.min(g.span, Math.max(-pre, uPos - seg.s0 + CHARGE_LEAD - CHARGE_EDGE / 2));
 }
+
+/** M1.4AB: how far before its start a line's first part runs (its windows carry it: data-charge-pre). */
+const chargePre = (id: ZoneId) => Number(document.querySelector<HTMLElement>(`[data-charge-window="${id}"][data-charge-pre]`)?.dataset.chargePre ?? 0);
+
+/**
+ * The route position at rest: U_REST, or for a line that runs on before its start (`pre`) far enough back that its
+ * front (and its soft edge) lie beyond that run, so it is all unpowered at rest.
+ */
+const restU = (pre: number) => Math.min(U_REST, -pre - CHARGE_LEAD + CHARGE_EDGE / 2);
+export const chargeRestU = (id: ZoneId) => restU(chargePre(id));
 
 /** Window / content transforms of one part at offset s. */
 export function chargeTransforms(seg: ChargeSegment, kind: "dim" | "boost", s: number) {
@@ -67,7 +81,8 @@ export function chargeTransforms(seg: ChargeSegment, kind: "dim" | "boost", s: n
 export function currentChargeU(id: ZoneId): number {
   const line = CHARGE_LINES[id];
   if (!line) return U_REST;
-  let best = U_REST;
+  const pre = chargePre(id);
+  let best = restU(pre);
   line.segments.forEach((seg, k) => {
     const win = document.querySelector<HTMLElement>(`[data-charge-window="${id}"][data-charge-seg="${k}"][data-charge-kind="dim"]`);
     if (!win || !win.offsetWidth) return;
@@ -76,7 +91,7 @@ export function currentChargeU(id: ZoneId): number {
     const g = segGeometry(seg);
     const s = m ? (m.m41 / win.offsetWidth) * g.windowLength : 0;
     if (s >= g.span - 0.01) best = Math.max(best, k === line.segments.length - 1 ? uFull(id) : seg.s1);
-    else if (s > 0.01) best = Math.max(best, seg.s0 + s - CHARGE_LEAD + CHARGE_EDGE / 2);
+    else if (s > (k === 0 ? -pre : 0) + 0.01) best = Math.max(best, seg.s0 + s - CHARGE_LEAD + CHARGE_EDGE / 2);
   });
   return best;
 }
@@ -97,7 +112,8 @@ export function chargeAnimations(id: ZoneId, uAt: (p: number) => number, samples
     const seg = line.segments[k];
     const content = win.querySelector<HTMLElement>("[data-charge-content]");
     if (!seg || !content) continue;
-    const at = (p: number) => chargeTransforms(seg, kind, segmentOffset(seg, uAt(p), k === line.segments.length - 1, full));
+    const pre = Number(win.dataset.chargePre ?? 0);
+    const at = (p: number) => chargeTransforms(seg, kind, segmentOffset(seg, uAt(p), k === line.segments.length - 1, full, pre));
     const ps = Array.from({ length: samples + 1 }, (_, i) => i / samples);
     out.push({ el: win, frames: ps.map((p) => ({ transform: at(p).window, offset: p })) });
     out.push({ el: content, frames: ps.map((p) => ({ transform: at(p).content, offset: p })) });
@@ -208,7 +224,8 @@ function VectorContent({ id, k, kind }: { id: ZoneId; k: number; kind: "dim" | "
     );
   return (
     // M1.4AA: Educational's line is hidden above the stone's foot (eduFootMask): it runs beneath the platform.
-    <svg className="absolute overflow-visible" style={id === "educational" ? { ...boxStyle(box), ...eduFootMask(box.y, true) } : boxStyle(box)} viewBox={`0 0 ${box.w} ${box.h}`} aria-hidden="true" data-v2-line={id}>
+    // M1.4AB: and from the A's apex down: it runs on under the hub's glass to the A (EducationalLine).
+    <svg className="absolute overflow-visible" style={id === "educational" ? { ...boxStyle(box), ...eduFootMask(box.y, true, true) } : boxStyle(box)} viewBox={`0 0 ${box.w} ${box.h}`} aria-hidden="true" data-v2-line={id}>
       {id === "educational" ? (
         // M1.4J.2: its end rises with the stone's channel.
         <EducationalLine strokes={looks} />
@@ -329,8 +346,11 @@ export function ChargeLines({ variant = "plate" }: { variant?: "plate" | "v2" })
       {variant === "v2" ? <PlaygroundLineV2 /> : null}
       {(Object.keys(CHARGE_LINES) as ZoneId[]).map((id) => {
         const line = CHARGE_LINES[id]!;
+        // M1.4AB (/lab-v2): Educational's first part runs on before the route's start (EDU_HUB_PRE).
+        const pre = variant === "v2" && id === "educational" ? EDU_HUB_PRE : 0;
         const parts = line.segments.map((seg, k) => {
           const g = segGeometry(seg);
+          const partPre = k === 0 ? pre : 0;
           return (
             <div
               key={`${id}-${k}`}
@@ -340,7 +360,7 @@ export function ChargeLines({ variant = "plate" }: { variant?: "plate" | "v2" })
               style={{ left: u(seg.from[0]), top: u(seg.from[1]), transformOrigin: "0 0", transform: `rotate(${+g.angle.toFixed(3)}deg)` }}
             >
               {(["dim", "boost"] as const).map((kind) => {
-                const rest = chargeTransforms(seg, kind, 0);
+                const rest = chargeTransforms(seg, kind, segmentOffset(seg, restU(partPre), false, Infinity, partPre));
                 const edge =
                   kind === "dim"
                     ? `linear-gradient(90deg, transparent 0, #000 ${u(CHARGE_EDGE)})`
@@ -351,6 +371,7 @@ export function ChargeLines({ variant = "plate" }: { variant?: "plate" | "v2" })
                     data-charge-window={id}
                     data-charge-seg={k}
                     data-charge-kind={kind}
+                    data-charge-pre={partPre || undefined}
                     className={`${kind === "dim" ? "lab-charge-unpowered" : "lab-charge-powered"} absolute overflow-hidden`}
                     style={{
                       left: u(kind === "dim" ? -CHARGE_LEAD : -CHARGE_LEAD + CHARGE_EDGE - g.windowLength),

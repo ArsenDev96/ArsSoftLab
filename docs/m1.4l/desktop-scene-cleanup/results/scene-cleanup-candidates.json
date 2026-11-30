@@ -1,0 +1,227 @@
+{
+ "files": {
+  "engineering-d35 /scene/v2/m14h1/engineering-strip-off.png": {
+   "candidate": "docs/m1.4l/work/m14ab/candidates/engineering-d35/engineering-strip-off.png",
+   "crop": "/scene/v2/m14i2/m14ab-engineering-strip-off.png",
+   "crop_rect": [
+    352,
+    512,
+    247,
+    42
+   ],
+   "crop_candidate": "docs/m1.4l/work/m14ab/candidates/engineering-d35/m14ab-engineering-strip-off.png"
+  },
+  "engineering-d50 /scene/v2/m14h1/engineering-strip-off.png": {
+   "candidate": "docs/m1.4l/work/m14ab/candidates/engineering-d50/engineering-strip-off.png",
+   "crop": "/scene/v2/m14i2/m14ab-engineering-strip-off.png",
+   "crop_rect": [
+    352,
+    512,
+    247,
+    42
+   ],
+   "crop_candidate": "docs/m1.4l/work/m14ab/candidates/engineering-d50/m14ab-engineering-strip-off.png"
+  },
+  "engineering-d65 /scene/v2/m14h1/engineering-strip-off.png": {
+   "candidate": "docs/m1.4l/work/m14ab/candidates/engineering-d65/engineering-strip-off.png",
+   "crop": "/scene/v2/m14i2/m14ab-engineering-strip-off.png",
+   "crop_rect": [
+    352,
+    512,
+    247,
+    42
+   ],
+   "crop_candidate": "docs/m1.4l/work/m14ab/candidates/engineering-d65/m14ab-engineering-strip-off.png"
+  },
+  "educational-k90 /scene/v2/m14f1/educational.png": {
+   "candidate": "docs/m1.4l/work/m14ab/candidates/educational-k90/educational.png",
+   "crop": "/scene/v2/m14i2/m14ab-educational.png",
+   "crop_rect": [
+    665,
+    270,
+    332,
+    229
+   ],
+   "crop_candidate": "docs/m1.4l/work/m14ab/candidates/educational-k90/m14ab-educational.png"
+  },
+  "educational-k90 /scene/v2/m14h2/educational-body.png": {
+   "candidate": "docs/m1.4l/work/m14ab/candidates/educational-k90/educational-body.png",
+   "crop": "/scene/v2/m14i2/m14ab-educational-body.png",
+   "crop_rect": [
+    665,
+    270,
+    332,
+    229
+   ],
+   "crop_candidate": "docs/m1.4l/work/m14ab/candidates/educational-k90/m14ab-educational-body.png"
+  },
+  "educational-k90 /scene/v2/m14h2/educational-strip-off.png": {
+   "candidate": "docs/m1.4l/work/m14ab/candidates/educational-k90/educational-strip-off.png",
+   "crop": "/scene/v2/m14i2/m14ab-educational-strip-off.png",
+   "crop_rect": [
+    680,
+    448,
+    317,
+    51
+   ],
+   "crop_candidate": "docs/m1.4l/work/m14ab/candidates/educational-k90/m14ab-educational-strip-off.png"
+  }
+ },
+ "engineering": {
+  "engineering-d35": {
+   "overlay": "/scene/v2/m14h1/engineering-strip-off.png",
+   "darken": 0.35,
+   "detail": 0.9,
+   "slot_luminance": [
+    160,
+    230
+   ],
+   "overlay_pixels": 2749,
+   "alpha_identical": true,
+   "pixels_changed_outside_alpha": 0,
+   "tube_pixels": 369,
+   "fine_detail": {
+    "before": 2.27,
+    "after": 2.42,
+    "lit_artwork": 5.17
+   },
+   "tube_luminance": {
+    "before": 65.5,
+    "after": 45.2
+   },
+   "halo_luminance": {
+    "before": 68.0,
+    "after": 64.5
+   }
+  },
+  "engineering-d50": {
+   "overlay": "/scene/v2/m14h1/engineering-strip-off.png",
+   "darken": 0.5,
+   "detail": 0.9,
+   "slot_luminance": [
+    160,
+    230
+   ],
+   "overlay_pixels": 2749,
+   "alpha_identical": true,
+   "pixels_changed_outside_alpha": 0,
+   "tube_pixels": 369,
+   "fine_detail": {
+    "before": 2.27,
+    "after": 2.78,
+    "lit_artwork": 5.17
+   },
+   "tube_luminance": {
+    "before": 65.5,
+    "after": 36.5
+   },
+   "halo_luminance": {
+    "before": 68.0,
+    "after": 64.5
+   }
+  },
+  "engineering-d65": {
+   "overlay": "/scene/v2/m14h1/engineering-strip-off.png",
+   "darken": 0.65,
+   "detail": 0.9,
+   "slot_luminance": [
+    160,
+    230
+   ],
+   "overlay_pixels": 2749,
+   "alpha_identical": true,
+   "pixels_changed_outside_alpha": 0,
+   "tube_pixels": 369,
+   "fine_detail": {
+    "before": 2.27,
+    "after": 3.16,
+    "lit_artwork": 5.17
+   },
+   "tube_luminance": {
+    "before": 65.5,
+    "after": 27.6
+   },
+   "halo_luminance": {
+    "before": 68.0,
+    "after": 64.5
+   }
+  }
+ },
+ "educational": {
+  "educational-k90": {
+   "detail": 0.9,
+   "box": {
+    "x0": 826,
+    "x1": 850,
+    "y0": 462,
+    "y1": 496
+   },
+   "groove_columns": [
+    834,
+    842
+   ],
+   "groove_kept_from_row": 471,
+   "overlay_rows": [
+    462,
+    470
+   ],
+   "cap": {
+    "x0": 836,
+    "x1": 840,
+    "y0": 460,
+    "y1": 461
+   },
+   "station_changed_outside_box": 0,
+   "body_changed_outside_box": 0,
+   "overlay_changed_outside": 0,
+   "groove_rows_471_496_identical": true,
+   "alpha_station_identical": true,
+   "fine_detail_flanks_471_496": {
+    "before": 2.96,
+    "after": 2.67,
+    "face_beside_box": 2.96
+   },
+   "mean_luminance_flanks_471_496": {
+    "before": 63.7,
+    "after": 66.4,
+    "face_beside_box": 66.0
+   },
+   "station": {
+    "changed_px": 641,
+    "bbox": [
+     826,
+     462,
+     850,
+     496
+    ]
+   },
+   "overlay": {
+    "changed_px": 235,
+    "bbox": [
+     826,
+     460,
+     850,
+     470
+    ]
+   }
+  }
+ },
+ "hub_rings": {
+  "layer": "/scene/v2/m14e/hub-light.png",
+  "hole": {
+   "x0": 835,
+   "x1": 842,
+   "y0": 526,
+   "y1": 544
+  },
+  "candidate": "docs/m1.4l/work/m14ab/candidates/hub-rings/hub-light.png",
+  "changed_px": 118,
+  "bbox": [
+   835,
+   526,
+   842,
+   544
+  ],
+  "note": "m14e/hub-light.png is served whole (no m14i2 crop)"
+ }
+}

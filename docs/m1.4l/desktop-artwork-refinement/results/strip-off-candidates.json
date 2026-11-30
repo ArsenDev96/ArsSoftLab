@@ -2,7 +2,7 @@
  "creative": {
   "method": "repair",
   "overlay": "/scene/v2/m14h3/creative-strip-off.png",
-  "crop": "/scene/v2/m14i2/m14h3-creative-strip-off.png",
+  "crop": "/scene/v2/m14i2/m14aa-creative-strip-off.png",
   "crop_rect": [
    178,
    721,
@@ -26,7 +26,7 @@
  "experience": {
   "method": "repair",
   "overlay": "/scene/v2/m14h4/experience-strip-off.png",
-  "crop": "/scene/v2/m14i2/m14h4-experience-strip-off.png",
+  "crop": "/scene/v2/m14i2/m14aa-experience-strip-off.png",
   "crop_rect": [
    1198,
    715,

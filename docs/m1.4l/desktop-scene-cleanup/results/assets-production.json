@@ -1,0 +1,177 @@
+{
+ "origin": "http://127.0.0.1:3110",
+ "sceneRequests": 94,
+ "distinct": 94,
+ "duplicates": [],
+ "superseded_requested": [],
+ "failed": [],
+ "bad_status": [],
+ "moved_requested": [
+  {
+   "path": "/scene/v2/m14ab/educational.png",
+   "requested": 0
+  },
+  {
+   "path": "/scene/v2/m14ab/educational-body.png",
+   "requested": 0
+  },
+  {
+   "path": "/scene/v2/m14ab/educational-strip-off.png",
+   "requested": 0
+  },
+  {
+   "path": "/scene/v2/m14ab/engineering-strip-off.png",
+   "requested": 0
+  },
+  {
+   "path": "/scene/v2/m14ab/hub-light.png",
+   "requested": 1
+  },
+  {
+   "path": "/scene/v2/m14aa/creative-strip-off.png",
+   "requested": 0
+  },
+  {
+   "path": "/scene/v2/m14aa/experience-strip-off.png",
+   "requested": 0
+  },
+  {
+   "path": "/scene/v2/m14i2/m14ab-educational.png",
+   "requested": 1
+  },
+  {
+   "path": "/scene/v2/m14i2/m14ab-educational-body.png",
+   "requested": 1
+  },
+  {
+   "path": "/scene/v2/m14i2/m14ab-educational-strip-off.png",
+   "requested": 1
+  },
+  {
+   "path": "/scene/v2/m14i2/m14ab-engineering-strip-off.png",
+   "requested": 1
+  },
+  {
+   "path": "/scene/v2/m14i2/m14aa-creative-strip-off.png",
+   "requested": 1
+  },
+  {
+   "path": "/scene/v2/m14i2/m14aa-experience-strip-off.png",
+   "requested": 1
+  }
+ ],
+ "headers": {
+  "/scene/v2/m14f1/educational.png": {
+   "status": 200,
+   "cacheControl": "public, max-age=86400"
+  },
+  "/scene/v2/m14ab/educational.png": {
+   "status": 200,
+   "cacheControl": "public, max-age=86400"
+  },
+  "/scene/v2/m14h2/educational-body.png": {
+   "status": 200,
+   "cacheControl": "public, max-age=86400"
+  },
+  "/scene/v2/m14ab/educational-body.png": {
+   "status": 200,
+   "cacheControl": "public, max-age=86400"
+  },
+  "/scene/v2/m14h2/educational-strip-off.png": {
+   "status": 200,
+   "cacheControl": "public, max-age=86400"
+  },
+  "/scene/v2/m14ab/educational-strip-off.png": {
+   "status": 200,
+   "cacheControl": "public, max-age=86400"
+  },
+  "/scene/v2/m14h1/engineering-strip-off.png": {
+   "status": 200,
+   "cacheControl": "public, max-age=86400"
+  },
+  "/scene/v2/m14ab/engineering-strip-off.png": {
+   "status": 200,
+   "cacheControl": "public, max-age=86400"
+  },
+  "/scene/v2/m14e/hub-light.png": {
+   "status": 200,
+   "cacheControl": "public, max-age=86400"
+  },
+  "/scene/v2/m14ab/hub-light.png": {
+   "status": 200,
+   "cacheControl": "public, max-age=86400"
+  },
+  "/scene/v2/m14h3/creative-strip-off.png": {
+   "status": 200,
+   "cacheControl": "public, max-age=86400"
+  },
+  "/scene/v2/m14aa/creative-strip-off.png": {
+   "status": 200,
+   "cacheControl": "public, max-age=86400"
+  },
+  "/scene/v2/m14h4/experience-strip-off.png": {
+   "status": 200,
+   "cacheControl": "public, max-age=86400"
+  },
+  "/scene/v2/m14aa/experience-strip-off.png": {
+   "status": 200,
+   "cacheControl": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14f1-educational.png": {
+   "status": 200,
+   "cacheControl": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14ab-educational.png": {
+   "status": 200,
+   "cacheControl": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14h2-educational-body.png": {
+   "status": 200,
+   "cacheControl": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14ab-educational-body.png": {
+   "status": 200,
+   "cacheControl": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14h2-educational-strip-off.png": {
+   "status": 200,
+   "cacheControl": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14ab-educational-strip-off.png": {
+   "status": 200,
+   "cacheControl": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14h1-engineering-strip-off.png": {
+   "status": 200,
+   "cacheControl": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14ab-engineering-strip-off.png": {
+   "status": 200,
+   "cacheControl": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14h3-creative-strip-off.png": {
+   "status": 200,
+   "cacheControl": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14aa-creative-strip-off.png": {
+   "status": 200,
+   "cacheControl": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14h4-experience-strip-off.png": {
+   "status": 200,
+   "cacheControl": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14aa-experience-strip-off.png": {
+   "status": 200,
+   "cacheControl": "public, max-age=86400"
+  },
+  "/scene/static-lite/plate.webp": {
+   "status": 200,
+   "cacheControl": "public, max-age=0"
+  },
+  "/scene/static-lite/on-engineering.webp": {
+   "status": 200,
+   "cacheControl": "public, max-age=0"
+  }
+ }
+}

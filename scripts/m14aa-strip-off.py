@@ -32,6 +32,10 @@ strip-off-candidates.json. Production files are read, never written.
 Adopted (owner's approval, 30 Nov 2026): the reviewed candidates, both full frames and both crops, were copied into
 public/scene/v2/ byte for byte (m14i2-crop.py was not run, so no other crop was rewritten), and Static Lite was
 re-baked. Running this again reproduces them, but writes only to the work folder.
+M1.4AB: M1.4AA had replaced the originals in place, against M1.4R's cache rule (files under /scene/v2 are cached for a
+day in production). The approved overlays now live at m14aa/creative-strip-off.png and m14aa/experience-strip-off.png
+(crops m14i2/m14aa-*.png), referenced from CreativeV2 and ExperienceV2; the originals, this script's input, are back at
+m14h3/ and m14h4/ byte for byte as before M1.4AA.
 
     python scripts/m14aa-strip-off.py
 """
@@ -97,7 +101,16 @@ def ngauss(x, w, s):
     return np.where(den > 1e-6, num / np.maximum(den, 1e-6), x)
 
 
-def crop_rect(full_url):
+# M1.4AB: the adopted overlays are served from new paths; their crops (and so the candidates' crops) are those paths'.
+MOVED = {
+    "/scene/v2/m14h3/creative-strip-off.png": "/scene/v2/m14aa/creative-strip-off.png",
+    "/scene/v2/m14h4/experience-strip-off.png": "/scene/v2/m14aa/experience-strip-off.png",
+}
+
+
+def crop_rect(full_url, moved=None):
+    """The crop scene-crops.ts serves a full-frame layer from: its own, or that of the path it was adopted at."""
+    full_url = {**MOVED, **(moved or {})}.get(full_url, full_url)
     m = re.search(re.escape(f'"{full_url}"') + r': \{"src": "([^"]+)", "x": (\d+), "y": (\d+), "w": (\d+), "h": (\d+)\}', CROPS)
     return m.group(1), tuple(int(v) for v in m.groups()[1:])
 
