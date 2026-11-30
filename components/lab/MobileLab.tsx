@@ -6,6 +6,7 @@ import { Monogram } from "@/components/ui/Monogram";
 import { ExperienceIcon, HomeIcon, ProjectsIcon, SendIcon, UserIcon } from "@/components/ui/icons";
 import { NAV_ITEMS, SITE, type NavIconName } from "@/data/site";
 import { getZone, type ZoneId } from "@/data/zones";
+import { LANDSCAPE_PHONE_QUERY } from "./landscape-dock";
 import { stationPanelId, useLabState } from "./LabState";
 import { RenderModeSelector, type RenderMode } from "./RenderModeSelector";
 import { StationIcon } from "./StationIcon";
@@ -30,10 +31,9 @@ import { StationIcon } from "./StationIcon";
  *                   selected station's panel opens as a sheet beside the station. The scene (Cinematic or Static
  *                   Lite) and its camera are unchanged. docs/m1.4l/ANDROID-ACCESSIBILITY-FIXES.md.
  *
- * Keep STATION_MODE_QUERY, LANDSCAPE_PHONE_QUERY and COMPACT_QUERY in step with globals.css.
+ * Keep STATION_MODE_QUERY, LANDSCAPE_PHONE_QUERY (landscape-dock.ts) and COMPACT_QUERY in step with globals.css.
  */
 export const STATION_MODE_QUERY = "(max-aspect-ratio: 5/4)";
-export const LANDSCAPE_PHONE_QUERY = "(max-width: 1023.98px) and (max-height: 500px) and (min-aspect-ratio: 5001/4000)";
 /** Where the dock is shown. */
 const DOCK_QUERY = `${STATION_MODE_QUERY}, ${LANDSCAPE_PHONE_QUERY}`;
 
@@ -60,11 +60,11 @@ export function LabStationDock() {
     if (!active || active === document.body || active.closest("[data-station-panel]")) buttons.current[was]?.focus({ preventScroll: true });
   }, [station]);
 
-  // The header's in-lab anchors point at in-scene elements, which station mode hides. There, "#lab-stations"
-  // (Projects, the skip link) goes to the dock and "#station-experience" (Experience) opens that station. Outside
-  // station mode the links behave as before.
+  // The header's in-lab anchors point at in-scene elements, which station mode hides and landscape phones (M1.4Z)
+  // leave out of the accessibility tree. Wherever the dock is shown, "#lab-stations" (Projects, the skip link) goes to
+  // the dock and "#station-experience" (Experience) opens that station. Elsewhere the links behave as before.
   useEffect(() => {
-    const mq = window.matchMedia(STATION_MODE_QUERY);
+    const mq = window.matchMedia(DOCK_QUERY);
     const onClick = (e: MouseEvent) => {
       if (!mq.matches || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
       const href = (e.target as Element | null)?.closest?.("a[href]")?.getAttribute("href");

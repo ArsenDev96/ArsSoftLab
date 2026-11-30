@@ -1,0 +1,247 @@
+{
+ "method": "physical phone, DevTools touch events (automation, not a finger)",
+ "steps": [
+  {
+   "name": "arimap: Back to the lab, 19 px above centre (box 23 px)",
+   "url": "/lab-v2?station=educational&project=arimap",
+   "station": "educational",
+   "project": "arimap",
+   "page": null,
+   "ok": true
+  },
+  {
+   "name": "arimap: browser Back",
+   "url": "/lab-v2/projects/arimap",
+   "station": null,
+   "project": null,
+   "page": "arimap",
+   "ok": true
+  },
+  {
+   "name": "arimap: Lab, 19 px below centre (box 30 px)",
+   "url": "/lab-v2",
+   "station": null,
+   "project": null,
+   "page": null,
+   "ok": true
+  },
+  {
+   "name": "arimap: brand, 19 px above centre (box 36 px)",
+   "url": "/",
+   "station": null,
+   "project": null,
+   "page": null,
+   "ok": true
+  },
+  {
+   "name": "arimap: browser Back",
+   "url": "/lab-v2/projects/arimap",
+   "station": null,
+   "project": null,
+   "page": "arimap",
+   "ok": true
+  },
+  {
+   "name": "arimap: footer Back to the lab, 19 px below centre",
+   "url": "/lab-v2?station=educational&project=arimap",
+   "station": "educational",
+   "project": "arimap",
+   "page": null,
+   "ok": true
+  },
+  {
+   "name": "armat: Back to the lab, 19 px above centre (box 23 px)",
+   "url": "/lab-v2?station=educational&project=armat",
+   "station": "educational",
+   "project": "armat",
+   "page": null,
+   "ok": true
+  },
+  {
+   "name": "armat: browser Back",
+   "url": "/lab-v2/projects/armat",
+   "station": null,
+   "project": null,
+   "page": "armat",
+   "ok": true
+  },
+  {
+   "name": "armat: Lab, 19 px below centre (box 30 px)",
+   "url": "/lab-v2",
+   "station": null,
+   "project": null,
+   "page": null,
+   "ok": true
+  },
+  {
+   "name": "armat: brand, 19 px above centre (box 36 px)",
+   "url": "/",
+   "station": null,
+   "project": null,
+   "page": null,
+   "ok": true
+  },
+  {
+   "name": "armat: browser Back",
+   "url": "/lab-v2/projects/armat",
+   "station": null,
+   "project": null,
+   "page": "armat",
+   "ok": true
+  },
+  {
+   "name": "armat: footer Back to the lab, 19 px below centre",
+   "url": "/lab-v2?station=educational&project=armat",
+   "station": "educational",
+   "project": "armat",
+   "page": null,
+   "ok": true
+  },
+  {
+   "name": "sqlorbit: Back to the lab, 19 px above centre (box 23 px)",
+   "url": "/lab-v2?station=engineering&project=sqlorbit",
+   "station": "engineering",
+   "project": "sqlorbit",
+   "page": null,
+   "ok": true
+  },
+  {
+   "name": "sqlorbit: browser Back",
+   "url": "/lab-v2/projects/sqlorbit",
+   "station": null,
+   "project": null,
+   "page": "sqlorbit",
+   "ok": true
+  },
+  {
+   "name": "sqlorbit: Lab, 19 px below centre (box 30 px)",
+   "url": "/lab-v2",
+   "station": null,
+   "project": null,
+   "page": null,
+   "ok": true
+  },
+  {
+   "name": "sqlorbit: brand, 19 px above centre (box 36 px)",
+   "url": "/",
+   "station": null,
+   "project": null,
+   "page": null,
+   "ok": true
+  },
+  {
+   "name": "sqlorbit: browser Back",
+   "url": "/lab-v2/projects/sqlorbit",
+   "station": null,
+   "project": null,
+   "page": "sqlorbit",
+   "ok": true
+  },
+  {
+   "name": "sqlorbit: footer Back to the lab, 19 px below centre",
+   "url": "/lab-v2?station=engineering&project=sqlorbit",
+   "station": "engineering",
+   "project": "sqlorbit",
+   "page": null,
+   "ok": true
+  },
+  {
+   "name": "tablerefresh: Back to the lab, 19 px above centre (box 23 px)",
+   "url": "/lab-v2?station=engineering&project=tablerefresh",
+   "station": "engineering",
+   "project": "tablerefresh",
+   "page": null,
+   "ok": true
+  },
+  {
+   "name": "tablerefresh: browser Back",
+   "url": "/lab-v2/projects/tablerefresh",
+   "station": null,
+   "project": null,
+   "page": "tablerefresh",
+   "ok": true
+  },
+  {
+   "name": "tablerefresh: Lab, 19 px below centre (box 30 px)",
+   "url": "/lab-v2",
+   "station": null,
+   "project": null,
+   "page": null,
+   "ok": true
+  },
+  {
+   "name": "tablerefresh: brand, 19 px above centre (box 36 px)",
+   "url": "/",
+   "station": null,
+   "project": null,
+   "page": null,
+   "ok": true
+  },
+  {
+   "name": "tablerefresh: browser Back",
+   "url": "/lab-v2/projects/tablerefresh",
+   "station": null,
+   "project": null,
+   "page": "tablerefresh",
+   "ok": true
+  },
+  {
+   "name": "tablerefresh: footer Back to the lab, 19 px below centre",
+   "url": "/lab-v2?station=engineering&project=tablerefresh",
+   "station": "engineering",
+   "project": "tablerefresh",
+   "page": null,
+   "ok": true
+  },
+  {
+   "name": "aziz: Back to the lab, 19 px above centre (box 23 px)",
+   "url": "/lab-v2?station=playground&project=aziz",
+   "station": "playground",
+   "project": "aziz",
+   "page": null,
+   "ok": true
+  },
+  {
+   "name": "aziz: browser Back",
+   "url": "/lab-v2/projects/aziz",
+   "station": null,
+   "project": null,
+   "page": "aziz",
+   "ok": true
+  },
+  {
+   "name": "aziz: Lab, 19 px below centre (box 30 px)",
+   "url": "/lab-v2",
+   "station": null,
+   "project": null,
+   "page": null,
+   "ok": true
+  },
+  {
+   "name": "aziz: brand, 19 px above centre (box 36 px)",
+   "url": "/",
+   "station": null,
+   "project": null,
+   "page": null,
+   "ok": true
+  },
+  {
+   "name": "aziz: browser Back",
+   "url": "/lab-v2/projects/aziz",
+   "station": null,
+   "project": null,
+   "page": "aziz",
+   "ok": true
+  },
+  {
+   "name": "aziz: footer Back to the lab, 19 px below centre",
+   "url": "/lab-v2?station=playground&project=aziz",
+   "station": "playground",
+   "project": "aziz",
+   "page": null,
+   "ok": true
+  }
+ ],
+ "failed": 0,
+ "errors": []
+}

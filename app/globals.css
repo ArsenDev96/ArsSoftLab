@@ -866,7 +866,8 @@ div:has(> .lab-camera) {
    there: the station dock, in one row along the bottom, selects the stations
    (the "Explore the Lab" cue it replaces is hidden), and the selected
    station's panel opens as the station sheet below the header, on the side
-   away from the station. Keep in step with LANDSCAPE_PHONE_QUERY (MobileLab). */
+   away from the station. Keep in step with LANDSCAPE_PHONE_QUERY
+   (components/lab/landscape-dock.ts). */
 @media (max-width: 1023.98px) and (max-height: 500px) and (min-aspect-ratio: 5001/4000) {
   [data-lab-mobile] {
     --lab-top: calc(60px + env(safe-area-inset-top, 0px));

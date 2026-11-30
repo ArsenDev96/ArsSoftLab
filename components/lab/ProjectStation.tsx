@@ -22,6 +22,8 @@ export interface ProjectStationProps {
   showIcon?: boolean;
   /** M1.4I.1E: false keeps the label still where its platform doesn't lift (/lab-v2 Engineering). */
   lifts?: boolean;
+  /** M1.4Z: false takes the title and chips out of the Tab order (landscape phones, where the dock replaces them). */
+  focusable?: boolean;
 }
 
 /**
@@ -42,7 +44,9 @@ export function ProjectStation({
   onHover,
   showIcon = true,
   lifts = true,
+  focusable = true,
 }: ProjectStationProps) {
+  const tabIndex = focusable ? undefined : -1;
   const titleId = `station-${zone.id}-title`;
   const listId = `station-${zone.id}-projects`;
   const { chips } = layout;
@@ -114,6 +118,7 @@ export function ProjectStation({
           type="button"
           aria-expanded={selected}
           aria-controls={stationPanelId(zone.id)}
+          tabIndex={tabIndex}
           onClick={onToggle}
           className={[
             "lab-station-title lab-copy-shadow lab-transition block cursor-pointer rounded-md font-[460] whitespace-nowrap",
@@ -141,6 +146,7 @@ export function ProjectStation({
               <button
                 type="button"
                 aria-pressed={pressed}
+                tabIndex={tabIndex}
                 onClick={() => onSelectProject(id)}
                 className={[
                   "lab-chip lab-transition flex cursor-pointer items-center rounded-full font-[380] whitespace-nowrap",

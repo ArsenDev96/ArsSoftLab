@@ -52,7 +52,8 @@ async function capture(origin, c) {
   const fp = await p.eval(FINGERPRINT);
   const arcade = await p.eval(`(() => { const a = document.querySelector("[data-arcade] canvas, canvas"); if (!a) return null; const r = a.getBoundingClientRect(); return [r.x, r.y, r.width, r.height].map(Math.round); })()`);
   const shot = await p.send("Page.captureScreenshot", { format: "png" });
-  await p.send("Browser.close").catch(() => {});
+  // Chrome can close the socket before it answers Browser.close; don't wait for that answer for ever (M1.4Z final).
+  await Promise.race([p.send("Browser.close").catch(() => {}), sleep(2000)]);
   return { fp, arcade, shot: shot.data };
 }
 

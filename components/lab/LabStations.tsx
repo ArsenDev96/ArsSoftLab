@@ -1,9 +1,10 @@
 "use client";
 
-import { Fragment } from "react";
+import { Fragment, useRef } from "react";
 import { LAB_ZONES, type ZoneId } from "@/data/zones";
 import { sceneRect, type ScenePoint } from "@/lib/scene";
 import { useLabState } from "./LabState";
+import { useLandscapeDock } from "./landscape-dock";
 import { ProjectStation } from "./ProjectStation";
 import { hasStationLayer, hotspotBox, hotspotClip, STATION_LAYOUT, type HotspotShape } from "./scene-layout";
 
@@ -88,9 +89,13 @@ interface LabStationsProps {
  */
 export function LabStations({ hideIcons = [], hotspots = {}, bridges = {}, stillLabels = [] }: LabStationsProps = {}) {
   const { station, project, hover, selectStation, toggleStation, toggleProject } = useLabState();
+  // M1.4Z: on landscape phones the dock is the stations' control; the labels here stay visible and tappable but are
+  // hidden from assistive technology and the Tab order, so the stations aren't exposed twice (useLandscapeDock).
+  const root = useRef<HTMLDivElement>(null);
+  const docked = useLandscapeDock(root);
 
   return (
-    <div id="lab-stations" className="absolute inset-0">
+    <div id="lab-stations" ref={root} aria-hidden={docked || undefined} className="absolute inset-0">
       {/* Compositing anchor: an always-transparent screen-blend layer. Up to
           M1.2.2 the hotspot glows carried mix-blend-mode, which makes Chrome
           render this layer as a separate blended surface; the chips'
@@ -155,6 +160,7 @@ export function LabStations({ hideIcons = [], hotspots = {}, bridges = {}, still
           onSelectProject={toggleProject}
           showIcon={!hideIcons.includes(zone.id)}
           lifts={!stillLabels.includes(zone.id)}
+          focusable={!docked}
         />
       ))}
     </div>
