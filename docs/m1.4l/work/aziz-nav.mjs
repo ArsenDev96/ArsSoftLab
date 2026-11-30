@@ -37,7 +37,8 @@ const FACTS = "Status: Available on Google Play | Release: Version 1.0.0 on Goog
 const STACK = "Expo | React Native | TypeScript | Expo Router | React Native Reanimated | AsyncStorage | EAS Build";
 const TERMS = ["Wrong Answer Only", "Same Answer", "Act It!", "Game rules", "Content", "Release"];
 
-// 1. Deep link in the lab: AZIZ's Open project is a link to the page; the other pages keep theirs; Wallpapers keeps "Coming soon".
+// 1. Deep link in the lab: AZIZ's Open project is a link to the page; the other pages keep theirs (Wallpapers too, since
+//    M1.5B); Koreez keeps "Coming soon".
 {
   const page = await launch(); watch(page);
   await page.goto(`${BASE}/lab-v2?station=playground&project=aziz`); await hideOverlay(page);
@@ -47,10 +48,14 @@ const TERMS = ["Wrong Answer Only", "Same Answer", "Act It!", "Game rules", "Con
   await page.goto(`${BASE}/lab-v2?station=educational&project=arimap`); await hideOverlay(page);
   await until(page, `!!${openLink("arimap")}`);
   check("lab-v2: AriMap's Open project still links to its page", (await page.eval(`${openLink("arimap")}.getAttribute("href")`)) === "/lab-v2/projects/arimap");
+  // M1.5B: Wallpapers has its page now; Koreez is the project without one, and keeps "Coming soon".
   await page.goto(`${BASE}/lab-v2?station=creative&project=wallpapers`); await hideOverlay(page);
-  await until(page, `!!document.querySelector('[data-open-row="wallpapers"]')`);
-  const wp = await page.eval(`(() => { const r = document.querySelector('[data-open-row="wallpapers"]'); return { link: !!r.querySelector("a"), disabled: r.querySelector("button")?.getAttribute("aria-disabled"), soon: r.textContent.includes("Coming soon") }; })()`);
-  check("lab-v2: a project without a page (Wallpapers) keeps the disabled Coming soon action", !wp.link && wp.disabled === "true" && wp.soon, JSON.stringify(wp));
+  await until(page, `!!document.querySelector('[data-open-row="wallpapers"] a[data-open-project="wallpapers"]')`);
+  check("lab-v2: Wallpapers' Open project links to its page (M1.5B)", (await page.eval(`document.querySelector('[data-open-row="wallpapers"] a[data-open-project="wallpapers"]')?.getAttribute("href") ?? null`)) === "/lab-v2/projects/wallpapers");
+  await page.goto(`${BASE}/lab-v2?station=experience&project=koreez`); await hideOverlay(page);
+  await until(page, `!!document.querySelector('[data-open-row="koreez"]')`);
+  const wp = await page.eval(`(() => { const r = document.querySelector('[data-open-row="koreez"]'); return { link: !!r.querySelector("a"), disabled: r.querySelector("button")?.getAttribute("aria-disabled"), soon: r.textContent.includes("Coming soon") }; })()`);
+  check("lab-v2: a project without a page (Koreez) keeps the disabled Coming soon action", !wp.link && wp.disabled === "true" && wp.soon, JSON.stringify(wp));
   await page.close();
 }
 
@@ -183,7 +188,7 @@ for (const view of ["render=lite", "render=lite&floor=original", "floor=approved
 }
 
 // 6. Unknown or unapproved slugs are 404s; view parameters are validated.
-for (const [p, want] of [[PAGE, 200], ["/lab-v2/projects/arimap", 200], ["/lab-v2/projects/armat", 200], ["/lab-v2/projects/sqlorbit", 200], ["/lab-v2/projects/tablerefresh", 200], ["/lab-v2/projects/wallpapers", 404], ["/lab-v2/projects/koreez", 404], ["/lab-v2/projects/nope", 404], ["/projects/aziz", 404]]) {
+for (const [p, want] of [[PAGE, 200], ["/lab-v2/projects/arimap", 200], ["/lab-v2/projects/armat", 200], ["/lab-v2/projects/sqlorbit", 200], ["/lab-v2/projects/tablerefresh", 200], ["/lab-v2/projects/wallpapers", 200], ["/lab-v2/projects/koreez", 404], ["/lab-v2/projects/nope", 404], ["/projects/aziz", 404]]) {
   const r = await fetch(BASE + p);
   check(`${p} -> ${want}`, r.status === want, String(r.status));
 }

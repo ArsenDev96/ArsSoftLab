@@ -1,6 +1,7 @@
 PASS  lab-v2 deep link: AriMap Open project links to its page  (/lab-v2/projects/arimap)
 PASS  lab-v2: Armat's Open project now links to its page  (/lab-v2/projects/armat)
-PASS  lab-v2: a project without a page (Wallpapers) keeps the disabled Coming soon action  ({"link":false,"disabled":"true","soon":true})
+PASS  lab-v2: Wallpapers' Open project links to its page (M1.5B)
+PASS  lab-v2: a project without a page (Koreez) keeps the disabled Coming soon action  ({"link":false,"disabled":"true","soon":true})
 PASS  Open project opens /lab-v2/projects/arimap with a client-side navigation  ({"marker":true,"h1":"AriMap","scene":false,"scroll":"auto","title":"AriMap — Lab v2 (experimental)"})
 PASS  the project page does not keep the lab scene mounted, and scrolls
 PASS  five screenshots load, each with a description and its own proportions  ([{"ok":true,"alt":true,"ratio":true},{"ok":true,"alt":true,"ratio":true},{"ok":true,"alt":true,"ratio":true},{"ok":true,"alt":true,"ratio":true},{"ok":true,"alt":true,"ratio":true}])
@@ -17,11 +18,11 @@ PASS  floor=approved: kept to the page and back  (/lab-v2/projects/arimap?floor=
 PASS  /lab-v2/projects/arimap -> 200  (200)
 PASS  /lab-v2/projects/armat -> 200  (200)
 PASS  /lab-v2/projects/aziz -> 200  (200)
-PASS  /lab-v2/projects/wallpapers -> 404  (404)
+PASS  /lab-v2/projects/wallpapers -> 200  (200)
 PASS  /lab-v2/projects/koreez -> 404  (404)
 PASS  /lab-v2/projects/nope -> 404  (404)
 PASS  /projects/arimap -> 404  (404)
-PASS  unknown view values are dropped from every lab link  (/lab-v2 /lab-v2#lab-stations /lab-v2#station-experience /lab-v2#lab-intro /lab-v2 /lab-v2?station=educational&amp;project=arimap /lab-v2/projects/armat /lab-v2?station=educational&amp;project=arimap)
+PASS  unknown view values are dropped from every lab link  (/lab-v2 /lab-v2#lab-stations /lab-v2?station=experience /lab-v2#lab-intro /lab-v2 /lab-v2?station=educational&amp;project=arimap /lab-v2/projects/armat /lab-v2?station=educational&amp;project=arimap)
 PASS  Tab order reaches skip link, Back to the lab and the related project  (Skip to content | Arsen ManukyanSoftware Engineer | Lab | Projects | Experience | About | Ctrl K | Let’s Talk | Back to the lab | (view full size) | (view full size) | (view full size) | (view full size) | (view full size) | Open Armat | Back to the lab | (body) | Skip to content | Arsen ManukyanSoftware Engineer | Lab)
 PASS  every focused control shows the focus ring  (all)
 PASS  reduced motion: no animations, no transitions on links  ({"anims":0,"tr":"0s"})
@@ -29,4 +30,4 @@ PASS  /: AriMap's Open project is still disabled with Coming soon  ({"link":fals
 PASS  /: header navigation unchanged  (/ #lab-stations #station-experience #lab-intro)
 PASS  no console errors or exceptions
 
-30 passed, 0 failed
+31 passed, 0 failed

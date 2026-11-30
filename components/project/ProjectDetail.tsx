@@ -149,6 +149,8 @@ export function ProjectDetail({ project, view }: { project: Project & { detail: 
             <Facts detail={detail} />
           </header>
 
+          {detail.statement ? <Statement statement={detail.statement} /> : null}
+
           {sections.map((s, i) => (
             <Section key={s.id} id={s.id} index={i + 1} title={s.title} wide={s.wide}>
               {s.body}
@@ -303,8 +305,148 @@ function Section({
   );
 }
 
+/**
+ * M1.5B: a project's statement under the hero, set large, one line per row: the first lines light and muted, the last
+ * heavier in the heading colour. The lines rise into place once, only when the visitor allows motion (otherwise they
+ * are simply there); nothing else on the page moves.
+ */
+const STATEMENT_CSS =
+  "@media (prefers-reduced-motion: no-preference){" +
+  ".project-statement-line{animation:project-statement-rise 900ms cubic-bezier(0.2,0.7,0.2,1) both;animation-delay:calc(var(--line) * 160ms + 120ms)}" +
+  "@keyframes project-statement-rise{from{opacity:0;transform:translateY(0.3em)}to{opacity:1;transform:none}}}";
+
+function Statement({ statement }: { statement: NonNullable<Detail["statement"]> }) {
+  const last = statement.lines.length - 1;
+  return (
+    <div data-project-statement="" className="border-t border-white/[0.08] py-14 lg:py-24">
+      <style>{STATEMENT_CSS}</style>
+      {statement.label ? (
+        <p className="flex items-center gap-3 text-[12px] leading-none font-medium tracking-[0.26em] text-amber-glow uppercase">
+          <span aria-hidden="true" className="block h-px w-6 bg-amber-glow/70" />
+          {statement.label}
+        </p>
+      ) : null}
+      <p className="mt-8 max-w-[15ch] text-[clamp(2.5rem,7vw,6rem)] leading-[1] tracking-[-0.035em] sm:max-w-none lg:mt-10">
+        {statement.lines.map((line, i) => (
+          <span
+            key={line}
+            style={{ ["--line" as string]: i }}
+            className={`project-statement-line block ${i === last ? "mt-[0.12em] font-[680] text-lab-heading" : "font-[260] text-lab-muted"}`}
+          >
+            {line}
+            {i < last ? " " : null}
+          </span>
+        ))}
+      </p>
+    </div>
+  );
+}
+
+type SectionItem = NonNullable<NonNullable<Detail["sections"]>[number]["items"]>[number];
+
+/** M1.5B: the term of a `cards` item, in its typographic `look` (a heading of the card). */
+function CardTerm({ item }: { item: SectionItem }) {
+  switch (item.look) {
+    case "letterbox":
+      return (
+        <h3 className="w-full border-y border-white/[0.16] py-[18px] text-center text-[14px] leading-snug font-[420] tracking-[0.34em] text-lab-heading uppercase">
+          {item.term}
+        </h3>
+      );
+    case "heavy":
+      return <h3 className="text-[clamp(1.85rem,3.1vw,2.5rem)] leading-[0.96] font-[800] tracking-[-0.04em] text-lab-heading">{item.term}</h3>;
+    case "quiet":
+      return (
+        <h3 className="flex items-baseline gap-3 text-[19px] leading-snug font-[250] tracking-[0.02em] text-lab-text lowercase">
+          {item.term}
+          <span aria-hidden="true" className="block size-1 shrink-0 translate-y-[-0.2em] rounded-full bg-amber-glow" />
+        </h3>
+      );
+    case "symbol":
+      return (
+        <h3 className="flex items-center gap-4 text-[22px] leading-tight font-[400] tracking-[-0.01em] text-lab-heading">
+          <span
+            aria-hidden="true"
+            className="block size-9 shrink-0 rounded-full bg-[radial-gradient(circle_at_70%_36%,transparent_0_47%,rgb(255_197_108)_48%)] drop-shadow-[0_0_10px_rgb(255_197_108/0.35)]"
+          />
+          {item.term}
+        </h3>
+      );
+    default:
+      return <h3 className="text-[22px] leading-tight font-[460] text-lab-heading">{item.term}</h3>;
+  }
+}
+
+/** M1.5B: `cards`: two across from 640 px, each a numbered card with its term in its own look and a line under it. */
+function Cards({ items }: { items: SectionItem[] }) {
+  return (
+    <ul className="grid gap-5 sm:grid-cols-2">
+      {items.map((item, i) => (
+        <li
+          key={item.term ?? item.text}
+          className="flex flex-col rounded-2xl bg-[linear-gradient(180deg,rgb(255_255_255/0.04),rgb(255_255_255/0.012))] p-6 shadow-[inset_0_0_0_1px_rgb(255_255_255/0.09)] sm:p-7"
+        >
+          <span aria-hidden="true" className="text-[12px] leading-none tracking-[0.2em] text-amber tabular-nums">
+            {String(i + 1).padStart(2, "0")}
+          </span>
+          <div className="mt-6 flex min-h-[96px] items-center lg:min-h-[112px]">
+            <CardTerm item={item} />
+          </div>
+          <p className="mt-5 text-[16px] leading-[1.55] text-lab-muted">{item.text}</p>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+/** M1.5B: a `timeline` stage's marker: filled (exists), half filled (under way) or an outline (planned). */
+const STATE_MARK: Record<NonNullable<SectionItem["state"]>, string> = {
+  done: "bg-amber shadow-[0_0_10px_rgb(244_162_76/0.6)]",
+  current: "bg-[linear-gradient(90deg,rgb(244_162_76)_50%,transparent_50%)] shadow-[inset_0_0_0_1.5px_rgb(244_162_76)]",
+  planned: "shadow-[inset_0_0_0_1.5px_rgb(255_255_255/0.4)]",
+};
+
+/**
+ * M1.5B: `timeline`: the stages in order, joined by a hairline: across from 768 px, one under another below. Each stage's
+ * term says its state in words; the marker repeats it in shape, never in colour alone.
+ */
+function Timeline({ items }: { items: SectionItem[] }) {
+  return (
+    <ol className="grid md:grid-cols-3 md:gap-8">
+      {items.map((item, i) => (
+        <li key={item.term ?? item.text} className="relative pb-9 pl-10 last:pb-0 md:pb-0 md:pl-0 md:pt-11">
+          {i < items.length - 1 ? (
+            <span
+              aria-hidden="true"
+              className="absolute top-6 bottom-0 left-[7px] w-px bg-white/[0.14] md:top-[7px] md:right-[-2rem] md:bottom-auto md:left-7 md:h-px md:w-auto"
+            />
+          ) : null}
+          <span aria-hidden="true" className={`absolute top-[3px] left-0 block size-4 rounded-full md:top-0 ${STATE_MARK[item.state ?? "planned"]}`} />
+          {item.term ? <h3 className="text-[18px] leading-tight font-[460] text-lab-heading">{item.term}</h3> : null}
+          <p className="mt-2.5 text-[16px] leading-[1.55] text-lab-muted">{item.text}</p>
+        </li>
+      ))}
+    </ol>
+  );
+}
+
 /** An extra text section (M1.4L.3B): paragraphs, then a short list whose items may lead with a term. */
 function TextSection({ section }: { section: NonNullable<Detail["sections"]>[number] }) {
+  if (section.variant && section.items?.length) {
+    // M1.5B: cards and timelines take the content column's full width; their paragraphs keep the reading measure.
+    return (
+      <div>
+        {section.paragraphs?.map((p, i) => (
+          <p key={p} className={`max-w-[760px] text-[17px] leading-[1.65] text-lab-muted ${i > 0 ? "mt-5" : ""}`}>
+            {p}
+          </p>
+        ))}
+        <div className={section.paragraphs?.length ? "mt-10" : undefined}>
+          {section.variant === "cards" ? <Cards items={section.items} /> : <Timeline items={section.items} />}
+        </div>
+      </div>
+    );
+  }
   return (
     <div className="max-w-[760px]">
       {section.paragraphs?.map((p, i) => (

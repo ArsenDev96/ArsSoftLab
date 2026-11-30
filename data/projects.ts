@@ -67,7 +67,13 @@ export interface ProjectSection {
   title: string;
   paragraphs?: string[];
   /** A short list; each item may lead with a term. */
-  items?: { term?: string; text: string }[];
+  items?: ProjectSectionItem[];
+  /**
+   * M1.5B: how the items are laid out. Default: a list. `cards`: a grid of cards, each term set large in its own `look`.
+   * `timeline`: the items as stages in order, each marked with its `state` (what exists, what is under way, what is
+   * planned), so a page can say plainly where a project stands.
+   */
+  variant?: "cards" | "timeline";
   /**
    * Show the project's screenshots in this section (instead of a section of their own): under its text at full
    * width, or, for a section with no paragraphs or items (M1.4L.4B), as its content.
@@ -77,9 +83,28 @@ export interface ProjectSection {
   after?: "overview" | "contributions" | "stack";
 }
 
+/** An item of a section's list. */
+export interface ProjectSectionItem {
+  term?: string;
+  text: string;
+  /**
+   * M1.5B, `cards` only: a typographic treatment for the card's term: `letterbox` (wide caps between two rules, like a
+   * film frame), `heavy` (large and dense), `quiet` (light, small, lowercase, with room around it), `symbol` (a small
+   * eclipse mark beside it). Type only: no image stands for content.
+   */
+  look?: "letterbox" | "heavy" | "quiet" | "symbol";
+  /** M1.5B, `timeline` only: `done` (exists), `current` (under way) or `planned` (not started). */
+  state?: "done" | "current" | "planned";
+}
+
 export interface ProjectDetail {
   /** Short value proposition under the project name. */
   tagline: string;
+  /**
+   * M1.5B: a short statement set large across the page under the hero, line by line: the project's idea in its own
+   * words, for a project whose subject is words and images. Text only, read in order.
+   */
+  statement?: { lines: string[]; label?: string };
   /**
    * The page's Overview, as paragraphs written by the owner. Without it the
    * Overview shows the project's one-sentence lab summary.
@@ -563,7 +588,82 @@ export const PROJECTS: Record<ProjectId, Project> = {
     name: "Wallpapers",
     slug: "wallpapers",
     zone: "creative",
-    summary: "A collection of message-driven wallpapers combining typography, visual storytelling, and design.",
+    // M1.5B: the owner's summary for the concept stage (was "A collection of message-driven wallpapers combining
+    // typography, visual storytelling, and design."). Shown wherever the project is selected, the homepage included.
+    summary: "A message-led wallpaper collection in design.",
+    // M1.5B: a concept-stage presentation, approved by the owner (docs/m1.5b/WALLPAPERS-PRESENTATION.md). Built only
+    // from the positioning and visual directions given for M1.5B and the owner decisions in
+    // docs/m1.4l/WALLPAPERS-CONTENT-AUDIT.md. No artwork has been verified, so there are no images, no collection
+    // section and no counts; the app is described as planned. Platforms, links and a related project are left out
+    // until confirmed.
+    detail: {
+      tagline: "Wallpapers that speak to you.",
+      statement: {
+        label: "The principle",
+        lines: ["The image doesn't decorate the words.", "It says them too."],
+      },
+      overview: [
+        "Wallpapers is a collection of phone wallpapers in the making, each one built around a short message. It's the screen you look at more than any other, so it might as well say something worth reading.",
+        "The words come first, and everything else serves them. Image, type and composition are chosen to carry the same feeling as the message, so the two read as one statement rather than a quotation laid over a picture.",
+        "The project is in its design stage: the direction is set, the first wallpapers are being made, and a mobile app is planned.",
+      ],
+      category: "Creative / Visual design",
+      role: "Creator & Designer",
+      status: "In design",
+      languages: ["English"],
+      sections: [
+        {
+          id: "direction",
+          title: "Creative direction",
+          paragraphs: ["Four directions shape the collection. Each is a different way for an image to say what its message says."],
+          variant: "cards",
+          items: [
+            {
+              term: "Cinematic storytelling",
+              text: "A single frame that suggests a scene before and after it, so the message lands like a line of dialogue.",
+              look: "letterbox",
+            },
+            {
+              term: "Bold editorial typography",
+              text: "Type set like a magazine cover: large, confident and part of the composition, never a caption beneath it.",
+              look: "heavy",
+            },
+            {
+              term: "Minimalist emotional design",
+              text: "Few elements and a lot of space, so one quiet line has room to be felt.",
+              look: "quiet",
+            },
+            {
+              term: "Surreal and symbolic imagery",
+              text: "Unexpected images and visual metaphors that give a message a second layer of meaning.",
+              look: "symbol",
+            },
+          ],
+        },
+        {
+          id: "vision",
+          title: "Product vision",
+          paragraphs: [
+            "The collection comes first. A mobile app is planned to carry it to the screen it's designed for: the phone in your hand.",
+          ],
+          items: [
+            { term: "Format", text: "Portrait, 9:20, designed at 1440 × 3200 px for today's phone screens." },
+            { term: "Moods", text: "Emotional, motivational, philosophical, funny, bold and personal." },
+            { term: "Language", text: "English first." },
+          ],
+        },
+        {
+          id: "status",
+          title: "Project status",
+          variant: "timeline",
+          items: [
+            { term: "Defined", text: "The idea, the principle, the four visual directions, the format and the moods.", state: "done" },
+            { term: "In progress", text: "The wallpapers themselves. Finished pieces will appear here once they're complete.", state: "current" },
+            { term: "Planned", text: "A mobile app for the collection.", state: "planned" },
+          ],
+        },
+      ],
+    },
   },
   koreez: {
     id: "koreez",
