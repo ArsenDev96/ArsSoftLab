@@ -36,6 +36,8 @@ M1.4AB: M1.4AA had replaced the originals in place, against M1.4R's cache rule (
 day in production). The approved overlays now live at m14aa/creative-strip-off.png and m14aa/experience-strip-off.png
 (crops m14i2/m14aa-*.png), referenced from CreativeV2 and ExperienceV2; the originals, this script's input, are back at
 m14h3/ and m14h4/ byte for byte as before M1.4AA.
+M1.4AC: Experience's unpowered strip is now m14ac/experience-strip-off.png (scripts/m14ac-stone-refine.py); this
+script's Experience overlay stays at m14aa/, unreferenced, and crop_rect finds its crop as m14i2-crop.py made it.
 
     python scripts/m14aa-strip-off.py
 """
@@ -112,7 +114,16 @@ def crop_rect(full_url, moved=None):
     """The crop scene-crops.ts serves a full-frame layer from: its own, or that of the path it was adopted at."""
     full_url = {**MOVED, **(moved or {})}.get(full_url, full_url)
     m = re.search(re.escape(f'"{full_url}"') + r': \{"src": "([^"]+)", "x": (\d+), "y": (\d+), "w": (\d+), "h": (\d+)\}', CROPS)
-    return m.group(1), tuple(int(v) for v in m.groups()[1:])
+    if m:
+        return m.group(1), tuple(int(v) for v in m.groups()[1:])
+    # M1.4AC: a layer superseded at a newer path is no longer in scene-crops.ts. Its crop is where scripts/m14i2-crop.py
+    # put it: the alpha's bounding box widened by 2 px, named after its path.
+    a = np.asarray(Image.open(ROOT / "public" / full_url.strip("/")))[..., 3]
+    ys, xs = np.nonzero(a)
+    x0, y0 = max(int(xs.min()) - 2, 0), max(int(ys.min()) - 2, 0)
+    x1, y1 = min(int(xs.max()) + 3, a.shape[1]), min(int(ys.max()) + 3, a.shape[0])
+    d, f = full_url.strip("/").split("/")[-2:]
+    return f"/scene/v2/m14i2/{d}-{f}", (x0, y0, x1 - x0, y1 - y0)
 
 
 def main():

@@ -44,10 +44,11 @@ import { cycleCss, cycleReducedCss } from "./station-cycle";
 const M14H4 = "/scene/v2/m14h4";
 const M14F = "/scene/v2/m14f";
 /**
- * M1.4AA's repaired unpowered strip, under its own path (moved there in M1.4AB: files under /scene/v2 are cached for a
- * day in production and never replaced in place, M1.4R); the original is back at m14h4/experience-strip-off.png.
+ * M1.4AC's unpowered strip (0.18 darker than the stone, and the edge cover that keeps the lit LED row from showing
+ * under it; scripts/m14ac-stone-refine.py), under its own path: files under /scene/v2 are cached for a day in
+ * production and never replaced in place (M1.4R). M1.4AA's version stays at m14aa/, the original at m14h4/.
  */
-const M14AA = "/scene/v2/m14aa";
+const M14AC = "/scene/v2/m14ac";
 const ID = "experience";
 const ON = `:is([data-lab-hover="${ID}"],[data-lab-selected="${ID}"])`;
 
@@ -254,7 +255,7 @@ function Station({ lite }: { lite: boolean }) {
       {/* The strips: unpowered ahead of each front (PowerPart, the established fronts), a pulse riding it. */}
       {STRIP_PARTS.map((k) => (
         <PowerPart key={`off-${k}`} id={ID} index={k} side="dim" className="exp-rise">
-          <Frame src={`${M14AA}/experience-strip-off.png`} box={PLATFORM_POWER[ID].parts[k].box} />
+          <Frame src={`${M14AC}/experience-strip-off.png`} box={PLATFORM_POWER[ID].parts[k].box} />
         </PowerPart>
       ))}
       {lite ? null : STRIP_PARTS.map((k) => <Pulse key={`pulse-${k}`} index={k} />)}

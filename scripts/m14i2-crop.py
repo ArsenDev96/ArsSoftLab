@@ -43,7 +43,7 @@ SOURCES = [
     "/scene/v2/m14e/fg-plant.png",
     # Engineering
     "/scene/v2/m14h1/engineering-strip-floor.png",
-    "/scene/v2/m14ab/engineering-strip-off.png",  # M1.4AB (was m14h1/)
+    "/scene/v2/m14ac/engineering-strip-off.png",  # M1.4AC (M1.4AB: m14ab/; was m14h1/)
     "/scene/v2/m14h1/engineering-strip-light.png",
     "/scene/v2/m14h1/engineering-screen-bars.png",
     "/scene/v2/m14h1/engineering-chart.png",
@@ -87,7 +87,7 @@ SOURCES = [
     "/scene/v2/m14j4/experience-floor-rest.png",
     "/scene/v2/m14j4/experience-floor-lit-rest.png",
     # Experience
-    "/scene/v2/m14aa/experience-strip-off.png",  # M1.4AA, moved in M1.4AB (was m14h4/)
+    "/scene/v2/m14ac/experience-strip-off.png",  # M1.4AC (M1.4AA: m14aa/; was m14h4/)
     "/scene/v2/m14h4/experience-strip-light.png",
     "/scene/v2/m14h4/experience-standby.png",
     "/scene/v2/m14h4/experience-floor.png",

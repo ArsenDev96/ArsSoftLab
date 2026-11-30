@@ -1,0 +1,143 @@
+{
+ "cand vs final rest": {
+  "engineering_px": 0,
+  "experience_px": 0,
+  "elsewhere_px": 0,
+  "elsewhere_max": 0,
+  "elsewhere_bbox": null
+ },
+ "cand vs final hover-engineering": {
+  "engineering_px": 0,
+  "experience_px": 0,
+  "elsewhere_px": 0,
+  "elsewhere_max": 0,
+  "elsewhere_bbox": null
+ },
+ "cand vs final hover-experience": {
+  "engineering_px": 0,
+  "experience_px": 0,
+  "elsewhere_px": 0,
+  "elsewhere_max": 0,
+  "elsewhere_bbox": null
+ },
+ "cand vs final hover-educational": {
+  "engineering_px": 0,
+  "experience_px": 0,
+  "elsewhere_px": 67,
+  "elsewhere_max": 1,
+  "elsewhere_bbox": [
+   685,
+   487,
+   1116,
+   512
+  ]
+ },
+ "cand vs final hover-playground": {
+  "engineering_px": 0,
+  "experience_px": 0,
+  "elsewhere_px": 0,
+  "elsewhere_max": 0,
+  "elsewhere_bbox": null
+ },
+ "cand vs final hover-creative": {
+  "engineering_px": 0,
+  "experience_px": 0,
+  "elsewhere_px": 0,
+  "elsewhere_max": 0,
+  "elsewhere_bbox": null
+ },
+ "base vs final rest": {
+  "engineering_px": 2620,
+  "experience_px": 4213,
+  "elsewhere_px": 0,
+  "elsewhere_max": 0,
+  "elsewhere_bbox": null
+ },
+ "base vs final hover-engineering": {
+  "engineering_px": 0,
+  "experience_px": 4213,
+  "elsewhere_px": 0,
+  "elsewhere_max": 0,
+  "elsewhere_bbox": null
+ },
+ "base vs final hover-experience": {
+  "engineering_px": 2620,
+  "experience_px": 0,
+  "elsewhere_px": 2,
+  "elsewhere_max": 1,
+  "elsewhere_bbox": [
+   1125,
+   687,
+   1125,
+   688
+  ]
+ },
+ "base vs final hover-educational": {
+  "engineering_px": 2620,
+  "experience_px": 4213,
+  "elsewhere_px": 66,
+  "elsewhere_max": 1,
+  "elsewhere_bbox": [
+   685,
+   487,
+   1116,
+   505
+  ]
+ },
+ "base vs final hover-playground": {
+  "engineering_px": 2620,
+  "experience_px": 4213,
+  "elsewhere_px": 0,
+  "elsewhere_max": 0,
+  "elsewhere_bbox": null
+ },
+ "base vs final hover-creative": {
+  "engineering_px": 2620,
+  "experience_px": 4213,
+  "elsewhere_px": 0,
+  "elsewhere_max": 0,
+  "elsewhere_bbox": null
+ },
+ "lite-base vs lite-final rest": {
+  "engineering_px": 2620,
+  "experience_px": 4213,
+  "elsewhere_px": 0,
+  "elsewhere_max": 0,
+  "elsewhere_bbox": null
+ },
+ "lite-base vs lite-final hover-engineering": {
+  "engineering_px": 0,
+  "experience_px": 4213,
+  "elsewhere_px": 0,
+  "elsewhere_max": 0,
+  "elsewhere_bbox": null
+ },
+ "lite-base vs lite-final hover-experience": {
+  "engineering_px": 2620,
+  "experience_px": 0,
+  "elsewhere_px": 0,
+  "elsewhere_max": 0,
+  "elsewhere_bbox": null
+ },
+ "lite-base vs lite-final hover-educational": {
+  "engineering_px": 2620,
+  "experience_px": 4213,
+  "elsewhere_px": 0,
+  "elsewhere_max": 0,
+  "elsewhere_bbox": null
+ },
+ "lite-base vs lite-final hover-playground": {
+  "engineering_px": 2620,
+  "experience_px": 4213,
+  "elsewhere_px": 0,
+  "elsewhere_max": 0,
+  "elsewhere_bbox": null
+ },
+ "lite-base vs lite-final hover-creative": {
+  "engineering_px": 2620,
+  "experience_px": 4213,
+  "elsewhere_px": 0,
+  "elsewhere_max": 0,
+  "elsewhere_bbox": null
+ }
+}

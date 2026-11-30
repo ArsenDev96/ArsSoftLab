@@ -1,7 +1,7 @@
 {
   "$comment": "Lite flattened scene (LabSceneStatic): the six images in public/scene/static-lite/, baked from the layered Lite scene. Written by scripts/static-lite/bake.py (assets) and check.mjs --write (sources, commit). Do not edit by hand.",
   "source": {
-    "commit": "dc36d2a3c96a3a282ed3335cafb6239fe7e0c1fa",
+    "commit": "1d015783d1dda6efae22c0af7983e4a36e3742a1",
     "renderer": "layered Lite scene, /lab-v2?render=lite&lite=layered (development only), untoned floor, at rest and with each station hovered",
     "viewport": "1672x941",
     "bakedOn": "2026-11-30",
@@ -9,12 +9,12 @@
   },
   "assets": {
     "plate.webp": {
-      "sha256": "0b5613f435e24493f2f2d5d240b01077a73cf9bf9f80777a7dc4d18f984e283f",
-      "bytes": 1657360
+      "sha256": "e1f8bae1ce6306e40646ab8a4caa1ed0f8386153d43b6108b9aa382ec7f68484",
+      "bytes": 1657662
     },
     "on-engineering.webp": {
-      "sha256": "36fd5b8844c38d124407b577ce404fa8ef82f3263d03a68832bc1d34cfeb64d5",
-      "bytes": 171296,
+      "sha256": "36f7c0502193e9f4d12eb8f1d57bb45f4a2251130cc07212b031772372482da8",
+      "bytes": 171446,
       "box": {
         "x": 238,
         "y": 390,
@@ -53,8 +53,8 @@
       }
     },
     "on-experience.webp": {
-      "sha256": "131240db6a6815fe5341e490f01126cceecbc627c44ea09ce445b2ee4e70f662",
-      "bytes": 275238,
+      "sha256": "26ef499efa0a70d67cae6cf294bca0f6ba144f383148197253a48ad3dc93b30d",
+      "bytes": 275384,
       "box": {
         "x": 958,
         "y": 567,
@@ -73,9 +73,9 @@
     "components/lab/EnergySurge.tsx": "6996416c5547ed57445c80cde1daaddf791a0589c376d2009fcc6c4c9570e2a5",
     "components/lab/EngineeringLift.tsx": "1c3aa341fbed6e95b10d4214dc7e3c18957e87783e545d608e89c53776e54ae7",
     "components/lab/EngineeringScreen.tsx": "1597a805397929ecb1fc357b33b481397dea246baaade0cdd6ce03393212df99",
-    "components/lab/EngineeringV2.tsx": "8666646e633f4f562d382d71fb27fd61dfdc288df73b2077334cbc75f92d4ca5",
+    "components/lab/EngineeringV2.tsx": "78c14feea785ecb74b4d1b8e393de482a63de3cf4a334b37fa0e2f8e525a50aa",
     "components/lab/ExperienceLift.tsx": "4706b9372ba951da66c5029ae7239552ee903020a7bceb58a80af09e2fdc5ecf",
-    "components/lab/ExperienceV2.tsx": "d3b1d38fb2e55583320208927438014757bbbf28d8757a8d80149f30204bd4cf",
+    "components/lab/ExperienceV2.tsx": "d820c3222bf657ab0a20ab02a2b3f0988047b18210a56403f11d094f258bdebe",
     "components/lab/LabScene.tsx": "066c915a307a04d7f291c1e630426fa74d8342957f0c4af0430c054803ad88be",
     "components/lab/MaskedLight.tsx": "e8003fd2469f1cec267d63d56e3a2cadbe9d33cd284a1f0b8454830caa7f8631",
     "components/lab/PlatformPower.tsx": "ba0f9d62dfaea4916c519a69afb03d56a05b4d6189ae2d5317d0d95ef948d4e8",
@@ -93,7 +93,7 @@
     "components/lab/playground-route.ts": "7076e8a86b97488462ec7a7c35e39b341b216498d659b406f4789b2ae42b196e",
     "components/lab/scene-25d-data.ts": "115994ffc74ff99d48014f40562f1ca71d2d1b6135a4838a00f2ad87556bb3a9",
     "components/lab/scene-25d.ts": "d5b5aead87460dad2e2f5f402c6d82519bfb3fc2636ffd47d102b27dea4d0362",
-    "components/lab/scene-crops.ts": "584429be21601cc3ec27aa2457580b77204c3480f0c5d241819003f9e35a9d15",
+    "components/lab/scene-crops.ts": "a61c4db2830aabf4127762b5e4ec7fbdacd0b87369dddce07da1580d73545238",
     "components/lab/scene-fx.ts": "9c0efb0e22f13caa78fff31fb70a91ae3cf6f9f84cd9459d123a9190787efef3",
     "components/lab/scene-layout.ts": "f575fddce7fe4e47ee3e84b86af171c3dfbb39fd62a1e7182595ef99ed2dc56a",
     "components/lab/scene-v2-data.ts": "b60c1002af897b712d3853cc76c0e8c674f2f252fd85d49b35ef5b7c8b4a01e1",
@@ -116,6 +116,8 @@
     "public/scene/v2/m14ab/educational.png": "9b37f32dfbdeb274378fc9507d46fdddc86de524c478d1fe4a757ac033ed9331",
     "public/scene/v2/m14ab/engineering-strip-off.png": "56b93d86eb2c1eaa7a1fe04353d74b9f2f9c33bb5dfbdc65390aae169a6f9a4d",
     "public/scene/v2/m14ab/hub-light.png": "3b19f7279f379f365e701a264f325ee88a3769ccbd35491bbf62de5137a79095",
+    "public/scene/v2/m14ac/engineering-strip-off.png": "92ba985719be8d225544e7e69e67874e7c8898673ac87cd7bc15eba893d4d141",
+    "public/scene/v2/m14ac/experience-strip-off.png": "3af8c223c311181e31ad0809d9b41ec8705ac2fb2b5a8f4ae00914fa921fd1f6",
     "public/scene/v2/m14e/fg-plant.png": "224b1ded734c1afe7031c60bf75a3d70ce7e62b8f2fce130bded5a2c21e9b25e",
     "public/scene/v2/m14e/fg-steam.png": "fefbbe31dccbbf3c4145b70cb968d07a9d05b634098d38aa1a6b28569afe52b1",
     "public/scene/v2/m14e/fg-table.png": "a13c880505ad121e7ab7dfe10171108433b2b6d9039ca933448178cc131f399b",
@@ -200,6 +202,8 @@
     "public/scene/v2/m14i2/m14ab-educational-strip-off.png": "4fc295abba05d7929919b62672b1d6eb860d9ac2797cfc3d1ebe9a21e80aa527",
     "public/scene/v2/m14i2/m14ab-educational.png": "3b8a0eeb9f3051fbbbf3dbaf3f908c58f8db4b2665b2815002f678d7b4099fd2",
     "public/scene/v2/m14i2/m14ab-engineering-strip-off.png": "9660194b088ab81120c039a4e8d05d249766211f6dac194922988ed631f99566",
+    "public/scene/v2/m14i2/m14ac-engineering-strip-off.png": "03ddd1e1b52cb47dbbb99f5b398d8be0aac315ac828ffce67ad5a573dcb3f403",
+    "public/scene/v2/m14i2/m14ac-experience-strip-off.png": "310f33430aaefbe8fbf1ff49da3c016933c99a7650bad3c7d4e4901ed9d8a3a1",
     "public/scene/v2/m14i2/m14e-fg-plant.png": "eeffc0e7ef9ec6c11eab5e9b19e1fa835311abc741a091b6ff038d235bf9c858",
     "public/scene/v2/m14i2/m14e-fg-table.png": "db1f3480f651d395ea0ed31ba44da85de647f5d4c78b1afcd37961d896c84e33",
     "public/scene/v2/m14i2/m14f1-educational-light.png": "6165d9d83eb7a5c05a56b47f9a1d5391704a9a6c7f333cc1577fb9f74934e987",

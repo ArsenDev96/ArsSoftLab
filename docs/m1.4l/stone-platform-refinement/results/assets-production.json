@@ -1,0 +1,493 @@
+{
+ "summary": {
+  "distinct": 94,
+  "requested_twice": [],
+  "failed": [],
+  "superseded_requested": [],
+  "m14ac": {
+   "/scene/v2/m14i2/m14ac-engineering-strip-off.png": {
+    "count": 1,
+    "status": 200,
+    "cache": "public, max-age=86400"
+   },
+   "/scene/v2/m14i2/m14ac-experience-strip-off.png": {
+    "count": 1,
+    "status": 200,
+    "cache": "public, max-age=86400"
+   }
+  },
+  "static_lite": {}
+ },
+ "requests": {
+  "/scene/activation/core.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=0"
+  },
+  "/scene/activation/lines/creative-route-glow.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=0"
+  },
+  "/scene/activation/lines/creative-route-wide.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=0"
+  },
+  "/scene/activation/lines/creative-route.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=0"
+  },
+  "/scene/activation/lines/educational-route-glow.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=0"
+  },
+  "/scene/activation/lines/educational-route-wide.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=0"
+  },
+  "/scene/activation/lines/educational-route.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=0"
+  },
+  "/scene/activation/lines/engineering-route-glow.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=0"
+  },
+  "/scene/activation/lines/engineering-route-wide.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=0"
+  },
+  "/scene/activation/lines/engineering-route.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=0"
+  },
+  "/scene/activation/lines/experience-route-glow.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=0"
+  },
+  "/scene/activation/lines/experience-route-wide.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=0"
+  },
+  "/scene/activation/lines/experience-route.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=0"
+  },
+  "/scene/v2/environment/lab-background.webp": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14ab/hub-light.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14e/fg-steam.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14e/hub.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14e1/playground-route-core.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14e1/playground-route-glow.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14e1/playground-route-wide.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14e1/playground-strip-off.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14f/creative.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14f/experience-light.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14f/experience.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14f1/engineering.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14g/floor-mask.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14g1/creative-light.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14h1/engineering-body-light.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14h1/engineering-body.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14h1/engineering-chart-light.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14h1/engineering-chart.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14h1/engineering-screen-mask.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14h2/educational-crest.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14h2/educational-light.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14h2/educational-ring-core.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14h2/educational-wave.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14h3/creative-crest.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14h3/creative-glints.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14h3/creative-sunrise.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14h4/experience-light.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14h4/experience-reveal.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14aa-creative-strip-off.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14ab-educational-body.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14ab-educational-strip-off.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14ab-educational.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14ac-engineering-strip-off.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14ac-experience-strip-off.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14e-fg-plant.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14e-fg-table.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14f1-educational-light.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14g-contact.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14g1-playground-occlusion.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14g1-playground-reflection-lit.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14g1-playground-reflection.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14g1-playground-ring-lit.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14g1-playground-ring.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14h1-engineering-chart.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14h1-engineering-floor.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14h1-engineering-screen-bars.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14h1-engineering-strip-floor.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14h1-engineering-strip-light.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14h2-educational-base.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14h2-educational-flare.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14h2-educational-floor-cyan.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14h2-educational-floor.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14h2-educational-globe-light.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14h2-educational-globe.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14h2-educational-orbit-light.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14h2-educational-orbit.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14h2-educational-strip-floor.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14h2-educational-strip-light.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14h3-creative-floor-top.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14h3-creative-highlights.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14h3-creative-standby.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14h3-creative-strip-light.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14h3-creative-warm.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14h4-experience-floor-top.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14h4-experience-standby.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14h4-experience-strip-light.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14h4-floor-light.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14j3-creative-books.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14j3-creative-fill-off.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14j3-creative-fill.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14j3-creative-floor-edge.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14j3-creative-floor-rest.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14j3-creative-light-edge.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14j3-creative-light-spill.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14j3-creative-steam.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14j4-experience-floor-edge.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14j4-experience-floor-lit-rest.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14j4-experience-floor-rest.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14j4-experience-light-edge.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/m14i2/m14j4-experience-light-spill.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  },
+  "/scene/v2/stations/playground.png": {
+   "count": 1,
+   "status": 200,
+   "cache": "public, max-age=86400"
+  }
+ }
+}

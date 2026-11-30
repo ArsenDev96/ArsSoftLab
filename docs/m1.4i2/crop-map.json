@@ -317,8 +317,8 @@
    "lossless": true
   },
   {
-   "source": "/scene/v2/m14ab/engineering-strip-off.png",
-   "crop": "/scene/v2/m14i2/m14ab-engineering-strip-off.png",
+   "source": "/scene/v2/m14ac/engineering-strip-off.png",
+   "crop": "/scene/v2/m14i2/m14ac-engineering-strip-off.png",
    "canvas": [
     1672,
     941
@@ -342,8 +342,8 @@
     0.04
    ],
    "bytes": [
-    11436,
-    4580
+    12162,
+    5154
    ],
    "lossless": true
   },
@@ -1557,8 +1557,8 @@
    "lossless": true
   },
   {
-   "source": "/scene/v2/m14aa/experience-strip-off.png",
-   "crop": "/scene/v2/m14i2/m14aa-experience-strip-off.png",
+   "source": "/scene/v2/m14ac/experience-strip-off.png",
+   "crop": "/scene/v2/m14i2/m14ac-experience-strip-off.png",
    "canvas": [
     1672,
     941
@@ -1567,23 +1567,23 @@
     "x": 1198,
     "y": 715,
     "w": 448,
-    "h": 71
+    "h": 72
    },
    "visible_bbox": {
     "x": 1200,
     "y": 717,
     "w": 444,
-    "h": 67
+    "h": 68
    },
-   "alpha_coverage_pct": 0.234,
-   "visible_px": 3684,
+   "alpha_coverage_pct": 0.25,
+   "visible_px": 3939,
    "decoded_mb": [
     6.002,
-    0.121
+    0.123
    ],
    "bytes": [
-    15343,
-    8262
+    16920,
+    9562
    ],
    "lossless": true
   },

@@ -1,0 +1,317 @@
+{
+ "assets": {
+  "engineering-r20": {
+   "full": {
+    "size": [
+     1672,
+     941
+    ],
+    "mode": "RGBA",
+    "matches_original_size": true,
+    "chunks": [],
+    "sha256": "bd2a32b2e3243d67ef57c6791cd3396a08cbe59b8a4dc2896ba235e4c9d438e1",
+    "bytes": 12194
+   },
+   "crop": {
+    "size": [
+     247,
+     42
+    ],
+    "mode": "RGBA",
+    "matches_served_crop_size": true,
+    "rect": [
+     352,
+     512,
+     247,
+     42
+    ],
+    "equals_full_frame_region": true,
+    "sha256": "43ef71c2b843ed096dce11904f9d353b423123cc3c9f20d60def4f2377f68904",
+    "bytes": 5167
+   },
+   "full_alpha_outside_crop": 0,
+   "alpha_changed_px": 0,
+   "rgb_changed_where_transparent": 0
+  },
+  "engineering-r28": {
+   "full": {
+    "size": [
+     1672,
+     941
+    ],
+    "mode": "RGBA",
+    "matches_original_size": true,
+    "chunks": [],
+    "sha256": "92ba985719be8d225544e7e69e67874e7c8898673ac87cd7bc15eba893d4d141",
+    "bytes": 12162
+   },
+   "crop": {
+    "size": [
+     247,
+     42
+    ],
+    "mode": "RGBA",
+    "matches_served_crop_size": true,
+    "rect": [
+     352,
+     512,
+     247,
+     42
+    ],
+    "equals_full_frame_region": true,
+    "sha256": "03ddd1e1b52cb47dbbb99f5b398d8be0aac315ac828ffce67ad5a573dcb3f403",
+    "bytes": 5154
+   },
+   "full_alpha_outside_crop": 0,
+   "alpha_changed_px": 0,
+   "rgb_changed_where_transparent": 0
+  },
+  "engineering-r35": {
+   "full": {
+    "size": [
+     1672,
+     941
+    ],
+    "mode": "RGBA",
+    "matches_original_size": true,
+    "chunks": [],
+    "sha256": "240616de05fb064774e138702aeb0f2f8465aee3c18b603688015562a8433ee1",
+    "bytes": 12161
+   },
+   "crop": {
+    "size": [
+     247,
+     42
+    ],
+    "mode": "RGBA",
+    "matches_served_crop_size": true,
+    "rect": [
+     352,
+     512,
+     247,
+     42
+    ],
+    "equals_full_frame_region": true,
+    "sha256": "fdc214b55bceb03c6c4355cb09faed1e8180a57266882da5fdaa706f1f60e336",
+    "bytes": 5157
+   },
+   "full_alpha_outside_crop": 0,
+   "alpha_changed_px": 0,
+   "rgb_changed_where_transparent": 0
+  },
+  "experience-r10": {
+   "full": {
+    "size": [
+     1672,
+     941
+    ],
+    "mode": "RGBA",
+    "matches_original_size": true,
+    "chunks": [],
+    "sha256": "fbfcb41381d6290b6584db8c63cf60f61c44ec506d9e0e74b0aa22d674e4cd17",
+    "bytes": 16413
+   },
+   "crop": {
+    "size": [
+     448,
+     71
+    ],
+    "mode": "RGBA",
+    "matches_served_crop_size": true,
+    "rect": [
+     1198,
+     715,
+     448,
+     71
+    ],
+    "equals_full_frame_region": true,
+    "sha256": "31226047107156fe4b068aad591f78d3f738487fc30c29f5e459b5a3253801bc",
+    "bytes": 9164
+   },
+   "full_alpha_outside_crop": 0,
+   "alpha_changed_px": 0,
+   "rgb_changed_where_transparent": 0
+  },
+  "experience-r18": {
+   "full": {
+    "size": [
+     1672,
+     941
+    ],
+    "mode": "RGBA",
+    "matches_original_size": true,
+    "chunks": [],
+    "sha256": "ba7ffc4340632f230eb909adb42a76b671cfac778c37b2b4859a1c5a1957fb61",
+    "bytes": 16441
+   },
+   "crop": {
+    "size": [
+     448,
+     71
+    ],
+    "mode": "RGBA",
+    "matches_served_crop_size": true,
+    "rect": [
+     1198,
+     715,
+     448,
+     71
+    ],
+    "equals_full_frame_region": true,
+    "sha256": "c4a6ff7fbd827f7d9df0d1e85f039d54df76eee70dcf9384400c47e3563e2dd0",
+    "bytes": 9163
+   },
+   "full_alpha_outside_crop": 0,
+   "alpha_changed_px": 0,
+   "rgb_changed_where_transparent": 0
+  },
+  "experience-r18-edge": {
+   "full": {
+    "size": [
+     1672,
+     941
+    ],
+    "mode": "RGBA",
+    "matches_original_size": true,
+    "chunks": [],
+    "sha256": "3af8c223c311181e31ad0809d9b41ec8705ac2fb2b5a8f4ae00914fa921fd1f6",
+    "bytes": 16920
+   },
+   "crop": {
+    "size": [
+     448,
+     71
+    ],
+    "mode": "RGBA",
+    "matches_served_crop_size": true,
+    "rect": [
+     1198,
+     715,
+     448,
+     71
+    ],
+    "equals_full_frame_region": true,
+    "sha256": "04a24cd0b550a0c86b5d2d2f6d25bd89723723c6c613b0ccd89e6f5fca9cd546",
+    "bytes": 9556
+   },
+   "full_alpha_outside_crop": 0,
+   "alpha_changed_px": 354,
+   "rgb_changed_where_transparent": 0
+  },
+  "experience-r25": {
+   "full": {
+    "size": [
+     1672,
+     941
+    ],
+    "mode": "RGBA",
+    "matches_original_size": true,
+    "chunks": [],
+    "sha256": "6040d2ace45cafc1979ec570f9eefc6686ee1fcd51dd1e6dc987d121f3b200ef",
+    "bytes": 16443
+   },
+   "crop": {
+    "size": [
+     448,
+     71
+    ],
+    "mode": "RGBA",
+    "matches_served_crop_size": true,
+    "rect": [
+     1198,
+     715,
+     448,
+     71
+    ],
+    "equals_full_frame_region": true,
+    "sha256": "7c0ea15666315a1437c3e473782b636d2379e3cb3bcf165e9207149b9e305ee6",
+    "bytes": 9176
+   },
+   "full_alpha_outside_crop": 0,
+   "alpha_changed_px": 0,
+   "rgb_changed_where_transparent": 0
+  }
+ },
+ "power_on": {
+  "experience 0 ms": {
+   "changed_px": 6833,
+   "max": 94
+  },
+  "experience 400 ms": {
+   "changed_px": 6833,
+   "max": 94
+  },
+  "experience 480 ms": {
+   "changed_px": 6833,
+   "max": 94
+  },
+  "experience 560 ms": {
+   "changed_px": 6833,
+   "max": 94
+  },
+  "experience 640 ms": {
+   "changed_px": 6833,
+   "max": 94
+  },
+  "experience 720 ms": {
+   "changed_px": 6284,
+   "max": 94
+  },
+  "experience 800 ms": {
+   "changed_px": 4841,
+   "max": 112
+  },
+  "experience 900 ms": {
+   "changed_px": 3581,
+   "max": 96
+  },
+  "experience 1000 ms": {
+   "changed_px": 3501,
+   "max": 119
+  },
+  "experience 1200 ms": {
+   "changed_px": 2620,
+   "max": 66
+  },
+  "engineering 0 ms": {
+   "changed_px": 6833,
+   "max": 94
+  },
+  "engineering 400 ms": {
+   "changed_px": 6838,
+   "max": 94
+  },
+  "engineering 480 ms": {
+   "changed_px": 6833,
+   "max": 94
+  },
+  "engineering 560 ms": {
+   "changed_px": 6833,
+   "max": 94
+  },
+  "engineering 640 ms": {
+   "changed_px": 6833,
+   "max": 94
+  },
+  "engineering 720 ms": {
+   "changed_px": 6774,
+   "max": 94
+  },
+  "engineering 800 ms": {
+   "changed_px": 6711,
+   "max": 94
+  },
+  "engineering 900 ms": {
+   "changed_px": 5040,
+   "max": 94
+  },
+  "engineering 1000 ms": {
+   "changed_px": 4213,
+   "max": 94
+  },
+  "engineering 1200 ms": {
+   "changed_px": 4213,
+   "max": 94
+  }
+ }
+}

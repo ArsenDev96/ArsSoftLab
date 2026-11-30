@@ -41,10 +41,11 @@ import { SceneImage } from "./SceneImage";
 const M14H1 = "/scene/v2/m14h1";
 const M14F1 = "/scene/v2/m14f1";
 /**
- * M1.4AB: repaired artwork, under its own path. Files under /scene/v2 are cached for a day in production and never
- * replaced in place (M1.4R, docs/m1.4l/SCENE-CACHE-PROTOTYPE.md); the originals stay where they were.
+ * M1.4AC: the unpowered strip (a textured recess, 0.28 darker than the stone; scripts/m14ac-stone-refine.py), under its
+ * own path. Files under /scene/v2 are cached for a day in production and never replaced in place (M1.4R,
+ * docs/m1.4l/SCENE-CACHE-PROTOTYPE.md); M1.4AB's version stays at m14ab/engineering-strip-off.png.
  */
-const M14AB = "/scene/v2/m14ab";
+const M14AC = "/scene/v2/m14ac";
 const ID = "engineering";
 const ON = `:is([data-lab-hover="${ID}"],[data-lab-selected="${ID}"])`;
 
@@ -318,7 +319,7 @@ export function EngineeringV2({ lite = false }: { lite?: boolean } = {}) {
       {/* The strips: unpowered ahead of each front (PowerPart, the established fronts), a pulse riding it. */}
       {STRIP_PARTS.map((k) => (
         <PowerPart key={`off-${k}`} id={ID} index={k} side="dim" className="eng-rise">
-          <Frame src={`${M14AB}/engineering-strip-off.png`} box={PLATFORM_POWER[ID].parts[k].box} />
+          <Frame src={`${M14AC}/engineering-strip-off.png`} box={PLATFORM_POWER[ID].parts[k].box} />
         </PowerPart>
       ))}
       {lite ? null : STRIP_PARTS.map((k) => <Pulse key={`pulse-${k}`} index={k} />)}
