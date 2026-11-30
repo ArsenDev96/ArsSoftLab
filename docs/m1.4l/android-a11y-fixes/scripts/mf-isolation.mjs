@@ -52,8 +52,9 @@ async function capture(origin, c) {
   const fp = await p.eval(FINGERPRINT);
   const arcade = await p.eval(`(() => { const a = document.querySelector("[data-arcade] canvas, canvas"); if (!a) return null; const r = a.getBoundingClientRect(); return [r.x, r.y, r.width, r.height].map(Math.round); })()`);
   const shot = await p.send("Page.captureScreenshot", { format: "png" });
-  // Chrome can close the socket before it answers Browser.close; don't wait for that answer for ever (M1.4Z final).
-  await Promise.race([p.send("Browser.close").catch(() => {}), sleep(2000)]);
+  // cdp.mjs's close(): ends Chrome without waiting for its answer (which could hang, M1.4Z final) and removes its
+  // temporary profile (M1.4AA: each run left 45 behind).
+  await p.close();
   return { fp, arcade, shot: shot.data };
 }
 
@@ -84,4 +85,5 @@ for (const c of CASES.filter((c) => !process.env.ISO_ONLY || process.env.ISO_ONL
   if (SHOTS) { writeFileSync(join(SHOTS, `${c.name}-baseline.png`), Buffer.from(a.shot, "base64")); writeFileSync(join(SHOTS, `${c.name}-prototype.png`), Buffer.from(b.shot, "base64")); }
 }
 writeFileSync(OUT, JSON.stringify(out, null, 1) + "\n");
+await cmp.close();
 process.exit(0);

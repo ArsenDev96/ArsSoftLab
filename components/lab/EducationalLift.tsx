@@ -91,6 +91,20 @@ const SHADOW_STEPS = [-8, -5.6, -3.9, -2.4, -1, 0.4, 1.9, 3.4, 5.2, 8];
 const STEP_ALPHA = +(1 - (1 - SHADOW) ** (1 / SHADOW_STEPS.length)).toFixed(4);
 
 /**
+ * M1.4AA: grounding at rest. Educational stands in the window's sheen, which on the floor came back within 4-6 px of
+ * its foot, so the platform looked set on the floor rather than standing on it. Just in front of a plinth, a polished
+ * floor reflects the plinth itself, not the window: so a darker, warm band under the foot, strongest at the contact and
+ * gone about 22 px down, the floor's texture showing through it everywhere. It is the foot ellipse moved down in
+ * steps (denser near the foot) and narrowed as it goes, so it follows the plinth's curve and thins out at the sides
+ * instead of ending in an edge; the stone covers the rest of every ellipse. Raised, it drops with the lift (a
+ * reflection of a point h above the floor lies h below it) and weakens a little. No blur filter (see SHADOW).
+ */
+const REFLECT = { alpha: 0.3, color: "rgb(16 10 6)", narrow: 1.1 };
+const REFLECT_STEPS = [0, 0.6, 1.3, 2.1, 3, 4.1, 5.4, 7, 9, 11.5, 14.5, 18, 22];
+const REFLECT_STEP_ALPHA = +(1 - (1 - REFLECT.alpha) ** (1 / REFLECT_STEPS.length)).toFixed(4);
+const REFLECT_BOX: SceneRect = { x: FOOT.cx - FOOT.rx - 2, y: FOOT.cy - FOOT.ry - 2, w: 2 * FOOT.rx + 4, h: 2 * FOOT.ry + 30 };
+
+/**
  * Under the platform. The tight contact shadow (M1.4G's own) gives way as the
  * platform leaves the floor; a soft one of the platform's own footprint takes
  * over, a little wider and lower with height. Both are light enough for the
@@ -99,6 +113,26 @@ const STEP_ALPHA = +(1 - (1 - SHADOW) ** (1 / SHADOW_STEPS.length)).toFixed(4);
 export function EducationalGround() {
   return (
     <EducationalLift>
+      {/* M1.4AA: the plinth's reflection darkening the floor's sheen at its foot (REFLECT). */}
+      <svg
+        aria-hidden="true"
+        data-v2-ground="educational-reflection"
+        className="pointer-events-none absolute overflow-visible"
+        style={{
+          left: u(REFLECT_BOX.x),
+          top: u(REFLECT_BOX.y),
+          width: u(REFLECT_BOX.w),
+          height: u(REFLECT_BOX.h),
+          transform: `translateY(calc(var(--u) * ${L.rise} * var(--dl)))`,
+          opacity: "calc(1 - 0.35 * var(--dl))",
+          fillOpacity: REFLECT_STEP_ALPHA,
+        }}
+        viewBox={`${REFLECT_BOX.x} ${REFLECT_BOX.y} ${REFLECT_BOX.w} ${REFLECT_BOX.h}`}
+      >
+        {REFLECT_STEPS.map((k) => (
+          <ellipse key={k} cx={FOOT.cx} cy={+(FOOT.cy + k).toFixed(2)} rx={+(FOOT.rx - REFLECT.narrow * k).toFixed(2)} ry={FOOT.ry} fill={REFLECT.color} />
+        ))}
+      </svg>
       <SceneImage
         src={`${M14G}/contact.png`}
         data-v2-floor="contact-educational"
@@ -156,6 +190,21 @@ export interface LineLook {
 }
 
 /**
+ * M1.4AA: the stone's foot where the line meets it (m14f1/educational.png and m14h2/educational-body.png: rows to 495
+ * opaque, row 496 three quarters, 497 clear, flat across the line's width), so the connection is seen to run beneath
+ * the platform: the front face hides everything of it above this edge, which rises with the stone (--dl). The route,
+ * its length and so every timing stay as they were; only what is drawn above the edge is hidden.
+ */
+export const EDU_FOOT_EDGE = { from: 496.5, to: 497 } as const;
+
+/** A mask (CSS) for an element whose top is at scene y `top`: clear above the stone's foot, opaque below it. */
+export function eduFootMask(top: number, lifts: boolean): CSSProperties {
+  const at = (y: number) => `calc(var(--u) * (${+(y - top).toFixed(2)}${lifts ? ` - ${L.rise} * var(--dl, 0)` : ""}))`;
+  const g = `linear-gradient(to bottom, transparent ${at(EDU_FOOT_EDGE.from)}, #000 ${at(EDU_FOOT_EDGE.to)})`;
+  return { maskImage: g, WebkitMaskImage: g, maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat" };
+}
+
+/**
  * The line runs over the floor to the stone's foot (y 496), then up the channel
  * in the stone's face to the strip (y 461.5). The floor run stays; the raised
  * stone uncovers its next 10 px, which run on under the platform. The run in
@@ -163,6 +212,9 @@ export interface LineLook {
  * straight stroke one above the other, so together they are the line with its
  * upper end 10 px further up: one path, longer by the lift, with no joint that
  * could show a seam. On the floor it is the approved line.
+ *
+ * M1.4AA: drawn under eduFootMask (ChargeLine's VectorContent), so of all this only the floor run shows, up to the
+ * stone's foot, plus, raised, the 10 px that run on under the platform.
  */
 export function EducationalLine({ strokes }: { strokes: readonly LineLook[] }) {
   const d = `${LINE_PARTS[0].path}L${(END[0] - LINE_BOX.x).toFixed(2)} ${(END[1] - LINE_BOX.y - L.rise).toFixed(2)}`;

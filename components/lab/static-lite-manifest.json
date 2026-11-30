@@ -1,20 +1,20 @@
 {
   "$comment": "Lite flattened scene (LabSceneStatic): the six images in public/scene/static-lite/, baked from the layered Lite scene. Written by scripts/static-lite/bake.py (assets) and check.mjs --write (sources, commit). Do not edit by hand.",
   "source": {
-    "commit": "028d160a7f1082ff51a6bf71b11c8319057dedc8",
+    "commit": "c6a5980e2c14d1083a90473d9e4702e5e47fe5c5",
     "renderer": "layered Lite scene, /lab-v2?render=lite&lite=layered (development only), untoned floor, at rest and with each station hovered",
     "viewport": "1672x941",
-    "bakedOn": "2026-11-27",
+    "bakedOn": "2026-11-30",
     "approved": "docs/performance/static-lite-experiment.md (sections 7-8)"
   },
   "assets": {
     "plate.webp": {
-      "sha256": "4d254bd48d83b7802dfa7046db5b6529abf09f00a4786acaf71cded88d4ee2a5",
-      "bytes": 1657900
+      "sha256": "5eacee61c0639c0a71dbbbe297ebb5b54fdf19d01d4881cd1c5c6d430c6ce3ad",
+      "bytes": 1657162
     },
     "on-engineering.webp": {
-      "sha256": "dc3cb9435c757f4769133fd025208fd6f9b7e0134fae91d1211fbe5302bf153c",
-      "bytes": 171384,
+      "sha256": "9984b7823af700bc149011f976e05421ac2fd14bb47a99cecc49913db59f406b",
+      "bytes": 171286,
       "box": {
         "x": 238,
         "y": 390,
@@ -23,8 +23,8 @@
       }
     },
     "on-educational.webp": {
-      "sha256": "98296db40cea081b18edb131bf104dfbe43a2ed7d7db51afe380dfc3f8dcdf22",
-      "bytes": 146122,
+      "sha256": "cd0975d59d03987632c6b13bb0967a83ab591f672f3c6d9075c33f7ed273f949",
+      "bytes": 145898,
       "box": {
         "x": 663,
         "y": 269,
@@ -33,8 +33,8 @@
       }
     },
     "on-playground.webp": {
-      "sha256": "fa5c40c3cdef92aa3b9ae37aa490961d8514ff27c6801dee3f724f9ea127124c",
-      "bytes": 136814,
+      "sha256": "bf9410d80850d48d263eeec3dfbda73e5b5d4f21e41b59eb03e1b00de9713142",
+      "bytes": 137088,
       "box": {
         "x": 887,
         "y": 371,
@@ -43,8 +43,8 @@
       }
     },
     "on-creative.webp": {
-      "sha256": "1e837ea71dfe5275fbebc4b54d677cb392e316b4448de0b8c293f83005452cbb",
-      "bytes": 250888,
+      "sha256": "463f03e476260b3336c231698acda3205f2040ee32bde07a65744c0a5d6164e9",
+      "bytes": 250758,
       "box": {
         "x": 51,
         "y": 549,
@@ -53,8 +53,8 @@
       }
     },
     "on-experience.webp": {
-      "sha256": "2c5030f2173bfa81e5394e2d3bfcde5ebc2b313f060684a19d41431c91d57287",
-      "bytes": 275200,
+      "sha256": "131240db6a6815fe5341e490f01126cceecbc627c44ea09ce445b2ee4e70f662",
+      "bytes": 275238,
       "box": {
         "x": 958,
         "y": 567,
@@ -65,12 +65,12 @@
   },
   "sources": {
     "components/lab/ArcadeScreen.tsx": "fbb0ce3e283c7c98b83d7eafa16c9f78fbd16a47dc3f03f017ec0bde1ebc4322",
-    "components/lab/ChargeLine.tsx": "325c48c242b58eb2c3f91723dd621c2701dd2b74675a72cf66183f252ff29cc3",
+    "components/lab/ChargeLine.tsx": "8bf08b6fb9da1695a5e107c1f8dbbbd0252a094b386ded606698abf3b81cefbf",
     "components/lab/CreativeLift.tsx": "af690d8c763d3ce22cba6f9f7cae41cb7e45dcbb613df469f9bcbf5030855fc3",
     "components/lab/CreativeV2.tsx": "b55578e99d43cf2e57d46996012f4fff94dcd57ce41229a134eadf58a1f477b5",
-    "components/lab/EducationalLift.tsx": "830467c988bd2af2977e7cbff9ce96c07a3179dc3415cc597492dbebb906b240",
+    "components/lab/EducationalLift.tsx": "1c9448d615cd43527fabf43f79a8c45e99d074fef9bcb2909933dca9efe6538d",
     "components/lab/EducationalV2.tsx": "f759442e245348cbb0b0e65d2f8818bf6539ebfdcb5e06ae04b132d45451d41b",
-    "components/lab/EnergySurge.tsx": "93ab59021ccef915c909265db0e1021bb3449d83144d3ba18440a1f5391cd559",
+    "components/lab/EnergySurge.tsx": "7f80c5575de84d009a41ff62d74f7c2e0968f9264ebfee8b5c5d35f67f782212",
     "components/lab/EngineeringLift.tsx": "1c3aa341fbed6e95b10d4214dc7e3c18957e87783e545d608e89c53776e54ae7",
     "components/lab/EngineeringScreen.tsx": "1597a805397929ecb1fc357b33b481397dea246baaade0cdd6ce03393212df99",
     "components/lab/EngineeringV2.tsx": "85d7de2929e89d785a0565548b849739baf18426554a567a8a18b6af8c5b7e89",
@@ -174,7 +174,7 @@
     "public/scene/v2/m14h3/creative-standby.png": "4429ad759e79cb0cbe4c86f1137b852be8d499af59149a7f546fe6bce99df801",
     "public/scene/v2/m14h3/creative-strip-floor.png": "369568360f8715d9fa1ee78f0f1d8e3cb08107fcd8ce0157fe46fb6c3305aac8",
     "public/scene/v2/m14h3/creative-strip-light.png": "2fd707198eaef789b22ecd57bd844ef2b66f8ee63d7a5c76f16a0b63580bcc02",
-    "public/scene/v2/m14h3/creative-strip-off.png": "e2ca52a40865dd9391e8b50fd51a047e88bd7aadadde158d6c9893fc5eae7264",
+    "public/scene/v2/m14h3/creative-strip-off.png": "84884cc83d2a01ea9619ecb8d3cbd8de05ff7f96d43d95fca7d6cde75782f61d",
     "public/scene/v2/m14h3/creative-sunrise.png": "b78527089973fa1ac4d5324be06693b80831bd2e80d0fadd217cd03aa4a917da",
     "public/scene/v2/m14h3/creative-warm.png": "247d6aa36f8e2554956eadc252dc64dff68760b824791da7c72cc5a47db9ae6b",
     "public/scene/v2/m14h3/floor-light.png": "5d8c886583484434093f943966fb87de80eabad23ec058d40291f34ee4d31452",
@@ -185,7 +185,7 @@
     "public/scene/v2/m14h4/experience-reveal.png": "4f405733f51b7e2bf2711366acf8ab98efa6987ef068b14ecb1b1a79aa82f8ab",
     "public/scene/v2/m14h4/experience-standby.png": "eb644e207dc192369c64af33d399efd155ec23b964d1479caa5ba69282f633eb",
     "public/scene/v2/m14h4/experience-strip-light.png": "1aa836ed573a2371c0cf8bb0f2f4922448bd5abc8b787f6071a7e9f643b0b1d9",
-    "public/scene/v2/m14h4/experience-strip-off.png": "0bcaf5a7eee2924a359f629e79fbdee8894a45ccaed69d1afee8ed8f4c6ea1b6",
+    "public/scene/v2/m14h4/experience-strip-off.png": "09712f260ffbe1dab136bc503d10fa0ee28540e8d09bcf4f1448cdee679781b8",
     "public/scene/v2/m14h4/floor-light.png": "992d3b5575acb0579b8c86bb2d6149ce6dd45734e750357fe8bb80711dd527a8",
     "public/scene/v2/m14i2/m14e-fg-plant.png": "eeffc0e7ef9ec6c11eab5e9b19e1fa835311abc741a091b6ff038d235bf9c858",
     "public/scene/v2/m14i2/m14e-fg-table.png": "db1f3480f651d395ea0ed31ba44da85de647f5d4c78b1afcd37961d896c84e33",
@@ -221,14 +221,14 @@
     "public/scene/v2/m14i2/m14h3-creative-standby.png": "5d1e224224c3ad40baaa94772937086d416c2c0bc16659c27e192d42682cae57",
     "public/scene/v2/m14i2/m14h3-creative-strip-floor.png": "93cb12318e2778300eaff7409ac175ad80cda4646362ea16093330989fe800ff",
     "public/scene/v2/m14i2/m14h3-creative-strip-light.png": "02fd034f1c38f8201bf3884047c600670c75a11f970635caf3ddb0ee852aecca",
-    "public/scene/v2/m14i2/m14h3-creative-strip-off.png": "b74cf88e312e2d5fa25df278988cc8da4590ac921f86fb4d65026ca94286909b",
+    "public/scene/v2/m14i2/m14h3-creative-strip-off.png": "b06673413647178fd288dd92785625a50d8792900f2e368fae9c0835abcfe61a",
     "public/scene/v2/m14i2/m14h3-creative-warm.png": "b574ddf24ee0454da3c2343734794f256e1428b9a8edc9e435c0e60a660627dd",
     "public/scene/v2/m14i2/m14h4-experience-floor-lit.png": "b60e87248e7b3fb9e3becfa37b2432864d5de9507da4938ce9e80da674de76a8",
     "public/scene/v2/m14i2/m14h4-experience-floor-top.png": "319702b518ef49bf757cf30770e9cba362482bc6260dee603d0c21c91b5ed15b",
     "public/scene/v2/m14i2/m14h4-experience-floor.png": "08daa9244c60562a704f1ac01f49be3b4f32c837667ed2d54aa6dbbe092a3303",
     "public/scene/v2/m14i2/m14h4-experience-standby.png": "f8ffbf1661c124b602afb1824e8b652e2c4a5a566baa8d709e0183637bfb9513",
     "public/scene/v2/m14i2/m14h4-experience-strip-light.png": "bcd5ef3091521e31ba35fd537256433f8c72cc7f97e9596cc876b0e7765704fe",
-    "public/scene/v2/m14i2/m14h4-experience-strip-off.png": "5018e87483b149d77beb88450151f842d2943a1fe2c8b9722e6e5ad114fbbcb6",
+    "public/scene/v2/m14i2/m14h4-experience-strip-off.png": "48645d3b37e12c56242a53fa1d48905a46b6208a443d993c2947fe1df23ec5c6",
     "public/scene/v2/m14i2/m14h4-floor-light.png": "dcde6a5e75697e52534030512ae5f126918a2a7846a300f921423f3125ea0c96",
     "public/scene/v2/m14i2/m14j3-creative-books.png": "5ea63124efe272c3ea22e7465dc5f055f2aba968b46e275d626272cce8f63886",
     "public/scene/v2/m14i2/m14j3-creative-fill-off.png": "9a4415af32041b751eaf23dc257ed824215fbe653ff43adfb95b996b273a79f4",

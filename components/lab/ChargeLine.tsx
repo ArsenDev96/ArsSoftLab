@@ -2,7 +2,7 @@ import type { CSSProperties } from "react";
 import type { ZoneId } from "@/data/zones";
 import { SCENE, u, type SceneRect } from "@/lib/scene";
 import { CHARGE_EDGE, CHARGE_HALF, CHARGE_LEAD, CHARGE_LINES, type ChargeSegment } from "./scene-fx";
-import { EducationalLift, EducationalLine } from "./EducationalLift";
+import { EducationalLift, EducationalLine, eduFootMask } from "./EducationalLift";
 import { EngineeringLift, EngineeringLinePart, isEngineeringLineEnd, type LineStroke } from "./EngineeringLift";
 import { LAB_LAYERED } from "./scene-25d";
 import { CONNECTION_LAYERS } from "./scene-25d-data";
@@ -207,7 +207,8 @@ function VectorContent({ id, k, kind }: { id: ZoneId; k: number; kind: "dim" | "
       </svg>
     );
   return (
-    <svg className="absolute overflow-visible" style={boxStyle(box)} viewBox={`0 0 ${box.w} ${box.h}`} aria-hidden="true" data-v2-line={id}>
+    // M1.4AA: Educational's line is hidden above the stone's foot (eduFootMask): it runs beneath the platform.
+    <svg className="absolute overflow-visible" style={id === "educational" ? { ...boxStyle(box), ...eduFootMask(box.y, true) } : boxStyle(box)} viewBox={`0 0 ${box.w} ${box.h}`} aria-hidden="true" data-v2-line={id}>
       {id === "educational" ? (
         // M1.4J.2: its end rises with the stone's channel.
         <EducationalLine strokes={looks} />

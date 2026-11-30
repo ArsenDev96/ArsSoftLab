@@ -1,12 +1,13 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, type CSSProperties } from "react";
 import type { ZoneId } from "@/data/zones";
 import { SCENE, sceneRect, u, type SceneRect } from "@/lib/scene";
 import { useLabState } from "./LabState";
 import { GAME_DELAY_MS } from "./ArcadeScreen";
 import { chargeAnimations, chargeTransforms, currentChargeU, pgV2PoweredCss, segmentOffset, U_REST, uFull } from "./ChargeLine";
 import { ACTIVATION, CHARGE_LINES, CORE_FLASH_BOX, ENERGY_BOX, SURGE_ARRIVE_MS, surgePath, surgeStations, type SurgePath } from "./scene-fx";
+import { eduFootMask } from "./EducationalLift";
 
 /**
  * M1.3C / M1.3D: the hover pulse. Hovering (or keyboard-focusing) a station
@@ -155,6 +156,29 @@ function masked(box: SceneRect, mask: string, rect: SceneRect = { x: 0, y: 0, w:
     maskRepeat: "no-repeat",
     WebkitMaskRepeat: "no-repeat",
   } as const;
+}
+
+/**
+ * M1.4AA (/lab-v2): Educational's spark runs beneath the platform too. Its passes keep their route mask, intersected
+ * with the stone's foot (eduFootMask, at rest: the spark arrives before the station rises); the arrival burst, in the
+ * strip, is not a pass and stays.
+ */
+function occluded(style: ReturnType<typeof masked>, on: boolean): CSSProperties {
+  if (!on) return style;
+  const foot = eduFootMask(ENERGY_BOX.y, false);
+  return {
+    ...style,
+    maskImage: `${style.maskImage}, ${foot.maskImage}`,
+    WebkitMaskImage: `${style.WebkitMaskImage}, ${foot.WebkitMaskImage}`,
+    maskSize: `${style.maskSize}, 100% 100%`,
+    WebkitMaskSize: `${style.WebkitMaskSize}, 100% 100%`,
+    maskPosition: `${style.maskPosition}, 0 0`,
+    WebkitMaskPosition: `${style.WebkitMaskPosition}, 0 0`,
+    maskRepeat: "no-repeat",
+    WebkitMaskRepeat: "no-repeat",
+    maskComposite: "intersect",
+    WebkitMaskComposite: "source-in",
+  };
 }
 
 /** Keyframes for a highlight following a polyline at constant speed. */
@@ -503,7 +527,15 @@ export function EnergySurge({ variant = "plate", skip = NO_SKIP }: { variant?: "
               />
             ) : null}
             {(line ? ROUTE_PASSES : PASSES).map((p) => (
-              <div key={p.name} data-pass={p.name} className="absolute inset-0" style={masked(ENERGY_BOX, line ? ((variant === "v2" && V2_ROUTE_MASKS[id]) || line.masks)[p.mask as "core" | "glow" | "wide"] : p.mask, variant === "v2" && V2_ROUTE_MASKS[id] ? undefined : line?.rect)}>
+              <div
+                key={p.name}
+                data-pass={p.name}
+                className="absolute inset-0"
+                style={occluded(
+                  masked(ENERGY_BOX, line ? ((variant === "v2" && V2_ROUTE_MASKS[id]) || line.masks)[p.mask as "core" | "glow" | "wide"] : p.mask, variant === "v2" && V2_ROUTE_MASKS[id] ? undefined : line?.rect),
+                  variant === "v2" && id === "educational",
+                )}
+              >
                 <div data-surge-mover className="lab-track absolute inset-0" style={{ transform: at(path.start, ENERGY_BOX) }}>
                   {/* The comet, pointing along the line; its origin is the head. */}
                   <div data-surge-turn className="absolute top-0 left-0 h-0 w-0" style={{ transform: `rotate(${+path.angle.toFixed(2)}deg)` }}>

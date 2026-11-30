@@ -1,0 +1,53 @@
+{
+ "method": "desktop Cinematic /lab-v2, 1672x941, DPR 1, animations paused at the same time in both builds; before = c6a5980 (:3111), after = candidate code (:3110) with the candidate strip-off overlays served in place of production (aa-shoot.mjs OVERRIDES); a pixel differs if any channel differs by more than 2",
+ "regions": {
+  "educational": [
+   650,
+   420,
+   1030,
+   545
+  ],
+  "creative": [
+   178,
+   721,
+   504,
+   782
+  ],
+  "experience": [
+   1198,
+   715,
+   1646,
+   786
+  ]
+ },
+ "states": {
+  "rest": {
+   "differing_total": 11856,
+   "outside_regions": 0,
+   "educational": 6194,
+   "creative": 2225,
+   "experience": 3437
+  },
+  "hover-educational": {
+   "differing_total": 16182,
+   "outside_regions": 0,
+   "educational": 10520,
+   "creative": 2225,
+   "experience": 3437
+  },
+  "hover-creative": {
+   "differing_total": 9608,
+   "outside_regions": 0,
+   "educational": 6171,
+   "creative": 0,
+   "experience": 3437
+  },
+  "hover-experience": {
+   "differing_total": 8396,
+   "outside_regions": 0,
+   "educational": 6171,
+   "creative": 2225,
+   "experience": 0
+  }
+ }
+}
