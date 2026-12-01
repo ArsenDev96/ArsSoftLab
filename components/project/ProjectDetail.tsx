@@ -3,6 +3,8 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { HeroRule } from "@/components/lab/HeroRule";
 import { ScreenshotViewer } from "@/components/project/ScreenshotViewer";
+import { ContactLinks } from "@/components/ui/ContactLinks";
+import { SendIcon } from "@/components/ui/icons";
 import { Monogram } from "@/components/ui/Monogram";
 import { SiteHeader } from "@/components/ui/SiteHeader";
 import { getProject, projectSummary, type Project, type ProjectDetail as Detail } from "@/data/projects";
@@ -119,7 +121,17 @@ export function ProjectDetail({ project, view }: { project: Project & { detail: 
       <CompactHeader labHref={labHref} />
 
       <main id="project-content" className="relative mx-auto w-full max-w-[1180px] px-6 pt-12 pb-20 sm:px-10 lg:px-14 lg:pt-[150px] lg:pb-28">
-        <BackLink href={backHref} />
+        {/* M1.5F: below 1024 px the compact header has no Let's Talk, so it sits beside the way back (desktop: the header's). */}
+        <div className="max-lg:flex max-lg:items-center max-lg:justify-between max-lg:gap-4">
+          <BackLink href={backHref} />
+          <a
+            href={SITE.contactHref}
+            className={`${TOUCH_44} lab-transition inline-flex items-center gap-2 rounded-md text-[15px] text-amber-glow hover:text-lab-text lg:hidden`}
+          >
+            <SendIcon className="size-[18px] text-[#fbcf86]" />
+            Let&rsquo;s Talk<span className="sr-only"> by email</span>
+          </a>
+        </div>
 
         <article aria-labelledby="project-title" className="mt-10 lg:mt-14">
           <header
@@ -158,11 +170,21 @@ export function ProjectDetail({ project, view }: { project: Project & { detail: 
           ))}
         </article>
 
-        <footer className="mt-4 flex flex-col items-start gap-4 border-t border-white/[0.08] pt-10 sm:flex-row sm:items-center sm:justify-between sm:gap-6">
-          <BackLink href={backHref} />
-          <p className="text-[13px] text-lab-subtle">
-            {zone.title} station <span aria-hidden="true">·</span> {SITE.brand}
-          </p>
+        <footer className="mt-4 border-t border-white/[0.08] pt-10">
+          {/* M1.5F: the creator's contact, on every project page (ContactLinks: email written out, and GitHub). */}
+          <h2 className="text-[12px] leading-none font-medium tracking-[0.26em] text-lab-text uppercase">Get in touch</h2>
+          <ContactLinks
+            showAddress
+            className="mt-5 flex flex-wrap gap-x-8 gap-y-4 max-lg:gap-y-5"
+            linkClassName={`${TOUCH_44} lab-transition inline-flex items-center gap-2.5 rounded-md text-[16px] text-amber-glow underline decoration-amber/40 underline-offset-[6px] hover:text-lab-text`}
+            iconStyle={{ width: 18, height: 18 }}
+          />
+          <div className="mt-10 flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between sm:gap-6">
+            <BackLink href={backHref} />
+            <p className="text-[13px] text-lab-subtle">
+              {zone.title} station <span aria-hidden="true">·</span> {SITE.brand}
+            </p>
+          </div>
         </footer>
       </main>
     </div>

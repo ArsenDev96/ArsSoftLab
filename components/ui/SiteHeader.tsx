@@ -3,7 +3,6 @@ import type { ReactNode } from "react";
 import { NAV_ITEMS, SITE, type NavIconName, type NavItem } from "@/data/site";
 import { u } from "@/lib/scene";
 import { Monogram } from "./Monogram";
-import { SearchTrigger } from "./SearchTrigger";
 import { ExperienceIcon, HomeIcon, ProjectsIcon, SendIcon, UserIcon } from "./icons";
 
 const NAV_ICONS: Record<NavIconName, typeof HomeIcon> = {
@@ -111,7 +110,7 @@ export function SiteHeader({
       {/* Utilities */}
       <div className="pointer-events-auto absolute flex items-start" style={{ right: u(48), top: u(17) }}>
         {utilities}
-        <SearchTrigger />
+        {/* M1.5F: no search until there is one: SearchTrigger only took focus (the command palette was never built). */}
         <Link
           href={SITE.contactHref}
           className="lab-transition flex items-center justify-center rounded-full font-medium text-lab-text hover:brightness-125"
@@ -128,7 +127,9 @@ export function SiteHeader({
           }}
         >
           <SendIcon className="text-[#fbcf86]" style={{ width: u(23), height: u(23) }} />
-          <span className="leading-none">Let&rsquo;s Talk</span>
+          <span className="leading-none">
+            Let&rsquo;s Talk<span className="sr-only"> by email</span>
+          </span>
         </Link>
       </div>
     </header>

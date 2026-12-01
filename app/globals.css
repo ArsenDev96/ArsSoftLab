@@ -178,6 +178,113 @@ div:has(> .lab-camera) {
     visibility 0s linear 280ms;
 }
 
+/* M1.5F: the About panel (AboutPanel, a .lab-station-info) takes the heading's slot the same way. */
+.lab-hero:has(.lab-about[data-open]) .lab-hero-heading,
+main:has(.lab-about[data-open]) .lab-explore {
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 280ms ease,
+    visibility 0s linear 280ms;
+}
+
+/* M1.5F: on the desktop scene, a soft shadow behind the About panel, so its text reads over the left window and the
+   servers; it fades with the panel and isn't painted while About is closed. Station mode and landscape phones show
+   About as the station sheet instead (no shadow; see below). Fixed, inside the hero's stacking context: above the
+   scene, under the panel and the header. */
+.lab-about-scrim {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  /* In reference px (the hero's own unit), so it stays under the text at every size: one ellipse for the wide lines,
+     one for the narrow rows below them, both fading out before the Engineering label. Lighter than a card: the text's
+     own halo (the desktop About block below) does the rest. */
+  background:
+    radial-gradient(
+      calc(var(--u) * 470) calc(var(--u) * 165) at calc(var(--u) * 300) calc(var(--u) * 210),
+      rgb(7 8 10 / 0.74),
+      rgb(7 8 10 / 0.52) 50%,
+      rgb(7 8 10 / 0) 100%
+    ),
+    radial-gradient(
+      calc(var(--u) * 210) calc(var(--u) * 85) at calc(var(--u) * 195) calc(var(--u) * 360),
+      rgb(7 8 10 / 0.72),
+      rgb(7 8 10 / 0.5) 50%,
+      rgb(7 8 10 / 0) 100%
+    );
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 200ms ease,
+    visibility 0s linear 200ms;
+}
+main:has(.lab-about[data-open]) .lab-about-scrim {
+  opacity: 1;
+  visibility: visible;
+  transition:
+    opacity 300ms var(--ease-ui) 120ms,
+    visibility 0s linear 0s;
+}
+
+/* M1.5F refinement: desktop About (wherever the station sheet below doesn't apply: wider than 5:4, and not a
+   landscape phone). The camera stays at rest, so the Engineering label sits at reference (425, 323) and its icon from
+   x 360. Two zones:
+     wide    the name, the introduction and the products line, ending above the label (y < 302);
+     narrow  the rule, the contact links and Back to Lab, left of the icon (x < 300).
+   To fit the wide zone with room between its parts, the eyebrow yields its line to the name while About is open (as
+   the heading yields its slot), and the panel moves up into it. Sizes and spacing override the inline values, which
+   stay the sheet's; the halo is .lab-copy-shadow's. */
+@media (min-aspect-ratio: 5001/4000) and (min-width: 1024px), (min-aspect-ratio: 5001/4000) and (min-height: 500.02px) {
+  .lab-hero > p {
+    transition:
+      opacity 400ms ease 220ms,
+      visibility 0s linear 0s;
+  }
+  .lab-hero:has(.lab-about[data-open]) > p {
+    opacity: 0;
+    visibility: hidden;
+    transition:
+      opacity 280ms ease,
+      visibility 0s linear 280ms;
+  }
+  /* Up by the eyebrow's line (12) and its gap (13.6). */
+  .lab-about {
+    top: calc(var(--u) * -25.6);
+    width: calc(var(--u) * 480) !important;
+  }
+  .lab-about > h2,
+  .lab-about > p,
+  .lab-about-links a,
+  .lab-about > button {
+    text-shadow:
+      0 0 calc(var(--u) * 14) rgb(0 0 0 / 0.7),
+      0 0 calc(var(--u) * 4) rgb(0 0 0 / 0.35);
+  }
+  .lab-about-intro {
+    margin-top: calc(var(--u) * 12) !important;
+    max-width: calc(var(--u) * 472) !important;
+    font-size: calc(var(--u) * 16.5) !important;
+    line-height: calc(var(--u) * 24) !important;
+  }
+  .lab-about-products {
+    margin-top: calc(var(--u) * 12) !important;
+    max-width: calc(var(--u) * 472) !important;
+    font-size: calc(var(--u) * 15) !important;
+    line-height: calc(var(--u) * 21.5) !important;
+  }
+  /* The amber rule (HeroRule). */
+  .lab-about > span {
+    margin-top: calc(var(--u) * 18) !important;
+  }
+  .lab-about-links {
+    margin-top: calc(var(--u) * 12) !important;
+  }
+  .lab-about > button {
+    margin-top: calc(var(--u) * 10) !important;
+  }
+}
+
 /* Station info: fades in as the heading (or the previous station's info)
    leaves, out quickly on return or switch. */
 .lab-station-info {
@@ -853,6 +960,13 @@ div:has(> .lab-camera) {
   [data-lab-mobile] .lab-station-info > button {
     min-height: 44px;
     margin-top: 2px !important;
+  }
+  /* M1.5F: About's contact links, 44 px tall like the panel's other actions; the sheet is About's backdrop here. */
+  [data-lab-mobile] .lab-about-links a {
+    min-height: 44px;
+  }
+  [data-lab-mobile] .lab-about-scrim {
+    display: none;
   }
   /* No Escape key to hint at on touch screens. */
   [data-lab-mobile] .lab-station-info kbd {

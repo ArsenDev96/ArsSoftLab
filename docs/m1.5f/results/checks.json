@@ -1,0 +1,714 @@
+{
+ "interactions": [
+  {
+   "name": "No search control in the header",
+   "ok": true
+  },
+  {
+   "name": "Header Let's Talk: a valid mailto link named “Let’s Talk by email”",
+   "ok": true,
+   "detail": {
+    "href": "mailto:arsmanukyandev@gmail.com?subject=Let's%20Talk",
+    "name": "Let’s Talk by email"
+   }
+  },
+  {
+   "name": "About opens from the header: panel shown, heading hidden, focus on its heading, URL and history unchanged",
+   "ok": true,
+   "detail": {
+    "url": "/",
+    "open": true,
+    "station": null,
+    "focus": "about-title",
+    "ring": false,
+    "heading": "hidden",
+    "history": 2
+   }
+  },
+  {
+   "name": "About's links: email (mailto) and the GitHub profile in a new tab, with descriptive names",
+   "ok": true,
+   "detail": [
+    {
+     "href": "mailto:arsmanukyandev@gmail.com?subject=Let's%20Talk",
+     "target": null,
+     "rel": null,
+     "name": "Email me at arsmanukyandev@gmail.com"
+    },
+    {
+     "href": "https://github.com/ArsenDev96",
+     "target": "_blank",
+     "rel": "noopener noreferrer",
+     "name": "GitHub profile (opens in a new tab)"
+    }
+   ]
+  },
+  {
+   "name": "Tab order in About: Email me, GitHub, Back to Lab, each with a visible focus ring",
+   "ok": true,
+   "detail": [
+    "Email me at arsmanukyandev@gmail.com",
+    "GitHub profile (opens in a new tab)",
+    "Back to LabEsc"
+   ]
+  },
+  {
+   "name": "Back to Lab (Enter) closes About and returns focus to the header's About",
+   "ok": true,
+   "detail": {
+    "url": "/",
+    "open": false,
+    "station": null,
+    "focus": "About",
+    "ring": true,
+    "heading": "visible",
+    "history": 2
+   }
+  },
+  {
+   "name": "Enter on the focused About link reopens it",
+   "ok": true,
+   "detail": {
+    "url": "/",
+    "open": true,
+    "station": null,
+    "focus": "about-title",
+    "ring": true,
+    "heading": "hidden",
+    "history": 2
+   }
+  },
+  {
+   "name": "Escape closes About, focus back on About",
+   "ok": true,
+   "detail": {
+    "url": "/",
+    "open": false,
+    "station": null,
+    "focus": "About",
+    "ring": true,
+    "heading": "visible",
+    "history": 2
+   }
+  },
+  {
+   "name": "Reduced motion: nothing running once About has opened and closed (after the 620 ms fade)",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "About with a station selected: returns to the lab (as Back to Lab) and opens",
+   "ok": true,
+   "detail": {
+    "url": "/",
+    "open": true,
+    "station": null,
+    "focus": "about-title",
+    "ring": false,
+    "heading": "hidden",
+    "history": 4
+   }
+  },
+  {
+   "name": "Browser Back restores the station and closes About",
+   "ok": true,
+   "detail": {
+    "url": "/?station=engineering&project=sqlorbit",
+    "open": false,
+    "station": "engineering",
+    "focus": "station-engineering-panel-title",
+    "ring": false,
+    "heading": "hidden",
+    "history": 4
+   }
+  },
+  {
+   "name": "Selecting a station while About is open closes About",
+   "ok": true,
+   "detail": {
+    "url": "/?station=educational",
+    "open": false,
+    "station": "educational",
+    "focus": "station-educational-panel-title",
+    "ring": false,
+    "heading": "hidden",
+    "history": 5
+   }
+  },
+  {
+   "name": "Arriving at /#about opens About",
+   "ok": true,
+   "detail": {
+    "url": "/#about",
+    "open": true,
+    "station": null,
+    "focus": "about-title",
+    "ring": false,
+    "heading": "hidden",
+    "history": 6
+   }
+  },
+  {
+   "name": "Closing it drops the #about (a reload doesn't reopen it)",
+   "ok": true,
+   "detail": {
+    "url": "/",
+    "open": false,
+    "station": null,
+    "focus": "Skip to lab stationsArsen ManukyanSoftwa",
+    "ring": false,
+    "heading": "visible",
+    "history": 6
+   }
+  },
+  {
+   "name": "Project page About (/#about) lands on the lab with About open",
+   "ok": true,
+   "detail": {
+    "aboutHref": "/#about",
+    "url": "/#about",
+    "open": true,
+    "station": null,
+    "focus": "about-title",
+    "ring": false,
+    "heading": "hidden",
+    "history": 8
+   }
+  },
+  {
+   "name": "Lite: About opens, the view stays Lite",
+   "ok": true,
+   "detail": {
+    "url": "/?render=lite",
+    "open": true,
+    "station": null,
+    "focus": "about-title",
+    "ring": false,
+    "heading": "hidden",
+    "history": 9
+   }
+  },
+  {
+   "name": "Phone: Menu → About opens the sheet, closes the menu, focus on the heading",
+   "ok": true,
+   "detail": {
+    "url": "/",
+    "open": true,
+    "station": null,
+    "focus": "about-title",
+    "ring": false,
+    "heading": "hidden",
+    "history": 2
+   }
+  },
+  {
+   "name": "Phone: a dock station closes About and opens the station",
+   "ok": true,
+   "detail": {
+    "url": "/?station=playground",
+    "open": false,
+    "station": "playground",
+    "focus": "station-playground-panel-title",
+    "ring": false,
+    "heading": "hidden",
+    "history": 3
+   }
+  },
+  {
+   "name": "Phone: Back to Lab closes the sheet; focus goes to the menu button",
+   "ok": true,
+   "detail": {
+    "url": "/",
+    "open": false,
+    "station": null,
+    "focus": "Menu",
+    "ring": false,
+    "heading": "visible",
+    "history": 4
+   }
+  },
+  {
+   "name": "Landscape 763 x 251: the sheet scrolls, ends above the dock, and Back to Lab is reachable",
+   "ok": true,
+   "detail": {
+    "open": true,
+    "scrollable": true,
+    "overflowY": "auto",
+    "box": [
+     10,
+     62,
+     361,
+     185
+    ],
+    "dock": [
+     193,
+     245
+    ],
+    "back": {
+     "inSheet": true,
+     "h": 44
+    }
+   }
+  },
+  {
+   "name": "Landscape: Back to Lab closes it",
+   "ok": true
+  },
+  {
+   "name": "No console errors, exceptions or hydration warnings",
+   "ok": true,
+   "detail": []
+  }
+ ],
+ "responsive": [
+  {
+   "name": "320 x 640 touch: About readable and reachable",
+   "ok": true,
+   "detail": {
+    "overflowX": 0,
+    "panel": [
+     6,
+     190,
+     314,
+     558
+    ],
+    "minControlHeight": 44,
+    "dock": true,
+    "infinite": 0,
+    "offScreen": []
+   }
+  },
+  {
+   "name": "390 x 844 touch: About readable and reachable",
+   "ok": true,
+   "detail": {
+    "overflowX": 0,
+    "panel": [
+     10,
+     436,
+     380,
+     762
+    ],
+    "minControlHeight": 44,
+    "dock": true,
+    "infinite": 0,
+    "offScreen": []
+   }
+  },
+  {
+   "name": "763 x 251 touch: About readable and reachable",
+   "ok": true,
+   "detail": {
+    "overflowX": 0,
+    "panel": [
+     10,
+     62,
+     361,
+     185
+    ],
+    "minControlHeight": 44,
+    "dock": true,
+    "infinite": 0,
+    "offScreen": []
+   }
+  },
+  {
+   "name": "844 x 390 touch: About readable and reachable",
+   "ok": true,
+   "detail": {
+    "overflowX": 0,
+    "panel": [
+     10,
+     62,
+     390,
+     324
+    ],
+    "minControlHeight": 44,
+    "dock": true,
+    "infinite": 0,
+    "offScreen": []
+   }
+  },
+  {
+   "name": "768 x 1024 touch: About readable and reachable",
+   "ok": true,
+   "detail": {
+    "overflowX": 0,
+    "panel": [
+     84,
+     637,
+     684,
+     942
+    ],
+    "minControlHeight": 44,
+    "dock": true,
+    "infinite": 0,
+    "offScreen": []
+   }
+  },
+  {
+   "name": "1366 x 768: About readable and reachable",
+   "ok": true,
+   "detail": {
+    "overflowX": 0,
+    "panel": [
+     99,
+     97,
+     491,
+     323
+    ],
+    "minControlHeight": 18,
+    "dock": false,
+    "infinite": 0,
+    "offScreen": []
+   }
+  },
+  {
+   "name": "1648 x 928: About readable and reachable",
+   "ok": true,
+   "detail": {
+    "overflowX": 0,
+    "panel": [
+     119,
+     117,
+     592,
+     390
+    ],
+    "minControlHeight": 22,
+    "dock": false,
+    "infinite": 0,
+    "offScreen": []
+   }
+  }
+ ],
+ "projects": [
+  {
+   "name": "sqlorbit 390 x 844: contact at the top (beside Back to the lab) and in the footer",
+   "ok": true,
+   "detail": {
+    "overflowX": 0,
+    "topTalk": {
+     "name": "Let’s Talk by email",
+     "w": 86,
+     "h": 44
+    },
+    "headerTalk": false,
+    "footer": [
+     "Email me at arsmanukyandev@gmail.com 236x44",
+     "GitHub profile (opens in a new tab) 79x44",
+     "Back to the lab 127x44"
+    ],
+    "back": "/?station=engineering&project=sqlorbit"
+   }
+  },
+  {
+   "name": "sqlorbit 1648 x 928: contact at the top (header) and in the footer",
+   "ok": true,
+   "detail": {
+    "overflowX": 0,
+    "topTalk": null,
+    "headerTalk": true,
+    "footer": [
+     "Email me at arsmanukyandev@gmail.com 236x24",
+     "GitHub profile (opens in a new tab) 79x24",
+     "Back to the lab 127x23"
+    ],
+    "back": "/?station=engineering&project=sqlorbit"
+   }
+  },
+  {
+   "name": "tablerefresh 390 x 844: contact at the top (beside Back to the lab) and in the footer",
+   "ok": true,
+   "detail": {
+    "overflowX": 0,
+    "topTalk": {
+     "name": "Let’s Talk by email",
+     "w": 86,
+     "h": 44
+    },
+    "headerTalk": false,
+    "footer": [
+     "Email me at arsmanukyandev@gmail.com 236x44",
+     "GitHub profile (opens in a new tab) 79x44",
+     "Back to the lab 127x44"
+    ],
+    "back": "/?station=engineering&project=tablerefresh"
+   }
+  },
+  {
+   "name": "tablerefresh 1648 x 928: contact at the top (header) and in the footer",
+   "ok": true,
+   "detail": {
+    "overflowX": 0,
+    "topTalk": null,
+    "headerTalk": true,
+    "footer": [
+     "Email me at arsmanukyandev@gmail.com 236x24",
+     "GitHub profile (opens in a new tab) 79x24",
+     "Back to the lab 127x23"
+    ],
+    "back": "/?station=engineering&project=tablerefresh"
+   }
+  },
+  {
+   "name": "arimap 390 x 844: contact at the top (beside Back to the lab) and in the footer",
+   "ok": true,
+   "detail": {
+    "overflowX": 0,
+    "topTalk": {
+     "name": "Let’s Talk by email",
+     "w": 86,
+     "h": 44
+    },
+    "headerTalk": false,
+    "footer": [
+     "Email me at arsmanukyandev@gmail.com 236x44",
+     "GitHub profile (opens in a new tab) 79x44",
+     "Back to the lab 127x44"
+    ],
+    "back": "/?station=educational&project=arimap"
+   }
+  },
+  {
+   "name": "arimap 1648 x 928: contact at the top (header) and in the footer",
+   "ok": true,
+   "detail": {
+    "overflowX": 0,
+    "topTalk": null,
+    "headerTalk": true,
+    "footer": [
+     "Email me at arsmanukyandev@gmail.com 236x24",
+     "GitHub profile (opens in a new tab) 79x24",
+     "Back to the lab 127x23"
+    ],
+    "back": "/?station=educational&project=arimap"
+   }
+  },
+  {
+   "name": "armat 390 x 844: contact at the top (beside Back to the lab) and in the footer",
+   "ok": true,
+   "detail": {
+    "overflowX": 0,
+    "topTalk": {
+     "name": "Let’s Talk by email",
+     "w": 86,
+     "h": 44
+    },
+    "headerTalk": false,
+    "footer": [
+     "Email me at arsmanukyandev@gmail.com 236x44",
+     "GitHub profile (opens in a new tab) 79x44",
+     "Back to the lab 127x44"
+    ],
+    "back": "/?station=educational&project=armat"
+   }
+  },
+  {
+   "name": "armat 1648 x 928: contact at the top (header) and in the footer",
+   "ok": true,
+   "detail": {
+    "overflowX": 0,
+    "topTalk": null,
+    "headerTalk": true,
+    "footer": [
+     "Email me at arsmanukyandev@gmail.com 236x24",
+     "GitHub profile (opens in a new tab) 79x24",
+     "Back to the lab 127x23"
+    ],
+    "back": "/?station=educational&project=armat"
+   }
+  },
+  {
+   "name": "aziz 320 x 640: contact at the top (beside Back to the lab) and in the footer",
+   "ok": true,
+   "detail": {
+    "overflowX": 0,
+    "topTalk": {
+     "name": "Let’s Talk by email",
+     "w": 86,
+     "h": 44
+    },
+    "headerTalk": false,
+    "footer": [
+     "Email me at arsmanukyandev@gmail.com 236x44",
+     "GitHub profile (opens in a new tab) 79x44",
+     "Back to the lab 127x44"
+    ],
+    "back": "/?station=playground&project=aziz"
+   }
+  },
+  {
+   "name": "aziz 390 x 844: contact at the top (beside Back to the lab) and in the footer",
+   "ok": true,
+   "detail": {
+    "overflowX": 0,
+    "topTalk": {
+     "name": "Let’s Talk by email",
+     "w": 86,
+     "h": 44
+    },
+    "headerTalk": false,
+    "footer": [
+     "Email me at arsmanukyandev@gmail.com 236x44",
+     "GitHub profile (opens in a new tab) 79x44",
+     "Back to the lab 127x44"
+    ],
+    "back": "/?station=playground&project=aziz"
+   }
+  },
+  {
+   "name": "aziz 768 x 1024: contact at the top (beside Back to the lab) and in the footer",
+   "ok": true,
+   "detail": {
+    "overflowX": 0,
+    "topTalk": {
+     "name": "Let’s Talk by email",
+     "w": 86,
+     "h": 44
+    },
+    "headerTalk": false,
+    "footer": [
+     "Email me at arsmanukyandev@gmail.com 236x44",
+     "GitHub profile (opens in a new tab) 79x44",
+     "Back to the lab 127x44"
+    ],
+    "back": "/?station=playground&project=aziz"
+   }
+  },
+  {
+   "name": "aziz 1366 x 768: contact at the top (header) and in the footer",
+   "ok": true,
+   "detail": {
+    "overflowX": 0,
+    "topTalk": null,
+    "headerTalk": true,
+    "footer": [
+     "Email me at arsmanukyandev@gmail.com 236x24",
+     "GitHub profile (opens in a new tab) 79x24",
+     "Back to the lab 127x23"
+    ],
+    "back": "/?station=playground&project=aziz"
+   }
+  },
+  {
+   "name": "aziz 1648 x 928: contact at the top (header) and in the footer",
+   "ok": true,
+   "detail": {
+    "overflowX": 0,
+    "topTalk": null,
+    "headerTalk": true,
+    "footer": [
+     "Email me at arsmanukyandev@gmail.com 236x24",
+     "GitHub profile (opens in a new tab) 79x24",
+     "Back to the lab 127x23"
+    ],
+    "back": "/?station=playground&project=aziz"
+   }
+  },
+  {
+   "name": "wallpapers 390 x 844: contact at the top (beside Back to the lab) and in the footer",
+   "ok": true,
+   "detail": {
+    "overflowX": 0,
+    "topTalk": {
+     "name": "Let’s Talk by email",
+     "w": 86,
+     "h": 44
+    },
+    "headerTalk": false,
+    "footer": [
+     "Email me at arsmanukyandev@gmail.com 236x44",
+     "GitHub profile (opens in a new tab) 79x44",
+     "Back to the lab 127x44"
+    ],
+    "back": "/?station=creative&project=wallpapers"
+   }
+  },
+  {
+   "name": "wallpapers 1648 x 928: contact at the top (header) and in the footer",
+   "ok": true,
+   "detail": {
+    "overflowX": 0,
+    "topTalk": null,
+    "headerTalk": true,
+    "footer": [
+     "Email me at arsmanukyandev@gmail.com 236x24",
+     "GitHub profile (opens in a new tab) 79x24",
+     "Back to the lab 127x23"
+    ],
+    "back": "/?station=creative&project=wallpapers"
+   }
+  }
+ ],
+ "contrast": {
+  "items": [
+   {
+    "name": "H2 Arsen Manukyan",
+    "box": [
+     119,
+     117,
+     592,
+     160
+    ],
+    "color": "rgb(228, 228, 230)"
+   },
+   {
+    "name": "P Full-stack software engineer w",
+    "box": [
+     119,
+     172,
+     584,
+     243
+    ],
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "name": "P I also build independent produ",
+    "box": [
+     119,
+     255,
+     584,
+     297
+    ],
+    "color": "rgb(210, 211, 213)"
+   },
+   {
+    "name": "A Email me at arsmanukyandev@gma",
+    "box": [
+     119,
+     330,
+     202,
+     358
+    ],
+    "color": "rgb(255, 197, 108)"
+   },
+   {
+    "name": "A GitHub profile (opens in a new",
+    "box": [
+     224,
+     330,
+     293,
+     358
+    ],
+    "color": "rgb(255, 197, 108)"
+   },
+   {
+    "name": "BUTTON Back to LabEsc",
+    "box": [
+     119,
+     368,
+     263,
+     390
+    ],
+    "color": "rgb(210, 211, 213)"
+   }
+  ],
+  "note": "contrast computed by af-contrast.py from the two captures"
+ },
+ "errors": [],
+ "errorsCount": 0,
+ "summary": {
+  "passed": 44,
+  "failed": 0
+ }
+}
