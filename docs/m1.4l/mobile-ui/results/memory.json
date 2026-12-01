@@ -1,0 +1,91 @@
+{
+ "method": "see header of mx-memory.mjs; MB; GPU process",
+ "rows": [
+  {
+   "round": 1,
+   "name": "baseline",
+   "pss": 138,
+   "graphics": 55
+  },
+  {
+   "round": 1,
+   "name": "A-iconLayer",
+   "pss": 152,
+   "graphics": 62
+  },
+  {
+   "round": 1,
+   "name": "A2-iconLayerTransform",
+   "pss": 150,
+   "graphics": 61
+  },
+  {
+   "round": 2,
+   "name": "A-iconLayer",
+   "pss": 151,
+   "graphics": 61
+  },
+  {
+   "round": 2,
+   "name": "A2-iconLayerTransform",
+   "pss": 148,
+   "graphics": 60
+  },
+  {
+   "round": 2,
+   "name": "baseline",
+   "pss": 146,
+   "graphics": 56
+  },
+  {
+   "round": 3,
+   "name": "A2-iconLayerTransform",
+   "pss": 148,
+   "graphics": 59
+  },
+  {
+   "round": 3,
+   "name": "baseline",
+   "pss": 143,
+   "graphics": 55
+  },
+  {
+   "round": 3,
+   "name": "A-iconLayer",
+   "pss": 151,
+   "graphics": 61
+  }
+ ],
+ "summary": {
+  "baseline": {
+   "pss": [
+    138,
+    146
+   ],
+   "graphics": [
+    55,
+    56
+   ]
+  },
+  "A-iconLayer": {
+   "pss": [
+    151,
+    152
+   ],
+   "graphics": [
+    61,
+    62
+   ]
+  },
+  "A2-iconLayerTransform": {
+   "pss": [
+    148,
+    150
+   ],
+   "graphics": [
+    59,
+    61
+   ]
+  }
+ }
+}

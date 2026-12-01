@@ -1,0 +1,52 @@
+{
+ "date": "2026-11-30",
+ "builds": "production builds, both on 127.0.0.1: c6a5980 (rebuilt from Git, :3111) and the final tree (:3110); headless Chrome on the computer, 1672 x 941, DPR 1 unless noted",
+ "cinematic_vs_approved_candidates": {
+  "method": "aa-shoot.mjs, final build with the installed files (no request overrides) against the approved candidate captures; a pixel differs if any channel differs",
+  "rest": 0,
+  "hover-educational": 0,
+  "hover-creative": 0,
+  "hover-experience": 0
+ },
+ "static_lite_bake": {
+  "pipeline": "scripts/static-lite/bake.mjs (captures from the development server on :3000) and bake.py, then check.mjs --write",
+  "rest_vs_rest2": "61 px within noise (1 level), at x 818-835, y 497-502",
+  "sprites": {
+   "on-engineering": { "box": [238, 390, 546, 281], "noise_left_out": 0 },
+   "on-educational": { "box": [663, 269, 351, 311], "noise_left_out": 0 },
+   "on-playground": { "box": [887, 371, 502, 229], "noise_left_out": 61 },
+   "on-creative": { "box": [51, 549, 675, 325], "noise_left_out": 61 },
+   "on-experience": { "box": [958, 567, 714, 330], "noise_left_out": 61 }
+  },
+  "boxes_vs_c6a5980": "identical",
+  "static-lite:check": "current (6 images, 197 sources, baked at c6a5980)"
+ },
+ "static_lite_vs_c6a5980": {
+  "method": "aa-shoot.mjs with LAB_QUERY=?render=lite; repair regions: educational 650-1030 x 420-545, creative 178-504 x 721-782, experience 1198-1646 x 715-786",
+  "rest": { "in_repair_regions": 13277, "elsewhere": 0 },
+  "hover-engineering": { "in_repair_regions": 13277, "elsewhere": 0 },
+  "hover-educational": { "in_repair_regions": 13343, "elsewhere": 0 },
+  "hover-playground": { "in_repair_regions": 13277, "elsewhere": 0 },
+  "hover-creative": { "in_repair_regions": 10548, "elsewhere": 0 },
+  "hover-experience": { "in_repair_regions": 9324, "elsewhere": 0 },
+  "console_errors": 0
+ },
+ "mobile_and_isolation": {
+  "file": "isolation-final.json (mf-isolation.mjs, 22 cases)",
+  "homepage_and_project_pages": "10 of 10 pixel- and fingerprint-identical (a first home-1648 run showed 37 px at 1 level; two re-runs: 0, the Cinematic light's run-to-run noise noted in M1.4Z)",
+  "portrait_and_landscape_lab": {
+   "lab-portrait-360x691": "3695 px, bbox 70,337-297,392: Educational's line on the face and the reflection band, magnified",
+   "lab-tablet-portrait-768x1024": "8660 px, bbox 0,499-557,820: the same",
+   "lab-portrait-selected-360x691": "2298 px, bbox 0,431-286,523: Creative Studio's repaired edge, seen blurred through the station sheet's backdrop",
+   "lab-portrait-selected-412x915": "199 px, max 5: Experience's repaired edge under the sheet",
+   "lab-landscape-phone-844x390": "5388 px: the scene's three repairs (Lite)",
+   "fingerprints": "identical (0 rows) in every portrait, tablet and landscape case"
+  }
+ },
+ "educational_motion": {
+  "energy_transfer": "aa-spark.mjs: delays and durations identical to c6a5980 (travel 410 ms; fades 590 and 670 ms; burst at 410 ms for 180 ms)",
+  "rise": "aa-lift-rise.mjs: frames at 300-1300 ms; --dl 0 to 1; the line stays joined to the stone's foot, no gap or seam",
+  "descent": "aa-lift-descent.mjs: its --dl transition (420 ms) at 0-100 %; --dl 1 to 0; no gap or seam"
+ },
+ "checks": { "tsc": "exit 0", "next build": "success", "static-lite:check": "exit 0" }
+}

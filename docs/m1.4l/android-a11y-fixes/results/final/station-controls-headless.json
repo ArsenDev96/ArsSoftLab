@@ -1,0 +1,463 @@
+{
+ "cases": [
+  {
+   "size": "763x251",
+   "path": "/lab-v2",
+   "stationButtons": [
+    "Engineering",
+    "Educational",
+    "Playground",
+    "Creative Studio",
+    "Experience"
+   ],
+   "chipButtons": [],
+   "dom": {
+    "display": "block",
+    "ariaHidden": "true",
+    "focusable": 0,
+    "dock": "block"
+   },
+   "tabs": [
+    "other:Skip to lab stations",
+    "header:Arsen Manukyan — ArsSoftLab home",
+    "header:",
+    "header:Menu",
+    "dock:Engineering",
+    "dock:Educational",
+    "dock:Playground",
+    "dock:Creative Studio",
+    "dock:Experience",
+    null,
+    "other:Skip to lab stations"
+   ],
+   "tabStations": [
+    "dock:Engineering",
+    "dock:Educational",
+    "dock:Playground",
+    "dock:Creative Studio",
+    "dock:Experience"
+   ]
+  },
+  {
+   "size": "763x251",
+   "path": "/lab-v2?render=lite",
+   "stationButtons": [
+    "Engineering",
+    "Educational",
+    "Playground",
+    "Creative Studio",
+    "Experience"
+   ],
+   "chipButtons": [],
+   "dom": {
+    "display": "block",
+    "ariaHidden": "true",
+    "focusable": 0,
+    "dock": "block"
+   },
+   "tabs": [
+    "other:Skip to lab stations",
+    "header:Arsen Manukyan — ArsSoftLab home",
+    "header:",
+    "header:Menu",
+    "dock:Engineering",
+    "dock:Educational",
+    "dock:Playground",
+    "dock:Creative Studio",
+    "dock:Experience",
+    "other:Skip to lab stations"
+   ],
+   "tabStations": [
+    "dock:Engineering",
+    "dock:Educational",
+    "dock:Playground",
+    "dock:Creative Studio",
+    "dock:Experience"
+   ]
+  },
+  {
+   "size": "844x390",
+   "path": "/lab-v2",
+   "stationButtons": [
+    "Engineering",
+    "Educational",
+    "Playground",
+    "Creative Studio",
+    "Experience"
+   ],
+   "chipButtons": [],
+   "dom": {
+    "display": "block",
+    "ariaHidden": "true",
+    "focusable": 0,
+    "dock": "block"
+   },
+   "tabs": [
+    "other:Skip to lab stations",
+    "header:Arsen Manukyan — ArsSoftLab home",
+    "header:",
+    "header:Menu",
+    "dock:Engineering",
+    "dock:Educational",
+    "dock:Playground",
+    "dock:Creative Studio",
+    "dock:Experience",
+    null,
+    "other:Skip to lab stations"
+   ],
+   "tabStations": [
+    "dock:Engineering",
+    "dock:Educational",
+    "dock:Playground",
+    "dock:Creative Studio",
+    "dock:Experience"
+   ]
+  },
+  {
+   "size": "844x390",
+   "path": "/lab-v2?render=lite",
+   "stationButtons": [
+    "Engineering",
+    "Educational",
+    "Playground",
+    "Creative Studio",
+    "Experience"
+   ],
+   "chipButtons": [],
+   "dom": {
+    "display": "block",
+    "ariaHidden": "true",
+    "focusable": 0,
+    "dock": "block"
+   },
+   "tabs": [
+    "other:Skip to lab stations",
+    "header:Arsen Manukyan — ArsSoftLab home",
+    "header:",
+    "header:Menu",
+    "dock:Engineering",
+    "dock:Educational",
+    "dock:Playground",
+    "dock:Creative Studio",
+    "dock:Experience",
+    null,
+    "other:Skip to lab stations"
+   ],
+   "tabStations": [
+    "dock:Engineering",
+    "dock:Educational",
+    "dock:Playground",
+    "dock:Creative Studio",
+    "dock:Experience"
+   ]
+  },
+  {
+   "size": "568x320",
+   "path": "/lab-v2",
+   "stationButtons": [
+    "Engineering",
+    "Educational",
+    "Playground",
+    "Creative Studio",
+    "Experience"
+   ],
+   "chipButtons": [],
+   "dom": {
+    "display": "block",
+    "ariaHidden": "true",
+    "focusable": 0,
+    "dock": "block"
+   },
+   "tabs": [
+    "other:Skip to lab stations",
+    "header:Arsen Manukyan — ArsSoftLab home",
+    "header:",
+    "header:Menu",
+    "dock:Engineering",
+    "dock:Educational",
+    "dock:Playground",
+    "dock:Creative Studio",
+    "dock:Experience",
+    null,
+    "other:Skip to lab stations"
+   ],
+   "tabStations": [
+    "dock:Engineering",
+    "dock:Educational",
+    "dock:Playground",
+    "dock:Creative Studio",
+    "dock:Experience"
+   ]
+  },
+  {
+   "size": "360x691",
+   "path": "/lab-v2",
+   "stationButtons": [
+    "Engineering",
+    "Educational",
+    "Playground",
+    "Creative Studio",
+    "Experience"
+   ],
+   "chipButtons": [],
+   "dom": null,
+   "tabs": [
+    "other:Skip to lab stations",
+    "header:Arsen Manukyan — ArsSoftLab home",
+    "header:Menu",
+    "dock:Engineering",
+    "dock:Educational",
+    "dock:Playground",
+    "dock:Creative Studio",
+    "dock:Experience",
+    null,
+    "other:Skip to lab stations"
+   ],
+   "tabStations": [
+    "dock:Engineering",
+    "dock:Educational",
+    "dock:Playground",
+    "dock:Creative Studio",
+    "dock:Experience"
+   ]
+  },
+  {
+   "size": "1024x768",
+   "path": "/lab-v2",
+   "stationButtons": [
+    "Educational",
+    "Engineering",
+    "Playground",
+    "Creative Studio",
+    "Experience"
+   ],
+   "chipButtons": [
+    "AriMap",
+    "Armat",
+    "SQLOrbit",
+    "TableRefresh",
+    "AZIZ",
+    "Wallpapers",
+    "Koreez"
+   ],
+   "dom": {
+    "display": "block",
+    "ariaHidden": null,
+    "focusable": 12,
+    "dock": "none"
+   },
+   "tabs": [
+    "other:Skip to lab stations",
+    "header:Arsen Manukyan — ArsSoftLab home",
+    "header:Lab",
+    "header:Projects",
+    "header:Experience",
+    "header:About",
+    "header:",
+    "header:Search the lab",
+    "header:Let’s Talk",
+    "scene:Educational",
+    "scene:AriMap",
+    "scene:Armat",
+    "scene:Engineering",
+    "scene:SQLOrbit",
+    "scene:TableRefresh",
+    "scene:Playground",
+    "scene:AZIZ",
+    "scene:Creative Studio",
+    "scene:Wallpapers",
+    "scene:Experience",
+    "scene:Koreez",
+    "other:Explore the Lab",
+    "other:Skip to lab stations"
+   ],
+   "tabStations": [
+    "header:Experience",
+    "scene:Educational",
+    "scene:Engineering",
+    "scene:Playground",
+    "scene:Creative Studio",
+    "scene:Experience"
+   ]
+  },
+  {
+   "size": "1648x928",
+   "path": "/lab-v2",
+   "stationButtons": [
+    "Educational",
+    "Engineering",
+    "Playground",
+    "Creative Studio",
+    "Experience"
+   ],
+   "chipButtons": [
+    "AriMap",
+    "Armat",
+    "SQLOrbit",
+    "TableRefresh",
+    "AZIZ",
+    "Wallpapers",
+    "Koreez"
+   ],
+   "dom": {
+    "display": "block",
+    "ariaHidden": null,
+    "focusable": 12,
+    "dock": "none"
+   },
+   "tabs": [
+    "other:Skip to lab stations",
+    "header:Arsen Manukyan — ArsSoftLab home",
+    "header:Lab",
+    "header:Projects",
+    "header:Experience",
+    "header:About",
+    "header:",
+    "header:Search the lab",
+    "header:Let’s Talk",
+    "scene:Educational",
+    "scene:AriMap",
+    "scene:Armat",
+    "scene:Engineering",
+    "scene:SQLOrbit",
+    "scene:TableRefresh",
+    "scene:Playground",
+    "scene:AZIZ",
+    "scene:Creative Studio",
+    "scene:Wallpapers",
+    "scene:Experience",
+    "scene:Koreez",
+    "other:Explore the Lab",
+    null,
+    "other:Skip to lab stations"
+   ],
+   "tabStations": [
+    "header:Experience",
+    "scene:Educational",
+    "scene:Engineering",
+    "scene:Playground",
+    "scene:Creative Studio",
+    "scene:Experience"
+   ]
+  },
+  {
+   "size": "844x390",
+   "path": "/",
+   "stationButtons": [
+    "Educational",
+    "Engineering",
+    "Playground",
+    "Creative Studio",
+    "Experience"
+   ],
+   "chipButtons": [
+    "AriMap",
+    "Armat",
+    "SQLOrbit",
+    "TableRefresh",
+    "AZIZ",
+    "Wallpapers",
+    "Koreez"
+   ],
+   "dom": {
+    "display": "block",
+    "ariaHidden": null,
+    "focusable": 12,
+    "dock": "block"
+   },
+   "tabs": [
+    "other:Skip to lab stations",
+    "header:Arsen Manukyan — ArsSoftLab home",
+    "header:Lab",
+    "header:Projects",
+    "header:Experience",
+    "header:About",
+    "header:Search the lab",
+    "header:Let’s Talk",
+    "scene:Educational",
+    "scene:AriMap",
+    "scene:Armat",
+    "scene:Engineering",
+    "scene:SQLOrbit",
+    "scene:TableRefresh",
+    "scene:Playground",
+    "scene:AZIZ",
+    "scene:Creative Studio",
+    "scene:Wallpapers",
+    "scene:Experience",
+    "scene:Koreez",
+    "other:Explore the Lab",
+    null,
+    "other:Skip to lab stations"
+   ],
+   "tabStations": [
+    "header:Experience",
+    "scene:Educational",
+    "scene:Engineering",
+    "scene:Playground",
+    "scene:Creative Studio",
+    "scene:Experience"
+   ]
+  },
+  {
+   "size": "1648x928",
+   "path": "/",
+   "stationButtons": [
+    "Educational",
+    "Engineering",
+    "Playground",
+    "Creative Studio",
+    "Experience"
+   ],
+   "chipButtons": [
+    "AriMap",
+    "Armat",
+    "SQLOrbit",
+    "TableRefresh",
+    "AZIZ",
+    "Wallpapers",
+    "Koreez"
+   ],
+   "dom": {
+    "display": "block",
+    "ariaHidden": null,
+    "focusable": 12,
+    "dock": "block"
+   },
+   "tabs": [
+    "other:Skip to lab stations",
+    "header:Arsen Manukyan — ArsSoftLab home",
+    "header:Lab",
+    "header:Projects",
+    "header:Experience",
+    "header:About",
+    "header:Search the lab",
+    "header:Let’s Talk",
+    "scene:Educational",
+    "scene:AriMap",
+    "scene:Armat",
+    "scene:Engineering",
+    "scene:SQLOrbit",
+    "scene:TableRefresh",
+    "scene:Playground",
+    "scene:AZIZ",
+    "scene:Creative Studio",
+    "scene:Wallpapers",
+    "scene:Experience",
+    "scene:Koreez",
+    "other:Explore the Lab",
+    null,
+    "other:Skip to lab stations"
+   ],
+   "tabStations": [
+    "header:Experience",
+    "scene:Educational",
+    "scene:Engineering",
+    "scene:Playground",
+    "scene:Creative Studio",
+    "scene:Experience"
+   ]
+  }
+ ],
+ "errors": []
+}

@@ -1,0 +1,5230 @@
+{
+ "plan": "attribution",
+ "interaction": "labToStation",
+ "trials": 10,
+ "chrome": "Chrome/157.0.8103.50",
+ "blocks": [
+  {
+   "name": "baseline",
+   "css": null,
+   "verify": true,
+   "stats": {
+    "nextPaint": {
+     "median": 196,
+     "min": 184,
+     "max": 216,
+     "n": 10
+    },
+    "traceTotal": {
+     "median": 195.8,
+     "min": 180.3,
+     "max": 213.2,
+     "n": 10
+    },
+    "input": {
+     "median": 20.9,
+     "min": 18.4,
+     "max": 23.3,
+     "n": 10
+    },
+    "main": {
+     "median": 32.5,
+     "min": 28.4,
+     "max": 38.1,
+     "n": 10
+    },
+    "toCommit": {
+     "median": 20.1,
+     "min": 15.9,
+     "max": 35.5,
+     "n": 10
+    },
+    "commitToSubmit": {
+     "median": 14.2,
+     "min": 11,
+     "max": 29,
+     "n": 10
+    },
+    "submitToDraw": {
+     "median": 5.8,
+     "min": 1.8,
+     "max": 11.6,
+     "n": 10
+    },
+    "gpuDraw": {
+     "median": 58.6,
+     "min": 49.6,
+     "max": 75.7,
+     "n": 10
+    },
+    "presentation": {
+     "median": 34.5,
+     "min": 28.7,
+     "max": 41,
+     "n": 10
+    },
+    "handlers": {
+     "median": 24.3,
+     "min": 20.6,
+     "max": 27.3,
+     "n": 10
+    },
+    "fadeEnd": {
+     "median": 352.9,
+     "min": 318.2,
+     "max": 421.3,
+     "n": 10
+    },
+    "longFrames": 7
+   },
+   "trials": [
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 26.6,
+      "handlers": 24.1,
+      "fadeEnd": 352.7,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 181.7,
+      "input": 20.3,
+      "main": 31.9,
+      "toCommit": 22.3,
+      "commitToSubmit": 13.4,
+      "submitToDraw": 9.7,
+      "gpuDraw": 49.6,
+      "presentation": 34.4
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 192,
+      "inputDelay": 28.8,
+      "handlers": 24.4,
+      "fadeEnd": 333.5,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 195.6,
+      "input": 21.2,
+      "main": 33.4,
+      "toCommit": 17.8,
+      "commitToSubmit": 29,
+      "submitToDraw": 1.8,
+      "gpuDraw": 51.4,
+      "presentation": 41
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 30.6,
+      "handlers": 26.8,
+      "fadeEnd": 421.3,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 199.4,
+      "input": 23.3,
+      "main": 35.6,
+      "toCommit": 15.9,
+      "commitToSubmit": 18,
+      "submitToDraw": 8.9,
+      "gpuDraw": 56.9,
+      "presentation": 40.7
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 24,
+      "handlers": 25.9,
+      "fadeEnd": 403.5,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 180.9,
+      "input": 18.4,
+      "main": 33.1,
+      "toCommit": 17.4,
+      "commitToSubmit": 17.4,
+      "submitToDraw": 6.4,
+      "gpuDraw": 54.6,
+      "presentation": 33.6
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 25.6,
+      "handlers": 22.6,
+      "fadeEnd": 353,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 198.3,
+      "input": 21.4,
+      "main": 28.4,
+      "toCommit": 23.1,
+      "commitToSubmit": 15,
+      "submitToDraw": 3.7,
+      "gpuDraw": 75.7,
+      "presentation": 31
+     }
+    },
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 29.3,
+      "handlers": 25.9,
+      "fadeEnd": 350.8,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 196.1,
+      "input": 20.4,
+      "main": 36.1,
+      "toCommit": 16.4,
+      "commitToSubmit": 12.7,
+      "submitToDraw": 11.6,
+      "gpuDraw": 62.4,
+      "presentation": 36.5
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 216,
+      "inputDelay": 29.6,
+      "handlers": 27.3,
+      "fadeEnd": 367.9,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 213.2,
+      "input": 21,
+      "main": 38.1,
+      "toCommit": 35.5,
+      "commitToSubmit": 11,
+      "submitToDraw": 6.3,
+      "gpuDraw": 63.6,
+      "presentation": 37.7
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 25.9,
+      "handlers": 22.6,
+      "fadeEnd": 323.1,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 185,
+      "input": 20.9,
+      "main": 29.4,
+      "toCommit": 16.5,
+      "commitToSubmit": 25.2,
+      "submitToDraw": 2.7,
+      "gpuDraw": 57.4,
+      "presentation": 32.7
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 25.6,
+      "handlers": 22.9,
+      "fadeEnd": 318.2,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 180.3,
+      "input": 20.1,
+      "main": 29.8,
+      "toCommit": 25.4,
+      "commitToSubmit": 13,
+      "submitToDraw": 3.6,
+      "gpuDraw": 59.8,
+      "presentation": 28.7
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 29.4,
+      "handlers": 20.6,
+      "fadeEnd": 407,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 197.9,
+      "input": 22.1,
+      "main": 29.6,
+      "toCommit": 23.4,
+      "commitToSubmit": 12.8,
+      "submitToDraw": 5.2,
+      "gpuDraw": 70.3,
+      "presentation": 34.6
+     }
+    }
+   ]
+  },
+  {
+   "name": "sheetBlur-off",
+   "css": "@media (max-aspect-ratio: 5/4){[data-lab-mobile] .lab-station-info{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}}",
+   "verify": {
+    "ok": true,
+    "v": "none"
+   },
+   "stats": {
+    "nextPaint": {
+     "median": 188,
+     "min": 176,
+     "max": 232,
+     "n": 10
+    },
+    "traceTotal": {
+     "median": 188.8,
+     "min": 173.8,
+     "max": 232.6,
+     "n": 10
+    },
+    "input": {
+     "median": 20.1,
+     "min": 14.1,
+     "max": 24.4,
+     "n": 10
+    },
+    "main": {
+     "median": 31.9,
+     "min": 24.9,
+     "max": 36.6,
+     "n": 10
+    },
+    "toCommit": {
+     "median": 23.1,
+     "min": 11.6,
+     "max": 34.7,
+     "n": 10
+    },
+    "commitToSubmit": {
+     "median": 15.3,
+     "min": 4.8,
+     "max": 28.4,
+     "n": 10
+    },
+    "submitToDraw": {
+     "median": 3.3,
+     "min": 1.4,
+     "max": 16.1,
+     "n": 10
+    },
+    "gpuDraw": {
+     "median": 53.8,
+     "min": 47.7,
+     "max": 99,
+     "n": 10
+    },
+    "presentation": {
+     "median": 37.8,
+     "min": 27.8,
+     "max": 44.2,
+     "n": 10
+    },
+    "handlers": {
+     "median": 23.9,
+     "min": 19.6,
+     "max": 27.3,
+     "n": 10
+    },
+    "fadeEnd": {
+     "median": 350.9,
+     "min": 320.7,
+     "max": 400.3,
+     "n": 10
+    },
+    "longFrames": 2
+   },
+   "trials": [
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 232,
+      "inputDelay": 24.6,
+      "handlers": 27.3,
+      "fadeEnd": 363,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 232.6,
+      "input": 18.2,
+      "main": 35,
+      "toCommit": 32.8,
+      "commitToSubmit": 4.8,
+      "submitToDraw": 6.3,
+      "gpuDraw": 99,
+      "presentation": 36.6
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 176,
+      "inputDelay": 18.9,
+      "handlers": 19.8,
+      "fadeEnd": 330.6,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 176.2,
+      "input": 14.1,
+      "main": 25.9,
+      "toCommit": 28.8,
+      "commitToSubmit": 15.5,
+      "submitToDraw": 3.4,
+      "gpuDraw": 48.1,
+      "presentation": 40.4
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 176,
+      "inputDelay": 24.4,
+      "handlers": 24.9,
+      "fadeEnd": 377.8,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 173.8,
+      "input": 17.6,
+      "main": 33.2,
+      "toCommit": 12.9,
+      "commitToSubmit": 15.1,
+      "submitToDraw": 14.2,
+      "gpuDraw": 52.9,
+      "presentation": 27.8
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 22.8,
+      "handlers": 21.9,
+      "fadeEnd": 320.7,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 182.3,
+      "input": 18.5,
+      "main": 27.9,
+      "toCommit": 14.3,
+      "commitToSubmit": 28.4,
+      "submitToDraw": 1.9,
+      "gpuDraw": 47.7,
+      "presentation": 43.6
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 192,
+      "inputDelay": 29.3,
+      "handlers": 24.4,
+      "fadeEnd": 400.3,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 195.7,
+      "input": 22.5,
+      "main": 32.6,
+      "toCommit": 11.6,
+      "commitToSubmit": 16.7,
+      "submitToDraw": 16.1,
+      "gpuDraw": 58.3,
+      "presentation": 37.8
+     }
+    },
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 28.7,
+      "handlers": 22.8,
+      "fadeEnd": 367.7,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 196.6,
+      "input": 21.7,
+      "main": 31.2,
+      "toCommit": 34.7,
+      "commitToSubmit": 14.5,
+      "submitToDraw": 1.4,
+      "gpuDraw": 55.2,
+      "presentation": 37.9
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 32.3,
+      "handlers": 27.2,
+      "fadeEnd": 368.5,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 196.1,
+      "input": 24.4,
+      "main": 36.6,
+      "toCommit": 25.1,
+      "commitToSubmit": 16.4,
+      "submitToDraw": 1.7,
+      "gpuDraw": 47.7,
+      "presentation": 44.2
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 21.4,
+      "handlers": 19.6,
+      "fadeEnd": 338.8,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 184,
+      "input": 17.4,
+      "main": 24.9,
+      "toCommit": 21.2,
+      "commitToSubmit": 11.3,
+      "submitToDraw": 10.7,
+      "gpuDraw": 70.2,
+      "presentation": 28.3
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 28.3,
+      "handlers": 23.5,
+      "fadeEnd": 320.9,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 182.6,
+      "input": 21.9,
+      "main": 31.2,
+      "toCommit": 30.6,
+      "commitToSubmit": 5.8,
+      "submitToDraw": 3.3,
+      "gpuDraw": 54.6,
+      "presentation": 35.2
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 192,
+      "inputDelay": 28.9,
+      "handlers": 26.1,
+      "fadeEnd": 333.7,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 193.5,
+      "input": 23.5,
+      "main": 33.6,
+      "toCommit": 18.2,
+      "commitToSubmit": 25.1,
+      "submitToDraw": 1.6,
+      "gpuDraw": 52.2,
+      "presentation": 39.3
+     }
+    }
+   ]
+  },
+  {
+   "name": "sheetShadow-off",
+   "css": "@media (max-aspect-ratio: 5/4){[data-lab-mobile] .lab-station-info{box-shadow:inset 0 0 0 1px rgb(255 255 255 / 0.09), inset 0 1px 0 rgb(255 214 160 / 0.08)!important}}",
+   "verify": {
+    "ok": true
+   },
+   "stats": {
+    "nextPaint": {
+     "median": 184,
+     "min": 168,
+     "max": 232,
+     "n": 10
+    },
+    "traceTotal": {
+     "median": 182.7,
+     "min": 166.7,
+     "max": 232.1,
+     "n": 10
+    },
+    "input": {
+     "median": 18.9,
+     "min": 14.7,
+     "max": 23.5,
+     "n": 10
+    },
+    "main": {
+     "median": 30.1,
+     "min": 22.1,
+     "max": 37.7,
+     "n": 10
+    },
+    "toCommit": {
+     "median": 22.8,
+     "min": 12.1,
+     "max": 34.6,
+     "n": 10
+    },
+    "commitToSubmit": {
+     "median": 13.7,
+     "min": 11.2,
+     "max": 31.6,
+     "n": 10
+    },
+    "submitToDraw": {
+     "median": 8.9,
+     "min": 1.6,
+     "max": 23.6,
+     "n": 10
+    },
+    "gpuDraw": {
+     "median": 55.3,
+     "min": 45.9,
+     "max": 89.4,
+     "n": 10
+    },
+    "presentation": {
+     "median": 39.7,
+     "min": 28.3,
+     "max": 43.2,
+     "n": 10
+    },
+    "handlers": {
+     "median": 22.4,
+     "min": 17.6,
+     "max": 27.1,
+     "n": 10
+    },
+    "fadeEnd": {
+     "median": 352.9,
+     "min": 320.3,
+     "max": 405.2,
+     "n": 10
+    },
+    "longFrames": 3
+   },
+   "trials": [
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 232,
+      "inputDelay": 32.2,
+      "handlers": 27.1,
+      "fadeEnd": 337,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 232.1,
+      "input": 23.5,
+      "main": 37.7,
+      "toCommit": 12.2,
+      "commitToSubmit": 13.7,
+      "submitToDraw": 13.1,
+      "gpuDraw": 89.4,
+      "presentation": 42.6
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 176,
+      "inputDelay": 21.1,
+      "handlers": 23.9,
+      "fadeEnd": 381.8,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 177.2,
+      "input": 14.9,
+      "main": 31.5,
+      "toCommit": 24.3,
+      "commitToSubmit": 16,
+      "submitToDraw": 9.3,
+      "gpuDraw": 45.9,
+      "presentation": 35.3
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 29.5,
+      "handlers": 24.7,
+      "fadeEnd": 352.1,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 197.5,
+      "input": 21,
+      "main": 34.6,
+      "toCommit": 34.6,
+      "commitToSubmit": 15.7,
+      "submitToDraw": 3.8,
+      "gpuDraw": 59.4,
+      "presentation": 28.3
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 22.1,
+      "handlers": 22,
+      "fadeEnd": 405.2,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 201,
+      "input": 18.8,
+      "main": 27.4,
+      "toCommit": 16.4,
+      "commitToSubmit": 12.6,
+      "submitToDraw": 23.6,
+      "gpuDraw": 61.2,
+      "presentation": 41
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 20.8,
+      "handlers": 22.1,
+      "fadeEnd": 351.4,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 197.2,
+      "input": 15.9,
+      "main": 29,
+      "toCommit": 28.8,
+      "commitToSubmit": 11.7,
+      "submitToDraw": 11.5,
+      "gpuDraw": 57,
+      "presentation": 43.2
+     }
+    },
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 25.9,
+      "handlers": 18.3,
+      "fadeEnd": 321.2,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 182.9,
+      "input": 22.1,
+      "main": 24.2,
+      "toCommit": 12.1,
+      "commitToSubmit": 31.6,
+      "submitToDraw": 1.9,
+      "gpuDraw": 48,
+      "presentation": 42.9
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 26.7,
+      "handlers": 23.6,
+      "fadeEnd": 320.3,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 181.1,
+      "input": 20.6,
+      "main": 31.1,
+      "toCommit": 24.9,
+      "commitToSubmit": 11.2,
+      "submitToDraw": 2.8,
+      "gpuDraw": 52,
+      "presentation": 38.4
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 25.5,
+      "handlers": 22.7,
+      "fadeEnd": 353.7,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 182.5,
+      "input": 19,
+      "main": 31.1,
+      "toCommit": 22.8,
+      "commitToSubmit": 16.8,
+      "submitToDraw": 1.6,
+      "gpuDraw": 55.6,
+      "presentation": 35.6
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 19.1,
+      "handlers": 19.5,
+      "fadeEnd": 385.5,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 180.6,
+      "input": 14.7,
+      "main": 25.2,
+      "toCommit": 15.9,
+      "commitToSubmit": 13.7,
+      "submitToDraw": 15,
+      "gpuDraw": 54.9,
+      "presentation": 41.2
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 168,
+      "inputDelay": 21,
+      "handlers": 17.6,
+      "fadeEnd": 387.4,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 166.7,
+      "input": 18,
+      "main": 22.1,
+      "toCommit": 22.7,
+      "commitToSubmit": 12.6,
+      "submitToDraw": 8.6,
+      "gpuDraw": 49.2,
+      "presentation": 33.6
+     }
+    }
+   ]
+  },
+  {
+   "name": "baseline",
+   "css": null,
+   "verify": true,
+   "stats": {
+    "nextPaint": {
+     "median": 192,
+     "min": 176,
+     "max": 232,
+     "n": 10
+    },
+    "traceTotal": {
+     "median": 190.4,
+     "min": 178.8,
+     "max": 232,
+     "n": 10
+    },
+    "input": {
+     "median": 20.2,
+     "min": 14.2,
+     "max": 25.2,
+     "n": 10
+    },
+    "main": {
+     "median": 30.2,
+     "min": 21.1,
+     "max": 41.6,
+     "n": 10
+    },
+    "toCommit": {
+     "median": 19.4,
+     "min": 10.2,
+     "max": 39.7,
+     "n": 10
+    },
+    "commitToSubmit": {
+     "median": 13.6,
+     "min": 11.5,
+     "max": 21,
+     "n": 10
+    },
+    "submitToDraw": {
+     "median": 10.2,
+     "min": 1.5,
+     "max": 15.7,
+     "n": 10
+    },
+    "gpuDraw": {
+     "median": 67.5,
+     "min": 53.4,
+     "max": 93.6,
+     "n": 10
+    },
+    "presentation": {
+     "median": 31.6,
+     "min": 29.7,
+     "max": 43.3,
+     "n": 10
+    },
+    "handlers": {
+     "median": 22.8,
+     "min": 17.3,
+     "max": 31.9,
+     "n": 10
+    },
+    "fadeEnd": {
+     "median": 350.6,
+     "min": 304.5,
+     "max": 434.5,
+     "n": 10
+    },
+    "longFrames": 6
+   },
+   "trials": [
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 232,
+      "inputDelay": 30.1,
+      "handlers": 31.9,
+      "fadeEnd": 370.5,
+      "longFrames": 2
+     },
+     "trace": {
+      "total": 232,
+      "input": 22.7,
+      "main": 41.6,
+      "toCommit": 18.1,
+      "commitToSubmit": 21,
+      "submitToDraw": 7.6,
+      "gpuDraw": 90.3,
+      "presentation": 30.6
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 26.1,
+      "handlers": 23.8,
+      "fadeEnd": 337.2,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 182,
+      "input": 19.6,
+      "main": 32.1,
+      "toCommit": 22.8,
+      "commitToSubmit": 13.1,
+      "submitToDraw": 1.5,
+      "gpuDraw": 60.6,
+      "presentation": 32.3
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 216,
+      "inputDelay": 26.6,
+      "handlers": 21.4,
+      "fadeEnd": 338.1,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 215.3,
+      "input": 20.9,
+      "main": 28.6,
+      "toCommit": 27.9,
+      "commitToSubmit": 12.5,
+      "submitToDraw": 2.2,
+      "gpuDraw": 93.6,
+      "presentation": 29.7
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 17.4,
+      "handlers": 19.9,
+      "fadeEnd": 387,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 180.6,
+      "input": 14.2,
+      "main": 24.5,
+      "toCommit": 20.7,
+      "commitToSubmit": 11.5,
+      "submitToDraw": 9.5,
+      "gpuDraw": 69.3,
+      "presentation": 31
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 216,
+      "inputDelay": 26.7,
+      "handlers": 24.1,
+      "fadeEnd": 389.8,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 215.8,
+      "input": 20.4,
+      "main": 31.8,
+      "toCommit": 39.7,
+      "commitToSubmit": 14.1,
+      "submitToDraw": 14,
+      "gpuDraw": 61.1,
+      "presentation": 34.6
+     }
+    },
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 19.3,
+      "handlers": 20.6,
+      "fadeEnd": 335.7,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 181.1,
+      "input": 15,
+      "main": 26.8,
+      "toCommit": 10.2,
+      "commitToSubmit": 17.8,
+      "submitToDraw": 13.8,
+      "gpuDraw": 66.2,
+      "presentation": 31.3
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 176,
+      "inputDelay": 27.8,
+      "handlers": 25.9,
+      "fadeEnd": 363,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 178.8,
+      "input": 20,
+      "main": 35.1,
+      "toCommit": 12.2,
+      "commitToSubmit": 15.9,
+      "submitToDraw": 12.5,
+      "gpuDraw": 53.4,
+      "presentation": 29.7
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 30.4,
+      "handlers": 21.9,
+      "fadeEnd": 336.6,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 198.4,
+      "input": 25.2,
+      "main": 28.6,
+      "toCommit": 15.9,
+      "commitToSubmit": 16.6,
+      "submitToDraw": 10.8,
+      "gpuDraw": 69.2,
+      "presentation": 32
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 19.4,
+      "handlers": 17.3,
+      "fadeEnd": 304.5,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 182.4,
+      "input": 16.7,
+      "main": 21.1,
+      "toCommit": 21.5,
+      "commitToSubmit": 12.5,
+      "submitToDraw": 2.5,
+      "gpuDraw": 65.5,
+      "presentation": 42.6
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 216,
+      "inputDelay": 31.3,
+      "handlers": 23.7,
+      "fadeEnd": 434.5,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 212.9,
+      "input": 24,
+      "main": 32.6,
+      "toCommit": 16.1,
+      "commitToSubmit": 12.4,
+      "submitToDraw": 15.7,
+      "gpuDraw": 68.8,
+      "presentation": 43.3
+     }
+    }
+   ]
+  },
+  {
+   "name": "sheetAccent-off",
+   "css": ".lab-station-info span.block.rounded-full{box-shadow:none!important}",
+   "verify": {
+    "ok": true
+   },
+   "stats": {
+    "nextPaint": {
+     "median": 200,
+     "min": 176,
+     "max": 232,
+     "n": 10
+    },
+    "traceTotal": {
+     "median": 196.2,
+     "min": 178.6,
+     "max": 235.7,
+     "n": 10
+    },
+    "input": {
+     "median": 20.9,
+     "min": 19.4,
+     "max": 27.2,
+     "n": 10
+    },
+    "main": {
+     "median": 31.1,
+     "min": 21.2,
+     "max": 34.7,
+     "n": 10
+    },
+    "toCommit": {
+     "median": 22,
+     "min": 10.8,
+     "max": 27.6,
+     "n": 10
+    },
+    "commitToSubmit": {
+     "median": 16.1,
+     "min": 12.3,
+     "max": 17.5,
+     "n": 10
+    },
+    "submitToDraw": {
+     "median": 7.4,
+     "min": 2.2,
+     "max": 14.8,
+     "n": 10
+    },
+    "gpuDraw": {
+     "median": 63.4,
+     "min": 45.1,
+     "max": 93.1,
+     "n": 10
+    },
+    "presentation": {
+     "median": 33.8,
+     "min": 29,
+     "max": 42.2,
+     "n": 10
+    },
+    "handlers": {
+     "median": 22.9,
+     "min": 16.9,
+     "max": 26.6,
+     "n": 10
+    },
+    "fadeEnd": {
+     "median": 344.2,
+     "min": 318.6,
+     "max": 384.4,
+     "n": 10
+    },
+    "longFrames": 7
+   },
+   "trials": [
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 232,
+      "inputDelay": 24.8,
+      "handlers": 26.6,
+      "fadeEnd": 367.7,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 235.7,
+      "input": 21,
+      "main": 32,
+      "toCommit": 26.7,
+      "commitToSubmit": 12.4,
+      "submitToDraw": 9.2,
+      "gpuDraw": 93.1,
+      "presentation": 41.3
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 176,
+      "inputDelay": 28.9,
+      "handlers": 20.1,
+      "fadeEnd": 349.5,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 178.6,
+      "input": 21,
+      "main": 29.3,
+      "toCommit": 21.1,
+      "commitToSubmit": 16.9,
+      "submitToDraw": 2.4,
+      "gpuDraw": 58.9,
+      "presentation": 29
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 28.1,
+      "handlers": 25.7,
+      "fadeEnd": 369.7,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 197.5,
+      "input": 20.7,
+      "main": 34.7,
+      "toCommit": 13.2,
+      "commitToSubmit": 17.5,
+      "submitToDraw": 14.3,
+      "gpuDraw": 65.9,
+      "presentation": 31.1
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 30,
+      "handlers": 22.9,
+      "fadeEnd": 333.9,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 196,
+      "input": 23.1,
+      "main": 31.5,
+      "toCommit": 14.4,
+      "commitToSubmit": 15.8,
+      "submitToDraw": 14.1,
+      "gpuDraw": 57.4,
+      "presentation": 39.7
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 27.2,
+      "handlers": 22.8,
+      "fadeEnd": 318.6,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 196.4,
+      "input": 19.7,
+      "main": 31.7,
+      "toCommit": 22.9,
+      "commitToSubmit": 14.6,
+      "submitToDraw": 2.5,
+      "gpuDraw": 71.8,
+      "presentation": 33.1
+     }
+    },
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 34.1,
+      "handlers": 23.6,
+      "fadeEnd": 384.4,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 180.2,
+      "input": 27.2,
+      "main": 32,
+      "toCommit": 10.8,
+      "commitToSubmit": 16.5,
+      "submitToDraw": 14.8,
+      "gpuDraw": 45.1,
+      "presentation": 33.8
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 25.9,
+      "handlers": 18.2,
+      "fadeEnd": 369.7,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 182.1,
+      "input": 20.6,
+      "main": 24.9,
+      "toCommit": 27.5,
+      "commitToSubmit": 14.6,
+      "submitToDraw": 2.2,
+      "gpuDraw": 56.4,
+      "presentation": 36
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 26,
+      "handlers": 20.5,
+      "fadeEnd": 336.5,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 198.8,
+      "input": 20.9,
+      "main": 26.9,
+      "toCommit": 27.6,
+      "commitToSubmit": 17.1,
+      "submitToDraw": 3.1,
+      "gpuDraw": 60.9,
+      "presentation": 42.2
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 24.4,
+      "handlers": 16.9,
+      "fadeEnd": 338.9,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 183.2,
+      "input": 21.4,
+      "main": 21.2,
+      "toCommit": 12.2,
+      "commitToSubmit": 16.7,
+      "submitToDraw": 9.8,
+      "gpuDraw": 68.1,
+      "presentation": 33.8
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 25.1,
+      "handlers": 23.6,
+      "fadeEnd": 318.9,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 196.4,
+      "input": 19.4,
+      "main": 30.7,
+      "toCommit": 23.4,
+      "commitToSubmit": 12.3,
+      "submitToDraw": 5.6,
+      "gpuDraw": 74.7,
+      "presentation": 30.3
+     }
+    }
+   ]
+  },
+  {
+   "name": "dockBlur-off",
+   "css": ".lab-dock-list{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}",
+   "verify": {
+    "ok": true
+   },
+   "stats": {
+    "nextPaint": {
+     "median": 176,
+     "min": 160,
+     "max": 208,
+     "n": 10
+    },
+    "traceTotal": {
+     "median": 179.2,
+     "min": 162.9,
+     "max": 209.3,
+     "n": 10
+    },
+    "input": {
+     "median": 19.4,
+     "min": 14.5,
+     "max": 23.4,
+     "n": 10
+    },
+    "main": {
+     "median": 27.8,
+     "min": 21.1,
+     "max": 41.5,
+     "n": 10
+    },
+    "toCommit": {
+     "median": 21.4,
+     "min": 11.3,
+     "max": 29.9,
+     "n": 10
+    },
+    "commitToSubmit": {
+     "median": 14.4,
+     "min": 9.6,
+     "max": 18.3,
+     "n": 10
+    },
+    "submitToDraw": {
+     "median": 6.9,
+     "min": 1.8,
+     "max": 13.2,
+     "n": 10
+    },
+    "gpuDraw": {
+     "median": 51.8,
+     "min": 37.5,
+     "max": 69,
+     "n": 10
+    },
+    "presentation": {
+     "median": 32.8,
+     "min": 28.8,
+     "max": 44.1,
+     "n": 10
+    },
+    "handlers": {
+     "median": 20.5,
+     "min": 16.5,
+     "max": 32.7,
+     "n": 10
+    },
+    "fadeEnd": {
+     "median": 345.4,
+     "min": 301.4,
+     "max": 386.6,
+     "n": 10
+    },
+    "longFrames": 4
+   },
+   "trials": [
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 208,
+      "inputDelay": 30.6,
+      "handlers": 32.7,
+      "fadeEnd": 330.6,
+      "longFrames": 2
+     },
+     "trace": {
+      "total": 209.3,
+      "input": 23.4,
+      "main": 41.5,
+      "toCommit": 25.6,
+      "commitToSubmit": 9.6,
+      "submitToDraw": 7.6,
+      "gpuDraw": 69,
+      "presentation": 32.5
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 32.3,
+      "handlers": 24.8,
+      "fadeEnd": 372.6,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 198.2,
+      "input": 23.1,
+      "main": 35.6,
+      "toCommit": 29.9,
+      "commitToSubmit": 16.3,
+      "submitToDraw": 2.7,
+      "gpuDraw": 57.8,
+      "presentation": 32.8
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 23.3,
+      "handlers": 20.9,
+      "fadeEnd": 335.3,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 180.1,
+      "input": 17.7,
+      "main": 28.3,
+      "toCommit": 26.3,
+      "commitToSubmit": 18.3,
+      "submitToDraw": 1.8,
+      "gpuDraw": 48.4,
+      "presentation": 39.3
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 176,
+      "inputDelay": 25.3,
+      "handlers": 20.2,
+      "fadeEnd": 352.4,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 179.3,
+      "input": 19.5,
+      "main": 27.2,
+      "toCommit": 24.3,
+      "commitToSubmit": 14.3,
+      "submitToDraw": 1.9,
+      "gpuDraw": 53.8,
+      "presentation": 38.2
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 176,
+      "inputDelay": 29.8,
+      "handlers": 24.1,
+      "fadeEnd": 386.6,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 179.9,
+      "input": 22.5,
+      "main": 32.8,
+      "toCommit": 21.2,
+      "commitToSubmit": 15.5,
+      "submitToDraw": 6.3,
+      "gpuDraw": 48.6,
+      "presentation": 32.9
+     }
+    },
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 168,
+      "inputDelay": 19.5,
+      "handlers": 19.4,
+      "fadeEnd": 370.6,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 164.3,
+      "input": 14.5,
+      "main": 25.9,
+      "toCommit": 11.3,
+      "commitToSubmit": 17.8,
+      "submitToDraw": 13.2,
+      "gpuDraw": 37.5,
+      "presentation": 44.1
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 168,
+      "inputDelay": 18.4,
+      "handlers": 16.5,
+      "fadeEnd": 313.5,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 164.9,
+      "input": 15.1,
+      "main": 21.1,
+      "toCommit": 20.6,
+      "commitToSubmit": 14.6,
+      "submitToDraw": 3.7,
+      "gpuDraw": 46.8,
+      "presentation": 43.1
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 160,
+      "inputDelay": 19.7,
+      "handlers": 18.9,
+      "fadeEnd": 301.4,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 162.9,
+      "input": 16.1,
+      "main": 23.7,
+      "toCommit": 19.5,
+      "commitToSubmit": 10.3,
+      "submitToDraw": 11.8,
+      "gpuDraw": 50.5,
+      "presentation": 31
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 176,
+      "inputDelay": 28.1,
+      "handlers": 23.2,
+      "fadeEnd": 384.4,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 179,
+      "input": 20,
+      "main": 32.5,
+      "toCommit": 21.7,
+      "commitToSubmit": 11.4,
+      "submitToDraw": 9.9,
+      "gpuDraw": 53.4,
+      "presentation": 30
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 168,
+      "inputDelay": 24.3,
+      "handlers": 17.7,
+      "fadeEnd": 338.5,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 165.5,
+      "input": 19.3,
+      "main": 24.1,
+      "toCommit": 15.5,
+      "commitToSubmit": 13,
+      "submitToDraw": 11.6,
+      "gpuDraw": 53.1,
+      "presentation": 28.8
+     }
+    }
+   ]
+  },
+  {
+   "name": "baseline",
+   "css": null,
+   "verify": true,
+   "stats": {
+    "nextPaint": {
+     "median": 200,
+     "min": 176,
+     "max": 232,
+     "n": 10
+    },
+    "traceTotal": {
+     "median": 199,
+     "min": 179.9,
+     "max": 232.1,
+     "n": 10
+    },
+    "input": {
+     "median": 20.7,
+     "min": 16.5,
+     "max": 22.3,
+     "n": 10
+    },
+    "main": {
+     "median": 30.4,
+     "min": 25.5,
+     "max": 40.6,
+     "n": 10
+    },
+    "toCommit": {
+     "median": 25.4,
+     "min": 14.8,
+     "max": 32.5,
+     "n": 10
+    },
+    "commitToSubmit": {
+     "median": 12.8,
+     "min": 10.9,
+     "max": 31.9,
+     "n": 10
+    },
+    "submitToDraw": {
+     "median": 3.9,
+     "min": 1.6,
+     "max": 14.7,
+     "n": 10
+    },
+    "gpuDraw": {
+     "median": 67,
+     "min": 48.1,
+     "max": 79.4,
+     "n": 10
+    },
+    "presentation": {
+     "median": 38.9,
+     "min": 28.1,
+     "max": 43.6,
+     "n": 10
+    },
+    "handlers": {
+     "median": 23.3,
+     "min": 19.9,
+     "max": 30.9,
+     "n": 10
+    },
+    "fadeEnd": {
+     "median": 349.8,
+     "min": 318.2,
+     "max": 369.7,
+     "n": 10
+    },
+    "longFrames": 7
+   },
+   "trials": [
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 232,
+      "inputDelay": 29.6,
+      "handlers": 30.9,
+      "fadeEnd": 369.7,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 232.1,
+      "input": 21.9,
+      "main": 40.6,
+      "toCommit": 26.5,
+      "commitToSubmit": 20.2,
+      "submitToDraw": 1.6,
+      "gpuDraw": 77.6,
+      "presentation": 43.6
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 27.9,
+      "handlers": 28.3,
+      "fadeEnd": 351.9,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 180.5,
+      "input": 20.4,
+      "main": 37.4,
+      "toCommit": 14.8,
+      "commitToSubmit": 13.2,
+      "submitToDraw": 14.7,
+      "gpuDraw": 52.1,
+      "presentation": 28.1
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 21.8,
+      "handlers": 20.4,
+      "fadeEnd": 318.7,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 180.2,
+      "input": 18,
+      "main": 25.5,
+      "toCommit": 16.1,
+      "commitToSubmit": 31.9,
+      "submitToDraw": 1.8,
+      "gpuDraw": 48.1,
+      "presentation": 38.7
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 176,
+      "inputDelay": 21.7,
+      "handlers": 23.2,
+      "fadeEnd": 318.2,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 179.9,
+      "input": 16.5,
+      "main": 30.4,
+      "toCommit": 17.3,
+      "commitToSubmit": 22.2,
+      "submitToDraw": 4.5,
+      "gpuDraw": 49.6,
+      "presentation": 39.5
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 208,
+      "inputDelay": 28.6,
+      "handlers": 27.3,
+      "fadeEnd": 363.5,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 209.5,
+      "input": 21,
+      "main": 36.7,
+      "toCommit": 25.6,
+      "commitToSubmit": 16.6,
+      "submitToDraw": 4.2,
+      "gpuDraw": 66,
+      "presentation": 39.5
+     }
+    },
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 25.4,
+      "handlers": 23.3,
+      "fadeEnd": 365.2,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 200.7,
+      "input": 20.2,
+      "main": 30.3,
+      "toCommit": 28.2,
+      "commitToSubmit": 12.5,
+      "submitToDraw": 2.4,
+      "gpuDraw": 68.1,
+      "presentation": 39.1
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 216,
+      "inputDelay": 26.1,
+      "handlers": 19.9,
+      "fadeEnd": 355.4,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 217.8,
+      "input": 21.8,
+      "main": 25.5,
+      "toCommit": 32.5,
+      "commitToSubmit": 11.5,
+      "submitToDraw": 3.6,
+      "gpuDraw": 79.4,
+      "presentation": 43.4
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 192,
+      "inputDelay": 26,
+      "handlers": 21.6,
+      "fadeEnd": 347.6,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 192.4,
+      "input": 19.5,
+      "main": 29.5,
+      "toCommit": 22.2,
+      "commitToSubmit": 10.9,
+      "submitToDraw": 11.6,
+      "gpuDraw": 66,
+      "presentation": 32.8
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 29.6,
+      "handlers": 21.4,
+      "fadeEnd": 320.5,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 199.1,
+      "input": 22.3,
+      "main": 30.2,
+      "toCommit": 25.2,
+      "commitToSubmit": 11.4,
+      "submitToDraw": 6.6,
+      "gpuDraw": 67.9,
+      "presentation": 35.5
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 27.3,
+      "handlers": 23.5,
+      "fadeEnd": 320,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 198.9,
+      "input": 21.5,
+      "main": 30.7,
+      "toCommit": 28.4,
+      "commitToSubmit": 12.2,
+      "submitToDraw": 1.9,
+      "gpuDraw": 69.3,
+      "presentation": 35
+     }
+    }
+   ]
+  },
+  {
+   "name": "dockShadow-off",
+   "css": ".lab-dock-list{box-shadow:inset 0 0 0 1px rgb(255 255 255 / 0.09), inset 0 1px 0 rgb(255 214 160 / 0.07)!important}",
+   "verify": {
+    "ok": true
+   },
+   "stats": {
+    "nextPaint": {
+     "median": 200,
+     "min": 176,
+     "max": 232,
+     "n": 10
+    },
+    "traceTotal": {
+     "median": 197.5,
+     "min": 174.3,
+     "max": 231.4,
+     "n": 10
+    },
+    "input": {
+     "median": 21.4,
+     "min": 19.6,
+     "max": 32.8,
+     "n": 10
+    },
+    "main": {
+     "median": 33.4,
+     "min": 25.1,
+     "max": 37.8,
+     "n": 10
+    },
+    "toCommit": {
+     "median": 23.4,
+     "min": 12.5,
+     "max": 37.3,
+     "n": 10
+    },
+    "commitToSubmit": {
+     "median": 13.9,
+     "min": 9.1,
+     "max": 21,
+     "n": 10
+    },
+    "submitToDraw": {
+     "median": 3.9,
+     "min": 1.7,
+     "max": 15.9,
+     "n": 10
+    },
+    "gpuDraw": {
+     "median": 61.6,
+     "min": 40,
+     "max": 82.8,
+     "n": 10
+    },
+    "presentation": {
+     "median": 39,
+     "min": 29,
+     "max": 44.2,
+     "n": 10
+    },
+    "handlers": {
+     "median": 24.9,
+     "min": 19.7,
+     "max": 28.4,
+     "n": 10
+    },
+    "fadeEnd": {
+     "median": 369,
+     "min": 307,
+     "max": 422.1,
+     "n": 10
+    },
+    "longFrames": 6
+   },
+   "trials": [
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 232,
+      "inputDelay": 30.8,
+      "handlers": 27.8,
+      "fadeEnd": 369.7,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 231.4,
+      "input": 22.7,
+      "main": 37.8,
+      "toCommit": 29.4,
+      "commitToSubmit": 15.9,
+      "submitToDraw": 3,
+      "gpuDraw": 82.8,
+      "presentation": 39.6
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 31.6,
+      "handlers": 27.4,
+      "fadeEnd": 368.4,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 197,
+      "input": 23.5,
+      "main": 37.5,
+      "toCommit": 28.6,
+      "commitToSubmit": 14.3,
+      "submitToDraw": 2.7,
+      "gpuDraw": 54,
+      "presentation": 36.4
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 39.6,
+      "handlers": 28.4,
+      "fadeEnd": 371.4,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 199,
+      "input": 32.8,
+      "main": 36.3,
+      "toCommit": 23.8,
+      "commitToSubmit": 14.5,
+      "submitToDraw": 2.5,
+      "gpuDraw": 60.1,
+      "presentation": 29
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 26.5,
+      "handlers": 26.7,
+      "fadeEnd": 404.3,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 197.2,
+      "input": 19.7,
+      "main": 35.3,
+      "toCommit": 16.5,
+      "commitToSubmit": 21,
+      "submitToDraw": 1.7,
+      "gpuDraw": 63.4,
+      "presentation": 39.5
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 23.6,
+      "handlers": 19.7,
+      "fadeEnd": 307,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 202.8,
+      "input": 19.6,
+      "main": 25.1,
+      "toCommit": 21.1,
+      "commitToSubmit": 11.9,
+      "submitToDraw": 6.1,
+      "gpuDraw": 76,
+      "presentation": 43.1
+     }
+    },
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 176,
+      "inputDelay": 28.5,
+      "handlers": 22.5,
+      "fadeEnd": 329.2,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 174.3,
+      "input": 20.9,
+      "main": 32.2,
+      "toCommit": 12.5,
+      "commitToSubmit": 13.5,
+      "submitToDraw": 14.3,
+      "gpuDraw": 40,
+      "presentation": 40.8
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 29.7,
+      "handlers": 24,
+      "fadeEnd": 351.9,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 197.3,
+      "input": 22.9,
+      "main": 32.2,
+      "toCommit": 37.3,
+      "commitToSubmit": 12.1,
+      "submitToDraw": 1.9,
+      "gpuDraw": 55.2,
+      "presentation": 35.6
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 216,
+      "inputDelay": 27.4,
+      "handlers": 25.3,
+      "fadeEnd": 354.8,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 216.6,
+      "input": 21,
+      "main": 33.1,
+      "toCommit": 22,
+      "commitToSubmit": 15.1,
+      "submitToDraw": 4.7,
+      "gpuDraw": 76.5,
+      "presentation": 44.2
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 29.7,
+      "handlers": 24.4,
+      "fadeEnd": 422.1,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 197.7,
+      "input": 21.9,
+      "main": 33.6,
+      "toCommit": 22.9,
+      "commitToSubmit": 9.8,
+      "submitToDraw": 8.4,
+      "gpuDraw": 62.8,
+      "presentation": 38.4
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 28.4,
+      "handlers": 23.8,
+      "fadeEnd": 404.1,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 196.1,
+      "input": 20.6,
+      "main": 33,
+      "toCommit": 24.8,
+      "commitToSubmit": 9.1,
+      "submitToDraw": 15.9,
+      "gpuDraw": 60.4,
+      "presentation": 32.4
+     }
+    }
+   ]
+  },
+  {
+   "name": "iconGlow-off",
+   "css": "[data-dock-station] svg{filter:none!important}",
+   "verify": {
+    "ok": true
+   },
+   "stats": {
+    "nextPaint": {
+     "median": 176,
+     "min": 168,
+     "max": 200,
+     "n": 10
+    },
+    "traceTotal": {
+     "median": 177.6,
+     "min": 166,
+     "max": 197.2,
+     "n": 10
+    },
+    "input": {
+     "median": 19.6,
+     "min": 15.7,
+     "max": 23.3,
+     "n": 10
+    },
+    "main": {
+     "median": 30.4,
+     "min": 21,
+     "max": 33.9,
+     "n": 10
+    },
+    "toCommit": {
+     "median": 21.6,
+     "min": 15.8,
+     "max": 44.9,
+     "n": 10
+    },
+    "commitToSubmit": {
+     "median": 15.8,
+     "min": 12.7,
+     "max": 30.9,
+     "n": 10
+    },
+    "submitToDraw": {
+     "median": 2.8,
+     "min": 2,
+     "max": 10.2,
+     "n": 10
+    },
+    "gpuDraw": {
+     "median": 45.5,
+     "min": 33.9,
+     "max": 72.5,
+     "n": 10
+    },
+    "presentation": {
+     "median": 34.8,
+     "min": 28.4,
+     "max": 41.2,
+     "n": 10
+    },
+    "handlers": {
+     "median": 22.4,
+     "min": 17,
+     "max": 26.8,
+     "n": 10
+    },
+    "fadeEnd": {
+     "median": 351.8,
+     "min": 307.3,
+     "max": 419.1,
+     "n": 10
+    },
+    "longFrames": 3
+   },
+   "trials": [
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 24.9,
+      "handlers": 26.8,
+      "fadeEnd": 319.4,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 197.2,
+      "input": 20.1,
+      "main": 33.1,
+      "toCommit": 21.4,
+      "commitToSubmit": 12.7,
+      "submitToDraw": 8.5,
+      "gpuDraw": 72.5,
+      "presentation": 29
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 176,
+      "inputDelay": 27.1,
+      "handlers": 24.3,
+      "fadeEnd": 332,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 175.5,
+      "input": 20,
+      "main": 32.9,
+      "toCommit": 15.8,
+      "commitToSubmit": 30.9,
+      "submitToDraw": 2.6,
+      "gpuDraw": 43,
+      "presentation": 30.4
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 19.4,
+      "handlers": 21.3,
+      "fadeEnd": 352.5,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 181.1,
+      "input": 15.7,
+      "main": 26.6,
+      "toCommit": 30.4,
+      "commitToSubmit": 16.5,
+      "submitToDraw": 2.4,
+      "gpuDraw": 61.1,
+      "presentation": 28.4
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 168,
+      "inputDelay": 22.7,
+      "handlers": 22.7,
+      "fadeEnd": 354.2,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 166.3,
+      "input": 17.9,
+      "main": 29.4,
+      "toCommit": 27.9,
+      "commitToSubmit": 19.6,
+      "submitToDraw": 2,
+      "gpuDraw": 37.7,
+      "presentation": 31.8
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 28.6,
+      "handlers": 24.7,
+      "fadeEnd": 419.1,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 196.9,
+      "input": 20.9,
+      "main": 33.8,
+      "toCommit": 17.6,
+      "commitToSubmit": 18.4,
+      "submitToDraw": 3,
+      "gpuDraw": 62.5,
+      "presentation": 40.7
+     }
+    },
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 176,
+      "inputDelay": 22,
+      "handlers": 17.1,
+      "fadeEnd": 361.9,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 172.7,
+      "input": 19.3,
+      "main": 21,
+      "toCommit": 44.9,
+      "commitToSubmit": 13.9,
+      "submitToDraw": 5.8,
+      "gpuDraw": 33.9,
+      "presentation": 33.9
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 31.3,
+      "handlers": 22,
+      "fadeEnd": 320.4,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 182.7,
+      "input": 23.3,
+      "main": 31.5,
+      "toCommit": 21.8,
+      "commitToSubmit": 13.2,
+      "submitToDraw": 5.9,
+      "gpuDraw": 50.3,
+      "presentation": 36.7
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 176,
+      "inputDelay": 30.5,
+      "handlers": 24.2,
+      "fadeEnd": 351.1,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 179.6,
+      "input": 22.5,
+      "main": 33.9,
+      "toCommit": 19.5,
+      "commitToSubmit": 28.5,
+      "submitToDraw": 2,
+      "gpuDraw": 37.5,
+      "presentation": 35.7
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 168,
+      "inputDelay": 19.7,
+      "handlers": 17,
+      "fadeEnd": 307.3,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 167.7,
+      "input": 16.7,
+      "main": 21.1,
+      "toCommit": 25.2,
+      "commitToSubmit": 15.1,
+      "submitToDraw": 2.5,
+      "gpuDraw": 48.1,
+      "presentation": 38.9
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 168,
+      "inputDelay": 20.6,
+      "handlers": 20.1,
+      "fadeEnd": 390,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 166,
+      "input": 16.9,
+      "main": 25,
+      "toCommit": 17.6,
+      "commitToSubmit": 12.8,
+      "submitToDraw": 10.2,
+      "gpuDraw": 42.3,
+      "presentation": 41.2
+     }
+    }
+   ]
+  },
+  {
+   "name": "baseline",
+   "css": null,
+   "verify": true,
+   "stats": {
+    "nextPaint": {
+     "median": 200,
+     "min": 160,
+     "max": 232,
+     "n": 10
+    },
+    "traceTotal": {
+     "median": 199.8,
+     "min": 159.8,
+     "max": 231.1,
+     "n": 10
+    },
+    "input": {
+     "median": 21,
+     "min": 13.9,
+     "max": 26.4,
+     "n": 10
+    },
+    "main": {
+     "median": 29.7,
+     "min": 23.1,
+     "max": 34.1,
+     "n": 10
+    },
+    "toCommit": {
+     "median": 22.1,
+     "min": 8,
+     "max": 28.1,
+     "n": 10
+    },
+    "commitToSubmit": {
+     "median": 16.3,
+     "min": 12.1,
+     "max": 28.3,
+     "n": 10
+    },
+    "submitToDraw": {
+     "median": 4.3,
+     "min": 1.6,
+     "max": 15.7,
+     "n": 10
+    },
+    "gpuDraw": {
+     "median": 71,
+     "min": 48,
+     "max": 88.3,
+     "n": 10
+    },
+    "presentation": {
+     "median": 35.9,
+     "min": 30.3,
+     "max": 43.9,
+     "n": 10
+    },
+    "handlers": {
+     "median": 22.1,
+     "min": 18.4,
+     "max": 24.8,
+     "n": 10
+    },
+    "fadeEnd": {
+     "median": 354.4,
+     "min": 314.3,
+     "max": 398.1,
+     "n": 10
+    },
+    "longFrames": 8
+   },
+   "trials": [
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 232,
+      "inputDelay": 33.7,
+      "handlers": 24.8,
+      "fadeEnd": 368.8,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 231.1,
+      "input": 26.4,
+      "main": 34.1,
+      "toCommit": 28.1,
+      "commitToSubmit": 16.9,
+      "submitToDraw": 4.9,
+      "gpuDraw": 83.5,
+      "presentation": 37.3
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 29.2,
+      "handlers": 21.3,
+      "fadeEnd": 355.5,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 199.4,
+      "input": 22.8,
+      "main": 29,
+      "toCommit": 21.2,
+      "commitToSubmit": 15.3,
+      "submitToDraw": 3.2,
+      "gpuDraw": 64,
+      "presentation": 43.9
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 19.5,
+      "handlers": 18.4,
+      "fadeEnd": 351.1,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 201.4,
+      "input": 16.3,
+      "main": 23.1,
+      "toCommit": 19.5,
+      "commitToSubmit": 16.4,
+      "submitToDraw": 1.6,
+      "gpuDraw": 88.3,
+      "presentation": 36.2
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 160,
+      "inputDelay": 17.5,
+      "handlers": 21.3,
+      "fadeEnd": 314.3,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 159.8,
+      "input": 13.9,
+      "main": 26.6,
+      "toCommit": 8,
+      "commitToSubmit": 16.3,
+      "submitToDraw": 15.7,
+      "gpuDraw": 48,
+      "presentation": 31.3
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 216,
+      "inputDelay": 29,
+      "handlers": 22.6,
+      "fadeEnd": 321.1,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 215.9,
+      "input": 22.6,
+      "main": 30.6,
+      "toCommit": 23,
+      "commitToSubmit": 12.1,
+      "submitToDraw": 9.1,
+      "gpuDraw": 76,
+      "presentation": 42.5
+     }
+    },
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 192,
+      "inputDelay": 21.6,
+      "handlers": 22.9,
+      "fadeEnd": 398.1,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 193.5,
+      "input": 15.5,
+      "main": 30.4,
+      "toCommit": 24.6,
+      "commitToSubmit": 12.5,
+      "submitToDraw": 10.2,
+      "gpuDraw": 68.2,
+      "presentation": 32.1
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 216,
+      "inputDelay": 32,
+      "handlers": 22.1,
+      "fadeEnd": 354,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 215.8,
+      "input": 23,
+      "main": 32.4,
+      "toCommit": 21.1,
+      "commitToSubmit": 13.1,
+      "submitToDraw": 10.7,
+      "gpuDraw": 73.7,
+      "presentation": 41.7
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 25.5,
+      "handlers": 22.1,
+      "fadeEnd": 354.8,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 200.2,
+      "input": 22,
+      "main": 27.7,
+      "toCommit": 24.3,
+      "commitToSubmit": 17.9,
+      "submitToDraw": 2.1,
+      "gpuDraw": 76,
+      "presentation": 30.3
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 192,
+      "inputDelay": 26.1,
+      "handlers": 24.8,
+      "fadeEnd": 370.8,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 191.2,
+      "input": 19.5,
+      "main": 33.6,
+      "toCommit": 28,
+      "commitToSubmit": 16.2,
+      "submitToDraw": 3.8,
+      "gpuDraw": 54.6,
+      "presentation": 35.5
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 24.7,
+      "handlers": 18.9,
+      "fadeEnd": 337.1,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 183,
+      "input": 20,
+      "main": 25.5,
+      "toCommit": 16.9,
+      "commitToSubmit": 28.3,
+      "submitToDraw": 1.7,
+      "gpuDraw": 55.2,
+      "presentation": 35.5
+     }
+    }
+   ]
+  },
+  {
+   "name": "markGlow-off",
+   "css": ".lab-dock-mark{box-shadow:none!important}",
+   "verify": {
+    "ok": true
+   },
+   "stats": {
+    "nextPaint": {
+     "median": 200,
+     "min": 184,
+     "max": 232,
+     "n": 10
+    },
+    "traceTotal": {
+     "median": 196.6,
+     "min": 180.2,
+     "max": 230.7,
+     "n": 10
+    },
+    "input": {
+     "median": 18.4,
+     "min": 11,
+     "max": 21.5,
+     "n": 10
+    },
+    "main": {
+     "median": 30.7,
+     "min": 23.2,
+     "max": 36.6,
+     "n": 10
+    },
+    "toCommit": {
+     "median": 20.6,
+     "min": 11.5,
+     "max": 37.7,
+     "n": 10
+    },
+    "commitToSubmit": {
+     "median": 13,
+     "min": 8.9,
+     "max": 26,
+     "n": 10
+    },
+    "submitToDraw": {
+     "median": 8.7,
+     "min": 2.2,
+     "max": 16.4,
+     "n": 10
+    },
+    "gpuDraw": {
+     "median": 66.9,
+     "min": 56.2,
+     "max": 100.5,
+     "n": 10
+    },
+    "presentation": {
+     "median": 33.7,
+     "min": 28.3,
+     "max": 44.2,
+     "n": 10
+    },
+    "handlers": {
+     "median": 23.5,
+     "min": 17.4,
+     "max": 26.9,
+     "n": 10
+    },
+    "fadeEnd": {
+     "median": 343.9,
+     "min": 318.8,
+     "max": 418.8,
+     "n": 10
+    },
+    "longFrames": 10
+   },
+   "trials": [
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 232,
+      "inputDelay": 22.3,
+      "handlers": 25.8,
+      "fadeEnd": 335.8,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 230.7,
+      "input": 18.6,
+      "main": 30.8,
+      "toCommit": 11.5,
+      "commitToSubmit": 8.9,
+      "submitToDraw": 16.3,
+      "gpuDraw": 100.5,
+      "presentation": 44.2
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 21,
+      "handlers": 22,
+      "fadeEnd": 354.2,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 199.7,
+      "input": 17.2,
+      "main": 27.5,
+      "toCommit": 37.7,
+      "commitToSubmit": 9.4,
+      "submitToDraw": 11,
+      "gpuDraw": 68.6,
+      "presentation": 28.3
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 28.1,
+      "handlers": 26.7,
+      "fadeEnd": 351.5,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 196.9,
+      "input": 19.6,
+      "main": 36.6,
+      "toCommit": 13.6,
+      "commitToSubmit": 14.8,
+      "submitToDraw": 16.4,
+      "gpuDraw": 65.2,
+      "presentation": 30.5
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 19.6,
+      "handlers": 22.6,
+      "fadeEnd": 337.3,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 180.2,
+      "input": 15.3,
+      "main": 29.2,
+      "toCommit": 31.1,
+      "commitToSubmit": 11.7,
+      "submitToDraw": 2.7,
+      "gpuDraw": 59.6,
+      "presentation": 30.6
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 27.1,
+      "handlers": 21.7,
+      "fadeEnd": 350.4,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 196.2,
+      "input": 20.2,
+      "main": 29.9,
+      "toCommit": 23.5,
+      "commitToSubmit": 15.1,
+      "submitToDraw": 3.5,
+      "gpuDraw": 69.6,
+      "presentation": 34.6
+     }
+    },
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 26.5,
+      "handlers": 23.8,
+      "fadeEnd": 322,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 200.6,
+      "input": 21,
+      "main": 31,
+      "toCommit": 25.8,
+      "commitToSubmit": 13.2,
+      "submitToDraw": 4.6,
+      "gpuDraw": 61.6,
+      "presentation": 43.4
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 20.9,
+      "handlers": 23.1,
+      "fadeEnd": 320.1,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 181.6,
+      "input": 15.5,
+      "main": 30.6,
+      "toCommit": 16.8,
+      "commitToSubmit": 26,
+      "submitToDraw": 2.2,
+      "gpuDraw": 59.4,
+      "presentation": 31.1
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 24.9,
+      "handlers": 26.9,
+      "fadeEnd": 318.8,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 196.7,
+      "input": 18.1,
+      "main": 35.2,
+      "toCommit": 21.2,
+      "commitToSubmit": 11.2,
+      "submitToDraw": 7.2,
+      "gpuDraw": 71,
+      "presentation": 32.8
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 192,
+      "inputDelay": 15.5,
+      "handlers": 17.4,
+      "fadeEnd": 416.8,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 195.2,
+      "input": 11,
+      "main": 23.2,
+      "toCommit": 20,
+      "commitToSubmit": 12.8,
+      "submitToDraw": 10.1,
+      "gpuDraw": 78.9,
+      "presentation": 39.2
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 28.4,
+      "handlers": 25,
+      "fadeEnd": 418.8,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 196.5,
+      "input": 21.5,
+      "main": 33.6,
+      "toCommit": 14.4,
+      "commitToSubmit": 14.7,
+      "submitToDraw": 13.5,
+      "gpuDraw": 56.2,
+      "presentation": 42.6
+     }
+    }
+   ]
+  },
+  {
+   "name": "buttonTransition-off",
+   "css": ".lab-dock-button{transition:none!important}",
+   "verify": {
+    "ok": true
+   },
+   "stats": {
+    "nextPaint": {
+     "median": 180,
+     "min": 160,
+     "max": 224,
+     "n": 10
+    },
+    "traceTotal": {
+     "median": 179.8,
+     "min": 162.9,
+     "max": 224.9,
+     "n": 10
+    },
+    "input": {
+     "median": 18.1,
+     "min": 11.6,
+     "max": 23.4,
+     "n": 10
+    },
+    "main": {
+     "median": 28.8,
+     "min": 21.7,
+     "max": 34.6,
+     "n": 10
+    },
+    "toCommit": {
+     "median": 26.9,
+     "min": 13.9,
+     "max": 35.2,
+     "n": 10
+    },
+    "commitToSubmit": {
+     "median": 15.3,
+     "min": 1.2,
+     "max": 24.5,
+     "n": 10
+    },
+    "submitToDraw": {
+     "median": 3.5,
+     "min": 1.8,
+     "max": 15.7,
+     "n": 10
+    },
+    "gpuDraw": {
+     "median": 51.9,
+     "min": 39.7,
+     "max": 94,
+     "n": 10
+    },
+    "presentation": {
+     "median": 33.8,
+     "min": 20,
+     "max": 42.3,
+     "n": 10
+    },
+    "handlers": {
+     "median": 21.8,
+     "min": 17.8,
+     "max": 26.6,
+     "n": 10
+    },
+    "fadeEnd": {
+     "median": 335.4,
+     "min": 317.6,
+     "max": 385.5,
+     "n": 10
+    },
+    "longFrames": 0
+   },
+   "trials": [
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 224,
+      "inputDelay": 22.9,
+      "handlers": 26.6,
+      "fadeEnd": 329.6,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 224.9,
+      "input": 17.9,
+      "main": 32.9,
+      "toCommit": 13.9,
+      "commitToSubmit": 15.9,
+      "submitToDraw": 15.7,
+      "gpuDraw": 94,
+      "presentation": 34.6
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 176,
+      "inputDelay": 24.9,
+      "handlers": 26.6,
+      "fadeEnd": 385.5,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 178.8,
+      "input": 18.4,
+      "main": 34.6,
+      "toCommit": 32.6,
+      "commitToSubmit": 1.2,
+      "submitToDraw": 11.3,
+      "gpuDraw": 48.3,
+      "presentation": 32.3
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 25.6,
+      "handlers": 23,
+      "fadeEnd": 330.4,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 180.7,
+      "input": 19.6,
+      "main": 30.4,
+      "toCommit": 23.4,
+      "commitToSubmit": 14.8,
+      "submitToDraw": 1.8,
+      "gpuDraw": 51.2,
+      "presentation": 39.6
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 160,
+      "inputDelay": 20,
+      "handlers": 20.9,
+      "fadeEnd": 317.6,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 162.9,
+      "input": 15.8,
+      "main": 27.2,
+      "toCommit": 17.4,
+      "commitToSubmit": 24.5,
+      "submitToDraw": 2.6,
+      "gpuDraw": 46.5,
+      "presentation": 20
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 168,
+      "inputDelay": 29.6,
+      "handlers": 22.5,
+      "fadeEnd": 331.5,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 166.8,
+      "input": 23.4,
+      "main": 30.1,
+      "toCommit": 26.9,
+      "commitToSubmit": 11.1,
+      "submitToDraw": 2.6,
+      "gpuDraw": 39.7,
+      "presentation": 32.9
+     }
+    },
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 160,
+      "inputDelay": 15,
+      "handlers": 20.3,
+      "fadeEnd": 339.5,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 163.6,
+      "input": 11.6,
+      "main": 25,
+      "toCommit": 35.2,
+      "commitToSubmit": 1.7,
+      "submitToDraw": 7.6,
+      "gpuDraw": 53.1,
+      "presentation": 29.5
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 22.8,
+      "handlers": 21,
+      "fadeEnd": 339.3,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 183.5,
+      "input": 17.6,
+      "main": 28.2,
+      "toCommit": 30.1,
+      "commitToSubmit": 13.2,
+      "submitToDraw": 4.4,
+      "gpuDraw": 55.1,
+      "presentation": 34.9
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 23.5,
+      "handlers": 20,
+      "fadeEnd": 347.6,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 182.8,
+      "input": 19.2,
+      "main": 26.4,
+      "toCommit": 26.8,
+      "commitToSubmit": 17.6,
+      "submitToDraw": 1.8,
+      "gpuDraw": 52.5,
+      "presentation": 38.5
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 168,
+      "inputDelay": 22.4,
+      "handlers": 22.8,
+      "fadeEnd": 365.7,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 167.5,
+      "input": 17.7,
+      "main": 29.4,
+      "toCommit": 28.5,
+      "commitToSubmit": 15.7,
+      "submitToDraw": 2.2,
+      "gpuDraw": 46.2,
+      "presentation": 27.7
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 20.9,
+      "handlers": 17.8,
+      "fadeEnd": 321,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 183.1,
+      "input": 18.4,
+      "main": 21.7,
+      "toCommit": 14.4,
+      "commitToSubmit": 16.8,
+      "submitToDraw": 8.9,
+      "gpuDraw": 60.6,
+      "presentation": 42.3
+     }
+    }
+   ]
+  },
+  {
+   "name": "baseline",
+   "css": null,
+   "verify": true,
+   "stats": {
+    "nextPaint": {
+     "median": 200,
+     "min": 176,
+     "max": 248,
+     "n": 10
+    },
+    "traceTotal": {
+     "median": 197.6,
+     "min": 176.3,
+     "max": 247,
+     "n": 10
+    },
+    "input": {
+     "median": 21.8,
+     "min": 13.5,
+     "max": 24.7,
+     "n": 10
+    },
+    "main": {
+     "median": 29.6,
+     "min": 23.4,
+     "max": 36.8,
+     "n": 10
+    },
+    "toCommit": {
+     "median": 23.4,
+     "min": 10.3,
+     "max": 36.1,
+     "n": 10
+    },
+    "commitToSubmit": {
+     "median": 13.8,
+     "min": 9.7,
+     "max": 26.1,
+     "n": 10
+    },
+    "submitToDraw": {
+     "median": 5.1,
+     "min": 2.3,
+     "max": 14.6,
+     "n": 10
+    },
+    "gpuDraw": {
+     "median": 71.5,
+     "min": 49.8,
+     "max": 105.4,
+     "n": 10
+    },
+    "presentation": {
+     "median": 32.9,
+     "min": 29.9,
+     "max": 41.7,
+     "n": 10
+    },
+    "handlers": {
+     "median": 22.3,
+     "min": 18.9,
+     "max": 26.8,
+     "n": 10
+    },
+    "fadeEnd": {
+     "median": 343.2,
+     "min": 314.6,
+     "max": 403.3,
+     "n": 10
+    },
+    "longFrames": 6
+   },
+   "trials": [
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 216,
+      "inputDelay": 22.6,
+      "handlers": 22.4,
+      "fadeEnd": 330.8,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 215.7,
+      "input": 18.3,
+      "main": 27.9,
+      "toCommit": 20.4,
+      "commitToSubmit": 26.1,
+      "submitToDraw": 2.4,
+      "gpuDraw": 90.8,
+      "presentation": 29.9
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 176,
+      "inputDelay": 27.2,
+      "handlers": 26.2,
+      "fadeEnd": 331.1,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 176.3,
+      "input": 19.3,
+      "main": 35.6,
+      "toCommit": 10.3,
+      "commitToSubmit": 16,
+      "submitToDraw": 14.6,
+      "gpuDraw": 49.8,
+      "presentation": 30.8
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 248,
+      "inputDelay": 27.4,
+      "handlers": 18.9,
+      "fadeEnd": 362.5,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 247,
+      "input": 21.8,
+      "main": 25.7,
+      "toCommit": 26.9,
+      "commitToSubmit": 12.8,
+      "submitToDraw": 12.9,
+      "gpuDraw": 105.4,
+      "presentation": 41.4
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 30.3,
+      "handlers": 26.8,
+      "fadeEnd": 369.8,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 197.5,
+      "input": 21.9,
+      "main": 36.8,
+      "toCommit": 31.5,
+      "commitToSubmit": 15.5,
+      "submitToDraw": 3.3,
+      "gpuDraw": 55.2,
+      "presentation": 33.4
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 16.2,
+      "handlers": 19.4,
+      "fadeEnd": 402.4,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 197.7,
+      "input": 13.5,
+      "main": 23.4,
+      "toCommit": 23.5,
+      "commitToSubmit": 9.7,
+      "submitToDraw": 14.1,
+      "gpuDraw": 71.6,
+      "presentation": 41.7
+     }
+    },
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 28.6,
+      "handlers": 26.8,
+      "fadeEnd": 352.2,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 197.3,
+      "input": 21.8,
+      "main": 35,
+      "toCommit": 36.1,
+      "commitToSubmit": 11,
+      "submitToDraw": 3,
+      "gpuDraw": 56.9,
+      "presentation": 33.3
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 216,
+      "inputDelay": 32.5,
+      "handlers": 21.1,
+      "fadeEnd": 321.7,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 215.6,
+      "input": 24.7,
+      "main": 30.2,
+      "toCommit": 23.2,
+      "commitToSubmit": 11.6,
+      "submitToDraw": 3.1,
+      "gpuDraw": 81.1,
+      "presentation": 41.7
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 192,
+      "inputDelay": 19.8,
+      "handlers": 22.1,
+      "fadeEnd": 314.6,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 193,
+      "input": 14.5,
+      "main": 29.1,
+      "toCommit": 25.6,
+      "commitToSubmit": 14.2,
+      "submitToDraw": 2.3,
+      "gpuDraw": 76.1,
+      "presentation": 31.3
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 31.1,
+      "handlers": 21.2,
+      "fadeEnd": 334.2,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 201.4,
+      "input": 24.7,
+      "main": 29,
+      "toCommit": 23.3,
+      "commitToSubmit": 13.4,
+      "submitToDraw": 6.9,
+      "gpuDraw": 71.5,
+      "presentation": 32.5
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 31.9,
+      "handlers": 23.7,
+      "fadeEnd": 403.3,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 180.3,
+      "input": 24.7,
+      "main": 32.5,
+      "toCommit": 13.1,
+      "commitToSubmit": 17.5,
+      "submitToDraw": 9.3,
+      "gpuDraw": 53.2,
+      "presentation": 30
+     }
+    }
+   ]
+  },
+  {
+   "name": "iconTransition-off",
+   "css": ".lab-dock-icon{transition:none!important}",
+   "verify": {
+    "ok": true
+   },
+   "stats": {
+    "nextPaint": {
+     "median": 196,
+     "min": 168,
+     "max": 232,
+     "n": 10
+    },
+    "traceTotal": {
+     "median": 196.4,
+     "min": 164.4,
+     "max": 229.7,
+     "n": 10
+    },
+    "input": {
+     "median": 20.4,
+     "min": 16.4,
+     "max": 28,
+     "n": 10
+    },
+    "main": {
+     "median": 30.8,
+     "min": 23.5,
+     "max": 40,
+     "n": 10
+    },
+    "toCommit": {
+     "median": 22.2,
+     "min": 13,
+     "max": 30.4,
+     "n": 10
+    },
+    "commitToSubmit": {
+     "median": 12.7,
+     "min": 7.5,
+     "max": 17,
+     "n": 10
+    },
+    "submitToDraw": {
+     "median": 7.3,
+     "min": 2.2,
+     "max": 17.3,
+     "n": 10
+    },
+    "gpuDraw": {
+     "median": 68,
+     "min": 50.4,
+     "max": 97.7,
+     "n": 10
+    },
+    "presentation": {
+     "median": 34.8,
+     "min": 27.6,
+     "max": 42.8,
+     "n": 10
+    },
+    "handlers": {
+     "median": 22.1,
+     "min": 18.8,
+     "max": 29,
+     "n": 10
+    },
+    "fadeEnd": {
+     "median": 352.6,
+     "min": 305.2,
+     "max": 434.9,
+     "n": 10
+    },
+    "longFrames": 7
+   },
+   "trials": [
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 232,
+      "inputDelay": 26,
+      "handlers": 23.8,
+      "fadeEnd": 434.9,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 229.7,
+      "input": 19.3,
+      "main": 31.9,
+      "toCommit": 23.2,
+      "commitToSubmit": 11.5,
+      "submitToDraw": 9.7,
+      "gpuDraw": 97.7,
+      "presentation": 36.4
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 29.2,
+      "handlers": 23.8,
+      "fadeEnd": 352.2,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 181.1,
+      "input": 21.2,
+      "main": 33.1,
+      "toCommit": 21.7,
+      "commitToSubmit": 12.4,
+      "submitToDraw": 7.9,
+      "gpuDraw": 57.2,
+      "presentation": 27.6
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 216,
+      "inputDelay": 28.5,
+      "handlers": 21.1,
+      "fadeEnd": 353.1,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 215.3,
+      "input": 21.4,
+      "main": 30.1,
+      "toCommit": 30.4,
+      "commitToSubmit": 8.2,
+      "submitToDraw": 2.2,
+      "gpuDraw": 81.4,
+      "presentation": 41.6
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 168,
+      "inputDelay": 21.5,
+      "handlers": 19,
+      "fadeEnd": 318.9,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 164.4,
+      "input": 17,
+      "main": 25.2,
+      "toCommit": 14,
+      "commitToSubmit": 12.9,
+      "submitToDraw": 13.6,
+      "gpuDraw": 50.4,
+      "presentation": 31.3
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 27.1,
+      "handlers": 22,
+      "fadeEnd": 322,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 198.8,
+      "input": 21.6,
+      "main": 28.9,
+      "toCommit": 30.1,
+      "commitToSubmit": 7.5,
+      "submitToDraw": 3.8,
+      "gpuDraw": 68,
+      "presentation": 38.9
+     }
+    },
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 26.9,
+      "handlers": 23.9,
+      "fadeEnd": 418.4,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 197.4,
+      "input": 20.3,
+      "main": 32.2,
+      "toCommit": 22.7,
+      "commitToSubmit": 12.9,
+      "submitToDraw": 6.8,
+      "gpuDraw": 74.5,
+      "presentation": 28.1
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 192,
+      "inputDelay": 29.2,
+      "handlers": 29,
+      "fadeEnd": 377.1,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 195.5,
+      "input": 20.4,
+      "main": 40,
+      "toCommit": 29.8,
+      "commitToSubmit": 11,
+      "submitToDraw": 3.7,
+      "gpuDraw": 55.7,
+      "presentation": 34.9
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 192,
+      "inputDelay": 28.3,
+      "handlers": 22.3,
+      "fadeEnd": 347.7,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 193.2,
+      "input": 20.5,
+      "main": 31.5,
+      "toCommit": 13,
+      "commitToSubmit": 17,
+      "submitToDraw": 17.3,
+      "gpuDraw": 51.1,
+      "presentation": 42.8
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 34.6,
+      "handlers": 21,
+      "fadeEnd": 354.4,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 200.1,
+      "input": 28,
+      "main": 28.8,
+      "toCommit": 21.2,
+      "commitToSubmit": 14.1,
+      "submitToDraw": 3.5,
+      "gpuDraw": 70,
+      "presentation": 34.6
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 19.7,
+      "handlers": 18.8,
+      "fadeEnd": 305.2,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 183.7,
+      "input": 16.4,
+      "main": 23.5,
+      "toCommit": 21.3,
+      "commitToSubmit": 13.2,
+      "submitToDraw": 9.1,
+      "gpuDraw": 68.1,
+      "presentation": 32.1
+     }
+    }
+   ]
+  },
+  {
+   "name": "headingGlow-off",
+   "css": "#lab-intro h1 [style*=\"drop-shadow\"]{filter:none!important}",
+   "verify": {
+    "ok": true
+   },
+   "stats": {
+    "nextPaint": {
+     "median": 196,
+     "min": 184,
+     "max": 248,
+     "n": 10
+    },
+    "traceTotal": {
+     "median": 195,
+     "min": 180.8,
+     "max": 245.3,
+     "n": 10
+    },
+    "input": {
+     "median": 19.3,
+     "min": 15.2,
+     "max": 25.4,
+     "n": 10
+    },
+    "main": {
+     "median": 29.1,
+     "min": 23.2,
+     "max": 35.4,
+     "n": 10
+    },
+    "toCommit": {
+     "median": 21.9,
+     "min": 10.6,
+     "max": 35.7,
+     "n": 10
+    },
+    "commitToSubmit": {
+     "median": 13.3,
+     "min": 10,
+     "max": 17.2,
+     "n": 10
+    },
+    "submitToDraw": {
+     "median": 9.3,
+     "min": 2.6,
+     "max": 13.8,
+     "n": 10
+    },
+    "gpuDraw": {
+     "median": 62,
+     "min": 55.9,
+     "max": 110.5,
+     "n": 10
+    },
+    "presentation": {
+     "median": 36,
+     "min": 29.4,
+     "max": 48.1,
+     "n": 10
+    },
+    "handlers": {
+     "median": 23.3,
+     "min": 18.5,
+     "max": 25,
+     "n": 10
+    },
+    "fadeEnd": {
+     "median": 358.1,
+     "min": 316.7,
+     "max": 410.3,
+     "n": 10
+    },
+    "longFrames": 8
+   },
+   "trials": [
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 248,
+      "inputDelay": 24.8,
+      "handlers": 24.6,
+      "fadeEnd": 316.7,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 245.3,
+      "input": 18.9,
+      "main": 31.7,
+      "toCommit": 35.7,
+      "commitToSubmit": 16.5,
+      "submitToDraw": 2.6,
+      "gpuDraw": 110.5,
+      "presentation": 29.4
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 192,
+      "inputDelay": 27.6,
+      "handlers": 25,
+      "fadeEnd": 362.7,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 192.3,
+      "input": 19.4,
+      "main": 35.4,
+      "toCommit": 29.9,
+      "commitToSubmit": 15.7,
+      "submitToDraw": 3,
+      "gpuDraw": 55.9,
+      "presentation": 33.1
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 18.4,
+      "handlers": 22.4,
+      "fadeEnd": 404.6,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 183.6,
+      "input": 15.2,
+      "main": 27.1,
+      "toCommit": 18,
+      "commitToSubmit": 11,
+      "submitToDraw": 13.1,
+      "gpuDraw": 61.5,
+      "presentation": 37.7
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 21.3,
+      "handlers": 24.1,
+      "fadeEnd": 388.2,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 182.3,
+      "input": 17.8,
+      "main": 28.9,
+      "toCommit": 10.6,
+      "commitToSubmit": 12.5,
+      "submitToDraw": 13.8,
+      "gpuDraw": 58.2,
+      "presentation": 40.5
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 208,
+      "inputDelay": 22.1,
+      "handlers": 18.8,
+      "fadeEnd": 410.3,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 205.4,
+      "input": 19.1,
+      "main": 23.2,
+      "toCommit": 21.8,
+      "commitToSubmit": 14.2,
+      "submitToDraw": 9.8,
+      "gpuDraw": 78.1,
+      "presentation": 39.2
+     }
+    },
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 31.5,
+      "handlers": 18.8,
+      "fadeEnd": 319.2,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 180.8,
+      "input": 25.4,
+      "main": 26.4,
+      "toCommit": 24.8,
+      "commitToSubmit": 10,
+      "submitToDraw": 4.1,
+      "gpuDraw": 58.3,
+      "presentation": 31.7
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 28.8,
+      "handlers": 23.7,
+      "fadeEnd": 319.5,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 197.7,
+      "input": 20.3,
+      "main": 33.6,
+      "toCommit": 24.1,
+      "commitToSubmit": 11.3,
+      "submitToDraw": 11.6,
+      "gpuDraw": 62.4,
+      "presentation": 34.3
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 232,
+      "inputDelay": 28.2,
+      "handlers": 23.9,
+      "fadeEnd": 336.2,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 230.2,
+      "input": 20,
+      "main": 33.6,
+      "toCommit": 21.3,
+      "commitToSubmit": 12.4,
+      "submitToDraw": 8.7,
+      "gpuDraw": 86.2,
+      "presentation": 48.1
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 20.3,
+      "handlers": 18.5,
+      "fadeEnd": 390.6,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 184,
+      "input": 16.4,
+      "main": 23.8,
+      "toCommit": 15,
+      "commitToSubmit": 16.4,
+      "submitToDraw": 10.1,
+      "gpuDraw": 58.4,
+      "presentation": 43.9
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 27.1,
+      "handlers": 22.8,
+      "fadeEnd": 353.5,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 199.5,
+      "input": 22,
+      "main": 29.4,
+      "toCommit": 21.9,
+      "commitToSubmit": 17.2,
+      "submitToDraw": 5.8,
+      "gpuDraw": 70,
+      "presentation": 33.2
+     }
+    }
+   ]
+  },
+  {
+   "name": "baseline",
+   "css": null,
+   "verify": true,
+   "stats": {
+    "nextPaint": {
+     "median": 200,
+     "min": 184,
+     "max": 216,
+     "n": 10
+    },
+    "traceTotal": {
+     "median": 197.3,
+     "min": 182,
+     "max": 213.4,
+     "n": 10
+    },
+    "input": {
+     "median": 19.8,
+     "min": 15.9,
+     "max": 30.2,
+     "n": 10
+    },
+    "main": {
+     "median": 30.6,
+     "min": 23.1,
+     "max": 38.7,
+     "n": 10
+    },
+    "toCommit": {
+     "median": 19,
+     "min": 13.2,
+     "max": 30.1,
+     "n": 10
+    },
+    "commitToSubmit": {
+     "median": 16.8,
+     "min": 7.8,
+     "max": 27.4,
+     "n": 10
+    },
+    "submitToDraw": {
+     "median": 4.4,
+     "min": 1.9,
+     "max": 13.3,
+     "n": 10
+    },
+    "gpuDraw": {
+     "median": 59.8,
+     "min": 51.6,
+     "max": 79.1,
+     "n": 10
+    },
+    "presentation": {
+     "median": 37.9,
+     "min": 29,
+     "max": 44.2,
+     "n": 10
+    },
+    "handlers": {
+     "median": 22.5,
+     "min": 17.3,
+     "max": 31.6,
+     "n": 10
+    },
+    "fadeEnd": {
+     "median": 339.8,
+     "min": 320.6,
+     "max": 401.6,
+     "n": 10
+    },
+    "longFrames": 8
+   },
+   "trials": [
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 22.5,
+      "handlers": 18.5,
+      "fadeEnd": 341.4,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 203.5,
+      "input": 18.6,
+      "main": 23.5,
+      "toCommit": 25.7,
+      "commitToSubmit": 7.8,
+      "submitToDraw": 4.6,
+      "gpuDraw": 79.1,
+      "presentation": 44.2
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 23.6,
+      "handlers": 17.3,
+      "fadeEnd": 338.1,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 182.8,
+      "input": 19.2,
+      "main": 23.1,
+      "toCommit": 16.5,
+      "commitToSubmit": 13.7,
+      "submitToDraw": 11.3,
+      "gpuDraw": 58,
+      "presentation": 41
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 19.3,
+      "handlers": 20.1,
+      "fadeEnd": 320.6,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 182,
+      "input": 16.1,
+      "main": 24.8,
+      "toCommit": 13.5,
+      "commitToSubmit": 16.3,
+      "submitToDraw": 13.3,
+      "gpuDraw": 68.9,
+      "presentation": 29
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 30.7,
+      "handlers": 26.1,
+      "fadeEnd": 335.2,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 197.2,
+      "input": 22.8,
+      "main": 35.6,
+      "toCommit": 19.3,
+      "commitToSubmit": 25.7,
+      "submitToDraw": 2.9,
+      "gpuDraw": 52.9,
+      "presentation": 38
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 31.8,
+      "handlers": 22.6,
+      "fadeEnd": 401.6,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 197.5,
+      "input": 24.8,
+      "main": 30.9,
+      "toCommit": 13.2,
+      "commitToSubmit": 18.5,
+      "submitToDraw": 11.5,
+      "gpuDraw": 54.6,
+      "presentation": 44
+     }
+    },
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 192,
+      "inputDelay": 24.5,
+      "handlers": 22,
+      "fadeEnd": 399.6,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 192.3,
+      "input": 19.2,
+      "main": 29,
+      "toCommit": 15.9,
+      "commitToSubmit": 17.2,
+      "submitToDraw": 11.1,
+      "gpuDraw": 59.7,
+      "presentation": 40.3
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 192,
+      "inputDelay": 28.2,
+      "handlers": 25.5,
+      "fadeEnd": 366.4,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 195.3,
+      "input": 20.4,
+      "main": 34.9,
+      "toCommit": 30.1,
+      "commitToSubmit": 18.8,
+      "submitToDraw": 1.9,
+      "gpuDraw": 51.6,
+      "presentation": 37.7
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 21.9,
+      "handlers": 22.3,
+      "fadeEnd": 354.2,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 199.1,
+      "input": 15.9,
+      "main": 30.4,
+      "toCommit": 28.1,
+      "commitToSubmit": 13.3,
+      "submitToDraw": 4.2,
+      "gpuDraw": 71.7,
+      "presentation": 35.5
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 31.2,
+      "handlers": 26.3,
+      "fadeEnd": 336.8,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 198.6,
+      "input": 23,
+      "main": 36.3,
+      "toCommit": 18.6,
+      "commitToSubmit": 27.4,
+      "submitToDraw": 2.5,
+      "gpuDraw": 59.9,
+      "presentation": 30.8
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 216,
+      "inputDelay": 35.7,
+      "handlers": 31.6,
+      "fadeEnd": 335.2,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 213.4,
+      "input": 30.2,
+      "main": 38.7,
+      "toCommit": 21.3,
+      "commitToSubmit": 16.1,
+      "submitToDraw": 2.5,
+      "gpuDraw": 74.3,
+      "presentation": 30.3
+     }
+    }
+   ]
+  },
+  {
+   "name": "headingFade-off",
+   "css": "@media (max-aspect-ratio: 5/4){[data-lab-mobile] .lab-hero-heading{transition:none!important}}",
+   "verify": {
+    "ok": true
+   },
+   "stats": {
+    "nextPaint": {
+     "median": 200,
+     "min": 168,
+     "max": 232,
+     "n": 10
+    },
+    "traceTotal": {
+     "median": 197.3,
+     "min": 164.1,
+     "max": 230.7,
+     "n": 10
+    },
+    "input": {
+     "median": 20.7,
+     "min": 14.7,
+     "max": 37,
+     "n": 10
+    },
+    "main": {
+     "median": 33,
+     "min": 24.1,
+     "max": 39.2,
+     "n": 10
+    },
+    "toCommit": {
+     "median": 18.8,
+     "min": 15.4,
+     "max": 28.1,
+     "n": 10
+    },
+    "commitToSubmit": {
+     "median": 13.8,
+     "min": 11.4,
+     "max": 24.8,
+     "n": 10
+    },
+    "submitToDraw": {
+     "median": 5.5,
+     "min": 2,
+     "max": 13.8,
+     "n": 10
+    },
+    "gpuDraw": {
+     "median": 59.8,
+     "min": 50.7,
+     "max": 99.2,
+     "n": 10
+    },
+    "presentation": {
+     "median": 34.8,
+     "min": 30,
+     "max": 43.9,
+     "n": 10
+    },
+    "handlers": {
+     "median": 24.9,
+     "min": 18.6,
+     "max": 29.5,
+     "n": 10
+    },
+    "fadeEnd": {
+     "median": 353,
+     "min": 302.1,
+     "max": 398.5,
+     "n": 10
+    },
+    "longFrames": 3
+   },
+   "trials": [
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 232,
+      "inputDelay": 20,
+      "handlers": 26.1,
+      "fadeEnd": 352.1,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 230.7,
+      "input": 14.7,
+      "main": 33.1,
+      "toCommit": 27.8,
+      "commitToSubmit": 13.9,
+      "submitToDraw": 5.3,
+      "gpuDraw": 99.2,
+      "presentation": 36.7
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 27.5,
+      "handlers": 25,
+      "fadeEnd": 350.9,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 196.7,
+      "input": 19.4,
+      "main": 34.6,
+      "toCommit": 15.9,
+      "commitToSubmit": 15.2,
+      "submitToDraw": 11,
+      "gpuDraw": 56.6,
+      "presentation": 43.9
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 29.1,
+      "handlers": 29.5,
+      "fadeEnd": 372.3,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 198,
+      "input": 21.4,
+      "main": 39.2,
+      "toCommit": 18.1,
+      "commitToSubmit": 24.7,
+      "submitToDraw": 4.3,
+      "gpuDraw": 50.7,
+      "presentation": 39.7
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 26.6,
+      "handlers": 24,
+      "fadeEnd": 353.8,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 182.6,
+      "input": 21.2,
+      "main": 31.3,
+      "toCommit": 26.2,
+      "commitToSubmit": 11.4,
+      "submitToDraw": 2.3,
+      "gpuDraw": 60.1,
+      "presentation": 30
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 192,
+      "inputDelay": 25.8,
+      "handlers": 24.8,
+      "fadeEnd": 313.8,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 192,
+      "input": 19.4,
+      "main": 32.8,
+      "toCommit": 18.5,
+      "commitToSubmit": 11.4,
+      "submitToDraw": 7.3,
+      "gpuDraw": 71,
+      "presentation": 31.6
+     }
+    },
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 30.6,
+      "handlers": 28.3,
+      "fadeEnd": 336.3,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 198.6,
+      "input": 21.9,
+      "main": 39.2,
+      "toCommit": 19.1,
+      "commitToSubmit": 24.8,
+      "submitToDraw": 9,
+      "gpuDraw": 51.6,
+      "presentation": 32.9
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 168,
+      "inputDelay": 19.6,
+      "handlers": 18.6,
+      "fadeEnd": 302.1,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 164.1,
+      "input": 15.5,
+      "main": 24.1,
+      "toCommit": 18.5,
+      "commitToSubmit": 13.6,
+      "submitToDraw": 2.1,
+      "gpuDraw": 59.4,
+      "presentation": 30.8
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 208,
+      "inputDelay": 28.3,
+      "handlers": 27,
+      "fadeEnd": 373.9,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 209.4,
+      "input": 20.2,
+      "main": 37.3,
+      "toCommit": 28.1,
+      "commitToSubmit": 12.9,
+      "submitToDraw": 2,
+      "gpuDraw": 72.1,
+      "presentation": 36.8
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 43.5,
+      "handlers": 22.8,
+      "fadeEnd": 369.1,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 198,
+      "input": 37,
+      "main": 31,
+      "toCommit": 22.7,
+      "commitToSubmit": 14.4,
+      "submitToDraw": 5.7,
+      "gpuDraw": 54.4,
+      "presentation": 32.8
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 192,
+      "inputDelay": 27.5,
+      "handlers": 23.4,
+      "fadeEnd": 398.5,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 192.5,
+      "input": 21.3,
+      "main": 31.2,
+      "toCommit": 15.4,
+      "commitToSubmit": 12.6,
+      "submitToDraw": 13.8,
+      "gpuDraw": 60.2,
+      "presentation": 38
+     }
+    }
+   ]
+  },
+  {
+   "name": "baseline",
+   "css": null,
+   "verify": true,
+   "stats": {
+    "nextPaint": {
+     "median": 204,
+     "min": 184,
+     "max": 232,
+     "n": 10
+    },
+    "traceTotal": {
+     "median": 203.3,
+     "min": 180.7,
+     "max": 230.5,
+     "n": 10
+    },
+    "input": {
+     "median": 21,
+     "min": 12.7,
+     "max": 30.1,
+     "n": 10
+    },
+    "main": {
+     "median": 30.2,
+     "min": 22.6,
+     "max": 37.7,
+     "n": 10
+    },
+    "toCommit": {
+     "median": 25.6,
+     "min": 13.3,
+     "max": 34.7,
+     "n": 10
+    },
+    "commitToSubmit": {
+     "median": 14.3,
+     "min": 9.8,
+     "max": 25.7,
+     "n": 10
+    },
+    "submitToDraw": {
+     "median": 3.6,
+     "min": 1.4,
+     "max": 9.4,
+     "n": 10
+    },
+    "gpuDraw": {
+     "median": 69.6,
+     "min": 60.6,
+     "max": 103.8,
+     "n": 10
+    },
+    "presentation": {
+     "median": 35.5,
+     "min": 28.6,
+     "max": 40,
+     "n": 10
+    },
+    "handlers": {
+     "median": 22.8,
+     "min": 17.6,
+     "max": 29,
+     "n": 10
+    },
+    "fadeEnd": {
+     "median": 335.1,
+     "min": 303.9,
+     "max": 417.8,
+     "n": 10
+    },
+    "longFrames": 8
+   },
+   "trials": [
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 232,
+      "inputDelay": 26.9,
+      "handlers": 29,
+      "fadeEnd": 352.5,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 230.5,
+      "input": 19.6,
+      "main": 37.7,
+      "toCommit": 13.3,
+      "commitToSubmit": 15.1,
+      "submitToDraw": 9.4,
+      "gpuDraw": 103.8,
+      "presentation": 31.7
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 216,
+      "inputDelay": 29.8,
+      "handlers": 23.8,
+      "fadeEnd": 319.4,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 214.5,
+      "input": 21,
+      "main": 34,
+      "toCommit": 32.6,
+      "commitToSubmit": 18.5,
+      "submitToDraw": 1.4,
+      "gpuDraw": 71.5,
+      "presentation": 35.4
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 26.2,
+      "handlers": 20.8,
+      "fadeEnd": 322.8,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 184.6,
+      "input": 21.3,
+      "main": 27.4,
+      "toCommit": 16.3,
+      "commitToSubmit": 25.7,
+      "submitToDraw": 3.2,
+      "gpuDraw": 60.6,
+      "presentation": 30.2
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 216,
+      "inputDelay": 36,
+      "handlers": 24.5,
+      "fadeEnd": 417.8,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 213,
+      "input": 30.1,
+      "main": 32.2,
+      "toCommit": 26.6,
+      "commitToSubmit": 13.9,
+      "submitToDraw": 2.4,
+      "gpuDraw": 68.5,
+      "presentation": 39.3
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 192,
+      "inputDelay": 21.6,
+      "handlers": 21.8,
+      "fadeEnd": 348.8,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 193.2,
+      "input": 16.7,
+      "main": 28,
+      "toCommit": 24.7,
+      "commitToSubmit": 14.6,
+      "submitToDraw": 4,
+      "gpuDraw": 70.5,
+      "presentation": 34.7
+     }
+    },
+    {
+     "station": "engineering",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 29.5,
+      "handlers": 25.6,
+      "fadeEnd": 364,
+      "longFrames": 0
+     },
+     "trace": {
+      "total": 197.8,
+      "input": 21.2,
+      "main": 35.5,
+      "toCommit": 19.6,
+      "commitToSubmit": 13.4,
+      "submitToDraw": 8.5,
+      "gpuDraw": 64,
+      "presentation": 35.5
+     }
+    },
+    {
+     "station": "educational",
+     "page": {
+      "nextPaint": 208,
+      "inputDelay": 27.5,
+      "handlers": 23.8,
+      "fadeEnd": 347.3,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 208.7,
+      "input": 20.3,
+      "main": 32.6,
+      "toCommit": 29.8,
+      "commitToSubmit": 15.4,
+      "submitToDraw": 2.2,
+      "gpuDraw": 68.7,
+      "presentation": 39.8
+     }
+    },
+    {
+     "station": "playground",
+     "page": {
+      "nextPaint": 184,
+      "inputDelay": 16.1,
+      "handlers": 17.6,
+      "fadeEnd": 303.9,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 180.7,
+      "input": 12.7,
+      "main": 22.6,
+      "toCommit": 23.8,
+      "commitToSubmit": 11.5,
+      "submitToDraw": 4.8,
+      "gpuDraw": 68.5,
+      "presentation": 36.8
+     }
+    },
+    {
+     "station": "creative",
+     "page": {
+      "nextPaint": 200,
+      "inputDelay": 27,
+      "handlers": 20.5,
+      "fadeEnd": 319.6,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 198,
+      "input": 21,
+      "main": 28.2,
+      "toCommit": 26.9,
+      "commitToSubmit": 10.5,
+      "submitToDraw": 8.9,
+      "gpuDraw": 74,
+      "presentation": 28.6
+     }
+    },
+    {
+     "station": "experience",
+     "page": {
+      "nextPaint": 216,
+      "inputDelay": 27,
+      "handlers": 18.3,
+      "fadeEnd": 307.3,
+      "longFrames": 1
+     },
+     "trace": {
+      "total": 219.2,
+      "input": 22.7,
+      "main": 24.6,
+      "toCommit": 34.7,
+      "commitToSubmit": 9.8,
+      "submitToDraw": 2.4,
+      "gpuDraw": 85.1,
+      "presentation": 40
+     }
+    }
+   ]
+  }
+ ],
+ "comparison": [
+  {
+   "name": "sheetBlur-off",
+   "nextPaint": {
+    "median": 188,
+    "min": 176,
+    "max": 232,
+    "n": 10
+   },
+   "baselineNextPaint": 194,
+   "deltaNextPaint": -6,
+   "deltaTraceTotal": -4.3,
+   "deltaMain": 0.5,
+   "deltaToCommit": 3.3,
+   "deltaGpuDraw": -9.2,
+   "deltaPresentation": 4.8,
+   "baselineSpread": [
+    196,
+    192
+   ]
+  },
+  {
+   "name": "sheetShadow-off",
+   "nextPaint": {
+    "median": 184,
+    "min": 168,
+    "max": 232,
+    "n": 10
+   },
+   "baselineNextPaint": 194,
+   "deltaNextPaint": -10,
+   "deltaTraceTotal": -10.4,
+   "deltaMain": -1.3,
+   "deltaToCommit": 3,
+   "deltaGpuDraw": -7.7,
+   "deltaPresentation": 6.7,
+   "baselineSpread": [
+    196,
+    192
+   ]
+  },
+  {
+   "name": "sheetAccent-off",
+   "nextPaint": {
+    "median": 200,
+    "min": 176,
+    "max": 232,
+    "n": 10
+   },
+   "baselineNextPaint": 196,
+   "deltaNextPaint": 4,
+   "deltaTraceTotal": 1.5,
+   "deltaMain": 0.8,
+   "deltaToCommit": -0.4,
+   "deltaGpuDraw": -3.9,
+   "deltaPresentation": -1.5,
+   "baselineSpread": [
+    192,
+    200
+   ]
+  },
+  {
+   "name": "dockBlur-off",
+   "nextPaint": {
+    "median": 176,
+    "min": 160,
+    "max": 208,
+    "n": 10
+   },
+   "baselineNextPaint": 196,
+   "deltaNextPaint": -20,
+   "deltaTraceTotal": -15.5,
+   "deltaMain": -2.5,
+   "deltaToCommit": -1,
+   "deltaGpuDraw": -15.5,
+   "deltaPresentation": -2.5,
+   "baselineSpread": [
+    192,
+    200
+   ]
+  },
+  {
+   "name": "dockShadow-off",
+   "nextPaint": {
+    "median": 200,
+    "min": 176,
+    "max": 232,
+    "n": 10
+   },
+   "baselineNextPaint": 200,
+   "deltaNextPaint": 0,
+   "deltaTraceTotal": -1.9,
+   "deltaMain": 3.4,
+   "deltaToCommit": -0.4,
+   "deltaGpuDraw": -7.4,
+   "deltaPresentation": 1.6,
+   "baselineSpread": [
+    200,
+    200
+   ]
+  },
+  {
+   "name": "iconGlow-off",
+   "nextPaint": {
+    "median": 176,
+    "min": 168,
+    "max": 200,
+    "n": 10
+   },
+   "baselineNextPaint": 200,
+   "deltaNextPaint": -24,
+   "deltaTraceTotal": -21.8,
+   "deltaMain": 0.4,
+   "deltaToCommit": -2.2,
+   "deltaGpuDraw": -23.5,
+   "deltaPresentation": -2.6,
+   "baselineSpread": [
+    200,
+    200
+   ]
+  },
+  {
+   "name": "markGlow-off",
+   "nextPaint": {
+    "median": 200,
+    "min": 184,
+    "max": 232,
+    "n": 10
+   },
+   "baselineNextPaint": 200,
+   "deltaNextPaint": 0,
+   "deltaTraceTotal": -2.1,
+   "deltaMain": 1.1,
+   "deltaToCommit": -2.2,
+   "deltaGpuDraw": -4.4,
+   "deltaPresentation": -0.7,
+   "baselineSpread": [
+    200,
+    200
+   ]
+  },
+  {
+   "name": "buttonTransition-off",
+   "nextPaint": {
+    "median": 180,
+    "min": 160,
+    "max": 224,
+    "n": 10
+   },
+   "baselineNextPaint": 200,
+   "deltaNextPaint": -20,
+   "deltaTraceTotal": -18.9,
+   "deltaMain": -0.8,
+   "deltaToCommit": 4.1,
+   "deltaGpuDraw": -19.4,
+   "deltaPresentation": -0.6,
+   "baselineSpread": [
+    200,
+    200
+   ]
+  },
+  {
+   "name": "iconTransition-off",
+   "nextPaint": {
+    "median": 196,
+    "min": 168,
+    "max": 232,
+    "n": 10
+   },
+   "baselineNextPaint": 200,
+   "deltaNextPaint": -4,
+   "deltaTraceTotal": -1,
+   "deltaMain": 0.7,
+   "deltaToCommit": 1,
+   "deltaGpuDraw": 2.3,
+   "deltaPresentation": -0.6,
+   "baselineSpread": [
+    200,
+    200
+   ]
+  },
+  {
+   "name": "headingGlow-off",
+   "nextPaint": {
+    "median": 196,
+    "min": 184,
+    "max": 248,
+    "n": 10
+   },
+   "baselineNextPaint": 200,
+   "deltaNextPaint": -4,
+   "deltaTraceTotal": -2.4,
+   "deltaMain": -1,
+   "deltaToCommit": 0.7,
+   "deltaGpuDraw": -3.7,
+   "deltaPresentation": 0.6,
+   "baselineSpread": [
+    200,
+    200
+   ]
+  },
+  {
+   "name": "headingFade-off",
+   "nextPaint": {
+    "median": 200,
+    "min": 168,
+    "max": 232,
+    "n": 10
+   },
+   "baselineNextPaint": 202,
+   "deltaNextPaint": -2,
+   "deltaTraceTotal": -3,
+   "deltaMain": 2.6,
+   "deltaToCommit": -3.5,
+   "deltaGpuDraw": -4.9,
+   "deltaPresentation": -1.9,
+   "baselineSpread": [
+    200,
+    204
+   ]
+  }
+ ],
+ "baselineMedians": [
+  196,
+  192,
+  200,
+  200,
+  200,
+  200,
+  204
+ ]
+}

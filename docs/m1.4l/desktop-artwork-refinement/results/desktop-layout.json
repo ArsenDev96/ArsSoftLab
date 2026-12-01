@@ -1,0 +1,118 @@
+[
+ {
+  "size": "1648x928",
+  "path": "/lab-v2",
+  "before": 1086,
+  "after": 1100,
+  "inserted": 14,
+  "insertedTags": [
+   "svg",
+   "ellipse"
+  ],
+  "differingAfterRemovingInsert": 3,
+  "diff": [
+   {
+    "k": 411,
+    "before": "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3111/scene/v2/m14h2/educational-light.png\")||",
+    "after": "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3110/scene/v2/m14h2/educational-light.png\")||"
+   },
+   {
+    "k": 551,
+    "before": "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3111/scene/v2/m14h3/creative-glints.png\")||",
+    "after": "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3110/scene/v2/m14h3/creative-glints.png\")||"
+   },
+   {
+    "k": 600,
+    "before": "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3111/scene/v2/m14h4/experience-light.png\")||",
+    "after": "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3110/scene/v2/m14h4/experience-light.png\")||"
+   }
+  ]
+ },
+ {
+  "size": "1648x928",
+  "path": "/lab-v2?station=educational",
+  "before": 1086,
+  "after": 1100,
+  "inserted": 14,
+  "insertedTags": [
+   "svg",
+   "ellipse"
+  ],
+  "differingAfterRemovingInsert": 3,
+  "diff": [
+   {
+    "k": 411,
+    "before": "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3111/scene/v2/m14h2/educational-light.png\")||",
+    "after": "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3110/scene/v2/m14h2/educational-light.png\")||"
+   },
+   {
+    "k": 551,
+    "before": "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3111/scene/v2/m14h3/creative-glints.png\")||",
+    "after": "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3110/scene/v2/m14h3/creative-glints.png\")||"
+   },
+   {
+    "k": 600,
+    "before": "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3111/scene/v2/m14h4/experience-light.png\")||",
+    "after": "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3110/scene/v2/m14h4/experience-light.png\")||"
+   }
+  ]
+ },
+ {
+  "size": "1366x768",
+  "path": "/lab-v2",
+  "before": 1086,
+  "after": 1100,
+  "inserted": 14,
+  "insertedTags": [
+   "svg",
+   "ellipse"
+  ],
+  "differingAfterRemovingInsert": 3,
+  "diff": [
+   {
+    "k": 411,
+    "before": "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3111/scene/v2/m14h2/educational-light.png\")||",
+    "after": "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3110/scene/v2/m14h2/educational-light.png\")||"
+   },
+   {
+    "k": 551,
+    "before": "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3111/scene/v2/m14h3/creative-glints.png\")||",
+    "after": "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3110/scene/v2/m14h3/creative-glints.png\")||"
+   },
+   {
+    "k": 600,
+    "before": "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3111/scene/v2/m14h4/experience-light.png\")||",
+    "after": "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3110/scene/v2/m14h4/experience-light.png\")||"
+   }
+  ]
+ },
+ {
+  "size": "1920x945",
+  "path": "/lab-v2?station=experience",
+  "before": 1086,
+  "after": 1100,
+  "inserted": 14,
+  "insertedTags": [
+   "svg",
+   "ellipse"
+  ],
+  "differingAfterRemovingInsert": 3,
+  "diff": [
+   {
+    "k": 411,
+    "before": "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3111/scene/v2/m14h2/educational-light.png\")||",
+    "after": "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3110/scene/v2/m14h2/educational-light.png\")||"
+   },
+   {
+    "k": 551,
+    "before": "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3111/scene/v2/m14h3/creative-glints.png\")||",
+    "after": "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3110/scene/v2/m14h3/creative-glints.png\")||"
+   },
+   {
+    "k": 600,
+    "before": "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3111/scene/v2/m14h4/experience-light.png\")||",
+    "after": "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3110/scene/v2/m14h4/experience-light.png\")||"
+   }
+  ]
+ }
+]

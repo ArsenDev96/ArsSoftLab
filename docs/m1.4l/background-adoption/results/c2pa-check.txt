@@ -1,0 +1,11 @@
+
+# public/scene/v2/environment/lab-background.png
+chunks: IHDR, caBX, IDAT, IEND
+claim_generator_info: {"name":"OpenAI Media Service API","icon":{"url":"self#jumbf=c2pa.assertions/c2pa.icon","hash":"<32 bytes>"},"specVersion":"2.2.0","org.contentauth.c2pa_rs":"0.79.2"} | specVersion:  | dc:title: image.png | alg: sha256
+actions: [{"action":"c2pa.created","when":"2026-11-22T08:51:31.288814965Z","softwareAgent":{"name":"ChatGPT","version":"gpt-image"},"digitalSourceType":"http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia"},{"action":"c2pa.converted","when":"2026-11-22T08:51:31.288821755Z"},{"action":"c2pa.watermarked.unbound","when":"2026-11-22T08:51:31.287900219Z"}]
+hard binding (jumbf manifest, sha256): exclusions [[33,23666]]; recomputed 3db8ad2bb4551dfd… vs signed 3db8ad2bb4551dfd… => MATCH (file bytes are what was signed)
+signature: COSE_Sign1 present (19587 bytes); not cryptographically verified here
+
+# public/scene/v2/environment/lab-background.webp
+chunks: VP8L
+no caBX chunk: no C2PA manifest (provenance absent)

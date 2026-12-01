@@ -1,0 +1,62 @@
+[
+ {
+  "name": "H2 Arsen Manukyan",
+  "box": [
+   119,
+   117,
+   592,
+   160
+  ],
+  "color": "rgb(228, 228, 230)"
+ },
+ {
+  "name": "P Full-stack software engineer w",
+  "box": [
+   119,
+   172,
+   584,
+   243
+  ],
+  "color": "rgb(255, 255, 255)"
+ },
+ {
+  "name": "P I also build independent produ",
+  "box": [
+   119,
+   255,
+   584,
+   297
+  ],
+  "color": "rgb(210, 211, 213)"
+ },
+ {
+  "name": "A Email me at arsmanukyandev@gma",
+  "box": [
+   119,
+   330,
+   202,
+   358
+  ],
+  "color": "rgb(255, 197, 108)"
+ },
+ {
+  "name": "A GitHub profile (opens in a new",
+  "box": [
+   224,
+   330,
+   293,
+   358
+  ],
+  "color": "rgb(255, 197, 108)"
+ },
+ {
+  "name": "BUTTON Back to LabEsc",
+  "box": [
+   119,
+   368,
+   263,
+   390
+  ],
+  "color": "rgb(210, 211, 213)"
+ }
+]

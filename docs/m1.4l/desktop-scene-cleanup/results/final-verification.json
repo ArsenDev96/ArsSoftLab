@@ -1,0 +1,79 @@
+{
+ "date": "2026-11-30",
+ "builds": "production builds on 127.0.0.1: dc36d2a (baseline, rebuilt from Git) and the final tree; headless Chrome, 1672 x 941, DPR 1 unless noted",
+ "cinematic_vs_approved_candidates": {
+  "method": "aa-shoot.mjs on the final build (installed files, no request interception) against the approved candidate captures (candidates served by interception); ab-diff.py",
+  "rest": 0,
+  "hover-engineering": 0,
+  "hover-educational": 0,
+  "hover-playground": 0,
+  "hover-creative": 0,
+  "hover-experience": 0
+ },
+ "sequences_vs_approved": {
+  "hub (ab-hub-sequence.mjs)": "rest, arrival 410 ms, 500 and 700 ms, powered and lifted, drain 0-100 %, returned: 0 px each. Every animation's delay and duration, the charge front at every frame and the drain timing (380 + 608 ms) identical. Charging 60-300 ms: 40-448 px, at most 3 levels, in the line's column and M1.4AA's known noise patch (x 818-835, y 497-502), deterministic in this build (two runs: 0 px apart) and unchanged with request interception: compositing of the moving front. t = 0: about 10,700 px, which two runs of the same build also differ by (the pause instant), so not compared",
+  "engineering power-on (ab-scrub.mjs, 0-1000 ms)": "0 px at every frame"
+ },
+ "static_lite_bake": {
+  "pipeline": "scripts/static-lite/bake.mjs (development server) and bake.py, then check.mjs --write",
+  "rest_vs_rest2": "64 px, 1 level, x 818-835, y 497-502 (M1.4AA's reflection patch)",
+  "noise_left_out": {
+   "on-engineering": "3 px, 1 level, x 838-839, y 532-533 (where the hub run joins the old route start)",
+   "on-educational": 0,
+   "on-playground": 0,
+   "on-creative": "64 px, the reflection patch",
+   "on-experience": "64 px, the reflection patch"
+  },
+  "boxes_vs_dc36d2a": "identical (all five)",
+  "unchanged_files": [
+   "on-playground.webp",
+   "on-creative.webp",
+   "on-experience.webp"
+  ],
+  "static-lite:check": "current (6 images, 210 sources)"
+ },
+ "static_lite_vs_baseline": {
+  "method": "aa-shoot.mjs with LAB_QUERY=?render=lite, baseline against final; ab-diff.py regions",
+  "rest": {
+   "hub": 182,
+   "educational": 673,
+   "engineering": 2613,
+   "elsewhere": 0
+  },
+  "hover-engineering": {
+   "hub": 182,
+   "educational": 673,
+   "engineering": 58,
+   "elsewhere": "408 px, 1 level, x 601-718, y 542-573: inside Engineering's sprite box, the re-baked sprite's own noise"
+  },
+  "hover-educational": {
+   "hub": 200,
+   "educational": 665,
+   "engineering": 2613,
+   "elsewhere": 0
+  },
+  "hover-playground / creative / experience": {
+   "hub": 182,
+   "educational": 673,
+   "engineering": 2613,
+   "elsewhere": 0
+  },
+  "lite_vs_cinematic": "whole-frame difference between the two renderers unchanged from the baseline within 0-21 px in every state: the repairs land in Lite as in Cinematic"
+ },
+ "isolation": {
+  "file": "isolation-final.json (mf-isolation.mjs, 22 cases)",
+  "homepage_and_project_pages": "10 of 10 identical (0 px, 0 fingerprint rows)",
+  "lab": "every difference clusters on the hub column, Educational's box and Engineering's slot (and its right-hand strip piece): 0 px outside the scaled repair regions where the scene is shown whole (1648, 1366, Lite, tablet, phones); camera-shot cases (a station selected, Playground at 1920) show only the same features. Fingerprints: 0 rows in Lite and every mobile case; 12 in desktop Cinematic (Educational's charge windows and the images whose src moved)"
+ },
+ "assets": {
+  "file": "assets-production.json (ab-assets.mjs on the final production build)",
+  "result": "94 distinct /scene/ requests, none twice, none failed, no superseded path; new paths 200 with public, max-age=86400 (the unchanged M1.4R rule), Static Lite public, max-age=0"
+ },
+ "checks": {
+  "tsc": "exit 0",
+  "next build": "success",
+  "static-lite:check": "exit 0",
+  "m14i2-crop.py --check": "56 crops lossless",
+  "generators": "m14ab-scene-cleanup.py and m14aa-strip-off.py reproduce every installed file byte for byte"
+ }
+}

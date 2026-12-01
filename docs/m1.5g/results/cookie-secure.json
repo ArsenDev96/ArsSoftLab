@@ -1,0 +1,68 @@
+{
+ "summary": {
+  "passed": 4,
+  "failed": 0
+ },
+ "results": [
+  {
+   "name": "phone 390, HTTP: lab-layout=station, path=/, Lax, one year, not Secure",
+   "ok": true,
+   "detail": {
+    "protocol": "http:",
+    "cookie": {
+     "value": "station",
+     "path": "/",
+     "secure": false,
+     "sameSite": "Lax",
+     "httpOnly": false,
+     "days": 365
+    }
+   }
+  },
+  {
+   "name": "phone 390, HTTPS: lab-layout=station, path=/, Lax, one year, Secure",
+   "ok": true,
+   "detail": {
+    "protocol": "https:",
+    "cookie": {
+     "value": "station",
+     "path": "/",
+     "secure": true,
+     "sameSite": "Lax",
+     "httpOnly": false,
+     "days": 365
+    }
+   }
+  },
+  {
+   "name": "desktop 1672, HTTP: lab-layout=scene, path=/, Lax, one year, not Secure",
+   "ok": true,
+   "detail": {
+    "protocol": "http:",
+    "cookie": {
+     "value": "scene",
+     "path": "/",
+     "secure": false,
+     "sameSite": "Lax",
+     "httpOnly": false,
+     "days": 365
+    }
+   }
+  },
+  {
+   "name": "desktop 1672, HTTPS: lab-layout=scene, path=/, Lax, one year, Secure",
+   "ok": true,
+   "detail": {
+    "protocol": "https:",
+    "cookie": {
+     "value": "scene",
+     "path": "/",
+     "secure": true,
+     "sameSite": "Lax",
+     "httpOnly": false,
+     "days": 365
+    }
+   }
+  }
+ ]
+}

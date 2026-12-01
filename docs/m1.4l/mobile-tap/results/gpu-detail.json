@@ -1,0 +1,1045 @@
+{
+ "method": "see header of mw-gpu-detail.mjs",
+ "conditions": {
+  "labToStation": [
+   {
+    "label": "mw-d-1",
+    "drawMs": 54.2,
+    "total": 181.5,
+    "gpuTopSlicesInDraw": [
+     [
+      "CrGpuMain | Scheduler::RunTask",
+      54
+     ],
+     [
+      "CrGpuMain | GpuChannel::ExecuteDeferredRequest",
+      53.9
+     ],
+     [
+      "CrGpuMain | RendererRasterWorker",
+      53.8
+     ],
+     [
+      "CrGpuMain | CommandBuffer::Flush",
+      53.8
+     ],
+     [
+      "CrGpuMain | CommandBufferStub::OnAsyncFlush",
+      53.8
+     ],
+     [
+      "CrGpuMain | CommandBufferService:PutChanged",
+      53.7
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoEndRasterCHROMIUM",
+      40
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoEndRasterCHROMIUM::Flush",
+      34.9
+     ],
+     [
+      "CompositorGpuThread | Scheduler::RunTask",
+      19.4
+     ],
+     [
+      "CompositorGpuThread | SkiaOutputSurfaceImplOnGpu::FinishPaintRenderPass",
+      9.9
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoRasterCHROMIUM",
+      8.2
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoRasterCHROMIUM::Deserializing",
+      7.9
+     ],
+     [
+      "VizCompositorThread | Graphics.Pipeline",
+      6.8
+     ],
+     [
+      "VizCompositorThread | DisplayScheduler::OnBeginFrameDeadline",
+      5.3
+     ]
+    ],
+    "rendererRasterBeforeSubmit": {
+     "auto cc::TileManager::PrepareTiles(const GlobalStateThatImpactsTilePriority &)::(lambda)::operator()()::(lambda)::operator()(uint32_t) const": 4.9,
+     "TileManager::PrepareTiles": 4.9,
+     "TileManager::AssignGpuMemoryToTiles": 2.3,
+     "TileManager::ScheduleTasks": 2.1,
+     "RasterTask": 5.3,
+     "TileManager::DidFinishRunningTileTasksRequiredForDraw": 0.2,
+     "TileManager::CheckForCompletedTasksAndIssueSignals": 4.5,
+     "TileManager::CheckPendingGpuWorkAndIssueSignals": 3.7,
+     "TileManager::DidFinishRunningTileTasksRequiredForActivation": 0.2,
+     "TileManager::DidFinishRunningAllTileTasks": 0.1,
+     "TileManager::IsReadyToActivate": 0.2,
+     "TileManager::PrepareToDraw": 0.5,
+     "TileManager::IsReadyToDraw": 0.1
+    }
+   },
+   {
+    "label": "mw-d-2",
+    "drawMs": 66.7,
+    "total": 196.1,
+    "gpuTopSlicesInDraw": [
+     [
+      "CrGpuMain | Scheduler::RunTask",
+      66.6
+     ],
+     [
+      "CrGpuMain | GpuChannel::ExecuteDeferredRequest",
+      66.5
+     ],
+     [
+      "CrGpuMain | RendererRasterWorker",
+      66.5
+     ],
+     [
+      "CrGpuMain | CommandBuffer::Flush",
+      66.5
+     ],
+     [
+      "CrGpuMain | CommandBufferStub::OnAsyncFlush",
+      66.4
+     ],
+     [
+      "CrGpuMain | CommandBufferService:PutChanged",
+      66.4
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoEndRasterCHROMIUM",
+      53.8
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoEndRasterCHROMIUM::Flush",
+      48.2
+     ],
+     [
+      "CompositorGpuThread | Scheduler::RunTask",
+      29.8
+     ],
+     [
+      "CompositorGpuThread | SkiaOutputSurfaceImplOnGpu::FinishPaintRenderPass",
+      17.2
+     ],
+     [
+      "VizCompositorThread | Graphics.Pipeline",
+      9.7
+     ],
+     [
+      "VizCompositorThread | DisplayScheduler::OnBeginFrameDeadline",
+      8.1
+     ],
+     [
+      "VizCompositorThread | DisplayScheduler::DrawAndSwap",
+      8
+     ],
+     [
+      "VizCompositorThread | Display::DrawAndSwap",
+      8
+     ]
+    ],
+    "rendererRasterBeforeSubmit": {
+     "auto cc::TileManager::PrepareTiles(const GlobalStateThatImpactsTilePriority &)::(lambda)::operator()()::(lambda)::operator()(uint32_t) const": 3.3,
+     "TileManager::PrepareTiles": 3.3,
+     "TileManager::AssignGpuMemoryToTiles": 1.7,
+     "TileManager::ScheduleTasks": 1.3,
+     "RasterTask": 9,
+     "TileManager::DidFinishRunningTileTasksRequiredForDraw": 0.1,
+     "TileManager::CheckForCompletedTasksAndIssueSignals": 5.8,
+     "TileManager::CheckPendingGpuWorkAndIssueSignals": 5.5,
+     "TileManager::PrepareToDraw": 0.9,
+     "TileManager::IsReadyToDraw": 0.1,
+     "TileManager::DidFinishRunningTileTasksRequiredForActivation": 0.2,
+     "TileManager::DidFinishRunningAllTileTasks": 0,
+     "TileManager::IsReadyToActivate": 0.3
+    }
+   },
+   {
+    "label": "mw-d-3",
+    "drawMs": 59.2,
+    "total": 199.1,
+    "gpuTopSlicesInDraw": [
+     [
+      "CrGpuMain | Scheduler::RunTask",
+      59.1
+     ],
+     [
+      "CrGpuMain | GpuChannel::ExecuteDeferredRequest",
+      59.1
+     ],
+     [
+      "CrGpuMain | RendererRasterWorker",
+      59.1
+     ],
+     [
+      "CrGpuMain | CommandBuffer::Flush",
+      59.1
+     ],
+     [
+      "CrGpuMain | CommandBufferStub::OnAsyncFlush",
+      59.1
+     ],
+     [
+      "CrGpuMain | CommandBufferService:PutChanged",
+      59
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoEndRasterCHROMIUM",
+      47.7
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoEndRasterCHROMIUM::Flush",
+      43.2
+     ],
+     [
+      "CompositorGpuThread | Scheduler::RunTask",
+      24.2
+     ],
+     [
+      "CompositorGpuThread | SkiaOutputSurfaceImplOnGpu::FinishPaintRenderPass",
+      12.5
+     ],
+     [
+      "VizCompositorThread | Graphics.Pipeline",
+      8.9
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoRasterCHROMIUM",
+      7.5
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoRasterCHROMIUM::Deserializing",
+      7.3
+     ],
+     [
+      "VizCompositorThread | DisplayScheduler::OnBeginFrameDeadline",
+      6.7
+     ]
+    ],
+    "rendererRasterBeforeSubmit": {
+     "auto cc::TileManager::PrepareTiles(const GlobalStateThatImpactsTilePriority &)::(lambda)::operator()()::(lambda)::operator()(uint32_t) const": 3.2,
+     "TileManager::PrepareTiles": 3.1,
+     "TileManager::AssignGpuMemoryToTiles": 1.5,
+     "TileManager::ScheduleTasks": 1.4,
+     "TileManager::DidFinishRunningTileTasksRequiredForDraw": 0.1,
+     "RasterTask": 4.7,
+     "TileManager::CheckForCompletedTasksAndIssueSignals": 4,
+     "TileManager::CheckPendingGpuWorkAndIssueSignals": 3.5,
+     "TileManager::DidFinishRunningTileTasksRequiredForActivation": 0.1,
+     "TileManager::DidFinishRunningAllTileTasks": 0,
+     "TileManager::IsReadyToActivate": 0.2,
+     "GpuImageDecodeTaskImpl::RunOnWorkerThread": 17.6,
+     "GpuImageDecodeCache::DecodeImage": 17.6,
+     "TileManager::PrepareToDraw": 0.3,
+     "TileManager::IsReadyToDraw": 0
+    }
+   },
+   {
+    "label": "mw-d-4",
+    "drawMs": 61,
+    "total": 192.8,
+    "gpuTopSlicesInDraw": [
+     [
+      "CrGpuMain | Scheduler::RunTask",
+      60.8
+     ],
+     [
+      "CrGpuMain | GpuChannel::ExecuteDeferredRequest",
+      60.7
+     ],
+     [
+      "CrGpuMain | RendererRasterWorker",
+      60.7
+     ],
+     [
+      "CrGpuMain | CommandBuffer::Flush",
+      60.7
+     ],
+     [
+      "CrGpuMain | CommandBufferStub::OnAsyncFlush",
+      60.7
+     ],
+     [
+      "CrGpuMain | CommandBufferService:PutChanged",
+      60.6
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoEndRasterCHROMIUM",
+      48.4
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoEndRasterCHROMIUM::Flush",
+      45
+     ],
+     [
+      "CompositorGpuThread | Scheduler::RunTask",
+      20
+     ],
+     [
+      "CompositorGpuThread | SkiaOutputSurfaceImplOnGpu::FinishPaintRenderPass",
+      12.3
+     ],
+     [
+      "VizCompositorThread | Graphics.Pipeline",
+      8.6
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoRasterCHROMIUM",
+      8.5
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoRasterCHROMIUM::Deserializing",
+      8.2
+     ],
+     [
+      "VizCompositorThread | DisplayScheduler::OnBeginFrameDeadline",
+      7.1
+     ]
+    ],
+    "rendererRasterBeforeSubmit": {
+     "auto cc::TileManager::PrepareTiles(const GlobalStateThatImpactsTilePriority &)::(lambda)::operator()()::(lambda)::operator()(uint32_t) const": 2.7,
+     "TileManager::PrepareTiles": 2.7,
+     "TileManager::AssignGpuMemoryToTiles": 1.2,
+     "TileManager::ScheduleTasks": 1.2,
+     "RasterTask": 6.3,
+     "TileManager::DidFinishRunningTileTasksRequiredForDraw": 0.1,
+     "TileManager::CheckForCompletedTasksAndIssueSignals": 3.7,
+     "TileManager::CheckPendingGpuWorkAndIssueSignals": 3.1,
+     "TileManager::DidFinishRunningTileTasksRequiredForActivation": 0.2,
+     "TileManager::DidFinishRunningAllTileTasks": 0,
+     "TileManager::IsReadyToActivate": 0.2,
+     "GpuImageDecodeTaskImpl::RunOnWorkerThread": 22.4,
+     "GpuImageDecodeCache::DecodeImage": 22.4,
+     "TileManager::PrepareToDraw": 0.4,
+     "TileManager::IsReadyToDraw": 0
+    }
+   },
+   {
+    "label": "mw-d-5",
+    "drawMs": 62.2,
+    "total": 197,
+    "gpuTopSlicesInDraw": [
+     [
+      "CrGpuMain | Scheduler::RunTask",
+      62.1
+     ],
+     [
+      "CrGpuMain | GpuChannel::ExecuteDeferredRequest",
+      62.1
+     ],
+     [
+      "CrGpuMain | RendererRasterWorker",
+      62.1
+     ],
+     [
+      "CrGpuMain | CommandBuffer::Flush",
+      62.1
+     ],
+     [
+      "CrGpuMain | CommandBufferStub::OnAsyncFlush",
+      62.1
+     ],
+     [
+      "CrGpuMain | CommandBufferService:PutChanged",
+      62.1
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoEndRasterCHROMIUM",
+      49.7
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoEndRasterCHROMIUM::Flush",
+      45.6
+     ],
+     [
+      "CompositorGpuThread | Scheduler::RunTask",
+      21.8
+     ],
+     [
+      "CompositorGpuThread | SkiaOutputSurfaceImplOnGpu::FinishPaintRenderPass",
+      13.9
+     ],
+     [
+      "VizCompositorThread | Graphics.Pipeline",
+      10.8
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoRasterCHROMIUM",
+      8.5
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoRasterCHROMIUM::Deserializing",
+      8.2
+     ],
+     [
+      "VizCompositorThread | DisplayScheduler::OnBeginFrameDeadline",
+      8.1
+     ]
+    ],
+    "rendererRasterBeforeSubmit": {
+     "auto cc::TileManager::PrepareTiles(const GlobalStateThatImpactsTilePriority &)::(lambda)::operator()()::(lambda)::operator()(uint32_t) const": 3.8,
+     "TileManager::PrepareTiles": 3.8,
+     "TileManager::AssignGpuMemoryToTiles": 1.9,
+     "TileManager::ScheduleTasks": 1.6,
+     "RasterTask": 5.5,
+     "TileManager::DidFinishRunningTileTasksRequiredForDraw": 0.1,
+     "TileManager::CheckForCompletedTasksAndIssueSignals": 3.3,
+     "TileManager::CheckPendingGpuWorkAndIssueSignals": 2.9,
+     "TileManager::DidFinishRunningTileTasksRequiredForActivation": 0.1,
+     "TileManager::DidFinishRunningAllTileTasks": 0,
+     "TileManager::IsReadyToActivate": 0.1,
+     "TileManager::PrepareToDraw": 0.3,
+     "TileManager::IsReadyToDraw": 0,
+     "GpuImageDecodeTaskImpl::RunOnWorkerThread": 26.9,
+     "GpuImageDecodeCache::DecodeImage": 26.9
+    }
+   }
+  ],
+  "noEffects": [
+   {
+    "label": "mw-d-6",
+    "drawMs": 19.4,
+    "total": 165.8,
+    "gpuTopSlicesInDraw": [
+     [
+      "CrGpuMain | Scheduler::RunTask",
+      16.9
+     ],
+     [
+      "CrGpuMain | GpuChannel::ExecuteDeferredRequest",
+      16.6
+     ],
+     [
+      "CrGpuMain | RendererRasterWorker",
+      13.4
+     ],
+     [
+      "CrGpuMain | CommandBuffer::Flush",
+      13.4
+     ],
+     [
+      "CrGpuMain | CommandBufferStub::OnAsyncFlush",
+      13.3
+     ],
+     [
+      "CrGpuMain | CommandBufferService:PutChanged",
+      13.2
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoEndRasterCHROMIUM",
+      9.9
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoEndRasterCHROMIUM::Flush",
+      8.4
+     ],
+     [
+      "CompositorGpuThread | Scheduler::RunTask",
+      4.2
+     ],
+     [
+      "CrGpuMain | SharedImageStub::OnCreateSharedImage",
+      3.1
+     ],
+     [
+      "CompositorGpuThread | SkiaOutputSurfaceImplOnGpu::FinishPaintRenderPass",
+      2.6
+     ],
+     [
+      "VizCompositorThread | Graphics.Pipeline",
+      1.8
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoRasterCHROMIUM",
+      1.7
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoRasterCHROMIUM::Deserializing",
+      1.6
+     ]
+    ],
+    "rendererRasterBeforeSubmit": {
+     "auto cc::TileManager::PrepareTiles(const GlobalStateThatImpactsTilePriority &)::(lambda)::operator()()::(lambda)::operator()(uint32_t) const": 3.9,
+     "TileManager::PrepareTiles": 3.9,
+     "TileManager::AssignGpuMemoryToTiles": 1.6,
+     "TileManager::ScheduleTasks": 1.9,
+     "RasterTask": 3.7,
+     "TileManager::DidFinishRunningTileTasksRequiredForDraw": 0.2,
+     "TileManager::CheckForCompletedTasksAndIssueSignals": 4.5,
+     "TileManager::CheckPendingGpuWorkAndIssueSignals": 4,
+     "TileManager::DidFinishRunningTileTasksRequiredForActivation": 0.2,
+     "TileManager::DidFinishRunningAllTileTasks": 0.1,
+     "TileManager::IsReadyToActivate": 0.2,
+     "TileManager::PrepareToDraw": 0.4,
+     "TileManager::IsReadyToDraw": 0.1,
+     "GpuImageDecodeTaskImpl::RunOnWorkerThread": 18.3,
+     "GpuImageDecodeCache::DecodeImage": 18.2
+    }
+   },
+   {
+    "label": "mw-d-7",
+    "drawMs": 13.9,
+    "total": 129.9,
+    "gpuTopSlicesInDraw": [
+     [
+      "CrGpuMain | Scheduler::RunTask",
+      13.8
+     ],
+     [
+      "CrGpuMain | GpuChannel::ExecuteDeferredRequest",
+      13.8
+     ],
+     [
+      "CrGpuMain | RendererRasterWorker",
+      13.8
+     ],
+     [
+      "CrGpuMain | CommandBuffer::Flush",
+      13.8
+     ],
+     [
+      "CrGpuMain | CommandBufferStub::OnAsyncFlush",
+      13.8
+     ],
+     [
+      "CrGpuMain | CommandBufferService:PutChanged",
+      13.8
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoEndRasterCHROMIUM",
+      9.6
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoEndRasterCHROMIUM::Flush",
+      7.3
+     ],
+     [
+      "CompositorGpuThread | Scheduler::RunTask",
+      3.6
+     ],
+     [
+      "VizCompositorThread | Graphics.Pipeline",
+      2.6
+     ],
+     [
+      "CompositorGpuThread | SkiaOutputSurfaceImplOnGpu::FinishPaintRenderPass",
+      2.5
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoBeginRasterCHROMIUM",
+      2.4
+     ],
+     [
+      "VizCompositorThread | DisplayScheduler::OnBeginFrameDeadline",
+      1.9
+     ],
+     [
+      "VizCompositorThread | DisplayScheduler::DrawAndSwap",
+      1.9
+     ]
+    ],
+    "rendererRasterBeforeSubmit": {
+     "auto cc::TileManager::PrepareTiles(const GlobalStateThatImpactsTilePriority &)::(lambda)::operator()()::(lambda)::operator()(uint32_t) const": 3.6,
+     "TileManager::PrepareTiles": 3.5,
+     "TileManager::AssignGpuMemoryToTiles": 1.8,
+     "TileManager::ScheduleTasks": 1.5,
+     "TileManager::DidFinishRunningTileTasksRequiredForDraw": 0.1,
+     "RasterTask": 7.3,
+     "TileManager::CheckForCompletedTasksAndIssueSignals": 3.5,
+     "TileManager::CheckPendingGpuWorkAndIssueSignals": 2.9,
+     "TileManager::DidFinishRunningTileTasksRequiredForActivation": 0.1,
+     "TileManager::DidFinishRunningAllTileTasks": 0,
+     "TileManager::IsReadyToActivate": 0.1,
+     "TileManager::PrepareToDraw": 0.3,
+     "TileManager::IsReadyToDraw": 0
+    }
+   },
+   {
+    "label": "mw-d-8",
+    "drawMs": 10.7,
+    "total": 146.9,
+    "gpuTopSlicesInDraw": [
+     [
+      "CrGpuMain | Scheduler::RunTask",
+      10.6
+     ],
+     [
+      "CrGpuMain | GpuChannel::ExecuteDeferredRequest",
+      10.6
+     ],
+     [
+      "CrGpuMain | RendererRasterWorker",
+      10.6
+     ],
+     [
+      "CrGpuMain | CommandBuffer::Flush",
+      10.5
+     ],
+     [
+      "CrGpuMain | CommandBufferStub::OnAsyncFlush",
+      10.5
+     ],
+     [
+      "CrGpuMain | CommandBufferService:PutChanged",
+      10.5
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoEndRasterCHROMIUM",
+      8.3
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoEndRasterCHROMIUM::Flush",
+      7.5
+     ],
+     [
+      "CompositorGpuThread | Scheduler::RunTask",
+      3.6
+     ],
+     [
+      "CompositorGpuThread | SkiaOutputSurfaceImplOnGpu::FinishPaintRenderPass",
+      2.3
+     ],
+     [
+      "VizCompositorThread | Graphics.Pipeline",
+      1.4
+     ],
+     [
+      "CompositorGpuThread | SkiaOutputSurfaceImplOnGpu::BeginAccessImages",
+      1.2
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoRasterCHROMIUM",
+      1.1
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoRasterCHROMIUM::Deserializing",
+      1.1
+     ]
+    ],
+    "rendererRasterBeforeSubmit": {
+     "auto cc::TileManager::PrepareTiles(const GlobalStateThatImpactsTilePriority &)::(lambda)::operator()()::(lambda)::operator()(uint32_t) const": 2.4,
+     "TileManager::PrepareTiles": 2.4,
+     "TileManager::AssignGpuMemoryToTiles": 1.1,
+     "TileManager::ScheduleTasks": 1,
+     "RasterTask": 2.8,
+     "TileManager::DidFinishRunningTileTasksRequiredForDraw": 0.1,
+     "TileManager::CheckForCompletedTasksAndIssueSignals": 3.2,
+     "TileManager::CheckPendingGpuWorkAndIssueSignals": 2.9,
+     "TileManager::DidFinishRunningTileTasksRequiredForActivation": 0.1,
+     "TileManager::DidFinishRunningAllTileTasks": 0,
+     "TileManager::IsReadyToActivate": 0.1,
+     "TileManager::PrepareToDraw": 0.3,
+     "TileManager::IsReadyToDraw": 0,
+     "GpuImageDecodeTaskImpl::RunOnWorkerThread": 18.9,
+     "GpuImageDecodeCache::DecodeImage": 18.8
+    }
+   },
+   {
+    "label": "mw-d-9",
+    "drawMs": 20.3,
+    "total": 142.9,
+    "gpuTopSlicesInDraw": [
+     [
+      "CrGpuMain | Scheduler::RunTask",
+      20.2
+     ],
+     [
+      "CrGpuMain | GpuChannel::ExecuteDeferredRequest",
+      20.1
+     ],
+     [
+      "CrGpuMain | RendererRasterWorker",
+      20.1
+     ],
+     [
+      "CrGpuMain | CommandBuffer::Flush",
+      20.1
+     ],
+     [
+      "CrGpuMain | CommandBufferStub::OnAsyncFlush",
+      20.1
+     ],
+     [
+      "CrGpuMain | CommandBufferService:PutChanged",
+      20.1
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoEndRasterCHROMIUM",
+      15.4
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoEndRasterCHROMIUM::Flush",
+      13.4
+     ],
+     [
+      "CompositorGpuThread | Scheduler::RunTask",
+      3.5
+     ],
+     [
+      "VizCompositorThread | Graphics.Pipeline",
+      3.3
+     ],
+     [
+      "CompositorGpuThread | SkiaOutputSurfaceImplOnGpu::FinishPaintRenderPass",
+      2.4
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoRasterCHROMIUM",
+      2.4
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoRasterCHROMIUM::Deserializing",
+      2.3
+     ],
+     [
+      "VizCompositorThread | DisplayScheduler::OnBeginFrameDeadline",
+      2.2
+     ]
+    ],
+    "rendererRasterBeforeSubmit": {
+     "auto cc::TileManager::PrepareTiles(const GlobalStateThatImpactsTilePriority &)::(lambda)::operator()()::(lambda)::operator()(uint32_t) const": 2.9,
+     "TileManager::PrepareTiles": 2.9,
+     "TileManager::AssignGpuMemoryToTiles": 1.3,
+     "TileManager::ScheduleTasks": 1.3,
+     "TileManager::DidFinishRunningTileTasksRequiredForDraw": 0.1,
+     "RasterTask": 6.7,
+     "TileManager::CheckForCompletedTasksAndIssueSignals": 3.2,
+     "TileManager::CheckPendingGpuWorkAndIssueSignals": 2.8,
+     "TileManager::DidFinishRunningTileTasksRequiredForActivation": 0.1,
+     "TileManager::DidFinishRunningAllTileTasks": 0,
+     "TileManager::IsReadyToActivate": 0.1,
+     "GpuImageDecodeTaskImpl::RunOnWorkerThread": 24.6,
+     "GpuImageDecodeCache::DecodeImage": 24.6,
+     "TileManager::PrepareToDraw": 0.3,
+     "TileManager::IsReadyToDraw": 0
+    }
+   },
+   {
+    "label": "mw-d-10",
+    "drawMs": 11.9,
+    "total": 129.1,
+    "gpuTopSlicesInDraw": [
+     [
+      "CrGpuMain | Scheduler::RunTask",
+      11.4
+     ],
+     [
+      "CrGpuMain | GpuChannel::ExecuteDeferredRequest",
+      11.4
+     ],
+     [
+      "CrGpuMain | RendererRasterWorker",
+      11.4
+     ],
+     [
+      "CrGpuMain | CommandBuffer::Flush",
+      11.4
+     ],
+     [
+      "CrGpuMain | CommandBufferStub::OnAsyncFlush",
+      11.4
+     ],
+     [
+      "CrGpuMain | CommandBufferService:PutChanged",
+      11.3
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoEndRasterCHROMIUM",
+      9.2
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoEndRasterCHROMIUM::Flush",
+      7.8
+     ],
+     [
+      "CompositorGpuThread | Scheduler::RunTask",
+      4.3
+     ],
+     [
+      "CompositorGpuThread | SkiaOutputSurfaceImplOnGpu::FinishPaintRenderPass",
+      3.1
+     ],
+     [
+      "VizCompositorThread | Graphics.Pipeline",
+      1.5
+     ],
+     [
+      "CompositorGpuThread | SkiaOutputSurfaceImplOnGpu::BeginAccessImages",
+      1.3
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoBeginRasterCHROMIUM",
+      1
+     ],
+     [
+      "VizCompositorThread | DisplayScheduler::OnBeginFrameDeadline",
+      0.9
+     ]
+    ],
+    "rendererRasterBeforeSubmit": {
+     "auto cc::TileManager::PrepareTiles(const GlobalStateThatImpactsTilePriority &)::(lambda)::operator()()::(lambda)::operator()(uint32_t) const": 1.3,
+     "TileManager::PrepareTiles": 1.3,
+     "TileManager::AssignGpuMemoryToTiles": 0.4,
+     "TileManager::ScheduleTasks": 0.7,
+     "RasterTask": 2.4,
+     "TileManager::DidFinishRunningTileTasksRequiredForDraw": 0,
+     "TileManager::CheckForCompletedTasksAndIssueSignals": 2.8,
+     "TileManager::CheckPendingGpuWorkAndIssueSignals": 2.5,
+     "TileManager::DidFinishRunningTileTasksRequiredForActivation": 0.1,
+     "TileManager::DidFinishRunningAllTileTasks": 0,
+     "TileManager::IsReadyToActivate": 0.1,
+     "TileManager::PrepareToDraw": 0.3,
+     "TileManager::IsReadyToDraw": 0,
+     "GpuImageDecodeTaskImpl::RunOnWorkerThread": 29.6,
+     "GpuImageDecodeCache::DecodeImage": 29.6
+    }
+   }
+  ],
+  "reloadUncached": [
+   {
+    "label": "mw-d-11",
+    "drawMs": 92.4,
+    "total": 229.8,
+    "gpuTopSlicesInDraw": [
+     [
+      "CrGpuMain | Scheduler::RunTask",
+      90.3
+     ],
+     [
+      "CrGpuMain | GpuChannel::ExecuteDeferredRequest",
+      89.4
+     ],
+     [
+      "CrGpuMain | RendererRasterWorker",
+      69.5
+     ],
+     [
+      "CrGpuMain | CommandBuffer::Flush",
+      69.4
+     ],
+     [
+      "CrGpuMain | CommandBufferStub::OnAsyncFlush",
+      69.3
+     ],
+     [
+      "CrGpuMain | CommandBufferService:PutChanged",
+      69
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoEndRasterCHROMIUM",
+      55.7
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoEndRasterCHROMIUM::Flush",
+      49.2
+     ],
+     [
+      "CompositorGpuThread | Scheduler::RunTask",
+      25.1
+     ],
+     [
+      "CrGpuMain | SharedImageStub::OnCreateSharedImage",
+      19.4
+     ],
+     [
+      "CompositorGpuThread | SkiaOutputSurfaceImplOnGpu::FinishPaintRenderPass",
+      16.7
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoRasterCHROMIUM",
+      8
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoRasterCHROMIUM::Deserializing",
+      7.8
+     ],
+     [
+      "VizCompositorThread | Graphics.Pipeline",
+      7.3
+     ]
+    ],
+    "rendererRasterBeforeSubmit": {
+     "auto cc::TileManager::PrepareTiles(const GlobalStateThatImpactsTilePriority &)::(lambda)::operator()()::(lambda)::operator()(uint32_t) const": 7.7,
+     "TileManager::PrepareTiles": 7.7,
+     "TileManager::AssignGpuMemoryToTiles": 1.1,
+     "TileManager::ScheduleTasks": 6.3,
+     "RasterTask": 9.2,
+     "TileManager::DidFinishRunningTileTasksRequiredForDraw": 0.1,
+     "TileManager::CheckForCompletedTasksAndIssueSignals": 3.9,
+     "TileManager::CheckPendingGpuWorkAndIssueSignals": 3.5,
+     "GpuImageDecodeTaskImpl::RunOnWorkerThread": 21.7,
+     "GpuImageDecodeCache::DecodeImage": 21.6,
+     "TileManager::DidFinishRunningTileTasksRequiredForActivation": 0.2,
+     "TileManager::DidFinishRunningAllTileTasks": 0,
+     "TileManager::IsReadyToActivate": 0.1,
+     "TileManager::PrepareToDraw": 0.3,
+     "TileManager::IsReadyToDraw": 0
+    }
+   },
+   {
+    "label": "mw-d-12",
+    "drawMs": 120.7,
+    "total": 247.7,
+    "gpuTopSlicesInDraw": [
+     [
+      "CrGpuMain | Scheduler::RunTask",
+      119.5
+     ],
+     [
+      "CrGpuMain | GpuChannel::ExecuteDeferredRequest",
+      118.4
+     ],
+     [
+      "CrGpuMain | RendererRasterWorker",
+      85.4
+     ],
+     [
+      "CrGpuMain | CommandBuffer::Flush",
+      85.3
+     ],
+     [
+      "CrGpuMain | CommandBufferStub::OnAsyncFlush",
+      85.2
+     ],
+     [
+      "CrGpuMain | CommandBufferService:PutChanged",
+      84.9
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoEndRasterCHROMIUM",
+      67
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoEndRasterCHROMIUM::Flush",
+      59.5
+     ],
+     [
+      "CompositorGpuThread | Scheduler::RunTask",
+      46.5
+     ],
+     [
+      "CompositorGpuThread | SkiaOutputSurfaceImplOnGpu::FinishPaintRenderPass",
+      35.2
+     ],
+     [
+      "CrGpuMain | SharedImageStub::OnCreateSharedImage",
+      32.3
+     ],
+     [
+      "VizCompositorThread | Graphics.Pipeline",
+      12.1
+     ],
+     [
+      "VizCompositorThread | DisplayScheduler::OnBeginFrameDeadline",
+      10.6
+     ],
+     [
+      "VizCompositorThread | DisplayScheduler::DrawAndSwap",
+      10.5
+     ]
+    ],
+    "rendererRasterBeforeSubmit": {
+     "auto cc::TileManager::PrepareTiles(const GlobalStateThatImpactsTilePriority &)::(lambda)::operator()()::(lambda)::operator()(uint32_t) const": 2.6,
+     "TileManager::PrepareTiles": 2.5,
+     "TileManager::AssignGpuMemoryToTiles": 1.2,
+     "TileManager::ScheduleTasks": 1.2,
+     "RasterTask": 11.2,
+     "GpuImageDecodeTaskImpl::RunOnWorkerThread": 16.5,
+     "TileManager::DidFinishRunningTileTasksRequiredForDraw": 0.1,
+     "GpuImageDecodeCache::DecodeImage": 16.4,
+     "TileManager::CheckForCompletedTasksAndIssueSignals": 3.9,
+     "TileManager::CheckPendingGpuWorkAndIssueSignals": 3.4,
+     "TileManager::DidFinishRunningTileTasksRequiredForActivation": 0.1,
+     "TileManager::DidFinishRunningAllTileTasks": 0,
+     "TileManager::IsReadyToActivate": 0.1,
+     "TileManager::PrepareToDraw": 0.2,
+     "TileManager::IsReadyToDraw": 0
+    }
+   },
+   {
+    "label": "mw-d-13",
+    "drawMs": 119,
+    "total": 247,
+    "gpuTopSlicesInDraw": [
+     [
+      "CrGpuMain | Scheduler::RunTask",
+      117.5
+     ],
+     [
+      "CrGpuMain | GpuChannel::ExecuteDeferredRequest",
+      116.2
+     ],
+     [
+      "CrGpuMain | RendererRasterWorker",
+      86.5
+     ],
+     [
+      "CrGpuMain | CommandBuffer::Flush",
+      86.3
+     ],
+     [
+      "CrGpuMain | CommandBufferStub::OnAsyncFlush",
+      86.2
+     ],
+     [
+      "CrGpuMain | CommandBufferService:PutChanged",
+      85.8
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoEndRasterCHROMIUM",
+      67.2
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoEndRasterCHROMIUM::Flush",
+      61
+     ],
+     [
+      "CompositorGpuThread | Scheduler::RunTask",
+      38.8
+     ],
+     [
+      "CrGpuMain | SharedImageStub::OnCreateSharedImage",
+      29
+     ],
+     [
+      "CompositorGpuThread | SkiaOutputSurfaceImplOnGpu::FinishPaintRenderPass",
+      27.9
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoRasterCHROMIUM",
+      9.4
+     ],
+     [
+      "CrGpuMain | RasterDecoderImpl::DoRasterCHROMIUM::Deserializing",
+      9.1
+     ],
+     [
+      "VizCompositorThread | Graphics.Pipeline",
+      7.2
+     ]
+    ],
+    "rendererRasterBeforeSubmit": {
+     "auto cc::TileManager::PrepareTiles(const GlobalStateThatImpactsTilePriority &)::(lambda)::operator()()::(lambda)::operator()(uint32_t) const": 3.4,
+     "TileManager::PrepareTiles": 3.3,
+     "TileManager::AssignGpuMemoryToTiles": 1.2,
+     "TileManager::ScheduleTasks": 1.9,
+     "RasterTask": 14.3,
+     "TileManager::DidFinishRunningTileTasksRequiredForDraw": 0.1,
+     "TileManager::CheckForCompletedTasksAndIssueSignals": 3.6,
+     "TileManager::CheckPendingGpuWorkAndIssueSignals": 3.3,
+     "GpuImageDecodeTaskImpl::RunOnWorkerThread": 13.8,
+     "GpuImageDecodeCache::DecodeImage": 13.7,
+     "TileManager::DidFinishRunningTileTasksRequiredForActivation": 0.1,
+     "TileManager::DidFinishRunningAllTileTasks": 0,
+     "TileManager::IsReadyToActivate": 0.1,
+     "TileManager::PrepareToDraw": 0.3,
+     "TileManager::IsReadyToDraw": 0
+    }
+   }
+  ]
+ }
+}

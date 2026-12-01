@@ -51,6 +51,11 @@ body {
   overflow: hidden;
 }
 
+/* M1.4L.2: a project page scrolls; the lab itself stays one fixed screen. */
+body:has([data-project-page]) {
+  overflow-y: auto;
+}
+
 @layer base {
   :focus-visible {
     outline: 2px solid var(--color-amber-glow);
@@ -134,6 +139,19 @@ body {
   transition: transform 850ms var(--ease-camera-in);
 }
 
+/* M1.4O: the stage (LabScene's cover-scaled frame, the camera's parent) clips
+   with overflow: clip rather than its overflow-hidden class. The clipping is
+   the same, but a hidden box is still a scroll container: its energy tracks
+   reach 51–95 px below it, so following the header's #station-experience (an
+   in-scene label) scrolled the stage up and left a black band at the bottom.
+   A clipped box can't be scrolled. Set here because LabScene.tsx is watched by
+   the Static Lite check; nothing drawn changes. Where :has() or clip isn't
+   supported the rule is ignored and the stage stays as it was.
+   docs/m1.4l/EXPERIENCE-SCROLL-FIX.md */
+div:has(> .lab-camera) {
+  overflow: clip;
+}
+
 .lab-focus-vignette {
   opacity: 0;
   transition: opacity 600ms var(--ease-camera-out);
@@ -158,6 +176,113 @@ body {
   transition:
     opacity 280ms ease,
     visibility 0s linear 280ms;
+}
+
+/* M1.5F: the About panel (AboutPanel, a .lab-station-info) takes the heading's slot the same way. */
+.lab-hero:has(.lab-about[data-open]) .lab-hero-heading,
+main:has(.lab-about[data-open]) .lab-explore {
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 280ms ease,
+    visibility 0s linear 280ms;
+}
+
+/* M1.5F: on the desktop scene, a soft shadow behind the About panel, so its text reads over the left window and the
+   servers; it fades with the panel and isn't painted while About is closed. Station mode and landscape phones show
+   About as the station sheet instead (no shadow; see below). Fixed, inside the hero's stacking context: above the
+   scene, under the panel and the header. */
+.lab-about-scrim {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  /* In reference px (the hero's own unit), so it stays under the text at every size: one ellipse for the wide lines,
+     one for the narrow rows below them, both fading out before the Engineering label. Lighter than a card: the text's
+     own halo (the desktop About block below) does the rest. */
+  background:
+    radial-gradient(
+      calc(var(--u) * 470) calc(var(--u) * 165) at calc(var(--u) * 300) calc(var(--u) * 210),
+      rgb(7 8 10 / 0.74),
+      rgb(7 8 10 / 0.52) 50%,
+      rgb(7 8 10 / 0) 100%
+    ),
+    radial-gradient(
+      calc(var(--u) * 210) calc(var(--u) * 85) at calc(var(--u) * 195) calc(var(--u) * 360),
+      rgb(7 8 10 / 0.72),
+      rgb(7 8 10 / 0.5) 50%,
+      rgb(7 8 10 / 0) 100%
+    );
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 200ms ease,
+    visibility 0s linear 200ms;
+}
+main:has(.lab-about[data-open]) .lab-about-scrim {
+  opacity: 1;
+  visibility: visible;
+  transition:
+    opacity 300ms var(--ease-ui) 120ms,
+    visibility 0s linear 0s;
+}
+
+/* M1.5F refinement: desktop About (wherever the station sheet below doesn't apply: wider than 5:4, and not a
+   landscape phone). The camera stays at rest, so the Engineering label sits at reference (425, 323) and its icon from
+   x 360. Two zones:
+     wide    the name, the introduction and the products line, ending above the label (y < 302);
+     narrow  the rule, the contact links and Back to Lab, left of the icon (x < 300).
+   To fit the wide zone with room between its parts, the eyebrow yields its line to the name while About is open (as
+   the heading yields its slot), and the panel moves up into it. Sizes and spacing override the inline values, which
+   stay the sheet's; the halo is .lab-copy-shadow's. */
+@media (min-aspect-ratio: 5001/4000) and (min-width: 1024px), (min-aspect-ratio: 5001/4000) and (min-height: 500.02px) {
+  .lab-hero > p {
+    transition:
+      opacity 400ms ease 220ms,
+      visibility 0s linear 0s;
+  }
+  .lab-hero:has(.lab-about[data-open]) > p {
+    opacity: 0;
+    visibility: hidden;
+    transition:
+      opacity 280ms ease,
+      visibility 0s linear 280ms;
+  }
+  /* Up by the eyebrow's line (12) and its gap (13.6). */
+  .lab-about {
+    top: calc(var(--u) * -25.6);
+    width: calc(var(--u) * 480) !important;
+  }
+  .lab-about > h2,
+  .lab-about > p,
+  .lab-about-links a,
+  .lab-about > button {
+    text-shadow:
+      0 0 calc(var(--u) * 14) rgb(0 0 0 / 0.7),
+      0 0 calc(var(--u) * 4) rgb(0 0 0 / 0.35);
+  }
+  .lab-about-intro {
+    margin-top: calc(var(--u) * 12) !important;
+    max-width: calc(var(--u) * 472) !important;
+    font-size: calc(var(--u) * 16.5) !important;
+    line-height: calc(var(--u) * 24) !important;
+  }
+  .lab-about-products {
+    margin-top: calc(var(--u) * 12) !important;
+    max-width: calc(var(--u) * 472) !important;
+    font-size: calc(var(--u) * 15) !important;
+    line-height: calc(var(--u) * 21.5) !important;
+  }
+  /* The amber rule (HeroRule). */
+  .lab-about > span {
+    margin-top: calc(var(--u) * 18) !important;
+  }
+  .lab-about-links {
+    margin-top: calc(var(--u) * 12) !important;
+  }
+  .lab-about > button {
+    margin-top: calc(var(--u) * 10) !important;
+  }
 }
 
 /* Station info: fades in as the heading (or the previous station's info)
@@ -257,13 +382,6 @@ body {
   transition: opacity 420ms ease;
 }
 
-/* Energy pulses: all five run as before; while a station is selected its
-   pulse is the primary one and the others run quieter. */
-.lab-energy [data-connection] {
-  opacity: calc(1 - 0.6 * var(--zone-other));
-  transition: opacity 500ms ease;
-}
-
 /* Educational orbit: very subtle at rest, brighter while Educational is
    hovered, focused or selected, quieter while another station is. */
 .lab-orbit {
@@ -300,9 +418,12 @@ body {
   visibility: hidden;
   transition: visibility 0s linear 420ms;
 }
+/* M1.3C: everything below waits for the hover pulse (--arrive-now, 0 when
+   selected or leaving): the layer appears and the station lifts only once
+   the energy has reached it. Lift 400 ms, light 260 ms, no overshoot. */
 :is([data-lab-hover="engineering"], [data-lab-selected="engineering"]) .lab-station-layer[data-ready][data-station-layer="engineering"] {
   visibility: visible;
-  transition-delay: 0s;
+  transition-delay: var(--arrive-now);
 }
 
 .lab-lift {
@@ -315,12 +436,12 @@ body {
 }
 :is([data-lab-hover="engineering"], [data-lab-selected="engineering"]) .lab-lift[data-lift="engineering"] {
   transform: translateY(calc(var(--u) * var(--lift-y))) scale(var(--lift-s));
-  transition: transform 320ms var(--ease-lift-in);
+  transition: transform 400ms var(--ease-lift-in) var(--arrive-now);
 }
 :is([data-lab-hover="engineering"], [data-lab-selected="engineering"]) .lab-station.lab-lift[data-lift="engineering"] {
   transition:
     opacity 500ms ease,
-    transform 320ms var(--ease-lift-in);
+    transform 400ms var(--ease-lift-in) var(--arrive-now);
 }
 
 .lab-lift-shadow,
@@ -330,11 +451,199 @@ body {
 }
 :is([data-lab-hover="engineering"], [data-lab-selected="engineering"]) .lab-lift-shadow[data-lift="engineering"] {
   opacity: 0.7;
-  transition: opacity 320ms var(--ease-lift-in);
+  transition: opacity 400ms var(--ease-lift-in) var(--arrive-now);
 }
 :is([data-lab-hover="engineering"], [data-lab-selected="engineering"]) .lab-lift-light[data-lift="engineering"] {
   opacity: 1;
-  transition: opacity 320ms var(--ease-lift-in);
+  transition: opacity 260ms var(--ease-glow) var(--arrive-now);
+}
+
+/* M1.3E.1-M1.3E.3 Playground: the whole station (platform, cabinet,
+   controller, details, labels, game screen) rises 18 reference px once the
+   energy arrives, scaling 1% about its base: a slow start under load, a
+   steady climb, a long soft stop, no overshoot (450 ms, 650-1100 ms). The
+   contact shadow, penumbra and under-light open beneath it; the floor, its
+   reflections and the connection line stay put. */
+:is([data-lab-hover="playground"], [data-lab-selected="playground"]) .lab-station-layer[data-ready][data-station-layer="playground"] {
+  visibility: visible;
+  transition-delay: var(--arrive-now);
+}
+:is([data-lab-hover="playground"], [data-lab-selected="playground"]) .lab-lift[data-lift="playground"] {
+  transform: translateY(calc(var(--u) * -18)) scale(1.01);
+  transition: transform 450ms var(--ease-heavy) var(--arrive-now);
+}
+:is([data-lab-hover="playground"], [data-lab-selected="playground"]) .lab-station.lab-lift[data-lift="playground"] {
+  transition:
+    opacity 500ms ease,
+    transform 450ms var(--ease-heavy) var(--arrive-now);
+}
+/* The contact occlusion deepens with the rise; the soft penumbra spreads a
+   little later, as the weight settles. */
+:is([data-lab-hover="playground"], [data-lab-selected="playground"]) .lab-lift-shadow[data-lift="playground"] {
+  opacity: 0.85;
+  transition: opacity 450ms var(--ease-heavy) var(--arrive-now);
+}
+:is([data-lab-hover="playground"], [data-lab-selected="playground"]) .lab-lift-penumbra[data-lift="playground"] {
+  opacity: 0.6;
+  transition: opacity 650ms var(--ease-glow) calc(var(--arrive-now) + 120ms);
+}
+:is([data-lab-hover="playground"], [data-lab-selected="playground"]) .lab-lift-light[data-lift="playground"] {
+  opacity: max(calc(0.75 * var(--zone-hover)), calc(0.85 * var(--zone-selected)));
+  transition: opacity 260ms var(--ease-glow) var(--arrive-now);
+}
+/* M1.3E.3: the light pooled under the base's edge is uncovered from the
+   corner where the energy lands, across the base, as the station rises
+   (a window moved one way and its content the other, so the light stays
+   fixed on the floor). Leaving retracts it quickly. */
+.lab-lift-penumbra,
+.lab-lift-gap {
+  opacity: 0;
+  transition: opacity 320ms var(--ease-lift-out);
+}
+.lab-gap-sweep {
+  width: calc(100% + var(--u) * 40);
+  transform: translateX(-100%);
+  mask-image: linear-gradient(90deg, #000 calc(100% - var(--u) * 40), transparent);
+  transition: transform 320ms var(--ease-lift-out);
+}
+.lab-gap-sweep-content {
+  transform: translateX(100%);
+  transition: transform 320ms var(--ease-lift-out);
+}
+:is([data-lab-hover="playground"], [data-lab-selected="playground"]) :is(.lab-gap-sweep, .lab-gap-sweep-content)[data-lift="playground"] {
+  transform: none;
+  transition: transform 560ms cubic-bezier(0.3, 0, 0.3, 1) calc(var(--arrive-now) + 20ms);
+}
+:is([data-lab-hover="playground"], [data-lab-selected="playground"]) .lab-lift-gap[data-lift="playground"] {
+  opacity: 0.7;
+  transition: opacity 300ms var(--ease-glow) var(--arrive-now);
+}
+/* M1.3H / M1.3I (experimental, NEXT_PUBLIC_LAB_LAYERED=on): the layered
+   Playground shows like the approved one (from the energy's arrival, so idle
+   is the untouched plate), without the penumbra or invented under-light.
+   One lift progress, --lp (0 at rest, 1 lifted), runs on the lift's own
+   curve and timing and drives what lies on the floor under it:
+     contact shadow  strongest at a small lift, easing as the station rises
+     ambient shadow  wider and lighter, taking over with height
+     reflection      the strip's mirror image drops as the strip rises and
+                     fades a little (--refl-drop px at full lift, --refl-fade)
+   The floor, the foundation joint and the connection never move. */
+@property --lp {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 0;
+}
+.lab-depth,
+.lab-reflection {
+  --lp: 0;
+  transition: --lp 420ms var(--ease-lift-out);
+}
+:is([data-lab-hover="playground"], [data-lab-selected="playground"]) :is(.lab-depth[data-depth="playground"], .lab-reflection[data-reflection="playground"]) {
+  --lp: 1;
+  transition: --lp 450ms var(--ease-heavy) var(--arrive-now);
+}
+/* M1.3J.4: at full strength the two shadows took ~46% of the floor's light
+   across the gap, so the 18 px opening read as a black band. They now take
+   ~20% deep under the base and ~8% at the open edge: the floor stays
+   visible and textured, the gap still darkens towards the platform.
+   M1.3J.5: the soft, wide ambient shadow leads (0.75) and the tight contact
+   shadow only accents a small lift (0.25), so the shading runs smoothly from
+   under the base out past the old contact line, with no edge on it. */
+.lab-depth-contact {
+  opacity: calc(min(1, var(--lp) * 2.5) * (1 - 0.45 * var(--lp)) * 0.25);
+}
+.lab-depth-ambient {
+  opacity: calc(var(--lp) * 0.75);
+}
+/* M1.3J.5: the floor without the contact highlight, in with the lift. */
+.lab-depth-unlit {
+  opacity: var(--lp);
+}
+.lab-reflection {
+  transform: translateY(calc(var(--u) * var(--refl-drop) * var(--lp)));
+  opacity: calc(1 - var(--refl-fade) * var(--lp));
+}
+@media (prefers-reduced-motion: reduce) {
+  .lab-depth,
+  .lab-reflection {
+    --lp: 0 !important;
+  }
+}
+:root {
+  /* Heavy and mechanical: a slow start under load (30%), a steady climb,
+     then a long, soft stop (45%), never past the target. */
+  --ease-heavy: linear(0 0%, 0.0076 5%, 0.0303 10%, 0.0682 15%, 0.1212 20%, 0.1894 25%, 0.2727 30%, 0.7273 55%, 0.8085 60%, 0.8717 65%, 0.9192 70%, 0.9532 75%, 0.9761 80%, 0.9899 85%, 0.997 90%, 0.9996 95%, 1 100%);
+}
+/* M1.3E.2: the unpowered overlay fades out while selected (ACTIVATION_CSS). */
+.lab-charge-unpowered {
+  transition: opacity 300ms ease;
+}
+
+/* M1.3F platform power (PlatformPower): --pw is how far the power front has
+   spread from the connection's arrival point (0 = unpowered, 1 = every strip
+   lit). Registered so it can transition; inherited so the front's masks
+   read it. Per-station timing and the hover / selected state: POWER_CSS. */
+@property --pw {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 0;
+}
+.lab-power {
+  --pw: 0;
+}
+/* M1.3F.1 / M1.3G: the plate and lights layers appear together once the
+   plate and the unpowered strips and lines have decoded (PlateGate adds the
+   rule that shows them). */
+.lab-plate-gate {
+  opacity: 0;
+  transition: opacity 240ms ease;
+}
+
+/* ---------------------------------------------------------------------------
+   M1.3C cinematic hover activation (Engineering, Playground, Educational)
+   Hover -> pulse leaves the A (EnergySurge) -> arrives after
+   SURGE_ARRIVE_MS -> station lights (260 ms), lifts (400 ms, Engineering),
+   its screens / neon / glass come alive (480-700 ms). Per-station
+   --arrive-now and glow timing are generated (ACTIVATION_CSS); here they
+   are applied to the existing M1.3A effects. Leaving is immediate and
+   smooth (no delay). All overlays are transparent at rest.
+--------------------------------------------------------------------------- */
+:root {
+  --arrive-now: 0ms;
+  --ease-glow: cubic-bezier(0.25, 0.1, 0.2, 1);
+}
+
+/* Platform strips light up when the energy arrives, a little brighter than
+   the M1.3A hover. */
+.lab-platform-light[data-cinematic] {
+  opacity: max(calc(0.75 * var(--zone-hover)), calc(0.85 * var(--zone-selected)));
+  transition: opacity calc(420ms - 160ms * var(--zone-hover)) var(--ease-glow) var(--arrive-now);
+}
+
+/* The orbit brightens after arrival too. */
+.lab-orbit {
+  transition: opacity 600ms var(--ease-glow) var(--arrive-now);
+}
+
+.lab-activation-glow {
+  opacity: 0;
+  transition: opacity 420ms var(--ease-camera-out);
+}
+
+/* M1.3E Playground game screen: transparent at rest (nothing drawn or
+   scheduled); shown from the energy's arrival (ACTIVATION_CSS); on leave it
+   fades back into the plate's own screen artwork. */
+.lab-arcade {
+  opacity: 0;
+  transition: opacity 340ms var(--ease-camera-out);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* The pulse's charged trail lights the line on hover; the static line
+     light is kept for selection. */
+  .lab-connection-light[data-cinematic] {
+    opacity: calc(0.85 * var(--zone-selected));
+  }
 }
 
 /* Reduced motion: no travelling light, no camera move. Focus is conveyed by
@@ -346,7 +655,9 @@ body {
   [data-lab-hover] .lab-lift {
     transform: none !important;
   }
-  .lab-lift-shadow {
+  .lab-lift-shadow,
+  .lab-lift-penumbra,
+  .lab-gap-sweep {
     display: none;
   }
   .lab-lift-light,
@@ -356,6 +667,35 @@ body {
 
   .lab-fx {
     display: none;
+  }
+  /* M1.3C: no travelling pulse or sweeps, no waiting for one: the station's
+     lights and glow answer focus / hover at once, in a short cross-fade. */
+  .lab-surge,
+  .lab-scan-band,
+  [data-path-comet],
+  [data-flare] {
+    display: none;
+  }
+  :root,
+  [data-zone],
+  [data-lift],
+  [data-station-layer] {
+    --arrive-now: 0ms !important;
+  }
+  .lab-activation-glow,
+  .lab-arcade,
+  .lab-platform-light[data-cinematic] {
+    transition: opacity 150ms ease !important;
+  }
+  /* M1.3F: no spreading front; the platform's strips cross-fade between
+     unpowered and powered (POWER_CSS hides the unpowered overlay). */
+  .lab-power-dim,
+  .lab-power-on {
+    mask-image: none !important;
+    -webkit-mask-image: none !important;
+  }
+  .lab-power {
+    transition: opacity 150ms ease !important;
   }
   .lab-project-detail {
     animation: none;
@@ -377,5 +717,578 @@ body {
     transition:
       opacity 150ms ease,
       visibility 0s linear 0s;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   M1.4N.2 mobile lab (prototype, /lab-v2 only)
+   docs/m1.4l/MOBILE-DOCK-PROTOTYPE.md. Every rule below hangs off an element
+   only /lab-v2 renders (.lab-desktop-header, .lab-compact-header, .lab-dock)
+   or its [data-lab-mobile] <main>; the homepage has none of them. Two media
+   queries, kept in step with components/lab/MobileLab.tsx:
+     compact header  (max-width: 1023.98px), (max-aspect-ratio: 5/4)
+     station mode    (max-aspect-ratio: 5/4)
+   `!important` only where an inline style (reference units, u()) is
+   overridden. Desktop (at least 1024 px wide and wider than 5:4) matches
+   neither query: nothing here applies there.
+--------------------------------------------------------------------------- */
+.lab-compact-header,
+.lab-dock {
+  display: none;
+}
+
+/* Compact header: SiteHeader's three sections are placed for a frame at least
+   1037 px wide (the 0.62 px minimum of --vu); they meet at about 996 px. */
+@media (max-width: 1023.98px), (max-aspect-ratio: 5/4) {
+  .lab-desktop-header {
+    display: none;
+  }
+  .lab-compact-header {
+    position: absolute;
+    inset-inline: 0;
+    top: 0;
+    z-index: 40;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    height: calc(60px + env(safe-area-inset-top, 0px));
+    padding: env(safe-area-inset-top, 0px) max(10px, env(safe-area-inset-right, 0px)) 0 max(14px, env(safe-area-inset-left, 0px));
+    background: linear-gradient(180deg, rgb(7 8 10 / 0.82), rgb(7 8 10 / 0.4) 70%, transparent);
+  }
+}
+.lab-compact-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  min-height: 44px;
+  border-radius: 10px;
+}
+.lab-compact-name {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+}
+.lab-compact-owner {
+  font-size: 15px;
+  font-weight: 460;
+  line-height: 1;
+  white-space: nowrap;
+  color: var(--color-lab-text);
+}
+.lab-compact-role {
+  margin-top: 5px;
+  font-size: 9.5px;
+  line-height: 1;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--color-lab-muted);
+}
+@media (max-width: 479.98px) {
+  .lab-compact-role {
+    display: none;
+  }
+}
+/* Below 360 px the brand is its mark alone (the link keeps its full name). */
+@media (max-width: 359.98px) {
+  .lab-compact-name {
+    display: none;
+  }
+}
+.lab-compact-mode-track {
+  background: rgb(16 16 18 / 0.6);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.18);
+}
+.lab-compact-mode-on {
+  background: rgb(255 255 255 / 0.1);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.14);
+}
+.lab-compact-menu-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 9999px;
+  color: var(--color-lab-text);
+  background: rgb(16 16 18 / 0.55);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.22);
+  cursor: pointer;
+}
+.lab-compact-menu-button[aria-expanded="true"] {
+  color: var(--color-amber-glow);
+  box-shadow: inset 0 0 0 1px rgb(247 178 92 / 0.5);
+}
+.lab-compact-menu {
+  position: absolute;
+  top: calc(100% - 6px);
+  right: max(10px, env(safe-area-inset-right, 0px));
+  width: min(260px, calc(100vw - 20px));
+  padding: 6px;
+  border-radius: 16px;
+  background: linear-gradient(180deg, rgb(30 27 24 / 0.94), rgb(13 12 11 / 0.96));
+  box-shadow:
+    inset 0 0 0 1px rgb(255 255 255 / 0.09),
+    inset 0 1px 0 rgb(255 214 160 / 0.07),
+    0 18px 40px rgb(0 0 0 / 0.55);
+  backdrop-filter: blur(14px);
+}
+.lab-compact-menu li:last-child {
+  margin-top: 4px;
+  padding-top: 4px;
+  border-top: 1px solid rgb(255 255 255 / 0.08);
+}
+.lab-compact-menu-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  padding-inline: 12px;
+  border-radius: 10px;
+  font-size: 15px;
+  color: #e2e2e4;
+}
+.lab-compact-menu-link:hover {
+  background: rgb(255 255 255 / 0.06);
+  color: var(--color-lab-text);
+}
+.lab-compact-menu-link[aria-current="page"] {
+  background: rgb(255 255 255 / 0.05);
+  color: var(--color-lab-text);
+}
+
+/* Station mode: portrait and near-square screens, where the cover-scaled scene
+   shows only Educational. The dock picks the station; its existing panel opens
+   as a sheet above the dock; the in-scene labels (unreachable here) are hidden;
+   the camera and the off-screen spotlight are held still. */
+@media (max-aspect-ratio: 5/4) {
+  [data-lab-mobile] {
+    /* One column for the hero, the sheet and the dock: full width on phones, 600 px on tablets. */
+    --lab-col-pad: max(10px, calc((100vw - 600px) / 2));
+    --lab-top: calc(60px + env(safe-area-inset-top, 0px));
+    /* The dock (64 px), its gap above, and its distance from the bottom edge. */
+    --lab-dock-space: calc(74px + max(8px, env(safe-area-inset-bottom, 0px)));
+  }
+  [data-lab-mobile] #lab-stations,
+  [data-lab-mobile] .lab-explore {
+    display: none;
+  }
+  [data-lab-mobile] .lab-camera {
+    transform: none !important;
+  }
+  [data-lab-mobile] .lab-focus-vignette {
+    background: rgb(4 5 7 / 0.5) !important;
+  }
+  [data-lab-mobile] .lab-dock {
+    position: absolute;
+    z-index: 30;
+    left: var(--lab-col-pad);
+    right: var(--lab-col-pad);
+    bottom: max(8px, env(safe-area-inset-bottom, 0px));
+    display: block;
+  }
+
+  /* The hero: between the header and the dock; its type scales with the width (a 27 px heading at 320, 37 px at most). */
+  [data-lab-mobile] #lab-intro {
+    --u: clamp(0.62px, calc(100vw / 470), 0.92px);
+    left: 0 !important;
+    right: 0;
+    top: var(--lab-top) !important;
+    bottom: var(--lab-dock-space);
+    padding: 12px calc(var(--lab-col-pad) + 8px) 0;
+  }
+  /* The heading slot stops being the panels' frame: they anchor to the hero box instead. */
+  [data-lab-mobile] #lab-intro > div {
+    position: static;
+  }
+
+  /* The selected station's panel, as a sheet above the dock (its look: the next block). */
+  [data-lab-mobile] .lab-station-info {
+    top: auto;
+    left: var(--lab-col-pad);
+    right: var(--lab-col-pad);
+    bottom: 0;
+    /* Clear of the eyebrow, which stays at the top. */
+    max-height: calc(100% - 30px);
+  }
+}
+
+/* The station sheet: in station mode and (M1.4Z) on landscape phones, the
+   selected station's panel as a dark sheet at 1 px per reference px, with
+   44 px touch targets. Where it sits: the station-mode block above, the
+   landscape block below. */
+@media (max-aspect-ratio: 5/4), (max-width: 1023.98px) and (max-height: 500px) and (min-aspect-ratio: 5001/4000) {
+  [data-lab-mobile] .lab-station-info {
+    --u: 1px;
+    width: auto !important;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 18px 18px 6px;
+    border-radius: 18px;
+    background: linear-gradient(180deg, rgb(30 27 24 / 0.9), rgb(13 12 11 / 0.93));
+    box-shadow:
+      inset 0 0 0 1px rgb(255 255 255 / 0.09),
+      inset 0 1px 0 rgb(255 214 160 / 0.08),
+      0 18px 40px rgb(0 0 0 / 0.5);
+    backdrop-filter: blur(12px);
+  }
+  [data-lab-mobile] .lab-station-info[data-open] {
+    pointer-events: auto;
+  }
+  [data-lab-mobile] .lab-station-info > h2 {
+    font-size: 26px !important;
+    line-height: 30px !important;
+  }
+  [data-lab-mobile] .lab-station-info > p {
+    margin-top: 4px !important;
+    font-size: 15px !important;
+    line-height: 21px !important;
+  }
+  /* Touch targets: project names, Open project and Back to Lab at least 44 px tall. */
+  [data-lab-mobile] .lab-station-info .lab-hero-project {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding-inline: 6px !important;
+    margin-inline: -6px !important;
+  }
+  [data-lab-mobile] .lab-station-info [data-open-project] {
+    min-height: 44px;
+  }
+  [data-lab-mobile] .lab-station-info > button {
+    min-height: 44px;
+    margin-top: 2px !important;
+  }
+  /* M1.5F: About's contact links, 44 px tall like the panel's other actions; the sheet is About's backdrop here. */
+  [data-lab-mobile] .lab-about-links a {
+    min-height: 44px;
+  }
+  [data-lab-mobile] .lab-about-scrim {
+    display: none;
+  }
+  /* No Escape key to hint at on touch screens. */
+  [data-lab-mobile] .lab-station-info kbd {
+    display: none;
+  }
+}
+
+/* M1.4Z landscape phones: wider than 5:4, at most 1023 px wide and 500 px
+   tall (docs/m1.4l/ANDROID-ACCESSIBILITY-FIXES.md). The scene, its camera
+   and its in-scene labels are unchanged, but the labels are 10-12 px tall
+   there: the station dock, in one row along the bottom, selects the stations
+   (the "Explore the Lab" cue it replaces is hidden), and the selected
+   station's panel opens as the station sheet below the header, on the side
+   away from the station. Keep in step with LANDSCAPE_PHONE_QUERY
+   (components/lab/landscape-dock.ts). */
+@media (max-width: 1023.98px) and (max-height: 500px) and (min-aspect-ratio: 5001/4000) {
+  [data-lab-mobile] {
+    --lab-top: calc(60px + env(safe-area-inset-top, 0px));
+    --lab-start: max(10px, env(safe-area-inset-left, 0px));
+    --lab-end: max(10px, env(safe-area-inset-right, 0px));
+    /* The dock (52 px), its gap above, and its distance from the bottom edge. */
+    --lab-dock-space: calc(60px + max(6px, env(safe-area-inset-bottom, 0px)));
+  }
+  [data-lab-mobile] .lab-explore {
+    display: none;
+  }
+  [data-lab-mobile] .lab-dock {
+    position: absolute;
+    z-index: 30;
+    left: var(--lab-start);
+    right: var(--lab-end);
+    bottom: max(6px, env(safe-area-inset-bottom, 0px));
+    display: block;
+    max-width: 600px;
+    margin-inline: auto;
+  }
+  /* One row: the icon beside the name, 44 px tall. */
+  [data-lab-mobile] .lab-dock-button {
+    min-height: 44px;
+    flex-direction: row;
+    gap: 7px;
+    padding: 0 4px;
+  }
+
+  /* The hero box reaches from the top to the dock, and its padding keeps the
+     eyebrow and heading exactly where they were; the panels anchor to it. */
+  [data-lab-mobile] #lab-intro {
+    left: 0 !important;
+    top: 0 !important;
+    right: 0;
+    bottom: var(--lab-dock-space);
+    padding: calc(var(--u) * 119) 0 0 calc(var(--u) * 121);
+  }
+  [data-lab-mobile] #lab-intro > div {
+    position: static;
+  }
+  [data-lab-mobile] .lab-station-info {
+    top: calc(var(--lab-top) + 2px);
+    right: auto;
+    bottom: auto;
+    left: var(--lab-start);
+    /* Wide enough for two project names and Open project on one row at 844 px. */
+    width: min(380px, 46vw) !important;
+    max-height: calc(100% - var(--lab-top) - 2px);
+    padding-top: 14px;
+  }
+  /* A little smaller than in portrait: the sheet has 160-270 px of height here. */
+  [data-lab-mobile] .lab-station-info > h2 {
+    font-size: 23px !important;
+    line-height: 27px !important;
+  }
+  /* Engineering and Creative Studio stand on the left of the scene: their sheets open on the right. */
+  [data-lab-mobile] .lab-station-info:is([data-station-panel="engineering"], [data-station-panel="creative"]) {
+    right: var(--lab-end);
+    left: auto;
+  }
+}
+/* Below 360 px: a narrower margin and tighter dock, so the full names fit a
+   fifth of the width (the longest, "Engineering", is 54 px at 10 px). */
+@media (max-aspect-ratio: 5/4) and (max-width: 359.98px) {
+  [data-lab-mobile] {
+    --lab-col-pad: 6px;
+  }
+  [data-lab-mobile] .lab-dock-list {
+    gap: 2px;
+    padding: 3px;
+  }
+}
+
+/* The dock: five stations in one row, on a dark stone surface with an amber
+   mark on the selected one (mark, ring, surface and weight: not colour alone). */
+.lab-dock-list {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 4px;
+  padding: 4px;
+  border-radius: 18px;
+  background: linear-gradient(180deg, rgb(30 27 24 / 0.86), rgb(13 12 11 / 0.92));
+  box-shadow:
+    inset 0 0 0 1px rgb(255 255 255 / 0.09),
+    inset 0 1px 0 rgb(255 214 160 / 0.07),
+    0 14px 34px rgb(0 0 0 / 0.55);
+  backdrop-filter: blur(12px);
+}
+.lab-dock-button {
+  position: relative;
+  display: flex;
+  width: 100%;
+  min-width: 44px;
+  min-height: 56px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 0 7px;
+  border-radius: 14px;
+  color: #c9c9cc;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    background-color 220ms ease,
+    color 220ms ease,
+    box-shadow 220ms ease;
+}
+.lab-dock-button:focus-visible {
+  outline-offset: -2px;
+}
+.lab-dock-icon {
+  display: flex;
+  height: 20px;
+  align-items: center;
+  opacity: 0.68;
+  transition: opacity 220ms ease;
+}
+/* M1.4X: each icon (with its two drop-shadow glows) on its own compositing layer, so the selected button's repaint
+   under it doesn't re-rasterize the glows; the icon's opacity change becomes a compositor change. Same pixels;
+   ~20-30 ms less from tap to first paint on the POCO C85 (docs/m1.4l/MOBILE-UI-RENDERING-EXPERIMENT.md). */
+@media (max-aspect-ratio: 5/4) {
+  .lab-dock-icon {
+    will-change: opacity;
+  }
+}
+.lab-dock-label {
+  max-width: 100%;
+  font-size: clamp(10px, 2.9vw, 12px);
+  line-height: 1;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+/* "Creative Studio": in full from 520 px; below that "Creative" is shown and
+   the full name stays the accessible name (visually hidden, not removed).
+   M1.4Z: on landscape phones (one-row dock) the short name below 640 px. */
+.lab-dock-short {
+  display: none;
+}
+@media (max-width: 519.98px), (max-width: 639.98px) and (max-height: 500px) and (min-aspect-ratio: 5001/4000) {
+  .lab-dock-full {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .lab-dock-short {
+    display: inline;
+  }
+}
+.lab-dock-mark {
+  position: absolute;
+  top: 3px;
+  left: 50%;
+  width: 18px;
+  height: 3px;
+  margin-left: -9px;
+  border-radius: 3px;
+}
+@media (hover: hover) {
+  .lab-dock-button:hover {
+    background: rgb(255 255 255 / 0.05);
+    color: var(--color-lab-text);
+  }
+  .lab-dock-button:hover .lab-dock-icon {
+    opacity: 0.95;
+  }
+}
+.lab-dock-button:active {
+  background: rgb(0 0 0 / 0.32);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .lab-dock-button:active {
+    transform: translateY(1px);
+  }
+}
+.lab-dock-button[aria-expanded="true"] {
+  color: var(--color-amber-glow);
+  background: linear-gradient(180deg, rgb(255 180 90 / 0.15), rgb(255 160 70 / 0.05));
+  box-shadow: inset 0 0 0 1px rgb(247 178 92 / 0.4);
+}
+.lab-dock-button[aria-expanded="true"] .lab-dock-icon {
+  opacity: 1;
+}
+.lab-dock-button[aria-expanded="true"] .lab-dock-label {
+  font-weight: 500;
+}
+.lab-dock-button[aria-expanded="true"] .lab-dock-mark {
+  background: linear-gradient(90deg, #f6b05a, #ffe3a8, #f6b05a);
+  box-shadow: 0 0 8px rgb(255 175 80 / 0.85);
+}
+
+/* ---------------------------------------------------------------------------
+   M1.4V mobile station view (prototype, /lab-v2 station mode only)
+   docs/m1.4l/MOBILE-STATION-PROTOTYPE.md. components/lab/MobileStationView.tsx
+   renders these classes, and only in station mode (LabRendererSwitch); the
+   homepage and the desktop scenes have none of them.
+
+   Each view places the plate (a 1672 x 941 stage, --k CSS px per scene px)
+   in its container (cq units):
+     rest     cover-scaled and centred: today's portrait composition.
+     station  the station's box (--bx --by --bw --bh) fitted to the free area,
+              from below the header and eyebrow (--mv-top) to the sheet's top
+              (--mv-reserve above the bottom), at most 1.5 px per scene px,
+              then clamped so the plate covers the width and the height down
+              to just under the sheet's top edge (--mv-underlap, 24 px unless a
+              station sets less). Below that the plate may end
+              (behind the sheet and the dock); it fades into the page colour.
+--------------------------------------------------------------------------- */
+.lab-mv {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  container-type: size;
+  background: var(--color-lab-ink);
+}
+.lab-mv-view {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: opacity 220ms ease;
+  --k: max(calc(100cqw / 1672), calc(100cqh / 941));
+  --tx: calc(50cqw - var(--k) * 836);
+  --ty: calc(50cqh - var(--k) * 470.5);
+}
+.lab-mv-view[data-shown] {
+  opacity: 1;
+}
+.lab-mv-view[data-mv-focus] {
+  --mv-top: calc(var(--lab-top, 60px) + 28px);
+  /* Until measured: the dock and a typical sheet. */
+  --mv-reserve: calc(var(--lab-dock-space, 82px) + 250px);
+  --mv-fh: calc(100cqh - var(--mv-top) - var(--mv-reserve));
+  --mv-cover: calc(100cqh - var(--mv-reserve) + var(--mv-underlap, 24px));
+  --k: clamp(
+    max(calc(100cqw / 1672), calc(var(--mv-cover) / 941)),
+    min(calc(100cqw / var(--bw)), calc(var(--mv-fh) / var(--bh))),
+    1.5px
+  );
+  --tx: clamp(calc(100cqw - var(--k) * 1672), calc(50cqw - var(--k) * (var(--bx) + var(--bw) / 2)), 0px);
+  --ty: clamp(
+    calc(var(--mv-cover) - var(--k) * 941),
+    calc(var(--mv-top) + var(--mv-fh) * var(--ay) - var(--k) * (var(--by) + var(--bh) * var(--ay))),
+    0px
+  );
+}
+.lab-mv-stage {
+  --u: var(--k);
+  position: absolute;
+  left: var(--tx);
+  top: var(--ty);
+  width: calc(var(--k) * 1672);
+  height: calc(var(--k) * 941);
+}
+.lab-mv-plate {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  user-select: none;
+}
+.lab-mv-sprite {
+  position: absolute;
+  max-width: none;
+  pointer-events: none;
+  user-select: none;
+}
+.lab-mv-box {
+  position: absolute;
+  visibility: hidden;
+  pointer-events: none;
+}
+.lab-mv-view[data-mv-focus] .lab-mv-stage::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: -1px;
+  height: 64px;
+  background: linear-gradient(rgb(7 8 10 / 0), var(--color-lab-ink));
+}
+/* A soft, still shade around the station: the room stays readable, the station leads. */
+.lab-mv-shade {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse calc(var(--k) * var(--bw) * 0.8) calc(var(--k) * var(--bh) * 1.05) at
+      calc(var(--tx) + var(--k) * (var(--bx) + var(--bw) / 2)) calc(var(--ty) + var(--k) * (var(--by) + var(--bh) / 2)),
+    rgb(4 5 7 / 0) 60%,
+    rgb(4 5 7 / 0.42) 100%
+  );
+}
+@media (prefers-reduced-motion: reduce) {
+  .lab-mv-view {
+    transition: none;
+  }
+}
+/* Station mode shows the same still view for either rendering mode, so the
+   Cinematic / Lite choice is hidden there. The mode stays in the URL and the
+   selector returns outside station mode (landscape, wider windows). */
+@media (max-aspect-ratio: 5/4) {
+  .lab-compact-header .lab-compact-mode {
+    display: none;
   }
 }

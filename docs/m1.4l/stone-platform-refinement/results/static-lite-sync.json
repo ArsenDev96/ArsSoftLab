@@ -1,0 +1,135 @@
+{
+ "footprint_px": 8165,
+ "base_rest_vs_rest2_max": 1,
+ "cand_rest_vs_rest2_max": 1,
+ "rest_cand_vs_base_outside_F": {
+  "px": 1995,
+  "max": 10
+ },
+ "plate_changed_px": 6833,
+ "plate_changed_outside_F": 0,
+ "engineering_powered_own_footprint_delta": {
+  "px": 0,
+  "max": 0
+ },
+ "engineering": {
+  "rewritten": true,
+  "sprite_px": 41385,
+  "committed_sprite_px": 41397,
+  "box": {
+   "x": 238,
+   "y": 390,
+   "w": 546,
+   "h": 281
+  },
+  "pixels_changed_in_box": 0
+ },
+ "educational": {
+  "rewritten": false,
+  "sprite_px": 44540,
+  "committed_sprite_px": 44540,
+  "box": {
+   "x": 663,
+   "y": 269,
+   "w": 351,
+   "h": 311
+  },
+  "pixels_changed_in_box": 0
+ },
+ "playground": {
+  "rewritten": false,
+  "sprite_px": 19026,
+  "committed_sprite_px": 19026,
+  "box": {
+   "x": 887,
+   "y": 371,
+   "w": 502,
+   "h": 229
+  },
+  "pixels_changed_in_box": 0
+ },
+ "creative": {
+  "rewritten": false,
+  "sprite_px": 37447,
+  "committed_sprite_px": 37447,
+  "box": {
+   "x": 51,
+   "y": 549,
+   "w": 675,
+   "h": 325
+  },
+  "pixels_changed_in_box": 0
+ },
+ "experience_powered_own_footprint_delta": {
+  "px": 0,
+  "max": 0
+ },
+ "experience": {
+  "rewritten": true,
+  "sprite_px": 43853,
+  "committed_sprite_px": 43865,
+  "box": {
+   "x": 958,
+   "y": 567,
+   "w": 714,
+   "h": 330
+  },
+  "pixels_changed_in_box": 0
+ },
+ "assets": {
+  "plate.webp": {
+   "sha256": "e1f8bae1ce6306e40646ab8a4caa1ed0f8386153d43b6108b9aa382ec7f68484",
+   "bytes": 1657662
+  },
+  "on-engineering.webp": {
+   "sha256": "36f7c0502193e9f4d12eb8f1d57bb45f4a2251130cc07212b031772372482da8",
+   "bytes": 171446,
+   "box": {
+    "x": 238,
+    "y": 390,
+    "w": 546,
+    "h": 281
+   }
+  },
+  "on-educational.webp": {
+   "sha256": "555ba169b1da2773cfe9fa8b52d5a086c21f152832239f29b8b6cd1f5125f0d0",
+   "bytes": 145880,
+   "box": {
+    "x": 663,
+    "y": 269,
+    "w": 351,
+    "h": 311
+   }
+  },
+  "on-playground.webp": {
+   "sha256": "bf9410d80850d48d263eeec3dfbda73e5b5d4f21e41b59eb03e1b00de9713142",
+   "bytes": 137088,
+   "box": {
+    "x": 887,
+    "y": 371,
+    "w": 502,
+    "h": 229
+   }
+  },
+  "on-creative.webp": {
+   "sha256": "463f03e476260b3336c231698acda3205f2040ee32bde07a65744c0a5d6164e9",
+   "bytes": 250758,
+   "box": {
+    "x": 51,
+    "y": 549,
+    "w": 675,
+    "h": 325
+   }
+  },
+  "on-experience.webp": {
+   "sha256": "26ef499efa0a70d67cae6cf294bca0f6ba144f383148197253a48ad3dc93b30d",
+   "bytes": 275384,
+   "box": {
+    "x": 958,
+    "y": 567,
+    "w": 714,
+    "h": 330
+   }
+  }
+ }
+}

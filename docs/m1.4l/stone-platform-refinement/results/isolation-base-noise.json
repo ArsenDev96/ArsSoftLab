@@ -1,0 +1,52 @@
+{
+ "cases": [
+  {
+   "name": "lab-landscape-compact-1024x768",
+   "path": "/lab-v2",
+   "size": "1024x768",
+   "renderer": [
+    "cinematic",
+    "cinematic"
+   ],
+   "elements": [
+    1100,
+    1100
+   ],
+   "fingerprintRowsDiffering": 0,
+   "imagesSame": true,
+   "preloadsSame": true,
+   "canvases": [
+    1,
+    1
+   ],
+   "pixelsDiffering": 28036,
+   "pixelsDifferingOutsideArcade": 25194,
+   "maxChannelDelta": 50,
+   "cookieWritten": "lab-layout=scene"
+  },
+  {
+   "name": "home-1648",
+   "path": "/",
+   "size": "1648x928",
+   "renderer": [
+    "cinematic",
+    "cinematic"
+   ],
+   "elements": [
+    598,
+    598
+   ],
+   "fingerprintRowsDiffering": 0,
+   "imagesSame": true,
+   "preloadsSame": true,
+   "canvases": [
+    1,
+    1
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "cookieWritten": ""
+  }
+ ]
+}

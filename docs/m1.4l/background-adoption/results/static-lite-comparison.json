@@ -1,0 +1,616 @@
+{
+ "approvedImages": "public/scene/static-lite (bytes unchanged; manifest assets unchanged)",
+ "method": "captures by scripts/sl-capture.mjs (or bake.mjs where noted), pixels by scripts/sl-compare.mjs (bake.py computation in Node)",
+ "runs": {
+  "png-gpu-bake-sequence": {
+   "label": "PNG (unchanged code), GPU compositing, bake.mjs sequence (no warm-up)",
+   "environmentImage": null,
+   "restVsRest2": 1,
+   "verdict": "DIFFERS",
+   "images": {
+    "plate.webp": {
+     "sameDims": true,
+     "differingPixels": 308808,
+     "maxChannelDelta": 86,
+     "differingAlphaPixels": null
+    },
+    "on-engineering.webp": {
+     "sameDims": true,
+     "differingPixels": 42332,
+     "maxChannelDelta": 255,
+     "differingAlphaPixels": 544,
+     "box": {
+      "x": 238,
+      "y": 390,
+      "w": 546,
+      "h": 281
+     },
+     "sameBox": true
+    },
+    "on-educational.webp": {
+     "sameDims": true,
+     "differingPixels": 30342,
+     "maxChannelDelta": 255,
+     "differingAlphaPixels": 612,
+     "box": {
+      "x": 663,
+      "y": 269,
+      "w": 351,
+      "h": 311
+     },
+     "sameBox": true
+    },
+    "on-playground.webp": {
+     "sameDims": false,
+     "box": {
+      "x": 887,
+      "y": 371,
+      "w": 503,
+      "h": 229
+     },
+     "sameBox": false
+    },
+    "on-creative.webp": {
+     "sameDims": false,
+     "box": {
+      "x": 51,
+      "y": 502,
+      "w": 1100,
+      "h": 375
+     },
+     "sameBox": false
+    },
+    "on-experience.webp": {
+     "sameDims": false,
+     "box": {
+      "x": 958,
+      "y": 502,
+      "w": 714,
+      "h": 395
+     },
+     "sameBox": false
+    }
+   }
+  },
+  "png-software-bake-sequence-1": {
+   "label": "PNG, software compositing, bake.mjs sequence (no warm-up), run 1",
+   "environmentImage": null,
+   "restVsRest2": 0,
+   "verdict": "DIFFERS",
+   "images": {
+    "plate.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": null
+    },
+    "on-engineering.webp": {
+     "sameDims": false,
+     "box": {
+      "x": 238,
+      "y": 390,
+      "w": 603,
+      "h": 281
+     },
+     "sameBox": false
+    },
+    "on-educational.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": 0,
+     "box": {
+      "x": 663,
+      "y": 269,
+      "w": 351,
+      "h": 311
+     },
+     "sameBox": true
+    },
+    "on-playground.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": 0,
+     "box": {
+      "x": 887,
+      "y": 371,
+      "w": 502,
+      "h": 229
+     },
+     "sameBox": true
+    },
+    "on-creative.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": 0,
+     "box": {
+      "x": 51,
+      "y": 549,
+      "w": 675,
+      "h": 325
+     },
+     "sameBox": true
+    },
+    "on-experience.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": 0,
+     "box": {
+      "x": 958,
+      "y": 567,
+      "w": 714,
+      "h": 330
+     },
+     "sameBox": true
+    }
+   }
+  },
+  "png-software-bake-sequence-2": {
+   "label": "PNG, software compositing, bake.mjs sequence (no warm-up), run 2",
+   "environmentImage": null,
+   "restVsRest2": 0,
+   "verdict": "DIFFERS",
+   "images": {
+    "plate.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": null
+    },
+    "on-engineering.webp": {
+     "sameDims": false,
+     "box": {
+      "x": 238,
+      "y": 390,
+      "w": 891,
+      "h": 300
+     },
+     "sameBox": false
+    },
+    "on-educational.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": 0,
+     "box": {
+      "x": 663,
+      "y": 269,
+      "w": 351,
+      "h": 311
+     },
+     "sameBox": true
+    },
+    "on-playground.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": 0,
+     "box": {
+      "x": 887,
+      "y": 371,
+      "w": 502,
+      "h": 229
+     },
+     "sameBox": true
+    },
+    "on-creative.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": 0,
+     "box": {
+      "x": 51,
+      "y": 549,
+      "w": 675,
+      "h": 325
+     },
+     "sameBox": true
+    },
+    "on-experience.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": 0,
+     "box": {
+      "x": 958,
+      "y": 567,
+      "w": 714,
+      "h": 330
+     },
+     "sameBox": true
+    }
+   }
+  },
+  "png-software-warmup-1": {
+   "label": "PNG, software compositing, with warm-up pass (sl-capture.mjs), run 1",
+   "environmentImage": {
+    "currentSrc": "/scene/v2/environment/lab-background.png",
+    "inPicture": false,
+    "complete": true,
+    "naturalWidth": 1672,
+    "naturalHeight": 941
+   },
+   "restVsRest2": 0,
+   "verdict": "IDENTICAL",
+   "images": {
+    "plate.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": null
+    },
+    "on-engineering.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": 0,
+     "box": {
+      "x": 238,
+      "y": 390,
+      "w": 546,
+      "h": 281
+     },
+     "sameBox": true
+    },
+    "on-educational.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": 0,
+     "box": {
+      "x": 663,
+      "y": 269,
+      "w": 351,
+      "h": 311
+     },
+     "sameBox": true
+    },
+    "on-playground.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": 0,
+     "box": {
+      "x": 887,
+      "y": 371,
+      "w": 502,
+      "h": 229
+     },
+     "sameBox": true
+    },
+    "on-creative.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": 0,
+     "box": {
+      "x": 51,
+      "y": 549,
+      "w": 675,
+      "h": 325
+     },
+     "sameBox": true
+    },
+    "on-experience.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": 0,
+     "box": {
+      "x": 958,
+      "y": 567,
+      "w": 714,
+      "h": 330
+     },
+     "sameBox": true
+    }
+   }
+  },
+  "png-software-warmup-2": {
+   "label": "PNG, software compositing, with warm-up pass, run 2",
+   "environmentImage": {
+    "currentSrc": "/scene/v2/environment/lab-background.png",
+    "inPicture": false,
+    "complete": true,
+    "naturalWidth": 1672,
+    "naturalHeight": 941
+   },
+   "restVsRest2": 0,
+   "verdict": "IDENTICAL",
+   "images": {
+    "plate.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": null
+    },
+    "on-engineering.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": 0,
+     "box": {
+      "x": 238,
+      "y": 390,
+      "w": 546,
+      "h": 281
+     },
+     "sameBox": true
+    },
+    "on-educational.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": 0,
+     "box": {
+      "x": 663,
+      "y": 269,
+      "w": 351,
+      "h": 311
+     },
+     "sameBox": true
+    },
+    "on-playground.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": 0,
+     "box": {
+      "x": 887,
+      "y": 371,
+      "w": 502,
+      "h": 229
+     },
+     "sameBox": true
+    },
+    "on-creative.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": 0,
+     "box": {
+      "x": 51,
+      "y": 549,
+      "w": 675,
+      "h": 325
+     },
+     "sameBox": true
+    },
+    "on-experience.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": 0,
+     "box": {
+      "x": 958,
+      "y": 567,
+      "w": 714,
+      "h": 330
+     },
+     "sameBox": true
+    }
+   }
+  },
+  "webp-software-warmup-1": {
+   "label": "WebP via <picture>, software compositing, with warm-up pass, run 1",
+   "environmentImage": {
+    "currentSrc": "/scene/v2/environment/lab-background.webp",
+    "inPicture": true,
+    "complete": true,
+    "naturalWidth": 1672,
+    "naturalHeight": 941
+   },
+   "restVsRest2": 0,
+   "verdict": "IDENTICAL",
+   "images": {
+    "plate.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": null,
+     "candidateWebp": {
+      "bytes": 1657900,
+      "roundTripDifferingPixels": 0
+     }
+    },
+    "on-engineering.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": 0,
+     "box": {
+      "x": 238,
+      "y": 390,
+      "w": 546,
+      "h": 281
+     },
+     "sameBox": true,
+     "candidateWebp": {
+      "bytes": 171384,
+      "roundTripDifferingPixels": 0
+     }
+    },
+    "on-educational.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": 0,
+     "box": {
+      "x": 663,
+      "y": 269,
+      "w": 351,
+      "h": 311
+     },
+     "sameBox": true,
+     "candidateWebp": {
+      "bytes": 146122,
+      "roundTripDifferingPixels": 0
+     }
+    },
+    "on-playground.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": 0,
+     "box": {
+      "x": 887,
+      "y": 371,
+      "w": 502,
+      "h": 229
+     },
+     "sameBox": true,
+     "candidateWebp": {
+      "bytes": 136814,
+      "roundTripDifferingPixels": 0
+     }
+    },
+    "on-creative.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": 0,
+     "box": {
+      "x": 51,
+      "y": 549,
+      "w": 675,
+      "h": 325
+     },
+     "sameBox": true,
+     "candidateWebp": {
+      "bytes": 250888,
+      "roundTripDifferingPixels": 0
+     }
+    },
+    "on-experience.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": 0,
+     "box": {
+      "x": 958,
+      "y": 567,
+      "w": 714,
+      "h": 330
+     },
+     "sameBox": true,
+     "candidateWebp": {
+      "bytes": 275200,
+      "roundTripDifferingPixels": 0
+     }
+    }
+   }
+  },
+  "webp-software-warmup-2": {
+   "label": "WebP via <picture>, software compositing, with warm-up pass, run 2",
+   "environmentImage": {
+    "currentSrc": "/scene/v2/environment/lab-background.webp",
+    "inPicture": true,
+    "complete": true,
+    "naturalWidth": 1672,
+    "naturalHeight": 941
+   },
+   "restVsRest2": 0,
+   "verdict": "IDENTICAL",
+   "images": {
+    "plate.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": null,
+     "candidateWebp": {
+      "bytes": 1657900,
+      "roundTripDifferingPixels": 0
+     }
+    },
+    "on-engineering.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": 0,
+     "box": {
+      "x": 238,
+      "y": 390,
+      "w": 546,
+      "h": 281
+     },
+     "sameBox": true,
+     "candidateWebp": {
+      "bytes": 171384,
+      "roundTripDifferingPixels": 0
+     }
+    },
+    "on-educational.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": 0,
+     "box": {
+      "x": 663,
+      "y": 269,
+      "w": 351,
+      "h": 311
+     },
+     "sameBox": true,
+     "candidateWebp": {
+      "bytes": 146122,
+      "roundTripDifferingPixels": 0
+     }
+    },
+    "on-playground.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": 0,
+     "box": {
+      "x": 887,
+      "y": 371,
+      "w": 502,
+      "h": 229
+     },
+     "sameBox": true,
+     "candidateWebp": {
+      "bytes": 136814,
+      "roundTripDifferingPixels": 0
+     }
+    },
+    "on-creative.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": 0,
+     "box": {
+      "x": 51,
+      "y": 549,
+      "w": 675,
+      "h": 325
+     },
+     "sameBox": true,
+     "candidateWebp": {
+      "bytes": 250888,
+      "roundTripDifferingPixels": 0
+     }
+    },
+    "on-experience.webp": {
+     "sameDims": true,
+     "differingPixels": 0,
+     "maxChannelDelta": 0,
+     "differingAlphaPixels": 0,
+     "box": {
+      "x": 958,
+      "y": 567,
+      "w": 714,
+      "h": 330
+     },
+     "sameBox": true,
+     "candidateWebp": {
+      "bytes": 275200,
+      "roundTripDifferingPixels": 0
+     }
+    }
+   }
+  }
+ }
+}

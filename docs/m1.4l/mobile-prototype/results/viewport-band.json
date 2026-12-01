@@ -1,0 +1,74 @@
+{
+ "page": {
+  "innerHeight": 691,
+  "innerWidth": 360,
+  "outerHeight": 800,
+  "screenHeight": 800,
+  "dpr": 2,
+  "visualViewport": [
+   360,
+   691,
+   0
+  ],
+  "clientHeight": 691,
+  "scrollHeight": 691,
+  "scrollY": 0,
+  "mainBox": [
+   0,
+   691
+  ],
+  "dockBottom": 683,
+  "svh": {
+   "svh": 691,
+   "lvh": 747,
+   "dvh": 691
+  }
+ },
+ "chrome": {
+  "cssLayoutViewport": {
+   "w": 360,
+   "h": 691
+  },
+  "cssVisualViewport": {
+   "w": 360,
+   "h": 691
+  },
+  "cssContentSize": {
+   "w": 360,
+   "h": 691
+  }
+ },
+ "capture": {
+  "width": 720,
+  "height": 1494,
+  "extraRows": 112,
+  "extraCssPx": 56,
+  "colours": [
+   [
+    "7,8,10",
+    80640
+   ]
+  ]
+ },
+ "htmlBodyBackground": [
+  "rgb(7, 8, 10)",
+  "rgb(7, 8, 10)"
+ ],
+ "clippedCaptureToVisualViewport": [
+  720,
+  1382
+ ],
+ "afterSwipeUp": {
+  "innerHeight": 691,
+  "scrollY": 0,
+  "visualViewport": [
+   360,
+   691,
+   0
+  ]
+ },
+ "afterSwipeDown": {
+  "innerHeight": 691,
+  "scrollY": 0
+ }
+}

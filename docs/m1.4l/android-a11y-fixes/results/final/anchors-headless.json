@@ -1,0 +1,72 @@
+{
+ "method": "headless Chrome, touch emulation; keys by Input.dispatchKeyEvent (automation)",
+ "runs": [
+  {
+   "size": "763x251",
+   "firstTab": "a:Skip to lab stations",
+   "skip": {
+    "focus": "dock:engineering",
+    "url": "/lab-v2",
+    "station": null,
+    "scrolled": 0
+   },
+   "projects": {
+    "focus": "dock:engineering",
+    "url": "/lab-v2",
+    "station": null,
+    "scrolled": 0
+   },
+   "experience": {
+    "focus": "h2:Experience",
+    "url": "/lab-v2?station=experience",
+    "station": "experience",
+    "scrolled": 0
+   }
+  },
+  {
+   "size": "844x390",
+   "firstTab": "a:Skip to lab stations",
+   "skip": {
+    "focus": "dock:engineering",
+    "url": "/lab-v2",
+    "station": null,
+    "scrolled": 0
+   },
+   "projects": {
+    "focus": "dock:engineering",
+    "url": "/lab-v2",
+    "station": null,
+    "scrolled": 0
+   },
+   "experience": {
+    "focus": "h2:Experience",
+    "url": "/lab-v2?station=experience",
+    "station": "experience",
+    "scrolled": 0
+   }
+  },
+  {
+   "size": "360x691",
+   "firstTab": "a:Skip to lab stations",
+   "skip": {
+    "focus": "dock:engineering",
+    "url": "/lab-v2",
+    "station": null,
+    "scrolled": 0
+   },
+   "projects": {
+    "focus": "dock:engineering",
+    "url": "/lab-v2",
+    "station": null,
+    "scrolled": 0
+   },
+   "experience": {
+    "focus": "h2:Experience",
+    "url": "/lab-v2?station=experience",
+    "station": "experience",
+    "scrolled": 0
+   }
+  }
+ ],
+ "errors": []
+}

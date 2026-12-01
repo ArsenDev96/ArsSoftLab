@@ -1,0 +1,779 @@
+{
+ "method": "headless Chrome, Android user agent, DPR 2 (1 at 1024 x 1366), prototype build",
+ "rows": [
+  {
+   "size": "320x568",
+   "station": "engineering",
+   "box": [
+    4,
+    88,
+    316,
+    271
+   ],
+   "sheetTop": 271,
+   "scale": 0.762,
+   "views": 1,
+   "fits": true,
+   "project": {
+    "box": [
+     75,
+     88,
+     223,
+     175
+    ],
+    "sheetTop": 175,
+    "fits": true,
+    "views": 1
+   }
+  },
+  {
+   "size": "320x568",
+   "station": "educational",
+   "box": [
+    30,
+    88,
+    290,
+    271
+   ],
+   "sheetTop": 271,
+   "scale": 0.726,
+   "views": 1,
+   "fits": true,
+   "project": {
+    "box": [
+     77,
+     88,
+     243,
+     205
+    ],
+    "sheetTop": 205,
+    "fits": true,
+    "views": 1
+   }
+  },
+  {
+   "size": "320x568",
+   "station": "playground",
+   "box": [
+    41,
+    88,
+    279,
+    271
+   ],
+   "sheetTop": 271,
+   "scale": 0.688,
+   "views": 1,
+   "fits": true,
+   "project": {
+    "box": [
+     84,
+     88,
+     236,
+     205
+    ],
+    "sheetTop": 205,
+    "fits": true,
+    "views": 1
+   }
+  },
+  {
+   "size": "320x568",
+   "station": "creative",
+   "box": [
+    0,
+    95,
+    320,
+    285
+   ],
+   "sheetTop": 292,
+   "scale": 0.717,
+   "views": 1,
+   "fits": true,
+   "project": {
+    "box": [
+     27,
+     88,
+     175,
+     176
+    ],
+    "sheetTop": 176,
+    "fits": true,
+    "views": 1
+   }
+  },
+  {
+   "size": "320x568",
+   "station": "experience",
+   "box": [
+    0,
+    68,
+    320,
+    262
+   ],
+   "sheetTop": 271,
+   "scale": 0.687,
+   "views": 1,
+   "fits": true,
+   "project": {
+    "box": [
+     91,
+     68,
+     317,
+     205
+    ],
+    "sheetTop": 205,
+    "fits": true,
+    "views": 1
+   },
+   "purple": {
+    "behindHeader": 616,
+    "open": 10
+   }
+  },
+  {
+   "size": "360x691",
+   "station": "engineering",
+   "box": [
+    0,
+    146,
+    360,
+    357
+   ],
+   "sheetTop": 415,
+   "scale": 0.882,
+   "views": 1,
+   "fits": true,
+   "project": {
+    "box": [
+     0,
+     98,
+     360,
+     309
+    ],
+    "sheetTop": 319,
+    "fits": true,
+    "views": 1
+   }
+  },
+  {
+   "size": "360x691",
+   "station": "educational",
+   "box": [
+    0,
+    125,
+    360,
+    378
+   ],
+   "sheetTop": 415,
+   "scale": 1.006,
+   "views": 1,
+   "fits": true,
+   "project": {
+    "box": [
+     0,
+     102,
+     360,
+     355
+    ],
+    "sheetTop": 369,
+    "fits": true,
+    "views": 1
+   }
+  },
+  {
+   "size": "360x691",
+   "station": "playground",
+   "box": [
+    0,
+    113,
+    360,
+    390
+   ],
+   "sheetTop": 415,
+   "scale": 1.04,
+   "views": 1,
+   "fits": true,
+   "project": {
+    "box": [
+     10,
+     88,
+     350,
+     349
+    ],
+    "sheetTop": 349,
+    "fits": true,
+    "views": 1
+   }
+  },
+  {
+   "size": "360x691",
+   "station": "creative",
+   "box": [
+    0,
+    145,
+    360,
+    358
+   ],
+   "sheetTop": 415,
+   "scale": 0.807,
+   "views": 1,
+   "fits": true,
+   "project": {
+    "box": [
+     0,
+     112,
+     360,
+     325
+    ],
+    "sheetTop": 349,
+    "fits": true,
+    "views": 1
+   }
+  },
+  {
+   "size": "360x691",
+   "station": "experience",
+   "box": [
+    0,
+    82,
+    360,
+    300
+   ],
+   "sheetTop": 415,
+   "scale": 0.773,
+   "views": 1,
+   "fits": true,
+   "project": {
+    "box": [
+     0,
+     82,
+     360,
+     300
+    ],
+    "sheetTop": 349,
+    "fits": true,
+    "views": 1
+   },
+   "purple": {
+    "behindHeader": 538,
+    "open": 488
+   }
+  },
+  {
+   "size": "390x844",
+   "station": "engineering",
+   "box": [
+    0,
+    213,
+    390,
+    443
+   ],
+   "sheetTop": 568,
+   "scale": 0.956,
+   "views": 1,
+   "fits": true,
+   "project": {
+    "box": [
+     0,
+     213,
+     390,
+     443
+    ],
+    "sheetTop": 522,
+    "fits": true,
+    "views": 1
+   }
+  },
+  {
+   "size": "390x844",
+   "station": "educational",
+   "box": [
+    0,
+    191,
+    390,
+    465
+   ],
+   "sheetTop": 568,
+   "scale": 1.089,
+   "views": 1,
+   "fits": true,
+   "project": {
+    "box": [
+     0,
+     191,
+     390,
+     465
+    ],
+    "sheetTop": 522,
+    "fits": true,
+    "views": 1
+   }
+  },
+  {
+   "size": "390x844",
+   "station": "playground",
+   "box": [
+    0,
+    178,
+    390,
+    478
+   ],
+   "sheetTop": 568,
+   "scale": 1.127,
+   "views": 1,
+   "fits": true,
+   "project": {
+    "box": [
+     0,
+     178,
+     390,
+     478
+    ],
+    "sheetTop": 522,
+    "fits": true,
+    "views": 1
+   }
+  },
+  {
+   "size": "390x844",
+   "station": "creative",
+   "box": [
+    0,
+    231,
+    390,
+    462
+   ],
+   "sheetTop": 568,
+   "scale": 0.874,
+   "views": 1,
+   "fits": true,
+   "project": {
+    "box": [
+     0,
+     231,
+     390,
+     462
+    ],
+    "sheetTop": 502,
+    "fits": true,
+    "views": 1
+   }
+  },
+  {
+   "size": "390x844",
+   "station": "experience",
+   "box": [
+    0,
+    207,
+    390,
+    443
+   ],
+   "sheetTop": 568,
+   "scale": 0.837,
+   "views": 1,
+   "fits": true,
+   "project": {
+    "box": [
+     0,
+     207,
+     390,
+     443
+    ],
+    "sheetTop": 502,
+    "fits": true,
+    "views": 1
+   },
+   "purple": {
+    "behindHeader": 113,
+    "open": 1995
+   }
+  },
+  {
+   "size": "430x932",
+   "station": "engineering",
+   "box": [
+    0,
+    246,
+    430,
+    498
+   ],
+   "sheetTop": 656,
+   "scale": 1.054,
+   "views": 1,
+   "fits": true,
+   "project": {
+    "box": [
+     0,
+     246,
+     430,
+     498
+    ],
+    "sheetTop": 610,
+    "fits": true,
+    "views": 1
+   }
+  },
+  {
+   "size": "430x932",
+   "station": "educational",
+   "box": [
+    0,
+    221,
+    430,
+    523
+   ],
+   "sheetTop": 656,
+   "scale": 1.201,
+   "views": 1,
+   "fits": true,
+   "project": {
+    "box": [
+     0,
+     221,
+     430,
+     523
+    ],
+    "sheetTop": 610,
+    "fits": true,
+    "views": 1
+   }
+  },
+  {
+   "size": "430x932",
+   "station": "playground",
+   "box": [
+    0,
+    207,
+    430,
+    537
+   ],
+   "sheetTop": 656,
+   "scale": 1.243,
+   "views": 1,
+   "fits": true,
+   "project": {
+    "box": [
+     0,
+     207,
+     430,
+     537
+    ],
+    "sheetTop": 610,
+    "fits": true,
+    "views": 1
+   }
+  },
+  {
+   "size": "430x932",
+   "station": "creative",
+   "box": [
+    0,
+    282,
+    430,
+    536
+   ],
+   "sheetTop": 656,
+   "scale": 0.964,
+   "views": 1,
+   "fits": true,
+   "project": {
+    "box": [
+     0,
+     282,
+     430,
+     536
+    ],
+    "sheetTop": 610,
+    "fits": true,
+    "views": 1
+   }
+  },
+  {
+   "size": "430x932",
+   "station": "experience",
+   "box": [
+    0,
+    258,
+    430,
+    519
+   ],
+   "sheetTop": 656,
+   "scale": 0.923,
+   "views": 1,
+   "fits": true,
+   "project": {
+    "box": [
+     0,
+     258,
+     430,
+     519
+    ],
+    "sheetTop": 610,
+    "fits": true,
+    "views": 1
+   },
+   "purple": {
+    "behindHeader": 3,
+    "open": 2620
+   }
+  },
+  {
+   "size": "768x1024",
+   "station": "engineering",
+   "box": [
+    78,
+    238,
+    690,
+    598
+   ],
+   "sheetTop": 748,
+   "scale": 1.5,
+   "views": 1,
+   "fits": true,
+   "project": {
+    "box": [
+     78,
+     238,
+     690,
+     598
+    ],
+    "sheetTop": 702,
+    "fits": true,
+    "views": 1
+   }
+  },
+  {
+   "size": "768x1024",
+   "station": "educational",
+   "box": [
+    116,
+    229,
+    653,
+    607
+   ],
+   "sheetTop": 748,
+   "scale": 1.5,
+   "views": 1,
+   "fits": true,
+   "project": {
+    "box": [
+     116,
+     229,
+     653,
+     607
+    ],
+    "sheetTop": 702,
+    "fits": true,
+    "views": 1
+   }
+  },
+  {
+   "size": "768x1024",
+   "station": "playground",
+   "box": [
+    125,
+    219,
+    644,
+    618
+   ],
+   "sheetTop": 748,
+   "scale": 1.5,
+   "views": 1,
+   "fits": true,
+   "project": {
+    "box": [
+     125,
+     219,
+     644,
+     618
+    ],
+    "sheetTop": 702,
+    "fits": true,
+    "views": 1
+   }
+  },
+  {
+   "size": "768x1024",
+   "station": "creative",
+   "box": [
+    50,
+    220,
+    719,
+    616
+   ],
+   "sheetTop": 748,
+   "scale": 1.5,
+   "views": 1,
+   "fits": true,
+   "project": {
+    "box": [
+     50,
+     220,
+     719,
+     616
+    ],
+    "sheetTop": 702,
+    "fits": true,
+    "views": 1
+   }
+  },
+  {
+   "size": "768x1024",
+   "station": "experience",
+   "box": [
+    60,
+    102,
+    759,
+    525
+   ],
+   "sheetTop": 748,
+   "scale": 1.5,
+   "views": 1,
+   "fits": true,
+   "project": {
+    "box": [
+     60,
+     102,
+     759,
+     525
+    ],
+    "sheetTop": 702,
+    "fits": true,
+    "views": 1
+   },
+   "purple": {
+    "behindHeader": 1348,
+    "open": 1901
+   }
+  },
+  {
+   "size": "1024x1366",
+   "station": "engineering",
+   "box": [
+    206,
+    409,
+    818,
+    769
+   ],
+   "sheetTop": 1090,
+   "scale": 1.5,
+   "views": 1,
+   "fits": true,
+   "project": {
+    "box": [
+     206,
+     409,
+     818,
+     769
+    ],
+    "sheetTop": 1044,
+    "fits": true,
+    "views": 1
+   }
+  },
+  {
+   "size": "1024x1366",
+   "station": "educational",
+   "box": [
+    244,
+    387,
+    781,
+    765
+   ],
+   "sheetTop": 1090,
+   "scale": 1.5,
+   "views": 1,
+   "fits": true,
+   "project": {
+    "box": [
+     244,
+     387,
+     781,
+     765
+    ],
+    "sheetTop": 1044,
+    "fits": true,
+    "views": 1
+   }
+  },
+  {
+   "size": "1024x1366",
+   "station": "playground",
+   "box": [
+    253,
+    390,
+    772,
+    789
+   ],
+   "sheetTop": 1090,
+   "scale": 1.5,
+   "views": 1,
+   "fits": true,
+   "project": {
+    "box": [
+     253,
+     390,
+     772,
+     789
+    ],
+    "sheetTop": 1044,
+    "fits": true,
+    "views": 1
+   }
+  },
+  {
+   "size": "1024x1366",
+   "station": "creative",
+   "box": [
+    120,
+    495,
+    789,
+    891
+   ],
+   "sheetTop": 1090,
+   "scale": 1.5,
+   "views": 1,
+   "fits": true,
+   "project": {
+    "box": [
+     120,
+     495,
+     789,
+     891
+    ],
+    "sheetTop": 1044,
+    "fits": true,
+    "views": 1
+   }
+  },
+  {
+   "size": "1024x1366",
+   "station": "experience",
+   "box": [
+    316,
+    444,
+    1015,
+    867
+   ],
+   "sheetTop": 1090,
+   "scale": 1.5,
+   "views": 1,
+   "fits": true,
+   "project": {
+    "box": [
+     316,
+     444,
+     1015,
+     867
+    ],
+    "sheetTop": 1044,
+    "fits": true,
+    "views": 1
+   },
+   "purple": {
+    "behindHeader": 10,
+    "open": 13118
+   }
+  }
+ ]
+}

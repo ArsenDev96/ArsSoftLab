@@ -1,0 +1,89 @@
+{
+ "capture": {
+  "base": "http://localhost:3000",
+  "gpuCompositing": false,
+  "warmup": true,
+  "environmentImage": {
+   "currentSrc": "/scene/v2/environment/lab-background.webp",
+   "inPicture": true,
+   "complete": true,
+   "naturalWidth": 1672,
+   "naturalHeight": 941
+  }
+ },
+ "restVsRest2": 0,
+ "verdict": "IDENTICAL: all six candidates match the approved images (dimensions, box, alpha, RGB)",
+ "images": {
+  "plate.webp": {
+   "sameDims": true,
+   "differingPixels": 0,
+   "maxChannelDelta": 0,
+   "differingAlphaPixels": null
+  },
+  "on-engineering.webp": {
+   "sameDims": true,
+   "differingPixels": 0,
+   "maxChannelDelta": 0,
+   "differingAlphaPixels": 0,
+   "box": {
+    "x": 238,
+    "y": 390,
+    "w": 546,
+    "h": 281
+   },
+   "sameBox": true
+  },
+  "on-educational.webp": {
+   "sameDims": true,
+   "differingPixels": 0,
+   "maxChannelDelta": 0,
+   "differingAlphaPixels": 0,
+   "box": {
+    "x": 663,
+    "y": 269,
+    "w": 351,
+    "h": 311
+   },
+   "sameBox": true
+  },
+  "on-playground.webp": {
+   "sameDims": true,
+   "differingPixels": 0,
+   "maxChannelDelta": 0,
+   "differingAlphaPixels": 0,
+   "box": {
+    "x": 887,
+    "y": 371,
+    "w": 502,
+    "h": 229
+   },
+   "sameBox": true
+  },
+  "on-creative.webp": {
+   "sameDims": true,
+   "differingPixels": 0,
+   "maxChannelDelta": 0,
+   "differingAlphaPixels": 0,
+   "box": {
+    "x": 51,
+    "y": 549,
+    "w": 675,
+    "h": 325
+   },
+   "sameBox": true
+  },
+  "on-experience.webp": {
+   "sameDims": true,
+   "differingPixels": 0,
+   "maxChannelDelta": 0,
+   "differingAlphaPixels": 0,
+   "box": {
+    "x": 958,
+    "y": 567,
+    "w": 714,
+    "h": 330
+   },
+   "sameBox": true
+  }
+ }
+}

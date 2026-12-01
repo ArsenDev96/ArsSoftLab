@@ -18,6 +18,12 @@ export interface ProjectStationProps {
   onToggle: () => void;
   onSelectProject: (id: ProjectId) => void;
   onHover: (source: HoverSource, on: boolean) => void;
+  /** M1.4E.3: false leaves the floating icon out (/lab-v2 Playground, whose cabinet carries its own). */
+  showIcon?: boolean;
+  /** M1.4I.1E: false keeps the label still where its platform doesn't lift (/lab-v2 Engineering). */
+  lifts?: boolean;
+  /** M1.4Z: false takes the title and chips out of the Tab order (landscape phones, where the dock replaces them). */
+  focusable?: boolean;
 }
 
 /**
@@ -36,13 +42,17 @@ export function ProjectStation({
   onToggle,
   onSelectProject,
   onHover,
+  showIcon = true,
+  lifts = true,
+  focusable = true,
 }: ProjectStationProps) {
+  const tabIndex = focusable ? undefined : -1;
   const titleId = `station-${zone.id}-title`;
   const listId = `station-${zone.id}-projects`;
   const { chips } = layout;
   // Labels of a layered station ride the same transform as its cut-out,
   // with the origin re-expressed relative to the label anchor.
-  const layer = STATION_LAYERS[zone.id];
+  const layer = lifts ? STATION_LAYERS[zone.id] : undefined;
 
   // Chrome workaround (layered stations only). A chip (backdrop-filter) that
   // repaints while its lifted label is transformed, e.g. its hover colour or
@@ -92,13 +102,15 @@ export function ProjectStation({
       }}
       onTransitionEnd={onLiftEnd}
     >
-      <span
-        aria-hidden="true"
-        className="lab-station-icon absolute flex -translate-x-1/2 -translate-y-1/2 items-center justify-center"
-        style={{ left: u(layout.iconOffset.x), top: u(layout.iconOffset.y) }}
-      >
-        <StationIcon name={zone.icon} accent={zone.accent} />
-      </span>
+      {showIcon ? (
+        <span
+          aria-hidden="true"
+          className="lab-station-icon absolute flex -translate-x-1/2 -translate-y-1/2 items-center justify-center"
+          style={{ left: u(layout.iconOffset.x), top: u(layout.iconOffset.y) }}
+        >
+          <StationIcon name={zone.icon} accent={zone.accent} />
+        </span>
+      ) : null}
 
       <h2 id={titleId} className="m-0 leading-none" style={{ fontSize: u(layout.titleSize) }}>
         <button
@@ -106,6 +118,7 @@ export function ProjectStation({
           type="button"
           aria-expanded={selected}
           aria-controls={stationPanelId(zone.id)}
+          tabIndex={tabIndex}
           onClick={onToggle}
           className={[
             "lab-station-title lab-copy-shadow lab-transition block cursor-pointer rounded-md font-[460] whitespace-nowrap",
@@ -133,6 +146,7 @@ export function ProjectStation({
               <button
                 type="button"
                 aria-pressed={pressed}
+                tabIndex={tabIndex}
                 onClick={() => onSelectProject(id)}
                 className={[
                   "lab-chip lab-transition flex cursor-pointer items-center rounded-full font-[380] whitespace-nowrap",

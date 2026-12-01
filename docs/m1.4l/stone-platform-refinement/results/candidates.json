@@ -1,0 +1,471 @@
+{
+ "engineering-r20": {
+  "station": "engineering",
+  "darken": 0.2,
+  "detail": 1.0,
+  "edge": false,
+  "input_overlay": "/scene/v2/m14h1/engineering-strip-off.png",
+  "replaces": "/scene/v2/m14ab/engineering-strip-off.png",
+  "candidate": "docs/m1.4l/work/m14ac/candidates/engineering-r20/engineering-strip-off.png",
+  "crop_candidate": "docs/m1.4l/work/m14ac/candidates/engineering-r20/m14ac-engineering-strip-off.png",
+  "crop_rect": [
+   352,
+   512,
+   247,
+   42
+  ],
+  "overlay_pixels": 2749,
+  "alpha_identical": true,
+  "alpha_changed_px": 0,
+  "rgb_changed_outside_alpha": 0,
+  "tube_px": 369,
+  "slot_relative_luminance": {
+   "original": 1.037,
+   "current": 0.597,
+   "candidate": 0.787
+  },
+  "rows_beside_slot_relative": {
+   "original": 0.986,
+   "current": 0.94,
+   "candidate": 0.965
+  },
+  "slot_luminance": {
+   "original": 65.5,
+   "current": 36.5,
+   "candidate": 54.4
+  },
+  "fine_detail_overlay_excl_slot": {
+   "original": 2.37,
+   "current": 1.84,
+   "candidate": 3.02,
+   "stone_outside": 3.22
+  },
+  "fine_detail_slot": {
+   "original": 0.74,
+   "current": 5.79,
+   "candidate": 2.33
+  },
+  "edge_step_across_vs_inside": {
+   "original": [
+    4.88,
+    8.86
+   ],
+   "current": [
+    10.4,
+    5.99
+   ],
+   "candidate": [
+    8.02,
+    10.01
+   ]
+  },
+  "mean_luminance_overlay": {
+   "original": 69.3,
+   "current": 62.5,
+   "candidate": 68.9
+  },
+  "changed_vs_current_px": 2740
+ },
+ "engineering-r28": {
+  "station": "engineering",
+  "darken": 0.28,
+  "detail": 1.0,
+  "edge": false,
+  "input_overlay": "/scene/v2/m14h1/engineering-strip-off.png",
+  "replaces": "/scene/v2/m14ab/engineering-strip-off.png",
+  "candidate": "docs/m1.4l/work/m14ac/candidates/engineering-r28/engineering-strip-off.png",
+  "crop_candidate": "docs/m1.4l/work/m14ac/candidates/engineering-r28/m14ac-engineering-strip-off.png",
+  "crop_rect": [
+   352,
+   512,
+   247,
+   42
+  ],
+  "overlay_pixels": 2749,
+  "alpha_identical": true,
+  "alpha_changed_px": 0,
+  "rgb_changed_outside_alpha": 0,
+  "tube_px": 369,
+  "slot_relative_luminance": {
+   "original": 1.037,
+   "current": 0.597,
+   "candidate": 0.712
+  },
+  "rows_beside_slot_relative": {
+   "original": 0.986,
+   "current": 0.94,
+   "candidate": 0.962
+  },
+  "slot_luminance": {
+   "original": 65.5,
+   "current": 36.5,
+   "candidate": 49.2
+  },
+  "fine_detail_overlay_excl_slot": {
+   "original": 2.37,
+   "current": 1.84,
+   "candidate": 3.11,
+   "stone_outside": 3.22
+  },
+  "fine_detail_slot": {
+   "original": 0.74,
+   "current": 5.79,
+   "candidate": 3.12
+  },
+  "edge_step_across_vs_inside": {
+   "original": [
+    4.88,
+    8.86
+   ],
+   "current": [
+    10.4,
+    5.99
+   ],
+   "candidate": [
+    8.14,
+    10.0
+   ]
+  },
+  "mean_luminance_overlay": {
+   "original": 69.3,
+   "current": 62.5,
+   "candidate": 68.1
+  },
+  "changed_vs_current_px": 2740
+ },
+ "engineering-r35": {
+  "station": "engineering",
+  "darken": 0.35,
+  "detail": 1.0,
+  "edge": false,
+  "input_overlay": "/scene/v2/m14h1/engineering-strip-off.png",
+  "replaces": "/scene/v2/m14ab/engineering-strip-off.png",
+  "candidate": "docs/m1.4l/work/m14ac/candidates/engineering-r35/engineering-strip-off.png",
+  "crop_candidate": "docs/m1.4l/work/m14ac/candidates/engineering-r35/m14ac-engineering-strip-off.png",
+  "crop_rect": [
+   352,
+   512,
+   247,
+   42
+  ],
+  "overlay_pixels": 2749,
+  "alpha_identical": true,
+  "alpha_changed_px": 0,
+  "rgb_changed_outside_alpha": 0,
+  "tube_px": 369,
+  "slot_relative_luminance": {
+   "original": 1.037,
+   "current": 0.597,
+   "candidate": 0.647
+  },
+  "rows_beside_slot_relative": {
+   "original": 0.986,
+   "current": 0.94,
+   "candidate": 0.96
+  },
+  "slot_luminance": {
+   "original": 65.5,
+   "current": 36.5,
+   "candidate": 44.6
+  },
+  "fine_detail_overlay_excl_slot": {
+   "original": 2.37,
+   "current": 1.84,
+   "candidate": 3.2,
+   "stone_outside": 3.22
+  },
+  "fine_detail_slot": {
+   "original": 0.74,
+   "current": 5.79,
+   "candidate": 3.82
+  },
+  "edge_step_across_vs_inside": {
+   "original": [
+    4.88,
+    8.86
+   ],
+   "current": [
+    10.4,
+    5.99
+   ],
+   "candidate": [
+    8.25,
+    9.98
+   ]
+  },
+  "mean_luminance_overlay": {
+   "original": 69.3,
+   "current": 62.5,
+   "candidate": 67.3
+  },
+  "changed_vs_current_px": 2740
+ },
+ "experience-r10": {
+  "station": "experience",
+  "darken": 0.1,
+  "detail": 0.8,
+  "edge": false,
+  "input_overlay": "/scene/v2/m14h4/experience-strip-off.png",
+  "replaces": "/scene/v2/m14aa/experience-strip-off.png",
+  "candidate": "docs/m1.4l/work/m14ac/candidates/experience-r10/experience-strip-off.png",
+  "crop_candidate": "docs/m1.4l/work/m14ac/candidates/experience-r10/m14ac-experience-strip-off.png",
+  "crop_rect": [
+   1198,
+   715,
+   448,
+   71
+  ],
+  "overlay_pixels": 3684,
+  "alpha_identical": true,
+  "alpha_changed_px": 0,
+  "rgb_changed_outside_alpha": 0,
+  "tube_px": 775,
+  "slot_relative_luminance": {
+   "original": 0.914,
+   "current": 0.639,
+   "candidate": 1.022
+  },
+  "rows_beside_slot_relative": {
+   "original": 1.017,
+   "current": 0.96,
+   "candidate": 0.925
+  },
+  "slot_luminance": {
+   "original": 61.7,
+   "current": 38.6,
+   "candidate": 66.8
+  },
+  "fine_detail_overlay_excl_slot": {
+   "original": 3.71,
+   "current": 3.14,
+   "candidate": 5.31,
+   "stone_outside": 5.0
+  },
+  "fine_detail_slot": {
+   "original": 3.93,
+   "current": 6.29,
+   "candidate": 3.19
+  },
+  "edge_step_across_vs_inside": {
+   "original": [
+    7.99,
+    6.87
+   ],
+   "current": [
+    10.4,
+    5.66
+   ],
+   "candidate": [
+    12.64,
+    11.67
+   ]
+  },
+  "mean_luminance_overlay": {
+   "original": 64.9,
+   "current": 56.3,
+   "candidate": 65.5
+  },
+  "changed_vs_current_px": 3659
+ },
+ "experience-r18": {
+  "station": "experience",
+  "darken": 0.18,
+  "detail": 0.8,
+  "edge": false,
+  "input_overlay": "/scene/v2/m14h4/experience-strip-off.png",
+  "replaces": "/scene/v2/m14aa/experience-strip-off.png",
+  "candidate": "docs/m1.4l/work/m14ac/candidates/experience-r18/experience-strip-off.png",
+  "crop_candidate": "docs/m1.4l/work/m14ac/candidates/experience-r18/m14ac-experience-strip-off.png",
+  "crop_rect": [
+   1198,
+   715,
+   448,
+   71
+  ],
+  "overlay_pixels": 3684,
+  "alpha_identical": true,
+  "alpha_changed_px": 0,
+  "rgb_changed_outside_alpha": 0,
+  "tube_px": 775,
+  "slot_relative_luminance": {
+   "original": 0.914,
+   "current": 0.639,
+   "candidate": 0.939
+  },
+  "rows_beside_slot_relative": {
+   "original": 1.017,
+   "current": 0.96,
+   "candidate": 0.923
+  },
+  "slot_luminance": {
+   "original": 61.7,
+   "current": 38.6,
+   "candidate": 61.2
+  },
+  "fine_detail_overlay_excl_slot": {
+   "original": 3.71,
+   "current": 3.14,
+   "candidate": 5.35,
+   "stone_outside": 5.0
+  },
+  "fine_detail_slot": {
+   "original": 3.93,
+   "current": 6.29,
+   "candidate": 3.25
+  },
+  "edge_step_across_vs_inside": {
+   "original": [
+    7.99,
+    6.87
+   ],
+   "current": [
+    10.4,
+    5.66
+   ],
+   "candidate": [
+    12.64,
+    11.71
+   ]
+  },
+  "mean_luminance_overlay": {
+   "original": 64.9,
+   "current": 56.3,
+   "candidate": 64.2
+  },
+  "changed_vs_current_px": 3659
+ },
+ "experience-r25": {
+  "station": "experience",
+  "darken": 0.25,
+  "detail": 0.8,
+  "edge": false,
+  "input_overlay": "/scene/v2/m14h4/experience-strip-off.png",
+  "replaces": "/scene/v2/m14aa/experience-strip-off.png",
+  "candidate": "docs/m1.4l/work/m14ac/candidates/experience-r25/experience-strip-off.png",
+  "crop_candidate": "docs/m1.4l/work/m14ac/candidates/experience-r25/m14ac-experience-strip-off.png",
+  "crop_rect": [
+   1198,
+   715,
+   448,
+   71
+  ],
+  "overlay_pixels": 3684,
+  "alpha_identical": true,
+  "alpha_changed_px": 0,
+  "rgb_changed_outside_alpha": 0,
+  "tube_px": 775,
+  "slot_relative_luminance": {
+   "original": 0.914,
+   "current": 0.639,
+   "candidate": 0.866
+  },
+  "rows_beside_slot_relative": {
+   "original": 1.017,
+   "current": 0.96,
+   "candidate": 0.921
+  },
+  "slot_luminance": {
+   "original": 61.7,
+   "current": 38.6,
+   "candidate": 56.4
+  },
+  "fine_detail_overlay_excl_slot": {
+   "original": 3.71,
+   "current": 3.14,
+   "candidate": 5.39,
+   "stone_outside": 5.0
+  },
+  "fine_detail_slot": {
+   "original": 3.93,
+   "current": 6.29,
+   "candidate": 3.51
+  },
+  "edge_step_across_vs_inside": {
+   "original": [
+    7.99,
+    6.87
+   ],
+   "current": [
+    10.4,
+    5.66
+   ],
+   "candidate": [
+    12.64,
+    11.75
+   ]
+  },
+  "mean_luminance_overlay": {
+   "original": 64.9,
+   "current": 56.3,
+   "candidate": 63.1
+  },
+  "changed_vs_current_px": 3659
+ },
+ "experience-r18-edge": {
+  "station": "experience",
+  "darken": 0.18,
+  "detail": 0.8,
+  "edge": true,
+  "input_overlay": "/scene/v2/m14h4/experience-strip-off.png",
+  "replaces": "/scene/v2/m14aa/experience-strip-off.png",
+  "candidate": "docs/m1.4l/work/m14ac/candidates/experience-r18-edge/experience-strip-off.png",
+  "crop_candidate": "docs/m1.4l/work/m14ac/candidates/experience-r18-edge/m14ac-experience-strip-off.png",
+  "crop_rect": [
+   1198,
+   715,
+   448,
+   72
+  ],
+  "overlay_pixels": 3684,
+  "alpha_identical": false,
+  "alpha_changed_px": 354,
+  "rgb_changed_outside_alpha": 0,
+  "tube_px": 775,
+  "slot_relative_luminance": {
+   "original": 0.914,
+   "current": 0.639,
+   "candidate": 0.939
+  },
+  "rows_beside_slot_relative": {
+   "original": 1.017,
+   "current": 0.96,
+   "candidate": 0.923
+  },
+  "slot_luminance": {
+   "original": 61.7,
+   "current": 38.6,
+   "candidate": 61.2
+  },
+  "fine_detail_overlay_excl_slot": {
+   "original": 3.71,
+   "current": 3.14,
+   "candidate": 5.34,
+   "stone_outside": 5.0
+  },
+  "fine_detail_slot": {
+   "original": 3.93,
+   "current": 6.29,
+   "candidate": 3.26
+  },
+  "edge_step_across_vs_inside": {
+   "original": [
+    7.99,
+    6.87
+   ],
+   "current": [
+    10.4,
+    5.66
+   ],
+   "candidate": [
+    12.64,
+    11.71
+   ]
+  },
+  "mean_luminance_overlay": {
+   "original": 64.9,
+   "current": 56.3,
+   "candidate": 64.2
+  },
+  "changed_vs_current_px": 3667
+ }
+}

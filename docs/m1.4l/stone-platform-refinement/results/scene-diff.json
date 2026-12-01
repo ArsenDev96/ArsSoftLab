@@ -1,0 +1,107 @@
+{
+ "cur vs orig rest": {
+  "engineering_px": 2612,
+  "experience_px": 3950,
+  "elsewhere_px": 0,
+  "elsewhere_max": 0,
+  "elsewhere_bbox": null
+ },
+ "cur vs orig hover-engineering": {
+  "engineering_px": 0,
+  "experience_px": 3950,
+  "elsewhere_px": 0,
+  "elsewhere_max": 0,
+  "elsewhere_bbox": null
+ },
+ "cur vs orig hover-experience": {
+  "engineering_px": 2612,
+  "experience_px": 0,
+  "elsewhere_px": 0,
+  "elsewhere_max": 0,
+  "elsewhere_bbox": null
+ },
+ "cur vs cA rest": {
+  "engineering_px": 2620,
+  "experience_px": 3944,
+  "elsewhere_px": 0,
+  "elsewhere_max": 0,
+  "elsewhere_bbox": null
+ },
+ "cur vs cA hover-engineering": {
+  "engineering_px": 0,
+  "experience_px": 3944,
+  "elsewhere_px": 0,
+  "elsewhere_max": 0,
+  "elsewhere_bbox": null
+ },
+ "cur vs cA hover-experience": {
+  "engineering_px": 2620,
+  "experience_px": 0,
+  "elsewhere_px": 0,
+  "elsewhere_max": 0,
+  "elsewhere_bbox": null
+ },
+ "cur vs cB rest": {
+  "engineering_px": 2620,
+  "experience_px": 3943,
+  "elsewhere_px": 0,
+  "elsewhere_max": 0,
+  "elsewhere_bbox": null
+ },
+ "cur vs cB hover-engineering": {
+  "engineering_px": 0,
+  "experience_px": 3943,
+  "elsewhere_px": 0,
+  "elsewhere_max": 0,
+  "elsewhere_bbox": null
+ },
+ "cur vs cB hover-experience": {
+  "engineering_px": 2620,
+  "experience_px": 0,
+  "elsewhere_px": 0,
+  "elsewhere_max": 0,
+  "elsewhere_bbox": null
+ },
+ "cur vs cC rest": {
+  "engineering_px": 2620,
+  "experience_px": 3940,
+  "elsewhere_px": 0,
+  "elsewhere_max": 0,
+  "elsewhere_bbox": null
+ },
+ "cur vs cC hover-engineering": {
+  "engineering_px": 0,
+  "experience_px": 3940,
+  "elsewhere_px": 0,
+  "elsewhere_max": 0,
+  "elsewhere_bbox": null
+ },
+ "cur vs cC hover-experience": {
+  "engineering_px": 2620,
+  "experience_px": 0,
+  "elsewhere_px": 0,
+  "elsewhere_max": 0,
+  "elsewhere_bbox": null
+ },
+ "cur vs cD rest": {
+  "engineering_px": 2620,
+  "experience_px": 4213,
+  "elsewhere_px": 0,
+  "elsewhere_max": 0,
+  "elsewhere_bbox": null
+ },
+ "cur vs cD hover-engineering": {
+  "engineering_px": 0,
+  "experience_px": 4213,
+  "elsewhere_px": 0,
+  "elsewhere_max": 0,
+  "elsewhere_bbox": null
+ },
+ "cur vs cD hover-experience": {
+  "engineering_px": 2620,
+  "experience_px": 0,
+  "elsewhere_px": 0,
+  "elsewhere_max": 0,
+  "elsewhere_bbox": null
+ }
+}

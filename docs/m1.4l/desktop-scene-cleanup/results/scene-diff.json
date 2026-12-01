@@ -1,0 +1,101 @@
+{
+ "method": "aa-shoot.mjs (M1.4AA), full frames 1672 x 941 DPR 1, every animation paused at a fixed time; baseline dc36d2a production build (:3111) against this tree's production build (:3110); ab-diff.py: a pixel differs if any channel differs",
+ "regions": {
+  "hub": [
+   832,
+   524,
+   846,
+   556
+  ],
+  "educational": [
+   822,
+   446,
+   855,
+   500
+  ],
+  "engineering": [
+   350,
+   510,
+   600,
+   556
+  ]
+ },
+ "candidate_set": "code + engineering-d50 + educational-k90 + hub-rings (served by request interception; public/ unchanged)",
+ "candidate_vs_baseline": {
+  "rest": {
+   "hub": 182,
+   "educational": 673,
+   "engineering": 2613,
+   "elsewhere": 0
+  },
+  "hover-engineering": {
+   "hub": 182,
+   "educational": 674,
+   "engineering": 0,
+   "elsewhere": 0
+  },
+  "hover-educational": {
+   "hub": 211,
+   "educational": 665,
+   "engineering": 2613,
+   "elsewhere": 0
+  },
+  "hover-playground": {
+   "hub": 182,
+   "educational": 673,
+   "engineering": 2613,
+   "elsewhere": 0
+  },
+  "hover-creative": {
+   "hub": 182,
+   "educational": 673,
+   "engineering": 2613,
+   "elsewhere": 0
+  },
+  "hover-experience": {
+   "hub": 182,
+   "educational": 673,
+   "engineering": 2613,
+   "elsewhere": 0
+  }
+ },
+ "code_only_vs_baseline": {
+  "rest": {
+   "hub": 119,
+   "educational": 0,
+   "engineering": 0,
+   "elsewhere": 0
+  },
+  "hover-engineering": {
+   "hub": 119,
+   "educational": 0,
+   "engineering": 0,
+   "elsewhere": 0
+  },
+  "hover-educational": {
+   "hub": 170,
+   "educational": 0,
+   "engineering": 0,
+   "elsewhere": 0
+  },
+  "hover-playground": {
+   "hub": 118,
+   "educational": 0,
+   "engineering": 0,
+   "elsewhere": 0
+  },
+  "hover-creative": {
+   "hub": 119,
+   "educational": 0,
+   "engineering": 0,
+   "elsewhere": 0
+  },
+  "hover-experience": {
+   "hub": 119,
+   "educational": 0,
+   "engineering": 0,
+   "elsewhere": 0
+  }
+ },
+ "engineering_power_front": "ab-scrub.mjs, Engineering hovered, all animations at t ms: 0-600 the slot region differs (2795 px, the repaired overlay), 700: 2689, 800: 2671 (the front passing), 1000: 0 (powered, identical); nothing else in the frame differs but Educational's box and the hub"
+}

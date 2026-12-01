@@ -1,0 +1,144 @@
+{
+ "source": {
+  "bytes": 2290946
+ },
+ "sharp": {
+  "aom": "3.15.1",
+  "archive": "3.8.9",
+  "cairo": "1.18.6",
+  "cgif": "0.5.4",
+  "exif": "0.6.26",
+  "expat": "2.8.5",
+  "ffi": "3.8.0",
+  "fontconfig": "2.18.3",
+  "freetype": "2.14.3",
+  "fribidi": "1.0.17",
+  "glib": "2.90.0",
+  "harfbuzz": "14.5.0",
+  "heif": "1.23.5",
+  "highway": "1.4.0",
+  "imagequant": "2.4.1",
+  "lcms": "2.19.1",
+  "mozjpeg": "0826579",
+  "pango": "1.58.2",
+  "pixman": "0.46.4",
+  "png": "1.6.58",
+  "proxy-libintl": "0.5",
+  "rsvg": "2.63.2",
+  "tiff": "4.7.2",
+  "uhdr": "2.0.2",
+  "vips": "8.18.7",
+  "webp": "1.6.0",
+  "xml2": "2.15.4",
+  "zlib-ng": "2.3.3",
+  "sharp": "0.35.5"
+ },
+ "rows": [
+  {
+   "name": "png-c9-adaptive",
+   "format": "png",
+   "settings": {
+    "compressionLevel": 9,
+    "adaptiveFiltering": true,
+    "palette": false,
+    "effort": 10
+   },
+   "bytes": 2187717,
+   "savedBytes": 103229,
+   "savedPct": 4.5,
+   "encodeMs": 1919,
+   "width": 1672,
+   "height": 941,
+   "channels": 3,
+   "hasAlpha": false,
+   "depth": "uchar",
+   "iccProfile": false,
+   "sha256": "d2b1ff8ea4758d939b09d8f9169c9f29a12b5ea757d8e2d548210ec7e9232c0c"
+  },
+  {
+   "name": "png-c9-nofilter",
+   "format": "png",
+   "settings": {
+    "compressionLevel": 9,
+    "adaptiveFiltering": false,
+    "palette": false,
+    "effort": 10
+   },
+   "bytes": 3423315,
+   "savedBytes": -1132369,
+   "savedPct": -49.4,
+   "encodeMs": 153,
+   "width": 1672,
+   "height": 941,
+   "channels": 3,
+   "hasAlpha": false,
+   "depth": "uchar",
+   "iccProfile": false,
+   "sha256": "4f42a226112f22b342c2f3bc580bbb2aa1a9e9d095144c31bc9b1cfc6cb72e27"
+  },
+  {
+   "name": "webp-lossless-e4",
+   "format": "webp",
+   "settings": {
+    "lossless": true,
+    "nearLossless": false,
+    "exact": true,
+    "quality": 100,
+    "effort": 4
+   },
+   "bytes": 1751252,
+   "savedBytes": 539694,
+   "savedPct": 23.6,
+   "encodeMs": 2024,
+   "width": 1672,
+   "height": 941,
+   "channels": 3,
+   "hasAlpha": false,
+   "depth": "uchar",
+   "iccProfile": false,
+   "sha256": "7d20769c87882c77abdc0c695922995afd76a625fe5b9386f61ed31f1d629d00"
+  },
+  {
+   "name": "webp-lossless-e6",
+   "format": "webp",
+   "settings": {
+    "lossless": true,
+    "nearLossless": false,
+    "exact": true,
+    "quality": 100,
+    "effort": 6
+   },
+   "bytes": 1713818,
+   "savedBytes": 577128,
+   "savedPct": 25.2,
+   "encodeMs": 19364,
+   "width": 1672,
+   "height": 941,
+   "channels": 3,
+   "hasAlpha": false,
+   "depth": "uchar",
+   "iccProfile": false,
+   "sha256": "cc2a3f07e3cfdb4a0910f4987fb6a666c73ba1d73b2230e4aac005c5e2d34b3a"
+  },
+  {
+   "name": "avif-lossless-e9",
+   "format": "avif",
+   "settings": {
+    "lossless": true,
+    "effort": 9,
+    "chromaSubsampling": "4:4:4"
+   },
+   "bytes": 1931826,
+   "savedBytes": 359120,
+   "savedPct": 15.7,
+   "encodeMs": 12678,
+   "width": 1672,
+   "height": 941,
+   "channels": 3,
+   "hasAlpha": false,
+   "depth": "uchar",
+   "iccProfile": false,
+   "sha256": "c142393d8a3b5c86b993f98c0e3d12403d2a26ce3334c86a94ea4218980f93e5"
+  }
+ ]
+}

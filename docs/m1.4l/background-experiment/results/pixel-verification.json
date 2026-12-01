@@ -1,0 +1,149 @@
+{
+ "original": {
+  "width": 1672,
+  "height": 941
+ },
+ "chrome": "(…)Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+ "results": {
+  "avif-lossless-e9.avif": {
+   "libvips": {
+    "width": 1672,
+    "height": 941,
+    "sameSize": true,
+    "differingPixels": 0,
+    "maxChannelDelta": 0
+   },
+   "chrome": {
+    "mime": "image/avif",
+    "width": 1672,
+    "height": 941,
+    "decodeMs": 74,
+    "origDecodeMs": 14,
+    "defaultColour": {
+     "differingPixels": 0,
+     "maxChannelDelta": 0
+    },
+    "noColourConversion": {
+     "differingPixels": 0,
+     "maxChannelDelta": 0
+    },
+    "asImgElement": {
+     "differingPixels": 0,
+     "maxChannelDelta": 0
+    }
+   }
+  },
+  "png-c9-adaptive.png": {
+   "libvips": {
+    "width": 1672,
+    "height": 941,
+    "sameSize": true,
+    "differingPixels": 0,
+    "maxChannelDelta": 0
+   },
+   "chrome": {
+    "mime": "image/png",
+    "width": 1672,
+    "height": 941,
+    "decodeMs": 16,
+    "origDecodeMs": 14,
+    "defaultColour": {
+     "differingPixels": 0,
+     "maxChannelDelta": 0
+    },
+    "noColourConversion": {
+     "differingPixels": 0,
+     "maxChannelDelta": 0
+    },
+    "asImgElement": {
+     "differingPixels": 0,
+     "maxChannelDelta": 0
+    }
+   }
+  },
+  "png-c9-nofilter.png": {
+   "libvips": {
+    "width": 1672,
+    "height": 941,
+    "sameSize": true,
+    "differingPixels": 0,
+    "maxChannelDelta": 0
+   },
+   "chrome": {
+    "mime": "image/png",
+    "width": 1672,
+    "height": 941,
+    "decodeMs": 18,
+    "origDecodeMs": 14,
+    "defaultColour": {
+     "differingPixels": 0,
+     "maxChannelDelta": 0
+    },
+    "noColourConversion": {
+     "differingPixels": 0,
+     "maxChannelDelta": 0
+    },
+    "asImgElement": {
+     "differingPixels": 0,
+     "maxChannelDelta": 0
+    }
+   }
+  },
+  "webp-lossless-e4.webp": {
+   "libvips": {
+    "width": 1672,
+    "height": 941,
+    "sameSize": true,
+    "differingPixels": 0,
+    "maxChannelDelta": 0
+   },
+   "chrome": {
+    "mime": "image/webp",
+    "width": 1672,
+    "height": 941,
+    "decodeMs": 32,
+    "origDecodeMs": 14,
+    "defaultColour": {
+     "differingPixels": 0,
+     "maxChannelDelta": 0
+    },
+    "noColourConversion": {
+     "differingPixels": 0,
+     "maxChannelDelta": 0
+    },
+    "asImgElement": {
+     "differingPixels": 0,
+     "maxChannelDelta": 0
+    }
+   }
+  },
+  "webp-lossless-e6.webp": {
+   "libvips": {
+    "width": 1672,
+    "height": 941,
+    "sameSize": true,
+    "differingPixels": 0,
+    "maxChannelDelta": 0
+   },
+   "chrome": {
+    "mime": "image/webp",
+    "width": 1672,
+    "height": 941,
+    "decodeMs": 33,
+    "origDecodeMs": 14,
+    "defaultColour": {
+     "differingPixels": 0,
+     "maxChannelDelta": 0
+    },
+    "noColourConversion": {
+     "differingPixels": 0,
+     "maxChannelDelta": 0
+    },
+    "asImgElement": {
+     "differingPixels": 0,
+     "maxChannelDelta": 0
+    }
+   }
+  }
+ }
+}

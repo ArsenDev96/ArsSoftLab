@@ -1,8 +1,8 @@
 import Link from "next/link";
-import { NAV_ITEMS, SITE, type NavIconName } from "@/data/site";
+import type { ReactNode } from "react";
+import { NAV_ITEMS, SITE, type NavIconName, type NavItem } from "@/data/site";
 import { u } from "@/lib/scene";
 import { Monogram } from "./Monogram";
-import { SearchTrigger } from "./SearchTrigger";
 import { ExperienceIcon, HomeIcon, ProjectsIcon, SendIcon, UserIcon } from "./icons";
 
 const NAV_ICONS: Record<NavIconName, typeof HomeIcon> = {
@@ -12,8 +12,20 @@ const NAV_ICONS: Record<NavIconName, typeof HomeIcon> = {
   user: UserIcon,
 };
 
-/** Positions are reference pixels; see reference/approved-lab-design.png. */
-export function SiteHeader({ activeHref = "/" }: { activeHref?: string }) {
+/**
+ * Positions are reference pixels; see reference/approved-lab-design.png.
+ * `utilities` (M1.4K.5B, /lab-v2): extra controls before the search, in the header's own row; none elsewhere.
+ * `nav` (M1.4L.2, /lab-v2 project pages): the same entries pointing into `/lab-v2`; the site's own by default.
+ */
+export function SiteHeader({
+  activeHref = "/",
+  utilities,
+  nav = NAV_ITEMS,
+}: {
+  activeHref?: string;
+  utilities?: ReactNode;
+  nav?: readonly NavItem[];
+}) {
   return (
     <header className="lab-header-scrim pointer-events-none absolute inset-x-0 top-0 z-30" style={{ height: u(78) }}>
       {/* Brand */}
@@ -47,7 +59,7 @@ export function SiteHeader({ activeHref = "/" }: { activeHref?: string }) {
         style={{ left: `calc(50% + ${u(597 - 836)})`, top: u(13) }}
       >
         <ul className="flex items-start">
-          {NAV_ITEMS.map((item) => {
+          {nav.map((item) => {
             const Icon = NAV_ICONS[item.icon];
             const active = item.href === activeHref;
             return (
@@ -97,7 +109,8 @@ export function SiteHeader({ activeHref = "/" }: { activeHref?: string }) {
 
       {/* Utilities */}
       <div className="pointer-events-auto absolute flex items-start" style={{ right: u(48), top: u(17) }}>
-        <SearchTrigger />
+        {utilities}
+        {/* M1.5F: no search until there is one: SearchTrigger only took focus (the command palette was never built). */}
         <Link
           href={SITE.contactHref}
           className="lab-transition flex items-center justify-center rounded-full font-medium text-lab-text hover:brightness-125"
@@ -114,7 +127,9 @@ export function SiteHeader({ activeHref = "/" }: { activeHref?: string }) {
           }}
         >
           <SendIcon className="text-[#fbcf86]" style={{ width: u(23), height: u(23) }} />
-          <span className="leading-none">Let&rsquo;s Talk</span>
+          <span className="leading-none">
+            Let&rsquo;s Talk<span className="sr-only"> by email</span>
+          </span>
         </Link>
       </div>
     </header>

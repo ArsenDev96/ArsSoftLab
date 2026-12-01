@@ -1,0 +1,268 @@
+{
+ "cases": [
+  {
+   "name": "lab-cinematic-1672",
+   "baseline": {
+    "errors": [],
+    "animations": {
+     "total": 0,
+     "running": 0,
+     "infinite": 0,
+     "targets": []
+    }
+   },
+   "candidate": {
+    "errors": [],
+    "animations": {
+     "total": 0,
+     "running": 0,
+     "infinite": 0,
+     "targets": []
+    }
+   }
+  },
+  {
+   "name": "lab-cinematic-creative-hover-1672",
+   "baseline": {
+    "errors": [],
+    "animations": {
+     "total": 29,
+     "running": 0,
+     "infinite": 0,
+     "targets": []
+    }
+   },
+   "candidate": {
+    "errors": [],
+    "animations": {
+     "total": 29,
+     "running": 0,
+     "infinite": 0,
+     "targets": []
+    }
+   }
+  },
+  {
+   "name": "lab-lite-1672",
+   "baseline": {
+    "errors": [],
+    "animations": {
+     "total": 0,
+     "running": 0,
+     "infinite": 0,
+     "targets": []
+    }
+   },
+   "candidate": {
+    "errors": [],
+    "animations": {
+     "total": 0,
+     "running": 0,
+     "infinite": 0,
+     "targets": []
+    }
+   }
+  },
+  {
+   "name": "lab-tablet-768x1024",
+   "baseline": {
+    "errors": [],
+    "animations": {
+     "total": 0,
+     "running": 0,
+     "infinite": 0,
+     "targets": []
+    }
+   },
+   "candidate": {
+    "errors": [],
+    "animations": {
+     "total": 0,
+     "running": 0,
+     "infinite": 0,
+     "targets": []
+    }
+   }
+  },
+  {
+   "name": "lab-phone-390x844",
+   "baseline": {
+    "errors": [],
+    "animations": {
+     "total": 0,
+     "running": 0,
+     "infinite": 0,
+     "targets": []
+    }
+   },
+   "candidate": {
+    "errors": [],
+    "animations": {
+     "total": 0,
+     "running": 0,
+     "infinite": 0,
+     "targets": []
+    }
+   }
+  },
+  {
+   "name": "lab-phone-landscape-844x390",
+   "baseline": {
+    "errors": [],
+    "animations": {
+     "total": 0,
+     "running": 0,
+     "infinite": 0,
+     "targets": []
+    }
+   },
+   "candidate": {
+    "errors": [],
+    "animations": {
+     "total": 0,
+     "running": 0,
+     "infinite": 0,
+     "targets": []
+    }
+   }
+  },
+  {
+   "name": "home-1672",
+   "baseline": {
+    "errors": [],
+    "animations": {
+     "total": 6,
+     "running": 6,
+     "infinite": 6,
+     "targets": [
+      "lab-track absolute top-0 left-0 h-0 w-fu",
+      "lab-track absolute top-0 left-0 h-full w",
+      "lab-track lab-blob absolute top-0 left-0"
+     ]
+    }
+   },
+   "candidate": {
+    "errors": [],
+    "animations": {
+     "total": 6,
+     "running": 6,
+     "infinite": 6,
+     "targets": [
+      "lab-track absolute top-0 left-0 h-0 w-fu",
+      "lab-track absolute top-0 left-0 h-full w",
+      "lab-track lab-blob absolute top-0 left-0"
+     ]
+    }
+   }
+  },
+  {
+   "name": "home-390x844",
+   "baseline": {
+    "errors": [],
+    "animations": {
+     "total": 6,
+     "running": 6,
+     "infinite": 6,
+     "targets": [
+      "lab-track absolute top-0 left-0 h-0 w-fu",
+      "lab-track absolute top-0 left-0 h-full w",
+      "lab-track lab-blob absolute top-0 left-0"
+     ]
+    }
+   },
+   "candidate": {
+    "errors": [],
+    "animations": {
+     "total": 6,
+     "running": 6,
+     "infinite": 6,
+     "targets": [
+      "lab-track absolute top-0 left-0 h-0 w-fu",
+      "lab-track absolute top-0 left-0 h-full w",
+      "lab-track lab-blob absolute top-0 left-0"
+     ]
+    }
+   }
+  },
+  {
+   "name": "project-wallpapers-1672",
+   "baseline": {
+    "errors": [],
+    "animations": {
+     "total": 2,
+     "running": 0,
+     "infinite": 0,
+     "targets": []
+    }
+   },
+   "candidate": {
+    "errors": [],
+    "animations": {
+     "total": 2,
+     "running": 0,
+     "infinite": 0,
+     "targets": []
+    }
+   }
+  },
+  {
+   "name": "project-aziz-390x844",
+   "baseline": {
+    "errors": [],
+    "animations": {
+     "total": 0,
+     "running": 0,
+     "infinite": 0,
+     "targets": []
+    }
+   },
+   "candidate": {
+    "errors": [],
+    "animations": {
+     "total": 0,
+     "running": 0,
+     "infinite": 0,
+     "targets": []
+    }
+   }
+  }
+ ],
+ "headers": {
+  "baseline": {
+   "/scene/static-lite/plate.webp": {
+    "status": 200,
+    "cacheControl": "public, max-age=0"
+   },
+   "/scene/static-lite/on-creative.webp": {
+    "status": 200,
+    "cacheControl": "public, max-age=0"
+   },
+   "/scene/v2/m15c/creative-occlusion.png": {
+    "status": 404,
+    "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate"
+   },
+   "/scene/v2/m15c/creative-ambient.png": {
+    "status": 404,
+    "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate"
+   }
+  },
+  "candidate": {
+   "/scene/static-lite/plate.webp": {
+    "status": 200,
+    "cacheControl": "public, max-age=0"
+   },
+   "/scene/static-lite/on-creative.webp": {
+    "status": 200,
+    "cacheControl": "public, max-age=0"
+   },
+   "/scene/v2/m15c/creative-occlusion.png": {
+    "status": 200,
+    "cacheControl": "public, max-age=86400"
+   },
+   "/scene/v2/m15c/creative-ambient.png": {
+    "status": 200,
+    "cacheControl": "public, max-age=86400"
+   }
+  }
+ }
+}

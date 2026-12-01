@@ -1,0 +1,50 @@
+[
+ {
+  "view": "home-cinematic-1672",
+  "differingPixels": 0,
+  "sameImageRequests": true,
+  "imagesBefore": 78,
+  "imagesAfter": 78,
+  "errorsAfter": []
+ },
+ {
+  "view": "home-lite-1672",
+  "differingPixels": 0,
+  "sameImageRequests": true,
+  "imagesBefore": 7,
+  "imagesAfter": 7,
+  "errorsAfter": []
+ },
+ {
+  "view": "home-phone-390",
+  "differingPixels": 0,
+  "sameImageRequests": true,
+  "imagesBefore": 2,
+  "imagesAfter": 2,
+  "errorsAfter": []
+ },
+ {
+  "view": "home-deeplink-1672",
+  "differingPixels": 0,
+  "sameImageRequests": true,
+  "imagesBefore": 78,
+  "imagesAfter": 78,
+  "errorsAfter": []
+ },
+ {
+  "view": "project-aziz-1648",
+  "differingPixels": 0,
+  "sameImageRequests": true,
+  "imagesBefore": 1,
+  "imagesAfter": 1,
+  "errorsAfter": []
+ },
+ {
+  "view": "project-tablerefresh-390",
+  "differingPixels": 0,
+  "sameImageRequests": true,
+  "imagesBefore": 1,
+  "imagesAfter": 1,
+  "errorsAfter": []
+ }
+]

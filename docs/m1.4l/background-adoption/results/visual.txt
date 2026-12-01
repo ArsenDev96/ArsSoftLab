@@ -1,0 +1,47 @@
+# M1.4S.3 visual A/B: production build 028d160 (baseline, PNG) vs adoption build (<picture>, WebP). 10 resting cases (M1.4P capture, sc-capture.mjs), under load.
+# Adoption fingerprints are compared without their two new lines (present in the 5 /lab-v2 Cinematic cases only):
+#   PICTURE|0|0|0|0|contents|visible|1|none|rgb(255, 255, 255)|visible
+#   SOURCE|-0.4|0|0|0|inline|visible|1|none|rgb(255, 255, 255)|visible
+## baseline vs adoption
+home-1648            fingerprint identical (598 el)  pixels: max 0 over2 0 over12 0
+home-1920            fingerprint identical (598 el)  pixels: max 0 over2 0 over12 0
+home-exp-1648        fingerprint identical (598 el)  pixels: max 0 over2 0 over12 0
+v2-full-1648         fingerprint identical (1084 el)  pixels: max 0 over2 0 over12 0
+v2-full-1920         fingerprint identical (1084 el)  pixels: max 0 over2 0 over12 0
+v2-full-exp-1648     fingerprint identical (1084 el)  pixels: max 0 over2 0 over12 0
+v2-lite-1648         fingerprint identical (357 el)  pixels: max 0 over2 0 over12 0
+v2-lite-exp-1648     fingerprint identical (357 el)  pixels: max 0 over2 0 over12 0
+v2-mobile-390        fingerprint identical (1084 el)  pixels: max 0 over2 0 over12 0
+v2-mobile-exp-390    fingerprint identical (1084 el)  pixels: max 0 over2 0 over12 0
+## baseline vs baseline (capture noise)
+home-1648            fingerprint identical (598 el)  pixels: max 0 over2 0 over12 0
+home-1920            fingerprint identical (598 el)  pixels: max 35 over2 62213 over12 983
+home-exp-1648        fingerprint identical (598 el)  pixels: max 0 over2 0 over12 0
+v2-full-1648         fingerprint identical (1084 el)  pixels: max 0 over2 0 over12 0
+v2-full-1920         fingerprint identical (1084 el)  pixels: max 0 over2 0 over12 0
+v2-full-exp-1648     fingerprint identical (1084 el)  pixels: max 47 over2 7630 over12 538
+v2-lite-1648         fingerprint identical (357 el)  pixels: max 0 over2 0 over12 0
+v2-lite-exp-1648     fingerprint identical (357 el)  pixels: max 0 over2 0 over12 0
+v2-mobile-390        fingerprint identical (1084 el)  pixels: max 0 over2 0 over12 0
+v2-mobile-exp-390    fingerprint identical (1084 el)  pixels: max 0 over2 0 over12 0
+
+# Station hover states (reduced motion, frozen), baseline vs adoption (bg-hover.mjs)
+hover engineering  pixels: max 14 over2 428 over12 1
+hover educational  pixels: max 0 over2 0 over12 0
+hover creative     pixels: max 0 over2 0 over12 0
+hover experience   pixels: max 0 over2 0 over12 0
+hover playground   pixels: max 0 over2 0 over12 0
+
+# Station hover states, baseline vs baseline (noise; same script, same build twice)
+hover engineering  pixels: max 66 over2 11779 over12 1820
+hover educational  pixels: max 0 over2 0 over12 0
+hover creative     pixels: max 0 over2 0 over12 0
+hover experience   pixels: max 0 over2 0 over12 0
+hover playground   pixels: max 0 over2 0 over12 0
+
+# Station hover states, baseline vs adoption, repeat
+hover engineering  pixels: max 1 over2 0 over12 0
+hover educational  pixels: max 0 over2 0 over12 0
+hover creative     pixels: max 0 over2 0 over12 0
+hover experience   pixels: max 0 over2 0 over12 0
+hover playground   pixels: max 0 over2 0 over12 0

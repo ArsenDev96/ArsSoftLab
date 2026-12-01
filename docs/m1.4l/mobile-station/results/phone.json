@@ -1,0 +1,3543 @@
+{
+ "method": "DevTools touch into Chrome on the phone; CPU from /proc; frames from rAF in the page",
+ "runs": [
+  {
+   "cinematic": {
+    "load": {
+     "fcp": 300,
+     "gate": 1190,
+     "sceneImagesDone": 909,
+     "loadEvent": 990,
+     "sceneRequests": 94,
+     "sceneKB": 5094
+    },
+    "memoryAfterLoad": {
+     "renderer": {
+      "totalPssMB": 110,
+      "graphicsMB": 0,
+      "glMtrackMB": null,
+      "eglMtrackMB": null
+     },
+     "gpu": {
+      "totalPssMB": 527,
+      "graphicsMB": 429,
+      "glMtrackMB": 4,
+      "eglMtrackMB": 4
+     }
+    },
+    "mounted": {
+     "nodes": 1152,
+     "sceneImages": 123,
+     "canvases": 1
+    },
+    "rest": {
+     "anims": {
+      "running": 0,
+      "infinite": 0,
+      "offScreen": 0,
+      "byZone": {},
+      "names": {},
+      "canvases": [
+       {
+        "w": 120,
+        "h": 80,
+        "zone": "playground",
+        "stationOnScreen": false,
+        "state": null
+       }
+      ],
+      "geometry": {
+       "su": 0.734,
+       "visibleSceneWindow": {
+        "x0": 591,
+        "x1": 1081,
+        "y0": 0,
+        "y1": 941
+       },
+       "onScreen": {
+        "engineering": false,
+        "educational": true,
+        "playground": false,
+        "creative": false,
+        "experience": false
+       }
+      }
+     },
+     "idleNoProbe": {
+      "ms": 3007,
+      "cpuPctOfOneCore": {
+       "renderer": 0,
+       "gpu": 1,
+       "browser": 68
+      },
+      "frames": null,
+      "longFrames": {
+       "count": 0,
+       "maxMs": 0,
+       "blockingMs": 0
+      }
+     },
+     "work": {
+      "ms": 3010,
+      "cpuPctOfOneCore": {
+       "renderer": 20,
+       "gpu": 7,
+       "browser": 69
+      },
+      "frames": {
+       "frames": 181,
+       "fps": 60.1,
+       "p95": 16.7,
+       "max": 16.8,
+       "over50": 0,
+       "over100": 0
+      },
+      "longFrames": {
+       "count": 0,
+       "maxMs": 0,
+       "blockingMs": 0
+      }
+     }
+    },
+    "stations": {
+     "engineering": {
+      "url": "?station=engineering",
+      "tapToPaintMs": 208,
+      "transition": {
+       "ms": 3063,
+       "cpuPctOfOneCore": {
+        "renderer": 37,
+        "gpu": 72,
+        "browser": 59
+       },
+       "frames": {
+        "frames": 108,
+        "fps": 46.3,
+        "p95": 33.2,
+        "max": 266,
+        "over50": 3,
+        "over100": 2
+       },
+       "longFrames": {
+        "count": 4,
+        "maxMs": 766,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 30,
+        "infinite": 1,
+        "offScreen": 27,
+        "byZone": {
+         "engineering (off-screen)": 27,
+         "scene-wide": 3
+        },
+        "names": {
+         "--el-on": 4,
+         "--elh": 4,
+         "--pw": 2,
+         "--eb10-on": 1,
+         "--eh": 1,
+         "--eb6-on": 1,
+         "--ef-on": 1,
+         "--es-on": 1,
+         "--eb7-on": 1,
+         "--ed-on": 1,
+         "--eb9-on": 1,
+         "--eb8-on": 1,
+         "visibility": 6,
+         "opacity": 3,
+         "transform": 1,
+         "eng-shimmer": 1
+        },
+        "canvases": [
+         {
+          "w": 120,
+          "h": 80,
+          "zone": "playground",
+          "stationOnScreen": false,
+          "state": null
+         }
+        ],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       }
+      },
+      "animsAfter3s": {
+       "running": 1,
+       "infinite": 1,
+       "offScreen": 1,
+       "byZone": {
+        "engineering (off-screen)": 1
+       },
+       "names": {
+        "eng-shimmer": 1
+       },
+       "canvases": [
+        {
+         "w": 120,
+         "h": 80,
+         "zone": "playground",
+         "stationOnScreen": false,
+         "state": null
+        }
+       ],
+       "geometry": {
+        "su": 0.734,
+        "visibleSceneWindow": {
+         "x0": 591,
+         "x1": 1081,
+         "y0": 0,
+         "y1": 941
+        },
+        "onScreen": {
+         "engineering": false,
+         "educational": true,
+         "playground": false,
+         "creative": false,
+         "experience": false
+        }
+       }
+      },
+      "steady": {
+       "anims": {
+        "running": 1,
+        "infinite": 1,
+        "offScreen": 1,
+        "byZone": {
+         "engineering (off-screen)": 1
+        },
+        "names": {
+         "eng-shimmer": 1
+        },
+        "canvases": [
+         {
+          "w": 120,
+          "h": 80,
+          "zone": "playground",
+          "stationOnScreen": false,
+          "state": null
+         }
+        ],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       },
+       "work": {
+        "ms": 3017,
+        "cpuPctOfOneCore": {
+         "renderer": 41,
+         "gpu": 7,
+         "browser": 62
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "visible": {
+       "sceneElements": 126,
+       "sceneElementsInView": 75,
+       "stationElements": 17,
+       "stationElementsInView": 13,
+       "sheetTop": 415,
+       "viewport": [
+        360,
+        691
+       ]
+      }
+     },
+     "educational": {
+      "url": "?station=educational",
+      "tapToPaintMs": 224,
+      "transition": {
+       "ms": 3061,
+       "cpuPctOfOneCore": {
+        "renderer": 39,
+        "gpu": 123,
+        "browser": 50
+       },
+       "frames": {
+        "frames": 84,
+        "fps": 32.6,
+        "p95": 116.4,
+        "max": 182.9,
+        "over50": 9,
+        "over100": 5
+       },
+       "longFrames": {
+        "count": 10,
+        "maxMs": 543,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 31,
+        "infinite": 1,
+        "offScreen": 0,
+        "byZone": {
+         "educational": 28,
+         "scene-wide": 3
+        },
+        "names": {
+         "--gs-on": 2,
+         "--gh": 2,
+         "--go-on": 2,
+         "--dl-on": 4,
+         "--dl-h": 4,
+         "visibility": 12,
+         "opacity": 3,
+         "transform": 1,
+         "edu-shimmer": 1
+        },
+        "canvases": [
+         {
+          "w": 120,
+          "h": 80,
+          "zone": "playground",
+          "stationOnScreen": false,
+          "state": null
+         }
+        ],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       }
+      },
+      "animsAfter3s": {
+       "running": 1,
+       "infinite": 1,
+       "offScreen": 0,
+       "byZone": {
+        "educational": 1
+       },
+       "names": {
+        "edu-shimmer": 1
+       },
+       "canvases": [
+        {
+         "w": 120,
+         "h": 80,
+         "zone": "playground",
+         "stationOnScreen": false,
+         "state": null
+        }
+       ],
+       "geometry": {
+        "su": 0.734,
+        "visibleSceneWindow": {
+         "x0": 591,
+         "x1": 1081,
+         "y0": 0,
+         "y1": 941
+        },
+        "onScreen": {
+         "engineering": false,
+         "educational": true,
+         "playground": false,
+         "creative": false,
+         "experience": false
+        }
+       }
+      },
+      "steady": {
+       "anims": {
+        "running": 1,
+        "infinite": 1,
+        "offScreen": 0,
+        "byZone": {
+         "educational": 1
+        },
+        "names": {
+         "edu-shimmer": 1
+        },
+        "canvases": [
+         {
+          "w": 120,
+          "h": 80,
+          "zone": "playground",
+          "stationOnScreen": false,
+          "state": null
+         }
+        ],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       },
+       "work": {
+        "ms": 3025,
+        "cpuPctOfOneCore": {
+         "renderer": 42,
+         "gpu": 94,
+         "browser": 55
+        },
+        "frames": {
+         "frames": 138,
+         "fps": 46,
+         "p95": 49.9,
+         "max": 49.9,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "visible": {
+       "sceneElements": 126,
+       "sceneElementsInView": 75,
+       "stationElements": 37,
+       "stationElementsInView": 37,
+       "sheetTop": 415,
+       "viewport": [
+        360,
+        691
+       ]
+      }
+     },
+     "playground": {
+      "url": "?station=playground",
+      "tapToPaintMs": 208,
+      "transition": {
+       "ms": 3047,
+       "cpuPctOfOneCore": {
+        "renderer": 39,
+        "gpu": 93,
+        "browser": 54
+       },
+       "frames": {
+        "frames": 116,
+        "fps": 46.7,
+        "p95": 33.2,
+        "max": 299.4,
+        "over50": 3,
+        "over100": 3
+       },
+       "longFrames": {
+        "count": 4,
+        "maxMs": 567,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 24,
+        "infinite": 0,
+        "offScreen": 16,
+        "byZone": {
+         "playground (off-screen)": 16,
+         "scene-wide": 8
+        },
+        "names": {
+         "--pglh": 3,
+         "--pgl-on": 3,
+         "--lp": 4,
+         "transform": 2,
+         "--pgah": 1,
+         "--pga-on": 1,
+         "opacity": 6,
+         "visibility": 1,
+         "box-shadow": 1,
+         "color": 1,
+         "web-animation": 1
+        },
+        "canvases": [
+         {
+          "w": 132,
+          "h": 88,
+          "zone": "playground",
+          "stationOnScreen": false,
+          "state": "booting"
+         }
+        ],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       }
+      },
+      "animsAfter3s": {
+       "running": 1,
+       "infinite": 0,
+       "offScreen": 1,
+       "byZone": {
+        "playground (off-screen)": 1
+       },
+       "names": {
+        "web-animation": 1
+       },
+       "canvases": [
+        {
+         "w": 132,
+         "h": 88,
+         "zone": "playground",
+         "stationOnScreen": false,
+         "state": "running"
+        }
+       ],
+       "geometry": {
+        "su": 0.734,
+        "visibleSceneWindow": {
+         "x0": 591,
+         "x1": 1081,
+         "y0": 0,
+         "y1": 941
+        },
+        "onScreen": {
+         "engineering": false,
+         "educational": true,
+         "playground": false,
+         "creative": false,
+         "experience": false
+        }
+       }
+      },
+      "steady": {
+       "anims": {
+        "running": 1,
+        "infinite": 0,
+        "offScreen": 1,
+        "byZone": {
+         "playground (off-screen)": 1
+        },
+        "names": {
+         "web-animation": 1
+        },
+        "canvases": [
+         {
+          "w": 132,
+          "h": 88,
+          "zone": "playground",
+          "stationOnScreen": false,
+          "state": "running"
+         }
+        ],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       },
+       "work": {
+        "ms": 3041,
+        "cpuPctOfOneCore": {
+         "renderer": 43,
+         "gpu": 62,
+         "browser": 55
+        },
+        "frames": {
+         "frames": 182,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "visible": {
+       "sceneElements": 126,
+       "sceneElementsInView": 75,
+       "stationElements": 9,
+       "stationElementsInView": 6,
+       "sheetTop": 415,
+       "viewport": [
+        360,
+        691
+       ]
+      }
+     },
+     "creative": {
+      "url": "?station=creative",
+      "tapToPaintMs": 200,
+      "transition": {
+       "ms": 3064,
+       "cpuPctOfOneCore": {
+        "renderer": 24,
+        "gpu": 50,
+        "browser": 58
+       },
+       "frames": {
+        "frames": 133,
+        "fps": 50.9,
+        "p95": 33.3,
+        "max": 149.6,
+        "over50": 5,
+        "over100": 1
+       },
+       "longFrames": {
+        "count": 5,
+        "maxMs": 514,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 25,
+        "infinite": 0,
+        "offScreen": 22,
+        "byZone": {
+         "creative (off-screen)": 22,
+         "scene-wide": 3
+        },
+        "names": {
+         "--cg-on": 2,
+         "--ch": 2,
+         "--cs-on": 2,
+         "--cl-on": 4,
+         "--cl-h": 4,
+         "--pw": 4,
+         "opacity": 6,
+         "transform": 1
+        },
+        "canvases": [
+         {
+          "w": 132,
+          "h": 88,
+          "zone": "playground",
+          "stationOnScreen": false,
+          "state": "off"
+         }
+        ],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "infinite": 0,
+       "offScreen": 0,
+       "byZone": {},
+       "names": {},
+       "canvases": [
+        {
+         "w": 132,
+         "h": 88,
+         "zone": "playground",
+         "stationOnScreen": false,
+         "state": "off"
+        }
+       ],
+       "geometry": {
+        "su": 0.734,
+        "visibleSceneWindow": {
+         "x0": 591,
+         "x1": 1081,
+         "y0": 0,
+         "y1": 941
+        },
+        "onScreen": {
+         "engineering": false,
+         "educational": true,
+         "playground": false,
+         "creative": false,
+         "experience": false
+        }
+       }
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "infinite": 0,
+        "offScreen": 0,
+        "byZone": {},
+        "names": {},
+        "canvases": [
+         {
+          "w": 132,
+          "h": 88,
+          "zone": "playground",
+          "stationOnScreen": false,
+          "state": "off"
+         }
+        ],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       },
+       "work": {
+        "ms": 3009,
+        "cpuPctOfOneCore": {
+         "renderer": 12,
+         "gpu": 4,
+         "browser": 40
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.7,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "visible": {
+       "sceneElements": 126,
+       "sceneElementsInView": 74,
+       "stationElements": 29,
+       "stationElementsInView": 4,
+       "sheetTop": 415,
+       "viewport": [
+        360,
+        691
+       ]
+      }
+     },
+     "experience": {
+      "url": "?station=experience",
+      "tapToPaintMs": 192,
+      "transition": {
+       "ms": 3029,
+       "cpuPctOfOneCore": {
+        "renderer": 29,
+        "gpu": 57,
+        "browser": 55
+       },
+       "frames": {
+        "frames": 117,
+        "fps": 43.3,
+        "p95": 83.1,
+        "max": 166.3,
+        "over50": 7,
+        "over100": 4
+       },
+       "longFrames": {
+        "count": 8,
+        "maxMs": 408,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 18,
+        "infinite": 0,
+        "offScreen": 15,
+        "byZone": {
+         "experience (off-screen)": 15,
+         "scene-wide": 3
+        },
+        "names": {
+         "--xh": 2,
+         "--xs-on": 2,
+         "--xl-h": 3,
+         "--xl-on": 3,
+         "opacity": 7,
+         "transform": 1
+        },
+        "canvases": [
+         {
+          "w": 132,
+          "h": 88,
+          "zone": "playground",
+          "stationOnScreen": false,
+          "state": "off"
+         }
+        ],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "infinite": 0,
+       "offScreen": 0,
+       "byZone": {},
+       "names": {},
+       "canvases": [
+        {
+         "w": 132,
+         "h": 88,
+         "zone": "playground",
+         "stationOnScreen": false,
+         "state": "off"
+        }
+       ],
+       "geometry": {
+        "su": 0.734,
+        "visibleSceneWindow": {
+         "x0": 591,
+         "x1": 1081,
+         "y0": 0,
+         "y1": 941
+        },
+        "onScreen": {
+         "engineering": false,
+         "educational": true,
+         "playground": false,
+         "creative": false,
+         "experience": false
+        }
+       }
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "infinite": 0,
+        "offScreen": 0,
+        "byZone": {},
+        "names": {},
+        "canvases": [
+         {
+          "w": 132,
+          "h": 88,
+          "zone": "playground",
+          "stationOnScreen": false,
+          "state": "off"
+         }
+        ],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       },
+       "work": {
+        "ms": 3003,
+        "cpuPctOfOneCore": {
+         "renderer": 18,
+         "gpu": 7,
+         "browser": 58
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "visible": {
+       "sceneElements": 126,
+       "sceneElementsInView": 74,
+       "stationElements": 26,
+       "stationElementsInView": 7,
+       "sheetTop": 415,
+       "viewport": [
+        360,
+        691
+       ]
+      }
+     }
+    },
+    "memoryAfterStations": {
+     "renderer": {
+      "totalPssMB": 124,
+      "graphicsMB": 0,
+      "glMtrackMB": null,
+      "eglMtrackMB": null
+     },
+     "gpu": {
+      "totalPssMB": 427,
+      "graphicsMB": 314,
+      "glMtrackMB": 4,
+      "eglMtrackMB": 4
+     }
+    }
+   },
+   "lite": {
+    "load": {
+     "fcp": 448,
+     "gate": null,
+     "sceneImagesDone": 184,
+     "loadEvent": 314,
+     "sceneRequests": 6,
+     "sceneKB": 2578
+    },
+    "memoryAfterLoad": {
+     "renderer": {
+      "totalPssMB": 130,
+      "graphicsMB": 0,
+      "glMtrackMB": null,
+      "eglMtrackMB": null
+     },
+     "gpu": {
+      "totalPssMB": 143,
+      "graphicsMB": 51,
+      "glMtrackMB": 4,
+      "eglMtrackMB": 4
+     }
+    },
+    "mounted": {
+     "nodes": 406,
+     "sceneImages": 6,
+     "canvases": 0
+    },
+    "rest": {
+     "anims": {
+      "running": 0,
+      "infinite": 0,
+      "offScreen": 0,
+      "byZone": {},
+      "names": {},
+      "canvases": [],
+      "geometry": {
+       "su": 0.734,
+       "visibleSceneWindow": {
+        "x0": 591,
+        "x1": 1081,
+        "y0": 0,
+        "y1": 941
+       },
+       "onScreen": {
+        "engineering": false,
+        "educational": true,
+        "playground": false,
+        "creative": false,
+        "experience": false
+       }
+      }
+     },
+     "idleNoProbe": {
+      "ms": 3009,
+      "cpuPctOfOneCore": {
+       "renderer": 0,
+       "gpu": 1,
+       "browser": 65
+      },
+      "frames": null,
+      "longFrames": {
+       "count": 0,
+       "maxMs": 0,
+       "blockingMs": 0
+      }
+     },
+     "work": {
+      "ms": 3014,
+      "cpuPctOfOneCore": {
+       "renderer": 21,
+       "gpu": 6,
+       "browser": 62
+      },
+      "frames": {
+       "frames": 180,
+       "fps": 60.1,
+       "p95": 16.7,
+       "max": 16.8,
+       "over50": 0,
+       "over100": 0
+      },
+      "longFrames": {
+       "count": 0,
+       "maxMs": 0,
+       "blockingMs": 0
+      }
+     }
+    },
+    "stations": {
+     "engineering": {
+      "url": "?station=engineering&render=lite",
+      "tapToPaintMs": 272,
+      "transition": {
+       "ms": 3025,
+       "cpuPctOfOneCore": {
+        "renderer": 21,
+        "gpu": 28,
+        "browser": 59
+       },
+       "frames": {
+        "frames": 179,
+        "fps": 59.8,
+        "p95": 16.7,
+        "max": 33.3,
+        "over50": 0,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 1,
+        "maxMs": 99,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 2,
+        "infinite": 0,
+        "offScreen": 0,
+        "byZone": {
+         "scene-wide": 2
+        },
+        "names": {
+         "opacity": 1,
+         "transform": 1
+        },
+        "canvases": [],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "infinite": 0,
+       "offScreen": 0,
+       "byZone": {},
+       "names": {},
+       "canvases": [],
+       "geometry": {
+        "su": 0.734,
+        "visibleSceneWindow": {
+         "x0": 591,
+         "x1": 1081,
+         "y0": 0,
+         "y1": 941
+        },
+        "onScreen": {
+         "engineering": false,
+         "educational": true,
+         "playground": false,
+         "creative": false,
+         "experience": false
+        }
+       }
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "infinite": 0,
+        "offScreen": 0,
+        "byZone": {},
+        "names": {},
+        "canvases": [],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       },
+       "work": {
+        "ms": 3012,
+        "cpuPctOfOneCore": {
+         "renderer": 22,
+         "gpu": 7,
+         "browser": 64
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "visible": {
+       "sceneElements": 6,
+       "sceneElementsInView": 6,
+       "stationElements": 1,
+       "stationElementsInView": 1,
+       "sheetTop": 415,
+       "viewport": [
+        360,
+        691
+       ]
+      }
+     },
+     "educational": {
+      "url": "?station=educational&render=lite",
+      "tapToPaintMs": 200,
+      "transition": {
+       "ms": 3032,
+       "cpuPctOfOneCore": {
+        "renderer": 21,
+        "gpu": 28,
+        "browser": 61
+       },
+       "frames": {
+        "frames": 182,
+        "fps": 59.8,
+        "p95": 16.7,
+        "max": 33.2,
+        "over50": 0,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 1,
+        "maxMs": 61,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 2,
+        "infinite": 0,
+        "offScreen": 0,
+        "byZone": {
+         "scene-wide": 2
+        },
+        "names": {
+         "opacity": 1,
+         "transform": 1
+        },
+        "canvases": [],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "infinite": 0,
+       "offScreen": 0,
+       "byZone": {},
+       "names": {},
+       "canvases": [],
+       "geometry": {
+        "su": 0.734,
+        "visibleSceneWindow": {
+         "x0": 591,
+         "x1": 1081,
+         "y0": 0,
+         "y1": 941
+        },
+        "onScreen": {
+         "engineering": false,
+         "educational": true,
+         "playground": false,
+         "creative": false,
+         "experience": false
+        }
+       }
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "infinite": 0,
+        "offScreen": 0,
+        "byZone": {},
+        "names": {},
+        "canvases": [],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       },
+       "work": {
+        "ms": 3013,
+        "cpuPctOfOneCore": {
+         "renderer": 18,
+         "gpu": 7,
+         "browser": 67
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "visible": {
+       "sceneElements": 6,
+       "sceneElementsInView": 6,
+       "stationElements": 1,
+       "stationElementsInView": 1,
+       "sheetTop": 415,
+       "viewport": [
+        360,
+        691
+       ]
+      }
+     },
+     "playground": {
+      "url": "?station=playground&render=lite",
+      "tapToPaintMs": 192,
+      "transition": {
+       "ms": 3035,
+       "cpuPctOfOneCore": {
+        "renderer": 22,
+        "gpu": 29,
+        "browser": 64
+       },
+       "frames": {
+        "frames": 182,
+        "fps": 59.8,
+        "p95": 16.7,
+        "max": 33.4,
+        "over50": 0,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 1,
+        "maxMs": 61,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 2,
+        "infinite": 0,
+        "offScreen": 0,
+        "byZone": {
+         "scene-wide": 2
+        },
+        "names": {
+         "opacity": 1,
+         "transform": 1
+        },
+        "canvases": [],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "infinite": 0,
+       "offScreen": 0,
+       "byZone": {},
+       "names": {},
+       "canvases": [],
+       "geometry": {
+        "su": 0.734,
+        "visibleSceneWindow": {
+         "x0": 591,
+         "x1": 1081,
+         "y0": 0,
+         "y1": 941
+        },
+        "onScreen": {
+         "engineering": false,
+         "educational": true,
+         "playground": false,
+         "creative": false,
+         "experience": false
+        }
+       }
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "infinite": 0,
+        "offScreen": 0,
+        "byZone": {},
+        "names": {},
+        "canvases": [],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       },
+       "work": {
+        "ms": 3020,
+        "cpuPctOfOneCore": {
+         "renderer": 18,
+         "gpu": 7,
+         "browser": 64
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "visible": {
+       "sceneElements": 6,
+       "sceneElementsInView": 6,
+       "stationElements": 1,
+       "stationElementsInView": 1,
+       "sheetTop": 415,
+       "viewport": [
+        360,
+        691
+       ]
+      }
+     },
+     "creative": {
+      "url": "?station=creative&render=lite",
+      "tapToPaintMs": 248,
+      "transition": {
+       "ms": 3032,
+       "cpuPctOfOneCore": {
+        "renderer": 21,
+        "gpu": 28,
+        "browser": 63
+       },
+       "frames": {
+        "frames": 181,
+        "fps": 59.8,
+        "p95": 16.7,
+        "max": 33.2,
+        "over50": 0,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 1,
+        "maxMs": 93,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 2,
+        "infinite": 0,
+        "offScreen": 0,
+        "byZone": {
+         "scene-wide": 2
+        },
+        "names": {
+         "opacity": 1,
+         "transform": 1
+        },
+        "canvases": [],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "infinite": 0,
+       "offScreen": 0,
+       "byZone": {},
+       "names": {},
+       "canvases": [],
+       "geometry": {
+        "su": 0.734,
+        "visibleSceneWindow": {
+         "x0": 591,
+         "x1": 1081,
+         "y0": 0,
+         "y1": 941
+        },
+        "onScreen": {
+         "engineering": false,
+         "educational": true,
+         "playground": false,
+         "creative": false,
+         "experience": false
+        }
+       }
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "infinite": 0,
+        "offScreen": 0,
+        "byZone": {},
+        "names": {},
+        "canvases": [],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       },
+       "work": {
+        "ms": 3020,
+        "cpuPctOfOneCore": {
+         "renderer": 19,
+         "gpu": 7,
+         "browser": 69
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "visible": {
+       "sceneElements": 6,
+       "sceneElementsInView": 6,
+       "stationElements": 1,
+       "stationElementsInView": 1,
+       "sheetTop": 415,
+       "viewport": [
+        360,
+        691
+       ]
+      }
+     },
+     "experience": {
+      "url": "?station=experience&render=lite",
+      "tapToPaintMs": 232,
+      "transition": {
+       "ms": 3041,
+       "cpuPctOfOneCore": {
+        "renderer": 22,
+        "gpu": 30,
+        "browser": 62
+       },
+       "frames": {
+        "frames": 182,
+        "fps": 59.8,
+        "p95": 16.7,
+        "max": 33.3,
+        "over50": 0,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 1,
+        "maxMs": 66,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 2,
+        "infinite": 0,
+        "offScreen": 0,
+        "byZone": {
+         "scene-wide": 2
+        },
+        "names": {
+         "opacity": 1,
+         "transform": 1
+        },
+        "canvases": [],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "infinite": 0,
+       "offScreen": 0,
+       "byZone": {},
+       "names": {},
+       "canvases": [],
+       "geometry": {
+        "su": 0.734,
+        "visibleSceneWindow": {
+         "x0": 591,
+         "x1": 1081,
+         "y0": 0,
+         "y1": 941
+        },
+        "onScreen": {
+         "engineering": false,
+         "educational": true,
+         "playground": false,
+         "creative": false,
+         "experience": false
+        }
+       }
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "infinite": 0,
+        "offScreen": 0,
+        "byZone": {},
+        "names": {},
+        "canvases": [],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       },
+       "work": {
+        "ms": 3018,
+        "cpuPctOfOneCore": {
+         "renderer": 20,
+         "gpu": 7,
+         "browser": 69
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "visible": {
+       "sceneElements": 6,
+       "sceneElementsInView": 6,
+       "stationElements": 1,
+       "stationElementsInView": 1,
+       "sheetTop": 415,
+       "viewport": [
+        360,
+        691
+       ]
+      }
+     }
+    },
+    "memoryAfterStations": {
+     "renderer": {
+      "totalPssMB": 83,
+      "graphicsMB": 0,
+      "glMtrackMB": null,
+      "eglMtrackMB": null
+     },
+     "gpu": {
+      "totalPssMB": 148,
+      "graphicsMB": 56,
+      "glMtrackMB": 4,
+      "eglMtrackMB": 4
+     }
+    }
+   }
+  },
+  {
+   "cinematic": {
+    "load": {
+     "fcp": 300,
+     "gate": 1072,
+     "sceneImagesDone": 813,
+     "loadEvent": 821,
+     "sceneRequests": 94,
+     "sceneKB": 5094
+    },
+    "memoryAfterLoad": {
+     "renderer": {
+      "totalPssMB": 104,
+      "graphicsMB": 0,
+      "glMtrackMB": null,
+      "eglMtrackMB": null
+     },
+     "gpu": {
+      "totalPssMB": 414,
+      "graphicsMB": 313,
+      "glMtrackMB": 4,
+      "eglMtrackMB": 4
+     }
+    },
+    "mounted": {
+     "nodes": 1152,
+     "sceneImages": 123,
+     "canvases": 1
+    },
+    "rest": {
+     "anims": {
+      "running": 0,
+      "infinite": 0,
+      "offScreen": 0,
+      "byZone": {},
+      "names": {},
+      "canvases": [
+       {
+        "w": 120,
+        "h": 80,
+        "zone": "playground",
+        "stationOnScreen": false,
+        "state": null
+       }
+      ],
+      "geometry": {
+       "su": 0.734,
+       "visibleSceneWindow": {
+        "x0": 591,
+        "x1": 1081,
+        "y0": 0,
+        "y1": 941
+       },
+       "onScreen": {
+        "engineering": false,
+        "educational": true,
+        "playground": false,
+        "creative": false,
+        "experience": false
+       }
+      }
+     },
+     "idleNoProbe": {
+      "ms": 3006,
+      "cpuPctOfOneCore": {
+       "renderer": 0,
+       "gpu": 0,
+       "browser": 68
+      },
+      "frames": null,
+      "longFrames": {
+       "count": 0,
+       "maxMs": 0,
+       "blockingMs": 0
+      }
+     },
+     "work": {
+      "ms": 3013,
+      "cpuPctOfOneCore": {
+       "renderer": 20,
+       "gpu": 7,
+       "browser": 66
+      },
+      "frames": {
+       "frames": 181,
+       "fps": 60.1,
+       "p95": 16.7,
+       "max": 16.8,
+       "over50": 0,
+       "over100": 0
+      },
+      "longFrames": {
+       "count": 0,
+       "maxMs": 0,
+       "blockingMs": 0
+      }
+     }
+    },
+    "stations": {
+     "engineering": {
+      "url": "?station=engineering",
+      "tapToPaintMs": 224,
+      "transition": {
+       "ms": 3067,
+       "cpuPctOfOneCore": {
+        "renderer": 33,
+        "gpu": 65,
+        "browser": 57
+       },
+       "frames": {
+        "frames": 119,
+        "fps": 51,
+        "p95": 33.2,
+        "max": 199.5,
+        "over50": 2,
+        "over100": 1
+       },
+       "longFrames": {
+        "count": 4,
+        "maxMs": 778,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 25,
+        "infinite": 1,
+        "offScreen": 22,
+        "byZone": {
+         "engineering (off-screen)": 22,
+         "scene-wide": 3
+        },
+        "names": {
+         "--el-on": 4,
+         "--elh": 4,
+         "--eb10-on": 1,
+         "--eh": 1,
+         "--eb7-on": 1,
+         "--ed-on": 1,
+         "--eb9-on": 1,
+         "--eb8-on": 1,
+         "visibility": 6,
+         "opacity": 3,
+         "transform": 1,
+         "eng-shimmer": 1
+        },
+        "canvases": [
+         {
+          "w": 120,
+          "h": 80,
+          "zone": "playground",
+          "stationOnScreen": false,
+          "state": null
+         }
+        ],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       }
+      },
+      "animsAfter3s": {
+       "running": 1,
+       "infinite": 1,
+       "offScreen": 1,
+       "byZone": {
+        "engineering (off-screen)": 1
+       },
+       "names": {
+        "eng-shimmer": 1
+       },
+       "canvases": [
+        {
+         "w": 120,
+         "h": 80,
+         "zone": "playground",
+         "stationOnScreen": false,
+         "state": null
+        }
+       ],
+       "geometry": {
+        "su": 0.734,
+        "visibleSceneWindow": {
+         "x0": 591,
+         "x1": 1081,
+         "y0": 0,
+         "y1": 941
+        },
+        "onScreen": {
+         "engineering": false,
+         "educational": true,
+         "playground": false,
+         "creative": false,
+         "experience": false
+        }
+       }
+      },
+      "steady": {
+       "anims": {
+        "running": 1,
+        "infinite": 1,
+        "offScreen": 1,
+        "byZone": {
+         "engineering (off-screen)": 1
+        },
+        "names": {
+         "eng-shimmer": 1
+        },
+        "canvases": [
+         {
+          "w": 120,
+          "h": 80,
+          "zone": "playground",
+          "stationOnScreen": false,
+          "state": null
+         }
+        ],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       },
+       "work": {
+        "ms": 3022,
+        "cpuPctOfOneCore": {
+         "renderer": 38,
+         "gpu": 6,
+         "browser": 62
+        },
+        "frames": {
+         "frames": 182,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "visible": {
+       "sceneElements": 126,
+       "sceneElementsInView": 75,
+       "stationElements": 17,
+       "stationElementsInView": 13,
+       "sheetTop": 415,
+       "viewport": [
+        360,
+        691
+       ]
+      }
+     },
+     "educational": {
+      "url": "?station=educational",
+      "tapToPaintMs": 224,
+      "transition": {
+       "ms": 3072,
+       "cpuPctOfOneCore": {
+        "renderer": 38,
+        "gpu": 118,
+        "browser": 51
+       },
+       "frames": {
+        "frames": 92,
+        "fps": 36.2,
+        "p95": 83.2,
+        "max": 199.5,
+        "over50": 7,
+        "over100": 4
+       },
+       "longFrames": {
+        "count": 8,
+        "maxMs": 586,
+        "blockingMs": 1
+       },
+       "animsAt400ms": {
+        "running": 31,
+        "infinite": 1,
+        "offScreen": 0,
+        "byZone": {
+         "educational": 28,
+         "scene-wide": 3
+        },
+        "names": {
+         "--gs-on": 2,
+         "--gh": 2,
+         "--go-on": 2,
+         "--dl-on": 4,
+         "--dl-h": 4,
+         "visibility": 12,
+         "opacity": 3,
+         "transform": 1,
+         "edu-shimmer": 1
+        },
+        "canvases": [
+         {
+          "w": 120,
+          "h": 80,
+          "zone": "playground",
+          "stationOnScreen": false,
+          "state": null
+         }
+        ],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       }
+      },
+      "animsAfter3s": {
+       "running": 1,
+       "infinite": 1,
+       "offScreen": 0,
+       "byZone": {
+        "educational": 1
+       },
+       "names": {
+        "edu-shimmer": 1
+       },
+       "canvases": [
+        {
+         "w": 120,
+         "h": 80,
+         "zone": "playground",
+         "stationOnScreen": false,
+         "state": null
+        }
+       ],
+       "geometry": {
+        "su": 0.734,
+        "visibleSceneWindow": {
+         "x0": 591,
+         "x1": 1081,
+         "y0": 0,
+         "y1": 941
+        },
+        "onScreen": {
+         "engineering": false,
+         "educational": true,
+         "playground": false,
+         "creative": false,
+         "experience": false
+        }
+       }
+      },
+      "steady": {
+       "anims": {
+        "running": 1,
+        "infinite": 1,
+        "offScreen": 0,
+        "byZone": {
+         "educational": 1
+        },
+        "names": {
+         "edu-shimmer": 1
+        },
+        "canvases": [
+         {
+          "w": 120,
+          "h": 80,
+          "zone": "playground",
+          "stationOnScreen": false,
+          "state": null
+         }
+        ],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       },
+       "work": {
+        "ms": 3012,
+        "cpuPctOfOneCore": {
+         "renderer": 41,
+         "gpu": 91,
+         "browser": 52
+        },
+        "frames": {
+         "frames": 139,
+         "fps": 46.1,
+         "p95": 49.9,
+         "max": 49.9,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "visible": {
+       "sceneElements": 126,
+       "sceneElementsInView": 75,
+       "stationElements": 37,
+       "stationElementsInView": 37,
+       "sheetTop": 415,
+       "viewport": [
+        360,
+        691
+       ]
+      }
+     },
+     "playground": {
+      "url": "?station=playground",
+      "tapToPaintMs": 784,
+      "transition": {
+       "ms": 3056,
+       "cpuPctOfOneCore": {
+        "renderer": 42,
+        "gpu": 90,
+        "browser": 54
+       },
+       "frames": {
+        "frames": 119,
+        "fps": 46.7,
+        "p95": 16.7,
+        "max": 265.9,
+        "over50": 4,
+        "over100": 3
+       },
+       "longFrames": {
+        "count": 5,
+        "maxMs": 522,
+        "blockingMs": 52
+       },
+       "animsAt400ms": {
+        "running": 24,
+        "infinite": 0,
+        "offScreen": 16,
+        "byZone": {
+         "playground (off-screen)": 16,
+         "scene-wide": 8
+        },
+        "names": {
+         "--pglh": 3,
+         "--pgl-on": 3,
+         "--lp": 4,
+         "transform": 2,
+         "--pgah": 1,
+         "--pga-on": 1,
+         "opacity": 6,
+         "visibility": 1,
+         "box-shadow": 1,
+         "color": 1,
+         "web-animation": 1
+        },
+        "canvases": [
+         {
+          "w": 132,
+          "h": 88,
+          "zone": "playground",
+          "stationOnScreen": false,
+          "state": "booting"
+         }
+        ],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       }
+      },
+      "animsAfter3s": {
+       "running": 1,
+       "infinite": 0,
+       "offScreen": 1,
+       "byZone": {
+        "playground (off-screen)": 1
+       },
+       "names": {
+        "web-animation": 1
+       },
+       "canvases": [
+        {
+         "w": 132,
+         "h": 88,
+         "zone": "playground",
+         "stationOnScreen": false,
+         "state": "running"
+        }
+       ],
+       "geometry": {
+        "su": 0.734,
+        "visibleSceneWindow": {
+         "x0": 591,
+         "x1": 1081,
+         "y0": 0,
+         "y1": 941
+        },
+        "onScreen": {
+         "engineering": false,
+         "educational": true,
+         "playground": false,
+         "creative": false,
+         "experience": false
+        }
+       }
+      },
+      "steady": {
+       "anims": {
+        "running": 1,
+        "infinite": 0,
+        "offScreen": 1,
+        "byZone": {
+         "playground (off-screen)": 1
+        },
+        "names": {
+         "web-animation": 1
+        },
+        "canvases": [
+         {
+          "w": 132,
+          "h": 88,
+          "zone": "playground",
+          "stationOnScreen": false,
+          "state": "running"
+         }
+        ],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       },
+       "work": {
+        "ms": 3009,
+        "cpuPctOfOneCore": {
+         "renderer": 42,
+         "gpu": 61,
+         "browser": 56
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "visible": {
+       "sceneElements": 126,
+       "sceneElementsInView": 75,
+       "stationElements": 9,
+       "stationElementsInView": 6,
+       "sheetTop": 415,
+       "viewport": [
+        360,
+        691
+       ]
+      }
+     },
+     "creative": {
+      "url": "?station=creative",
+      "tapToPaintMs": 216,
+      "transition": {
+       "ms": 3051,
+       "cpuPctOfOneCore": {
+        "renderer": 24,
+        "gpu": 53,
+        "browser": 59
+       },
+       "frames": {
+        "frames": 135,
+        "fps": 52,
+        "p95": 33.3,
+        "max": 99.8,
+        "over50": 4,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 6,
+        "maxMs": 498,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 25,
+        "infinite": 0,
+        "offScreen": 22,
+        "byZone": {
+         "creative (off-screen)": 22,
+         "scene-wide": 3
+        },
+        "names": {
+         "--cg-on": 2,
+         "--ch": 2,
+         "--cs-on": 2,
+         "--cl-on": 4,
+         "--cl-h": 4,
+         "--pw": 4,
+         "opacity": 6,
+         "transform": 1
+        },
+        "canvases": [
+         {
+          "w": 132,
+          "h": 88,
+          "zone": "playground",
+          "stationOnScreen": false,
+          "state": "off"
+         }
+        ],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "infinite": 0,
+       "offScreen": 0,
+       "byZone": {},
+       "names": {},
+       "canvases": [
+        {
+         "w": 132,
+         "h": 88,
+         "zone": "playground",
+         "stationOnScreen": false,
+         "state": "off"
+        }
+       ],
+       "geometry": {
+        "su": 0.734,
+        "visibleSceneWindow": {
+         "x0": 591,
+         "x1": 1081,
+         "y0": 0,
+         "y1": 941
+        },
+        "onScreen": {
+         "engineering": false,
+         "educational": true,
+         "playground": false,
+         "creative": false,
+         "experience": false
+        }
+       }
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "infinite": 0,
+        "offScreen": 0,
+        "byZone": {},
+        "names": {},
+        "canvases": [
+         {
+          "w": 132,
+          "h": 88,
+          "zone": "playground",
+          "stationOnScreen": false,
+          "state": "off"
+         }
+        ],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       },
+       "work": {
+        "ms": 3017,
+        "cpuPctOfOneCore": {
+         "renderer": 20,
+         "gpu": 6,
+         "browser": 65
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "visible": {
+       "sceneElements": 126,
+       "sceneElementsInView": 74,
+       "stationElements": 29,
+       "stationElementsInView": 4,
+       "sheetTop": 415,
+       "viewport": [
+        360,
+        691
+       ]
+      }
+     },
+     "experience": {
+      "url": "?station=experience",
+      "tapToPaintMs": 216,
+      "transition": {
+       "ms": 3027,
+       "cpuPctOfOneCore": {
+        "renderer": 27,
+        "gpu": 58,
+        "browser": 61
+       },
+       "frames": {
+        "frames": 122,
+        "fps": 45.2,
+        "p95": 66.5,
+        "max": 133.1,
+        "over50": 7,
+        "over100": 3
+       },
+       "longFrames": {
+        "count": 8,
+        "maxMs": 381,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 18,
+        "infinite": 0,
+        "offScreen": 15,
+        "byZone": {
+         "experience (off-screen)": 15,
+         "scene-wide": 3
+        },
+        "names": {
+         "--xh": 2,
+         "--xs-on": 2,
+         "--xl-h": 3,
+         "--xl-on": 3,
+         "opacity": 7,
+         "transform": 1
+        },
+        "canvases": [
+         {
+          "w": 132,
+          "h": 88,
+          "zone": "playground",
+          "stationOnScreen": false,
+          "state": "off"
+         }
+        ],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "infinite": 0,
+       "offScreen": 0,
+       "byZone": {},
+       "names": {},
+       "canvases": [
+        {
+         "w": 132,
+         "h": 88,
+         "zone": "playground",
+         "stationOnScreen": false,
+         "state": "off"
+        }
+       ],
+       "geometry": {
+        "su": 0.734,
+        "visibleSceneWindow": {
+         "x0": 591,
+         "x1": 1081,
+         "y0": 0,
+         "y1": 941
+        },
+        "onScreen": {
+         "engineering": false,
+         "educational": true,
+         "playground": false,
+         "creative": false,
+         "experience": false
+        }
+       }
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "infinite": 0,
+        "offScreen": 0,
+        "byZone": {},
+        "names": {},
+        "canvases": [
+         {
+          "w": 132,
+          "h": 88,
+          "zone": "playground",
+          "stationOnScreen": false,
+          "state": "off"
+         }
+        ],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       },
+       "work": {
+        "ms": 3017,
+        "cpuPctOfOneCore": {
+         "renderer": 22,
+         "gpu": 6,
+         "browser": 65
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "visible": {
+       "sceneElements": 126,
+       "sceneElementsInView": 74,
+       "stationElements": 26,
+       "stationElementsInView": 7,
+       "sheetTop": 415,
+       "viewport": [
+        360,
+        691
+       ]
+      }
+     }
+    },
+    "memoryAfterStations": {
+     "renderer": {
+      "totalPssMB": 129,
+      "graphicsMB": 0,
+      "glMtrackMB": null,
+      "eglMtrackMB": null
+     },
+     "gpu": {
+      "totalPssMB": 407,
+      "graphicsMB": 300,
+      "glMtrackMB": 4,
+      "eglMtrackMB": 4
+     }
+    }
+   },
+   "lite": {
+    "load": {
+     "fcp": 432,
+     "gate": null,
+     "sceneImagesDone": 190,
+     "loadEvent": 348,
+     "sceneRequests": 6,
+     "sceneKB": 2578
+    },
+    "memoryAfterLoad": {
+     "renderer": {
+      "totalPssMB": 138,
+      "graphicsMB": 0,
+      "glMtrackMB": null,
+      "eglMtrackMB": null
+     },
+     "gpu": {
+      "totalPssMB": 142,
+      "graphicsMB": 51,
+      "glMtrackMB": 4,
+      "eglMtrackMB": 4
+     }
+    },
+    "mounted": {
+     "nodes": 406,
+     "sceneImages": 6,
+     "canvases": 0
+    },
+    "rest": {
+     "anims": {
+      "running": 0,
+      "infinite": 0,
+      "offScreen": 0,
+      "byZone": {},
+      "names": {},
+      "canvases": [],
+      "geometry": {
+       "su": 0.734,
+       "visibleSceneWindow": {
+        "x0": 591,
+        "x1": 1081,
+        "y0": 0,
+        "y1": 941
+       },
+       "onScreen": {
+        "engineering": false,
+        "educational": true,
+        "playground": false,
+        "creative": false,
+        "experience": false
+       }
+      }
+     },
+     "idleNoProbe": {
+      "ms": 3013,
+      "cpuPctOfOneCore": {
+       "renderer": 10,
+       "gpu": 1,
+       "browser": 66
+      },
+      "frames": null,
+      "longFrames": {
+       "count": 0,
+       "maxMs": 0,
+       "blockingMs": 0
+      }
+     },
+     "work": {
+      "ms": 3014,
+      "cpuPctOfOneCore": {
+       "renderer": 17,
+       "gpu": 6,
+       "browser": 64
+      },
+      "frames": {
+       "frames": 181,
+       "fps": 60.1,
+       "p95": 16.7,
+       "max": 16.8,
+       "over50": 0,
+       "over100": 0
+      },
+      "longFrames": {
+       "count": 0,
+       "maxMs": 0,
+       "blockingMs": 0
+      }
+     }
+    },
+    "stations": {
+     "engineering": {
+      "url": "?station=engineering&render=lite",
+      "tapToPaintMs": 248,
+      "transition": {
+       "ms": 3038,
+       "cpuPctOfOneCore": {
+        "renderer": 21,
+        "gpu": 28,
+        "browser": 61
+       },
+       "frames": {
+        "frames": 180,
+        "fps": 59.8,
+        "p95": 16.7,
+        "max": 33.2,
+        "over50": 0,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 1,
+        "maxMs": 92,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 2,
+        "infinite": 0,
+        "offScreen": 0,
+        "byZone": {
+         "scene-wide": 2
+        },
+        "names": {
+         "opacity": 1,
+         "transform": 1
+        },
+        "canvases": [],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "infinite": 0,
+       "offScreen": 0,
+       "byZone": {},
+       "names": {},
+       "canvases": [],
+       "geometry": {
+        "su": 0.734,
+        "visibleSceneWindow": {
+         "x0": 591,
+         "x1": 1081,
+         "y0": 0,
+         "y1": 941
+        },
+        "onScreen": {
+         "engineering": false,
+         "educational": true,
+         "playground": false,
+         "creative": false,
+         "experience": false
+        }
+       }
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "infinite": 0,
+        "offScreen": 0,
+        "byZone": {},
+        "names": {},
+        "canvases": [],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       },
+       "work": {
+        "ms": 3021,
+        "cpuPctOfOneCore": {
+         "renderer": 18,
+         "gpu": 7,
+         "browser": 65
+        },
+        "frames": {
+         "frames": 182,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "visible": {
+       "sceneElements": 6,
+       "sceneElementsInView": 6,
+       "stationElements": 1,
+       "stationElementsInView": 1,
+       "sheetTop": 415,
+       "viewport": [
+        360,
+        691
+       ]
+      }
+     },
+     "educational": {
+      "url": "?station=educational&render=lite",
+      "tapToPaintMs": 216,
+      "transition": {
+       "ms": 3025,
+       "cpuPctOfOneCore": {
+        "renderer": 21,
+        "gpu": 28,
+        "browser": 60
+       },
+       "frames": {
+        "frames": 181,
+        "fps": 59.8,
+        "p95": 16.7,
+        "max": 33.3,
+        "over50": 0,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 1,
+        "maxMs": 60,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 2,
+        "infinite": 0,
+        "offScreen": 0,
+        "byZone": {
+         "scene-wide": 2
+        },
+        "names": {
+         "opacity": 1,
+         "transform": 1
+        },
+        "canvases": [],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "infinite": 0,
+       "offScreen": 0,
+       "byZone": {},
+       "names": {},
+       "canvases": [],
+       "geometry": {
+        "su": 0.734,
+        "visibleSceneWindow": {
+         "x0": 591,
+         "x1": 1081,
+         "y0": 0,
+         "y1": 941
+        },
+        "onScreen": {
+         "engineering": false,
+         "educational": true,
+         "playground": false,
+         "creative": false,
+         "experience": false
+        }
+       }
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "infinite": 0,
+        "offScreen": 0,
+        "byZone": {},
+        "names": {},
+        "canvases": [],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       },
+       "work": {
+        "ms": 3013,
+        "cpuPctOfOneCore": {
+         "renderer": 18,
+         "gpu": 7,
+         "browser": 66
+        },
+        "frames": {
+         "frames": 180,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.7,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "visible": {
+       "sceneElements": 6,
+       "sceneElementsInView": 6,
+       "stationElements": 1,
+       "stationElementsInView": 1,
+       "sheetTop": 415,
+       "viewport": [
+        360,
+        691
+       ]
+      }
+     },
+     "playground": {
+      "url": "?station=playground&render=lite",
+      "tapToPaintMs": 232,
+      "transition": {
+       "ms": 3031,
+       "cpuPctOfOneCore": {
+        "renderer": 21,
+        "gpu": 28,
+        "browser": 62
+       },
+       "frames": {
+        "frames": 180,
+        "fps": 59.8,
+        "p95": 16.7,
+        "max": 33.3,
+        "over50": 0,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 1,
+        "maxMs": 81,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 2,
+        "infinite": 0,
+        "offScreen": 0,
+        "byZone": {
+         "scene-wide": 2
+        },
+        "names": {
+         "opacity": 1,
+         "transform": 1
+        },
+        "canvases": [],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "infinite": 0,
+       "offScreen": 0,
+       "byZone": {},
+       "names": {},
+       "canvases": [],
+       "geometry": {
+        "su": 0.734,
+        "visibleSceneWindow": {
+         "x0": 591,
+         "x1": 1081,
+         "y0": 0,
+         "y1": 941
+        },
+        "onScreen": {
+         "engineering": false,
+         "educational": true,
+         "playground": false,
+         "creative": false,
+         "experience": false
+        }
+       }
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "infinite": 0,
+        "offScreen": 0,
+        "byZone": {},
+        "names": {},
+        "canvases": [],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       },
+       "work": {
+        "ms": 3023,
+        "cpuPctOfOneCore": {
+         "renderer": 17,
+         "gpu": 6,
+         "browser": 61
+        },
+        "frames": {
+         "frames": 182,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "visible": {
+       "sceneElements": 6,
+       "sceneElementsInView": 6,
+       "stationElements": 1,
+       "stationElementsInView": 1,
+       "sheetTop": 415,
+       "viewport": [
+        360,
+        691
+       ]
+      }
+     },
+     "creative": {
+      "url": "?station=creative&render=lite",
+      "tapToPaintMs": 232,
+      "transition": {
+       "ms": 3028,
+       "cpuPctOfOneCore": {
+        "renderer": 22,
+        "gpu": 29,
+        "browser": 62
+       },
+       "frames": {
+        "frames": 180,
+        "fps": 59.8,
+        "p95": 16.7,
+        "max": 33.3,
+        "over50": 0,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 1,
+        "maxMs": 76,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 2,
+        "infinite": 0,
+        "offScreen": 0,
+        "byZone": {
+         "scene-wide": 2
+        },
+        "names": {
+         "opacity": 1,
+         "transform": 1
+        },
+        "canvases": [],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "infinite": 0,
+       "offScreen": 0,
+       "byZone": {},
+       "names": {},
+       "canvases": [],
+       "geometry": {
+        "su": 0.734,
+        "visibleSceneWindow": {
+         "x0": 591,
+         "x1": 1081,
+         "y0": 0,
+         "y1": 941
+        },
+        "onScreen": {
+         "engineering": false,
+         "educational": true,
+         "playground": false,
+         "creative": false,
+         "experience": false
+        }
+       }
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "infinite": 0,
+        "offScreen": 0,
+        "byZone": {},
+        "names": {},
+        "canvases": [],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       },
+       "work": {
+        "ms": 3026,
+        "cpuPctOfOneCore": {
+         "renderer": 18,
+         "gpu": 7,
+         "browser": 64
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "visible": {
+       "sceneElements": 6,
+       "sceneElementsInView": 6,
+       "stationElements": 1,
+       "stationElementsInView": 1,
+       "sheetTop": 415,
+       "viewport": [
+        360,
+        691
+       ]
+      }
+     },
+     "experience": {
+      "url": "?station=experience&render=lite",
+      "tapToPaintMs": 216,
+      "transition": {
+       "ms": 3037,
+       "cpuPctOfOneCore": {
+        "renderer": 23,
+        "gpu": 30,
+        "browser": 62
+       },
+       "frames": {
+        "frames": 182,
+        "fps": 59.8,
+        "p95": 16.7,
+        "max": 33.2,
+        "over50": 0,
+        "over100": 0
+       },
+       "longFrames": {
+        "count": 1,
+        "maxMs": 59,
+        "blockingMs": 0
+       },
+       "animsAt400ms": {
+        "running": 2,
+        "infinite": 0,
+        "offScreen": 0,
+        "byZone": {
+         "scene-wide": 2
+        },
+        "names": {
+         "opacity": 1,
+         "transform": 1
+        },
+        "canvases": [],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       }
+      },
+      "animsAfter3s": {
+       "running": 0,
+       "infinite": 0,
+       "offScreen": 0,
+       "byZone": {},
+       "names": {},
+       "canvases": [],
+       "geometry": {
+        "su": 0.734,
+        "visibleSceneWindow": {
+         "x0": 591,
+         "x1": 1081,
+         "y0": 0,
+         "y1": 941
+        },
+        "onScreen": {
+         "engineering": false,
+         "educational": true,
+         "playground": false,
+         "creative": false,
+         "experience": false
+        }
+       }
+      },
+      "steady": {
+       "anims": {
+        "running": 0,
+        "infinite": 0,
+        "offScreen": 0,
+        "byZone": {},
+        "names": {},
+        "canvases": [],
+        "geometry": {
+         "su": 0.734,
+         "visibleSceneWindow": {
+          "x0": 591,
+          "x1": 1081,
+          "y0": 0,
+          "y1": 941
+         },
+         "onScreen": {
+          "engineering": false,
+          "educational": true,
+          "playground": false,
+          "creative": false,
+          "experience": false
+         }
+        }
+       },
+       "work": {
+        "ms": 3022,
+        "cpuPctOfOneCore": {
+         "renderer": 19,
+         "gpu": 7,
+         "browser": 65
+        },
+        "frames": {
+         "frames": 181,
+         "fps": 60.1,
+         "p95": 16.7,
+         "max": 16.8,
+         "over50": 0,
+         "over100": 0
+        },
+        "longFrames": {
+         "count": 0,
+         "maxMs": 0,
+         "blockingMs": 0
+        }
+       }
+      },
+      "visible": {
+       "sceneElements": 6,
+       "sceneElementsInView": 6,
+       "stationElements": 1,
+       "stationElementsInView": 1,
+       "sheetTop": 415,
+       "viewport": [
+        360,
+        691
+       ]
+      }
+     }
+    },
+    "memoryAfterStations": {
+     "renderer": {
+      "totalPssMB": 87,
+      "graphicsMB": 0,
+      "glMtrackMB": null,
+      "eglMtrackMB": null
+     },
+     "gpu": {
+      "totalPssMB": 148,
+      "graphicsMB": 57,
+      "glMtrackMB": 4,
+      "eglMtrackMB": 4
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "cases": [
+  {
+   "name": "lab-cinematic-selected-1648",
+   "path": "/lab-v2?station=engineering&project=sqlorbit",
+   "size": "1648x928",
+   "renderer": [
+    "cinematic",
+    "cinematic"
+   ],
+   "elements": [
+    1108,
+    1108
+   ],
+   "fingerprintRowsDiffering": 3,
+   "imagesSame": true,
+   "preloadsSame": true,
+   "canvases": [
+    1,
+    1
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "cookieWritten": "lab-layout=scene"
+  }
+ ]
+}

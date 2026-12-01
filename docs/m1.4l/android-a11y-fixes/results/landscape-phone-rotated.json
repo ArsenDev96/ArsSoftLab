@@ -1,0 +1,4244 @@
+{
+ "method": "physical phone, DevTools touch events (automation, not a finger)",
+ "viewports": [
+  {
+   "size": "device",
+   "mode": "cinematic",
+   "rest": {
+    "url": "/lab-v2",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     763,
+     251
+    ],
+    "targets": [
+     {
+      "name": "Arsen Manukyan — ArsSoftLab home",
+      "tag": "a",
+      "box": [
+       186,
+       44
+      ],
+      "hit": [
+       186.75,
+       44.25
+      ],
+      "hitAtCentre": true,
+      "ok": true
+     },
+     {
+      "name": "Cinematic",
+      "tag": "label",
+      "box": [
+       83,
+       44
+      ],
+      "hit": [
+       82.75,
+       44.25
+      ],
+      "hitAtCentre": true,
+      "ok": true
+     },
+     {
+      "name": "Lite",
+      "tag": "label",
+      "box": [
+       46,
+       44
+      ],
+      "hit": [
+       46.25,
+       44.25
+      ],
+      "hitAtCentre": true,
+      "ok": true
+     },
+     {
+      "name": "Menu",
+      "tag": "button",
+      "box": [
+       44,
+       44
+      ],
+      "hit": [
+       44.25,
+       44.25
+      ],
+      "hitAtCentre": true,
+      "ok": true
+     },
+     {
+      "name": "Educational",
+      "tag": "button",
+      "box": [
+       48,
+       9
+      ],
+      "hit": [
+       0,
+       0
+      ],
+      "hitAtCentre": false,
+      "ok": false
+     },
+     {
+      "name": "AriMap",
+      "tag": "button",
+      "box": [
+       34,
+       12
+      ],
+      "hit": [
+       0,
+       0
+      ],
+      "hitAtCentre": false,
+      "ok": false
+     },
+     {
+      "name": "Armat",
+      "tag": "button",
+      "box": [
+       31,
+       12
+      ],
+      "hit": [
+       0,
+       0
+      ],
+      "hitAtCentre": false,
+      "ok": false
+     },
+     {
+      "name": "Engineering",
+      "tag": "button",
+      "box": [
+       50,
+       9
+      ],
+      "hit": [
+       50,
+       8.25
+      ],
+      "hitAtCentre": true,
+      "ok": false
+     },
+     {
+      "name": "SQLOrbit",
+      "tag": "button",
+      "box": [
+       36,
+       12
+      ],
+      "hit": [
+       36.75,
+       12.25
+      ],
+      "hitAtCentre": true,
+      "ok": false
+     },
+     {
+      "name": "TableRefresh",
+      "tag": "button",
+      "box": [
+       46,
+       12
+      ],
+      "hit": [
+       46.25,
+       12.25
+      ],
+      "hitAtCentre": true,
+      "ok": false
+     },
+     {
+      "name": "Playground",
+      "tag": "button",
+      "box": [
+       48,
+       10
+      ],
+      "hit": [
+       48.5,
+       9.75
+      ],
+      "hitAtCentre": true,
+      "ok": false
+     },
+     {
+      "name": "AZIZ",
+      "tag": "button",
+      "box": [
+       27,
+       12
+      ],
+      "hit": [
+       27.5,
+       12.25
+      ],
+      "hitAtCentre": true,
+      "ok": false
+     },
+     {
+      "name": "Creative Studio",
+      "tag": "button",
+      "box": [
+       69,
+       10
+      ],
+      "hit": [
+       69.5,
+       13
+      ],
+      "hitAtCentre": true,
+      "ok": false
+     },
+     {
+      "name": "Wallpapers",
+      "tag": "button",
+      "box": [
+       43,
+       12
+      ],
+      "hit": [
+       0,
+       0
+      ],
+      "hitAtCentre": false,
+      "ok": false
+     },
+     {
+      "name": "Experience",
+      "tag": "button",
+      "box": [
+       49,
+       10
+      ],
+      "hit": [
+       49,
+       13
+      ],
+      "hitAtCentre": true,
+      "ok": false
+     },
+     {
+      "name": "Koreez",
+      "tag": "button",
+      "box": [
+       32,
+       12
+      ],
+      "hit": [
+       32.25,
+       8
+      ],
+      "hitAtCentre": true,
+      "ok": false
+     },
+     {
+      "name": "Engineering",
+      "tag": "button",
+      "box": [
+       115,
+       44
+      ],
+      "hit": [
+       115.5,
+       44.25
+      ],
+      "hitAtCentre": true,
+      "ok": true
+     },
+     {
+      "name": "Educational",
+      "tag": "button",
+      "box": [
+       115,
+       44
+      ],
+      "hit": [
+       115.75,
+       44.25
+      ],
+      "hitAtCentre": true,
+      "ok": true
+     },
+     {
+      "name": "Playground",
+      "tag": "button",
+      "box": [
+       115,
+       44
+      ],
+      "hit": [
+       115.5,
+       44.25
+      ],
+      "hitAtCentre": true,
+      "ok": true
+     },
+     {
+      "name": "Creative StudioCreative",
+      "tag": "button",
+      "box": [
+       115,
+       44
+      ],
+      "hit": [
+       115.75,
+       44.25
+      ],
+      "hitAtCentre": true,
+      "ok": true
+     },
+     {
+      "name": "Experience",
+      "tag": "button",
+      "box": [
+       115,
+       44
+      ],
+      "hit": [
+       115.5,
+       44.25
+      ],
+      "hitAtCentre": true,
+      "ok": true
+     }
+    ],
+    "dockBox": [
+     82,
+     193,
+     682,
+     245
+    ],
+    "headerBox": [
+     0,
+     0,
+     763,
+     60
+    ],
+    "renderer": "scene"
+   },
+   "stations": [
+    {
+     "id": "engineering",
+     "state": {
+      "url": "/lab-v2?station=engineering",
+      "station": "engineering",
+      "sheet": "Engineering",
+      "project": null,
+      "dock": "block",
+      "hscroll": false,
+      "size": [
+       763,
+       251
+      ]
+     },
+     "focus": "station-engineering-panel-title",
+     "sheet": {
+      "box": [
+       402,
+       62,
+       753,
+       185
+      ],
+      "scrolls": true,
+      "contentHeight": 187,
+      "height": 123,
+      "h2px": 23,
+      "backToLabVisible": false
+     },
+     "labelBox": [
+      211,
+      69,
+      266,
+      77
+     ],
+     "sheetOverDock": 0,
+     "sheetOverHeader": 0,
+     "sheetOverStationLabel": 0,
+     "sheetTargets": [
+      {
+       "name": "Educational",
+       "tag": "button",
+       "box": [
+        53,
+        10
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "AriMap",
+       "tag": "button",
+       "box": [
+        37,
+        13
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Armat",
+       "tag": "button",
+       "box": [
+        34,
+        13
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Engineering",
+       "tag": "button",
+       "box": [
+        54,
+        10
+       ],
+       "hit": [
+        54.5,
+        13.5
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "SQLOrbit",
+       "tag": "button",
+       "box": [
+        40,
+        13
+       ],
+       "hit": [
+        40.25,
+        13.25
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "TableRefresh",
+       "tag": "button",
+       "box": [
+        50,
+        13
+       ],
+       "hit": [
+        50.25,
+        13.25
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "Playground",
+       "tag": "button",
+       "box": [
+        53,
+        10
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "AZIZ",
+       "tag": "button",
+       "box": [
+        29,
+        13
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Creative Studio",
+       "tag": "button",
+       "box": [
+        75,
+        11
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Wallpapers",
+       "tag": "button",
+       "box": [
+        47,
+        13
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Experience",
+       "tag": "button",
+       "box": [
+        53,
+        11
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Koreez",
+       "tag": "button",
+       "box": [
+        35,
+        13
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "SQLOrbit",
+       "tag": "button",
+       "box": [
+        82,
+        44
+       ],
+       "hit": [
+        75.75,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "TableRefresh",
+       "tag": "button",
+       "box": [
+        108,
+        44
+       ],
+       "hit": [
+        108.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Back to LabEsc",
+       "tag": "button",
+       "box": [
+        106,
+        44
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Engineering",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Educational",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.75,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Playground",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Creative StudioCreative",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.75,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Experience",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      }
+     ],
+     "project": {
+      "url": "/lab-v2?station=engineering&project=sqlorbit",
+      "station": "engineering",
+      "sheet": "Engineering",
+      "project": "SQLOrbit",
+      "dock": "block",
+      "hscroll": false,
+      "size": [
+       763,
+       251
+      ]
+     },
+     "projectSheet": {
+      "box": [
+       402,
+       62,
+       753,
+       185
+      ],
+      "scrolls": true,
+      "contentHeight": 233,
+      "height": 123,
+      "h2px": 23,
+      "backToLabVisible": false
+     },
+     "openProject": [
+      102,
+      44
+     ],
+     "back": {
+      "url": "/lab-v2",
+      "station": null,
+      "sheet": null,
+      "project": null,
+      "dock": "block",
+      "hscroll": false,
+      "size": [
+       763,
+       251
+      ]
+     },
+     "focusAfterBack": "dock:engineering"
+    },
+    {
+     "id": "educational",
+     "state": {
+      "url": "/lab-v2?station=educational",
+      "station": "educational",
+      "sheet": "Educational",
+      "project": null,
+      "dock": "block",
+      "hscroll": false,
+      "size": [
+       763,
+       251
+      ]
+     },
+     "focus": "station-educational-panel-title",
+     "sheet": {
+      "box": [
+       10,
+       62,
+       361,
+       185
+      ],
+      "scrolls": true,
+      "contentHeight": 187,
+      "height": 123,
+      "h2px": 23,
+      "backToLabVisible": false
+     },
+     "labelBox": [
+      376,
+      24,
+      428,
+      32
+     ],
+     "sheetOverDock": 0,
+     "sheetOverHeader": 0,
+     "sheetOverStationLabel": 0,
+     "sheetTargets": [
+      {
+       "name": "Educational",
+       "tag": "button",
+       "box": [
+        53,
+        10
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "AriMap",
+       "tag": "button",
+       "box": [
+        37,
+        13
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Armat",
+       "tag": "button",
+       "box": [
+        34,
+        13
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Engineering",
+       "tag": "button",
+       "box": [
+        54,
+        10
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "SQLOrbit",
+       "tag": "button",
+       "box": [
+        40,
+        13
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "TableRefresh",
+       "tag": "button",
+       "box": [
+        50,
+        13
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Playground",
+       "tag": "button",
+       "box": [
+        53,
+        10
+       ],
+       "hit": [
+        52.75,
+        13.5
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "AZIZ",
+       "tag": "button",
+       "box": [
+        29,
+        13
+       ],
+       "hit": [
+        30,
+        13.25
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "Creative Studio",
+       "tag": "button",
+       "box": [
+        75,
+        11
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Wallpapers",
+       "tag": "button",
+       "box": [
+        47,
+        13
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Experience",
+       "tag": "button",
+       "box": [
+        53,
+        11
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Koreez",
+       "tag": "button",
+       "box": [
+        35,
+        13
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "AriMap",
+       "tag": "button",
+       "box": [
+        67,
+        44
+       ],
+       "hit": [
+        60.75,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Armat",
+       "tag": "button",
+       "box": [
+        60,
+        44
+       ],
+       "hit": [
+        60.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Back to LabEsc",
+       "tag": "button",
+       "box": [
+        106,
+        44
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Engineering",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Educational",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.75,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Playground",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Creative StudioCreative",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.75,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Experience",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      }
+     ],
+     "project": {
+      "url": "/lab-v2?station=educational&project=arimap",
+      "station": "educational",
+      "sheet": "Educational",
+      "project": "AriMap",
+      "dock": "block",
+      "hscroll": false,
+      "size": [
+       763,
+       251
+      ]
+     },
+     "projectSheet": {
+      "box": [
+       10,
+       62,
+       361,
+       185
+      ],
+      "scrolls": true,
+      "contentHeight": 233,
+      "height": 123,
+      "h2px": 23,
+      "backToLabVisible": false
+     },
+     "openProject": [
+      102,
+      44
+     ],
+     "back": {
+      "url": "/lab-v2",
+      "station": null,
+      "sheet": null,
+      "project": null,
+      "dock": "block",
+      "hscroll": false,
+      "size": [
+       763,
+       251
+      ]
+     },
+     "focusAfterBack": "dock:educational"
+    },
+    {
+     "id": "playground",
+     "state": {
+      "url": "/lab-v2?station=playground",
+      "station": "playground",
+      "sheet": "Playground",
+      "project": null,
+      "dock": "block",
+      "hscroll": false,
+      "size": [
+       763,
+       251
+      ]
+     },
+     "focus": "station-playground-panel-title",
+     "sheet": {
+      "box": [
+       10,
+       62,
+       361,
+       185
+      ],
+      "scrolls": true,
+      "contentHeight": 187,
+      "height": 123,
+      "h2px": 23,
+      "backToLabVisible": false
+     },
+     "labelBox": [
+      600,
+      64,
+      653,
+      73
+     ],
+     "sheetOverDock": 0,
+     "sheetOverHeader": 0,
+     "sheetOverStationLabel": 0,
+     "sheetTargets": [
+      {
+       "name": "Educational",
+       "tag": "button",
+       "box": [
+        53,
+        10
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "AriMap",
+       "tag": "button",
+       "box": [
+        37,
+        13
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Armat",
+       "tag": "button",
+       "box": [
+        34,
+        13
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Engineering",
+       "tag": "button",
+       "box": [
+        54,
+        10
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "SQLOrbit",
+       "tag": "button",
+       "box": [
+        40,
+        13
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "TableRefresh",
+       "tag": "button",
+       "box": [
+        50,
+        13
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Playground",
+       "tag": "button",
+       "box": [
+        53,
+        11
+       ],
+       "hit": [
+        53.75,
+        13.75
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "AZIZ",
+       "tag": "button",
+       "box": [
+        30,
+        13
+       ],
+       "hit": [
+        30.25,
+        13
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "Creative Studio",
+       "tag": "button",
+       "box": [
+        75,
+        11
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Wallpapers",
+       "tag": "button",
+       "box": [
+        47,
+        13
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Experience",
+       "tag": "button",
+       "box": [
+        53,
+        11
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Koreez",
+       "tag": "button",
+       "box": [
+        35,
+        13
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "AZIZ",
+       "tag": "button",
+       "box": [
+        47,
+        44
+       ],
+       "hit": [
+        47.25,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Back to LabEsc",
+       "tag": "button",
+       "box": [
+        106,
+        44
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Engineering",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Educational",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.75,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Playground",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Creative StudioCreative",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.75,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Experience",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      }
+     ],
+     "project": {
+      "url": "/lab-v2?station=playground&project=aziz",
+      "station": "playground",
+      "sheet": "Playground",
+      "project": "AZIZ",
+      "dock": "block",
+      "hscroll": false,
+      "size": [
+       763,
+       251
+      ]
+     },
+     "projectSheet": {
+      "box": [
+       10,
+       62,
+       361,
+       185
+      ],
+      "scrolls": true,
+      "contentHeight": 253,
+      "height": 123,
+      "h2px": 23,
+      "backToLabVisible": false
+     },
+     "openProject": [
+      102,
+      44
+     ],
+     "back": {
+      "url": "/lab-v2",
+      "station": null,
+      "sheet": null,
+      "project": null,
+      "dock": "block",
+      "hscroll": false,
+      "size": [
+       763,
+       251
+      ]
+     },
+     "focusAfterBack": "dock:playground"
+    },
+    {
+     "id": "creative",
+     "state": {
+      "url": "/lab-v2?station=creative",
+      "station": "creative",
+      "sheet": "Creative Studio",
+      "project": null,
+      "dock": "block",
+      "hscroll": false,
+      "size": [
+       763,
+       251
+      ]
+     },
+     "focus": "station-creative-panel-title",
+     "sheet": {
+      "box": [
+       402,
+       62,
+       753,
+       185
+      ],
+      "scrolls": true,
+      "contentHeight": 187,
+      "height": 123,
+      "h2px": 23,
+      "backToLabVisible": false
+     },
+     "labelBox": [
+      202,
+      184,
+      277,
+      193
+     ],
+     "sheetOverDock": 0,
+     "sheetOverHeader": 0,
+     "sheetOverStationLabel": 0,
+     "sheetTargets": [
+      {
+       "name": "Educational",
+       "tag": "button",
+       "box": [
+        53,
+        10
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "AriMap",
+       "tag": "button",
+       "box": [
+        37,
+        13
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Armat",
+       "tag": "button",
+       "box": [
+        34,
+        13
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Engineering",
+       "tag": "button",
+       "box": [
+        54,
+        10
+       ],
+       "hit": [
+        54.5,
+        7.75
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "SQLOrbit",
+       "tag": "button",
+       "box": [
+        40,
+        13
+       ],
+       "hit": [
+        40.25,
+        13.25
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "TableRefresh",
+       "tag": "button",
+       "box": [
+        50,
+        13
+       ],
+       "hit": [
+        50.25,
+        13.25
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "Playground",
+       "tag": "button",
+       "box": [
+        53,
+        10
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "AZIZ",
+       "tag": "button",
+       "box": [
+        29,
+        13
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Creative Studio",
+       "tag": "button",
+       "box": [
+        75,
+        11
+       ],
+       "hit": [
+        75.75,
+        12.5
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "Wallpapers",
+       "tag": "button",
+       "box": [
+        47,
+        13
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Experience",
+       "tag": "button",
+       "box": [
+        53,
+        11
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Koreez",
+       "tag": "button",
+       "box": [
+        35,
+        13
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Wallpapers",
+       "tag": "button",
+       "box": [
+        95,
+        44
+       ],
+       "hit": [
+        95.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Back to LabEsc",
+       "tag": "button",
+       "box": [
+        106,
+        44
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Engineering",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Educational",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.75,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Playground",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Creative StudioCreative",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.75,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Experience",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      }
+     ],
+     "project": {
+      "url": "/lab-v2?station=creative&project=wallpapers",
+      "station": "creative",
+      "sheet": "Creative Studio",
+      "project": "Wallpapers",
+      "dock": "block",
+      "hscroll": false,
+      "size": [
+       763,
+       251
+      ]
+     },
+     "projectSheet": {
+      "box": [
+       402,
+       62,
+       753,
+       185
+      ],
+      "scrolls": true,
+      "contentHeight": 253,
+      "height": 123,
+      "h2px": 23,
+      "backToLabVisible": false
+     },
+     "openProject": [
+      102,
+      44
+     ],
+     "back": {
+      "url": "/lab-v2",
+      "station": null,
+      "sheet": null,
+      "project": null,
+      "dock": "block",
+      "hscroll": false,
+      "size": [
+       763,
+       251
+      ]
+     },
+     "focusAfterBack": "dock:creative"
+    },
+    {
+     "id": "experience",
+     "state": {
+      "url": "/lab-v2?station=experience",
+      "station": "experience",
+      "sheet": "Experience",
+      "project": null,
+      "dock": "block",
+      "hscroll": false,
+      "size": [
+       763,
+       251
+      ]
+     },
+     "focus": "station-experience-panel-title",
+     "sheet": {
+      "box": [
+       10,
+       62,
+       361,
+       185
+      ],
+      "scrolls": true,
+      "contentHeight": 187,
+      "height": 123,
+      "h2px": 23,
+      "backToLabVisible": false
+     },
+     "labelBox": [
+      574,
+      173,
+      624,
+      182
+     ],
+     "sheetOverDock": 0,
+     "sheetOverHeader": 0,
+     "sheetOverStationLabel": 0,
+     "sheetTargets": [
+      {
+       "name": "Educational",
+       "tag": "button",
+       "box": [
+        50,
+        9
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "AriMap",
+       "tag": "button",
+       "box": [
+        35,
+        12
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Armat",
+       "tag": "button",
+       "box": [
+        32,
+        12
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Engineering",
+       "tag": "button",
+       "box": [
+        51,
+        10
+       ],
+       "hit": [
+        51.5,
+        1.5
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "SQLOrbit",
+       "tag": "button",
+       "box": [
+        38,
+        12
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "TableRefresh",
+       "tag": "button",
+       "box": [
+        47,
+        12
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Playground",
+       "tag": "button",
+       "box": [
+        50,
+        10
+       ],
+       "hit": [
+        49.75,
+        8
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "AZIZ",
+       "tag": "button",
+       "box": [
+        28,
+        12
+       ],
+       "hit": [
+        28,
+        12.75
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "Creative Studio",
+       "tag": "button",
+       "box": [
+        71,
+        10
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Wallpapers",
+       "tag": "button",
+       "box": [
+        45,
+        12
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Experience",
+       "tag": "button",
+       "box": [
+        50,
+        10
+       ],
+       "hit": [
+        50.5,
+        13.25
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "Koreez",
+       "tag": "button",
+       "box": [
+        33,
+        12
+       ],
+       "hit": [
+        33.25,
+        6.5
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "Koreez",
+       "tag": "button",
+       "box": [
+        63,
+        44
+       ],
+       "hit": [
+        63.25,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Back to LabEsc",
+       "tag": "button",
+       "box": [
+        106,
+        44
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Engineering",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Educational",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.75,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Playground",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Creative StudioCreative",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.75,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Experience",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      }
+     ],
+     "project": {
+      "url": "/lab-v2?station=experience&project=koreez",
+      "station": "experience",
+      "sheet": "Experience",
+      "project": "Koreez",
+      "dock": "block",
+      "hscroll": false,
+      "size": [
+       763,
+       251
+      ]
+     },
+     "projectSheet": {
+      "box": [
+       10,
+       62,
+       361,
+       185
+      ],
+      "scrolls": true,
+      "contentHeight": 253,
+      "height": 123,
+      "h2px": 23,
+      "backToLabVisible": false
+     },
+     "openProject": [
+      102,
+      44
+     ],
+     "back": {
+      "url": "/lab-v2",
+      "station": null,
+      "sheet": null,
+      "project": null,
+      "dock": "block",
+      "hscroll": false,
+      "size": [
+       763,
+       251
+      ]
+     },
+     "focusAfterBack": "dock:experience"
+    }
+   ],
+   "historyBack": {
+    "url": "/lab-v2",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     763,
+     251
+    ]
+   },
+   "historyForward": {
+    "url": "/lab-v2?station=playground",
+    "station": "playground",
+    "sheet": "Playground",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     763,
+     251
+    ]
+   }
+  },
+  {
+   "size": "device",
+   "mode": "lite",
+   "rest": {
+    "url": "/lab-v2?render=lite",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     763,
+     251
+    ],
+    "targets": [
+     {
+      "name": "Arsen Manukyan — ArsSoftLab home",
+      "tag": "a",
+      "box": [
+       186,
+       44
+      ],
+      "hit": [
+       186.75,
+       44.25
+      ],
+      "hitAtCentre": true,
+      "ok": true
+     },
+     {
+      "name": "Cinematic",
+      "tag": "label",
+      "box": [
+       83,
+       44
+      ],
+      "hit": [
+       82.75,
+       44.25
+      ],
+      "hitAtCentre": true,
+      "ok": true
+     },
+     {
+      "name": "Lite",
+      "tag": "label",
+      "box": [
+       46,
+       44
+      ],
+      "hit": [
+       46.25,
+       44.25
+      ],
+      "hitAtCentre": true,
+      "ok": true
+     },
+     {
+      "name": "Menu",
+      "tag": "button",
+      "box": [
+       44,
+       44
+      ],
+      "hit": [
+       44.25,
+       44.25
+      ],
+      "hitAtCentre": true,
+      "ok": true
+     },
+     {
+      "name": "Educational",
+      "tag": "button",
+      "box": [
+       48,
+       9
+      ],
+      "hit": [
+       0,
+       0
+      ],
+      "hitAtCentre": false,
+      "ok": false
+     },
+     {
+      "name": "AriMap",
+      "tag": "button",
+      "box": [
+       34,
+       12
+      ],
+      "hit": [
+       0,
+       0
+      ],
+      "hitAtCentre": false,
+      "ok": false
+     },
+     {
+      "name": "Armat",
+      "tag": "button",
+      "box": [
+       31,
+       12
+      ],
+      "hit": [
+       0,
+       0
+      ],
+      "hitAtCentre": false,
+      "ok": false
+     },
+     {
+      "name": "Engineering",
+      "tag": "button",
+      "box": [
+       50,
+       9
+      ],
+      "hit": [
+       50,
+       8.5
+      ],
+      "hitAtCentre": true,
+      "ok": false
+     },
+     {
+      "name": "SQLOrbit",
+      "tag": "button",
+      "box": [
+       36,
+       12
+      ],
+      "hit": [
+       36.75,
+       12
+      ],
+      "hitAtCentre": true,
+      "ok": false
+     },
+     {
+      "name": "TableRefresh",
+      "tag": "button",
+      "box": [
+       46,
+       12
+      ],
+      "hit": [
+       46.25,
+       12
+      ],
+      "hitAtCentre": true,
+      "ok": false
+     },
+     {
+      "name": "Playground",
+      "tag": "button",
+      "box": [
+       48,
+       10
+      ],
+      "hit": [
+       48.5,
+       10
+      ],
+      "hitAtCentre": true,
+      "ok": false
+     },
+     {
+      "name": "AZIZ",
+      "tag": "button",
+      "box": [
+       27,
+       12
+      ],
+      "hit": [
+       27.5,
+       12
+      ],
+      "hitAtCentre": true,
+      "ok": false
+     },
+     {
+      "name": "Creative Studio",
+      "tag": "button",
+      "box": [
+       69,
+       10
+      ],
+      "hit": [
+       69.5,
+       13
+      ],
+      "hitAtCentre": true,
+      "ok": false
+     },
+     {
+      "name": "Wallpapers",
+      "tag": "button",
+      "box": [
+       43,
+       12
+      ],
+      "hit": [
+       0,
+       0
+      ],
+      "hitAtCentre": false,
+      "ok": false
+     },
+     {
+      "name": "Experience",
+      "tag": "button",
+      "box": [
+       49,
+       10
+      ],
+      "hit": [
+       49,
+       13
+      ],
+      "hitAtCentre": true,
+      "ok": false
+     },
+     {
+      "name": "Koreez",
+      "tag": "button",
+      "box": [
+       32,
+       12
+      ],
+      "hit": [
+       32.25,
+       8.25
+      ],
+      "hitAtCentre": true,
+      "ok": false
+     },
+     {
+      "name": "Engineering",
+      "tag": "button",
+      "box": [
+       115,
+       44
+      ],
+      "hit": [
+       115.5,
+       44.25
+      ],
+      "hitAtCentre": true,
+      "ok": true
+     },
+     {
+      "name": "Educational",
+      "tag": "button",
+      "box": [
+       115,
+       44
+      ],
+      "hit": [
+       115.75,
+       44.25
+      ],
+      "hitAtCentre": true,
+      "ok": true
+     },
+     {
+      "name": "Playground",
+      "tag": "button",
+      "box": [
+       115,
+       44
+      ],
+      "hit": [
+       115.5,
+       44.25
+      ],
+      "hitAtCentre": true,
+      "ok": true
+     },
+     {
+      "name": "Creative StudioCreative",
+      "tag": "button",
+      "box": [
+       115,
+       44
+      ],
+      "hit": [
+       115.75,
+       44.25
+      ],
+      "hitAtCentre": true,
+      "ok": true
+     },
+     {
+      "name": "Experience",
+      "tag": "button",
+      "box": [
+       115,
+       44
+      ],
+      "hit": [
+       115.5,
+       44.25
+      ],
+      "hitAtCentre": true,
+      "ok": true
+     }
+    ],
+    "dockBox": [
+     82,
+     193,
+     682,
+     245
+    ],
+    "headerBox": [
+     0,
+     0,
+     763,
+     60
+    ],
+    "renderer": "scene"
+   },
+   "stations": [
+    {
+     "id": "engineering",
+     "state": {
+      "url": "/lab-v2?station=engineering&render=lite",
+      "station": "engineering",
+      "sheet": "Engineering",
+      "project": null,
+      "dock": "block",
+      "hscroll": false,
+      "size": [
+       763,
+       251
+      ]
+     },
+     "focus": "station-engineering-panel-title",
+     "sheet": {
+      "box": [
+       402,
+       62,
+       753,
+       185
+      ],
+      "scrolls": true,
+      "contentHeight": 187,
+      "height": 123,
+      "h2px": 23,
+      "backToLabVisible": false
+     },
+     "labelBox": [
+      194,
+      60,
+      244,
+      67
+     ],
+     "sheetOverDock": 0,
+     "sheetOverHeader": 0,
+     "sheetOverStationLabel": 0,
+     "sheetTargets": [
+      {
+       "name": "Educational",
+       "tag": "button",
+       "box": [
+        48,
+        9
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "AriMap",
+       "tag": "button",
+       "box": [
+        34,
+        12
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Armat",
+       "tag": "button",
+       "box": [
+        31,
+        12
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Engineering",
+       "tag": "button",
+       "box": [
+        50,
+        9
+       ],
+       "hit": [
+        50,
+        8.5
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "SQLOrbit",
+       "tag": "button",
+       "box": [
+        36,
+        12
+       ],
+       "hit": [
+        36.75,
+        12
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "TableRefresh",
+       "tag": "button",
+       "box": [
+        46,
+        12
+       ],
+       "hit": [
+        46.25,
+        12
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "Playground",
+       "tag": "button",
+       "box": [
+        48,
+        10
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "AZIZ",
+       "tag": "button",
+       "box": [
+        27,
+        12
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Creative Studio",
+       "tag": "button",
+       "box": [
+        69,
+        10
+       ],
+       "hit": [
+        69.5,
+        13
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "Wallpapers",
+       "tag": "button",
+       "box": [
+        43,
+        12
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Experience",
+       "tag": "button",
+       "box": [
+        49,
+        10
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Koreez",
+       "tag": "button",
+       "box": [
+        32,
+        12
+       ],
+       "hit": [
+        32.25,
+        7.5
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "SQLOrbit",
+       "tag": "button",
+       "box": [
+        82,
+        44
+       ],
+       "hit": [
+        75.75,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "TableRefresh",
+       "tag": "button",
+       "box": [
+        108,
+        44
+       ],
+       "hit": [
+        108.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Back to LabEsc",
+       "tag": "button",
+       "box": [
+        106,
+        44
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Engineering",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Educational",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.75,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Playground",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Creative StudioCreative",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.75,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Experience",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      }
+     ],
+     "project": {
+      "url": "/lab-v2?station=engineering&project=sqlorbit&render=lite",
+      "station": "engineering",
+      "sheet": "Engineering",
+      "project": "SQLOrbit",
+      "dock": "block",
+      "hscroll": false,
+      "size": [
+       763,
+       251
+      ]
+     },
+     "projectSheet": {
+      "box": [
+       402,
+       62,
+       753,
+       185
+      ],
+      "scrolls": true,
+      "contentHeight": 233,
+      "height": 123,
+      "h2px": 23,
+      "backToLabVisible": false
+     },
+     "openProject": [
+      102,
+      44
+     ],
+     "back": {
+      "url": "/lab-v2?render=lite",
+      "station": null,
+      "sheet": null,
+      "project": null,
+      "dock": "block",
+      "hscroll": false,
+      "size": [
+       763,
+       251
+      ]
+     },
+     "focusAfterBack": "dock:engineering"
+    },
+    {
+     "id": "educational",
+     "state": {
+      "url": "/lab-v2?station=educational&render=lite",
+      "station": "educational",
+      "sheet": "Educational",
+      "project": null,
+      "dock": "block",
+      "hscroll": false,
+      "size": [
+       763,
+       251
+      ]
+     },
+     "focus": "station-educational-panel-title",
+     "sheet": {
+      "box": [
+       10,
+       62,
+       361,
+       185
+      ],
+      "scrolls": true,
+      "contentHeight": 187,
+      "height": 123,
+      "h2px": 23,
+      "backToLabVisible": false
+     },
+     "labelBox": [
+      377,
+      15,
+      425,
+      22
+     ],
+     "sheetOverDock": 0,
+     "sheetOverHeader": 0,
+     "sheetOverStationLabel": 0,
+     "sheetTargets": [
+      {
+       "name": "Educational",
+       "tag": "button",
+       "box": [
+        48,
+        9
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "AriMap",
+       "tag": "button",
+       "box": [
+        34,
+        12
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Armat",
+       "tag": "button",
+       "box": [
+        31,
+        12
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Engineering",
+       "tag": "button",
+       "box": [
+        50,
+        9
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "SQLOrbit",
+       "tag": "button",
+       "box": [
+        36,
+        12
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "TableRefresh",
+       "tag": "button",
+       "box": [
+        46,
+        12
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Playground",
+       "tag": "button",
+       "box": [
+        48,
+        10
+       ],
+       "hit": [
+        48.5,
+        10
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "AZIZ",
+       "tag": "button",
+       "box": [
+        27,
+        12
+       ],
+       "hit": [
+        27.5,
+        12
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "Creative Studio",
+       "tag": "button",
+       "box": [
+        69,
+        10
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Wallpapers",
+       "tag": "button",
+       "box": [
+        43,
+        12
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Experience",
+       "tag": "button",
+       "box": [
+        49,
+        10
+       ],
+       "hit": [
+        49,
+        13
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "Koreez",
+       "tag": "button",
+       "box": [
+        32,
+        12
+       ],
+       "hit": [
+        32.25,
+        8.25
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "AriMap",
+       "tag": "button",
+       "box": [
+        67,
+        44
+       ],
+       "hit": [
+        60.75,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Armat",
+       "tag": "button",
+       "box": [
+        60,
+        44
+       ],
+       "hit": [
+        60.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Back to LabEsc",
+       "tag": "button",
+       "box": [
+        106,
+        44
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Engineering",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Educational",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.75,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Playground",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Creative StudioCreative",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.75,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Experience",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      }
+     ],
+     "project": {
+      "url": "/lab-v2?station=educational&project=arimap&render=lite",
+      "station": "educational",
+      "sheet": "Educational",
+      "project": "AriMap",
+      "dock": "block",
+      "hscroll": false,
+      "size": [
+       763,
+       251
+      ]
+     },
+     "projectSheet": {
+      "box": [
+       10,
+       62,
+       361,
+       185
+      ],
+      "scrolls": true,
+      "contentHeight": 233,
+      "height": 123,
+      "h2px": 23,
+      "backToLabVisible": false
+     },
+     "openProject": [
+      102,
+      44
+     ],
+     "back": {
+      "url": "/lab-v2?render=lite",
+      "station": null,
+      "sheet": null,
+      "project": null,
+      "dock": "block",
+      "hscroll": false,
+      "size": [
+       763,
+       251
+      ]
+     },
+     "focusAfterBack": "dock:educational"
+    },
+    {
+     "id": "playground",
+     "state": {
+      "url": "/lab-v2?station=playground&render=lite",
+      "station": "playground",
+      "sheet": "Playground",
+      "project": null,
+      "dock": "block",
+      "hscroll": false,
+      "size": [
+       763,
+       251
+      ]
+     },
+     "focus": "station-playground-panel-title",
+     "sheet": {
+      "box": [
+       10,
+       62,
+       361,
+       185
+      ],
+      "scrolls": true,
+      "contentHeight": 187,
+      "height": 123,
+      "h2px": 23,
+      "backToLabVisible": false
+     },
+     "labelBox": [
+      588,
+      61,
+      636,
+      69
+     ],
+     "sheetOverDock": 0,
+     "sheetOverHeader": 0,
+     "sheetOverStationLabel": 0,
+     "sheetTargets": [
+      {
+       "name": "Educational",
+       "tag": "button",
+       "box": [
+        48,
+        9
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "AriMap",
+       "tag": "button",
+       "box": [
+        34,
+        12
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Armat",
+       "tag": "button",
+       "box": [
+        31,
+        12
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Engineering",
+       "tag": "button",
+       "box": [
+        50,
+        9
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "SQLOrbit",
+       "tag": "button",
+       "box": [
+        36,
+        12
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "TableRefresh",
+       "tag": "button",
+       "box": [
+        46,
+        12
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Playground",
+       "tag": "button",
+       "box": [
+        48,
+        10
+       ],
+       "hit": [
+        48.5,
+        10
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "AZIZ",
+       "tag": "button",
+       "box": [
+        27,
+        12
+       ],
+       "hit": [
+        27.5,
+        12
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "Creative Studio",
+       "tag": "button",
+       "box": [
+        69,
+        10
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Wallpapers",
+       "tag": "button",
+       "box": [
+        43,
+        12
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Experience",
+       "tag": "button",
+       "box": [
+        49,
+        10
+       ],
+       "hit": [
+        49,
+        13
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "Koreez",
+       "tag": "button",
+       "box": [
+        32,
+        12
+       ],
+       "hit": [
+        32.25,
+        8.25
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "AZIZ",
+       "tag": "button",
+       "box": [
+        47,
+        44
+       ],
+       "hit": [
+        47.25,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Back to LabEsc",
+       "tag": "button",
+       "box": [
+        106,
+        44
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Engineering",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Educational",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.75,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Playground",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Creative StudioCreative",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.75,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Experience",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      }
+     ],
+     "project": {
+      "url": "/lab-v2?station=playground&project=aziz&render=lite",
+      "station": "playground",
+      "sheet": "Playground",
+      "project": "AZIZ",
+      "dock": "block",
+      "hscroll": false,
+      "size": [
+       763,
+       251
+      ]
+     },
+     "projectSheet": {
+      "box": [
+       10,
+       62,
+       361,
+       185
+      ],
+      "scrolls": true,
+      "contentHeight": 253,
+      "height": 123,
+      "h2px": 23,
+      "backToLabVisible": false
+     },
+     "openProject": [
+      102,
+      44
+     ],
+     "back": {
+      "url": "/lab-v2?render=lite",
+      "station": null,
+      "sheet": null,
+      "project": null,
+      "dock": "block",
+      "hscroll": false,
+      "size": [
+       763,
+       251
+      ]
+     },
+     "focusAfterBack": "dock:playground"
+    },
+    {
+     "id": "creative",
+     "state": {
+      "url": "/lab-v2?station=creative&render=lite",
+      "station": "creative",
+      "sheet": "Creative Studio",
+      "project": null,
+      "dock": "block",
+      "hscroll": false,
+      "size": [
+       763,
+       251
+      ]
+     },
+     "focus": "station-creative-panel-title",
+     "sheet": {
+      "box": [
+       402,
+       62,
+       753,
+       185
+      ],
+      "scrolls": true,
+      "contentHeight": 187,
+      "height": 123,
+      "h2px": 23,
+      "backToLabVisible": false
+     },
+     "labelBox": [
+      185,
+      175,
+      254,
+      183
+     ],
+     "sheetOverDock": 0,
+     "sheetOverHeader": 0,
+     "sheetOverStationLabel": 0,
+     "sheetTargets": [
+      {
+       "name": "Educational",
+       "tag": "button",
+       "box": [
+        48,
+        9
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "AriMap",
+       "tag": "button",
+       "box": [
+        34,
+        12
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Armat",
+       "tag": "button",
+       "box": [
+        31,
+        12
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Engineering",
+       "tag": "button",
+       "box": [
+        50,
+        9
+       ],
+       "hit": [
+        50,
+        8.5
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "SQLOrbit",
+       "tag": "button",
+       "box": [
+        36,
+        12
+       ],
+       "hit": [
+        36.75,
+        12
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "TableRefresh",
+       "tag": "button",
+       "box": [
+        46,
+        12
+       ],
+       "hit": [
+        46.25,
+        12
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "Playground",
+       "tag": "button",
+       "box": [
+        48,
+        10
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "AZIZ",
+       "tag": "button",
+       "box": [
+        27,
+        12
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Creative Studio",
+       "tag": "button",
+       "box": [
+        69,
+        10
+       ],
+       "hit": [
+        69.5,
+        13
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "Wallpapers",
+       "tag": "button",
+       "box": [
+        43,
+        12
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Experience",
+       "tag": "button",
+       "box": [
+        49,
+        10
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Koreez",
+       "tag": "button",
+       "box": [
+        32,
+        12
+       ],
+       "hit": [
+        32.25,
+        7.5
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "Wallpapers",
+       "tag": "button",
+       "box": [
+        95,
+        44
+       ],
+       "hit": [
+        95.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Back to LabEsc",
+       "tag": "button",
+       "box": [
+        106,
+        44
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Engineering",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Educational",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.75,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Playground",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Creative StudioCreative",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.75,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Experience",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      }
+     ],
+     "project": {
+      "url": "/lab-v2?station=creative&project=wallpapers&render=lite",
+      "station": "creative",
+      "sheet": "Creative Studio",
+      "project": "Wallpapers",
+      "dock": "block",
+      "hscroll": false,
+      "size": [
+       763,
+       251
+      ]
+     },
+     "projectSheet": {
+      "box": [
+       402,
+       62,
+       753,
+       185
+      ],
+      "scrolls": true,
+      "contentHeight": 253,
+      "height": 123,
+      "h2px": 23,
+      "backToLabVisible": false
+     },
+     "openProject": [
+      102,
+      44
+     ],
+     "back": {
+      "url": "/lab-v2?render=lite",
+      "station": null,
+      "sheet": null,
+      "project": null,
+      "dock": "block",
+      "hscroll": false,
+      "size": [
+       763,
+       251
+      ]
+     },
+     "focusAfterBack": "dock:creative"
+    },
+    {
+     "id": "experience",
+     "state": {
+      "url": "/lab-v2?station=experience&render=lite",
+      "station": "experience",
+      "sheet": "Experience",
+      "project": null,
+      "dock": "block",
+      "hscroll": false,
+      "size": [
+       763,
+       251
+      ]
+     },
+     "focus": "station-experience-panel-title",
+     "sheet": {
+      "box": [
+       10,
+       62,
+       361,
+       185
+      ],
+      "scrolls": true,
+      "contentHeight": 187,
+      "height": 123,
+      "h2px": 23,
+      "backToLabVisible": false
+     },
+     "labelBox": [
+      580,
+      172,
+      628,
+      180
+     ],
+     "sheetOverDock": 0,
+     "sheetOverHeader": 0,
+     "sheetOverStationLabel": 0,
+     "sheetTargets": [
+      {
+       "name": "Educational",
+       "tag": "button",
+       "box": [
+        48,
+        9
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "AriMap",
+       "tag": "button",
+       "box": [
+        34,
+        12
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Armat",
+       "tag": "button",
+       "box": [
+        31,
+        12
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Engineering",
+       "tag": "button",
+       "box": [
+        50,
+        9
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "SQLOrbit",
+       "tag": "button",
+       "box": [
+        36,
+        12
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "TableRefresh",
+       "tag": "button",
+       "box": [
+        46,
+        12
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Playground",
+       "tag": "button",
+       "box": [
+        48,
+        10
+       ],
+       "hit": [
+        48.5,
+        10
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "AZIZ",
+       "tag": "button",
+       "box": [
+        27,
+        12
+       ],
+       "hit": [
+        27.5,
+        12
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "Creative Studio",
+       "tag": "button",
+       "box": [
+        69,
+        10
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Wallpapers",
+       "tag": "button",
+       "box": [
+        43,
+        12
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Experience",
+       "tag": "button",
+       "box": [
+        49,
+        10
+       ],
+       "hit": [
+        49,
+        13
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "Koreez",
+       "tag": "button",
+       "box": [
+        32,
+        12
+       ],
+       "hit": [
+        32.25,
+        8.25
+       ],
+       "hitAtCentre": true,
+       "ok": false
+      },
+      {
+       "name": "Koreez",
+       "tag": "button",
+       "box": [
+        63,
+        44
+       ],
+       "hit": [
+        63.25,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Back to LabEsc",
+       "tag": "button",
+       "box": [
+        106,
+        44
+       ],
+       "hit": [
+        0,
+        0
+       ],
+       "hitAtCentre": false,
+       "ok": false
+      },
+      {
+       "name": "Engineering",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Educational",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.75,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Playground",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Creative StudioCreative",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.75,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      },
+      {
+       "name": "Experience",
+       "tag": "button",
+       "box": [
+        115,
+        44
+       ],
+       "hit": [
+        115.5,
+        44.25
+       ],
+       "hitAtCentre": true,
+       "ok": true
+      }
+     ],
+     "project": {
+      "url": "/lab-v2?station=experience&project=koreez&render=lite",
+      "station": "experience",
+      "sheet": "Experience",
+      "project": "Koreez",
+      "dock": "block",
+      "hscroll": false,
+      "size": [
+       763,
+       251
+      ]
+     },
+     "projectSheet": {
+      "box": [
+       10,
+       62,
+       361,
+       185
+      ],
+      "scrolls": true,
+      "contentHeight": 253,
+      "height": 123,
+      "h2px": 23,
+      "backToLabVisible": false
+     },
+     "openProject": [
+      102,
+      44
+     ],
+     "back": {
+      "url": "/lab-v2?render=lite",
+      "station": null,
+      "sheet": null,
+      "project": null,
+      "dock": "block",
+      "hscroll": false,
+      "size": [
+       763,
+       251
+      ]
+     },
+     "focusAfterBack": "dock:experience"
+    }
+   ],
+   "historyBack": {
+    "url": "/lab-v2?render=lite",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     763,
+     251
+    ]
+   },
+   "historyForward": {
+    "url": "/lab-v2?station=playground&render=lite",
+    "station": "playground",
+    "sheet": "Playground",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     763,
+     251
+    ]
+   }
+  }
+ ],
+ "errors": []
+}

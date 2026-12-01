@@ -1,0 +1,707 @@
+{
+ "plan": "visual",
+ "method": "see header",
+ "comparisons": {
+  "baseline-repeat": {
+   "rest": {
+    "dock": {
+     "px": 87040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "button": {
+     "px": 14112,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "header": {
+     "px": 86400,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "all": {
+     "px": 995040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    }
+   },
+   "engineering": {
+    "sheet": {
+     "px": 263840,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "dock": {
+     "px": 87040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "button": {
+     "px": 14112,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "header": {
+     "px": 86400,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "all": {
+     "px": 995040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    }
+   },
+   "engineering-project": {
+    "sheet": {
+     "px": 394400,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "dock": {
+     "px": 87040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "button": {
+     "px": 14112,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "header": {
+     "px": 86400,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "all": {
+     "px": 995040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    }
+   },
+   "menu": {
+    "dock": {
+     "px": 87040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "button": {
+     "px": 14112,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "header": {
+     "px": 86400,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "menu": {
+     "px": 250640,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "all": {
+     "px": 995040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    }
+   }
+  },
+  "A-iconLayer": {
+   "rest": {
+    "dock": {
+     "px": 87040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "button": {
+     "px": 14112,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "header": {
+     "px": 86400,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "all": {
+     "px": 995040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    }
+   },
+   "engineering": {
+    "sheet": {
+     "px": 263840,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "dock": {
+     "px": 87040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "button": {
+     "px": 14112,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "header": {
+     "px": 86400,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "all": {
+     "px": 995040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    }
+   },
+   "engineering-project": {
+    "sheet": {
+     "px": 394400,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "dock": {
+     "px": 87040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "button": {
+     "px": 14112,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "header": {
+     "px": 86400,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "all": {
+     "px": 995040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    }
+   },
+   "menu": {
+    "dock": {
+     "px": 87040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "button": {
+     "px": 14112,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "header": {
+     "px": 86400,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "menu": {
+     "px": 250640,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "all": {
+     "px": 995040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    }
+   }
+  },
+  "A2-iconLayerTransform": {
+   "rest": {
+    "dock": {
+     "px": 87040,
+     "over8": 2921,
+     "over24": 1368,
+     "meanDelta": 1.33,
+     "maxDelta": 106
+    },
+    "button": {
+     "px": 14112,
+     "over8": 388,
+     "over24": 200,
+     "meanDelta": 1.18,
+     "maxDelta": 100
+    },
+    "header": {
+     "px": 86400,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "all": {
+     "px": 995040,
+     "over8": 2921,
+     "over24": 1368,
+     "meanDelta": 0.12,
+     "maxDelta": 106
+    }
+   },
+   "engineering": {
+    "sheet": {
+     "px": 263840,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "dock": {
+     "px": 87040,
+     "over8": 3124,
+     "over24": 1401,
+     "meanDelta": 1.42,
+     "maxDelta": 144
+    },
+    "button": {
+     "px": 14112,
+     "over8": 548,
+     "over24": 228,
+     "meanDelta": 1.68,
+     "maxDelta": 144
+    },
+    "header": {
+     "px": 86400,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "all": {
+     "px": 995040,
+     "over8": 3124,
+     "over24": 1401,
+     "meanDelta": 0.12,
+     "maxDelta": 144
+    }
+   },
+   "engineering-project": {
+    "sheet": {
+     "px": 394400,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "dock": {
+     "px": 87040,
+     "over8": 3117,
+     "over24": 1404,
+     "meanDelta": 1.43,
+     "maxDelta": 144
+    },
+    "button": {
+     "px": 14112,
+     "over8": 544,
+     "over24": 228,
+     "meanDelta": 1.68,
+     "maxDelta": 144
+    },
+    "header": {
+     "px": 86400,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "all": {
+     "px": 995040,
+     "over8": 3117,
+     "over24": 1404,
+     "meanDelta": 0.12,
+     "maxDelta": 144
+    }
+   },
+   "menu": {
+    "dock": {
+     "px": 87040,
+     "over8": 2921,
+     "over24": 1368,
+     "meanDelta": 1.33,
+     "maxDelta": 106
+    },
+    "button": {
+     "px": 14112,
+     "over8": 388,
+     "over24": 200,
+     "meanDelta": 1.18,
+     "maxDelta": 100
+    },
+    "header": {
+     "px": 86400,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "menu": {
+     "px": 250640,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "all": {
+     "px": 995040,
+     "over8": 2921,
+     "over24": 1368,
+     "meanDelta": 0.12,
+     "maxDelta": 106
+    }
+   }
+  },
+  "C-dockBlurOff": {
+   "rest": {
+    "dock": {
+     "px": 87040,
+     "over8": 42,
+     "over24": 0,
+     "meanDelta": 1,
+     "maxDelta": 17
+    },
+    "button": {
+     "px": 14112,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0.81,
+     "maxDelta": 8
+    },
+    "header": {
+     "px": 86400,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "all": {
+     "px": 995040,
+     "over8": 42,
+     "over24": 0,
+     "meanDelta": 0.1,
+     "maxDelta": 17
+    }
+   },
+   "engineering": {
+    "sheet": {
+     "px": 263840,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "dock": {
+     "px": 87040,
+     "over8": 19,
+     "over24": 1,
+     "meanDelta": 0.84,
+     "maxDelta": 27
+    },
+    "button": {
+     "px": 14112,
+     "over8": 3,
+     "over24": 0,
+     "meanDelta": 1.21,
+     "maxDelta": 9
+    },
+    "header": {
+     "px": 86400,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "all": {
+     "px": 995040,
+     "over8": 19,
+     "over24": 1,
+     "meanDelta": 0.07,
+     "maxDelta": 27
+    }
+   },
+   "engineering-project": {
+    "sheet": {
+     "px": 394400,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "dock": {
+     "px": 87040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0.23,
+     "maxDelta": 3
+    },
+    "button": {
+     "px": 14112,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0.4,
+     "maxDelta": 2
+    },
+    "header": {
+     "px": 86400,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "all": {
+     "px": 995040,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0.02,
+     "maxDelta": 3
+    }
+   },
+   "menu": {
+    "dock": {
+     "px": 87040,
+     "over8": 42,
+     "over24": 0,
+     "meanDelta": 1,
+     "maxDelta": 17
+    },
+    "button": {
+     "px": 14112,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0.81,
+     "maxDelta": 8
+    },
+    "header": {
+     "px": 86400,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "menu": {
+     "px": 250640,
+     "over8": 0,
+     "over24": 0,
+     "meanDelta": 0,
+     "maxDelta": 0
+    },
+    "all": {
+     "px": 995040,
+     "over8": 42,
+     "over24": 0,
+     "meanDelta": 0.1,
+     "maxDelta": 17
+    }
+   }
+  }
+ },
+ "regions": {
+  "rest": {
+   "sheet": null,
+   "dock": [
+    10,
+    619,
+    340,
+    64
+   ],
+   "button": [
+    14,
+    623,
+    63,
+    56
+   ],
+   "header": [
+    0,
+    0,
+    360,
+    60
+   ],
+   "menu": null,
+   "all": [
+    0,
+    0,
+    360,
+    691
+   ]
+  },
+  "engineering": {
+   "sheet": [
+    10,
+    415,
+    340,
+    194
+   ],
+   "dock": [
+    10,
+    619,
+    340,
+    64
+   ],
+   "button": [
+    14,
+    623,
+    63,
+    56
+   ],
+   "header": [
+    0,
+    0,
+    360,
+    60
+   ],
+   "menu": null,
+   "all": [
+    0,
+    0,
+    360,
+    691
+   ]
+  },
+  "engineering-project": {
+   "sheet": [
+    10,
+    319,
+    340,
+    290
+   ],
+   "dock": [
+    10,
+    619,
+    340,
+    64
+   ],
+   "button": [
+    14,
+    623,
+    63,
+    56
+   ],
+   "header": [
+    0,
+    0,
+    360,
+    60
+   ],
+   "menu": null,
+   "all": [
+    0,
+    0,
+    360,
+    691
+   ]
+  },
+  "menu": {
+   "sheet": null,
+   "dock": [
+    10,
+    619,
+    340,
+    64
+   ],
+   "button": [
+    14,
+    623,
+    63,
+    56
+   ],
+   "header": [
+    0,
+    0,
+    360,
+    60
+   ],
+   "menu": [
+    90,
+    54,
+    260,
+    241
+   ],
+   "all": [
+    0,
+    0,
+    360,
+    691
+   ]
+  }
+ }
+}

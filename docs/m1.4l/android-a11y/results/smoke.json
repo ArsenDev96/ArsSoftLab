@@ -1,0 +1,330 @@
+{
+ "method": "physical phone, DevTools touch events (automation); landscape by viewport emulation",
+ "steps": [
+  {
+   "name": "lab",
+   "url": "/lab-v2",
+   "station": null,
+   "sheet": null,
+   "project": null,
+   "menuOpen": false,
+   "h1": "Explore my worldof products, toolsand id",
+   "hscroll": false
+  },
+  {
+   "name": "select Engineering",
+   "url": "/lab-v2?station=engineering",
+   "station": "engineering",
+   "sheet": "Engineering",
+   "project": null,
+   "menuOpen": false,
+   "h1": "Explore my worldof products, toolsand id",
+   "hscroll": false
+  },
+  {
+   "name": "choose SQLOrbit",
+   "url": "/lab-v2?station=engineering&project=sqlorbit",
+   "station": "engineering",
+   "sheet": "Engineering",
+   "project": "SQLOrbit",
+   "menuOpen": false,
+   "h1": "Explore my worldof products, toolsand id",
+   "hscroll": false
+  },
+  {
+   "name": "open SQLOrbit page",
+   "url": "/lab-v2/projects/sqlorbit",
+   "station": null,
+   "sheet": null,
+   "project": null,
+   "menuOpen": false,
+   "h1": "SQLOrbit",
+   "hscroll": false
+  },
+  {
+   "name": "back to the lab (page link)",
+   "url": "/lab-v2?station=engineering&project=sqlorbit",
+   "station": "engineering",
+   "sheet": "Engineering",
+   "project": "SQLOrbit",
+   "menuOpen": false,
+   "h1": "Explore my worldof products, toolsand id",
+   "hscroll": false
+  },
+  {
+   "name": "Back to Lab (sheet)",
+   "url": "/lab-v2",
+   "station": null,
+   "sheet": null,
+   "project": null,
+   "menuOpen": false,
+   "h1": "Explore my worldof products, toolsand id",
+   "hscroll": false
+  },
+  {
+   "name": "select Playground",
+   "url": "/lab-v2?station=playground",
+   "station": "playground",
+   "sheet": "Playground",
+   "project": null,
+   "menuOpen": false,
+   "h1": "Explore my worldof products, toolsand id",
+   "hscroll": false
+  },
+  {
+   "name": "choose AZIZ",
+   "url": "/lab-v2?station=playground&project=aziz",
+   "station": "playground",
+   "sheet": "Playground",
+   "project": "AZIZ",
+   "menuOpen": false,
+   "h1": "Explore my worldof products, toolsand id",
+   "hscroll": false
+  },
+  {
+   "name": "open AZIZ page",
+   "url": "/lab-v2/projects/aziz",
+   "station": null,
+   "sheet": null,
+   "project": null,
+   "menuOpen": false,
+   "h1": "AZIZ",
+   "hscroll": false
+  },
+  {
+   "name": "back to the lab (page link)",
+   "url": "/lab-v2?station=playground&project=aziz",
+   "station": "playground",
+   "sheet": "Playground",
+   "project": "AZIZ",
+   "menuOpen": false,
+   "h1": "Explore my worldof products, toolsand id",
+   "hscroll": false
+  },
+  {
+   "name": "Back to Lab (sheet)",
+   "url": "/lab-v2",
+   "station": null,
+   "sheet": null,
+   "project": null,
+   "menuOpen": false,
+   "h1": "Explore my worldof products, toolsand id",
+   "hscroll": false
+  },
+  {
+   "name": "menu open",
+   "url": "/lab-v2",
+   "station": null,
+   "sheet": null,
+   "project": null,
+   "menuOpen": true,
+   "h1": "Explore my worldof products, toolsand id",
+   "hscroll": false
+  },
+  {
+   "name": "menu close",
+   "url": "/lab-v2",
+   "station": null,
+   "sheet": null,
+   "project": null,
+   "menuOpen": false,
+   "h1": "Explore my worldof products, toolsand id",
+   "hscroll": false
+  },
+  {
+   "name": "browser Back",
+   "url": "/lab-v2?station=playground&project=aziz",
+   "station": "playground",
+   "sheet": "Playground",
+   "project": "AZIZ",
+   "menuOpen": false,
+   "h1": "Explore my worldof products, toolsand id",
+   "hscroll": false
+  },
+  {
+   "name": "browser Forward",
+   "url": "/lab-v2",
+   "station": null,
+   "sheet": null,
+   "project": null,
+   "menuOpen": false,
+   "h1": "Explore my worldof products, toolsand id",
+   "hscroll": false
+  }
+ ],
+ "projectPageTargets": {
+  "sqlorbit": [
+   [
+    "Arsen Manukyan — ArsSoftLab home",
+    204,
+    36,
+    false
+   ],
+   [
+    "Lab",
+    56,
+    30,
+    false
+   ],
+   [
+    "Back to the lab",
+    127,
+    23,
+    false
+   ]
+  ],
+  "aziz": [
+   [
+    "Arsen Manukyan — ArsSoftLab home",
+    204,
+    36,
+    false
+   ],
+   [
+    "Lab",
+    56,
+    30,
+    false
+   ],
+   [
+    "Back to the lab",
+    127,
+    23,
+    false
+   ]
+  ]
+ },
+ "landscape": {
+  "selector": [
+   [
+    "label",
+    "Cinematic",
+    83,
+    44
+   ],
+   [
+    "input",
+    "",
+    1,
+    1
+   ],
+   [
+    "label",
+    "Lite",
+    46,
+    44
+   ],
+   [
+    "input",
+    "",
+    1,
+    1
+   ]
+  ],
+  "targets": [
+   [
+    "Arsen Manukyan — ArsSoftLab home",
+    186,
+    44,
+    true
+   ],
+   [
+    "Cinematic",
+    83,
+    44,
+    true
+   ],
+   [
+    "Lite",
+    46,
+    44,
+    true
+   ],
+   [
+    "Menu",
+    44,
+    44,
+    true
+   ],
+   [
+    "Educational",
+    51,
+    10,
+    false
+   ],
+   [
+    "AriMap",
+    35,
+    12,
+    false
+   ],
+   [
+    "Armat",
+    33,
+    12,
+    false
+   ],
+   [
+    "Engineering",
+    52,
+    10,
+    false
+   ],
+   [
+    "SQLOrbit",
+    38,
+    12,
+    false
+   ],
+   [
+    "TableRefresh",
+    48,
+    12,
+    false
+   ],
+   [
+    "Playground",
+    51,
+    10,
+    false
+   ],
+   [
+    "AZIZ",
+    28,
+    12,
+    false
+   ],
+   [
+    "Creative Studio",
+    72,
+    11,
+    false
+   ],
+   [
+    "Wallpapers",
+    45,
+    12,
+    false
+   ],
+   [
+    "Experience",
+    51,
+    10,
+    false
+   ],
+   [
+    "Koreez",
+    33,
+    12,
+    false
+   ],
+   [
+    "Explore the Lab",
+    67,
+    40,
+    false
+   ]
+  ]
+ },
+ "errors": []
+}

@@ -1,0 +1,50 @@
+{
+ "creative": {
+  "method": "repair",
+  "overlay": "/scene/v2/m14h3/creative-strip-off.png",
+  "crop": "/scene/v2/m14i2/m14aa-creative-strip-off.png",
+  "crop_rect": [
+   178,
+   721,
+   326,
+   61
+  ],
+  "overlay_pixels": 2628,
+  "alpha_identical": true,
+  "changed_pixels": 2573,
+  "mean_tone_shift": [
+   -13.88,
+   -9.82,
+   -5.0
+  ],
+  "fine_detail_before": 3.92,
+  "fine_detail_after": 3.94,
+  "fine_detail_lit_artwork": 10.26,
+  "mean_luminance_before": 67.6,
+  "mean_luminance_after": 57.3
+ },
+ "experience": {
+  "method": "repair",
+  "overlay": "/scene/v2/m14h4/experience-strip-off.png",
+  "crop": "/scene/v2/m14i2/m14aa-experience-strip-off.png",
+  "crop_rect": [
+   1198,
+   715,
+   448,
+   71
+  ],
+  "overlay_pixels": 3684,
+  "alpha_identical": true,
+  "changed_pixels": 3659,
+  "mean_tone_shift": [
+   -11.38,
+   -8.26,
+   -4.05
+  ],
+  "fine_detail_before": 3.76,
+  "fine_detail_after": 4.15,
+  "fine_detail_lit_artwork": 9.71,
+  "mean_luminance_before": 64.9,
+  "mean_luminance_after": 56.3
+ }
+}

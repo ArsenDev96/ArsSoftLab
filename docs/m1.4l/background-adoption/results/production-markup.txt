@@ -1,0 +1,42 @@
+=== baseline (028d160 build), /lab-v2 ===
+1:     1	<link rel="preload" href="/scene/v2/environment/lab-background.png" as="image"/>
+image preloads in <head>: 14
+first 3 image preloads:
+  <link rel="preload" href="/scene/v2/environment/lab-background.png" as="image"/>
+  <link rel="preload" href="/scene/v2/stations/playground.png" as="image"/>
+  <link rel="preload" href="/scene/v2/m14e1/playground-strip-off.png" as="image"/>
+environment markup:
+  <div class="absolute inset-0" data-scene-variant="v2"><img src="/scene/v2/environment/lab-background.png" alt="…" draggable="false" data-gate="" class="absolute inset-0 h-full w-full max-w-none select-none"/><div aria-hidden="true" data-v2-floor="tone" class="pointer-events-none absolute inset-0" style="background:rgb(236 222 212);mix-blend-mode:multiply;mask-image:url(/scene/v2/m14g/floor-mask.png);-webkit-mask-image:url(/s
+references: png=4 webp=0
+  / references to lab-background: 0
+  /lab-v2?render=lite references to lab-background: 0
+=== adoption build, /lab-v2 ===
+11:    11	<link rel="preload" href="/scene/v2/environment/lab-background.webp" as="image" type="image/webp"/>
+image preloads in <head>: 14
+first 3 image preloads:
+  <link rel="preload" href="/scene/v2/stations/playground.png" as="image"/>
+  <link rel="preload" href="/scene/v2/m14e1/playground-strip-off.png" as="image"/>
+  <link rel="preload" href="/scene/v2/m14h1/engineering-body.png" as="image"/>
+environment markup:
+  <div class="absolute inset-0" data-scene-variant="v2"><picture class="contents"><source type="image/webp" srcSet="/scene/v2/environment/lab-background.webp"/><img src="/scene/v2/environment/lab-background.png" alt="…" draggable="false" data-gate="" class="absolute inset-0 h-full w-full max-w-none select-none"/></picture><div aria-hidden="true" data-v2-floor="tone" class="pointer-events-none absolute inset-0" style="backgroun
+references: png=2 webp=4
+  / references to lab-background: 0
+  /lab-v2?render=lite references to lab-background: 0
+
+=== response headers (adoption build, 3107) ===
+-- /scene/v2/environment/lab-background.webp
+HTTP/1.1 200 OK
+Cache-Control: public, max-age=86400
+ETag: W/"1a269a-1a223089060"
+Content-Type: image/webp
+Content-Length: 1713818
+-- /scene/v2/environment/lab-background.png
+HTTP/1.1 200 OK
+Cache-Control: public, max-age=86400
+ETag: W/"22f502-1a203160416"
+Content-Type: image/png
+Content-Length: 2290946
+-- /scene/static-lite/plate.webp (outside the rule)
+HTTP/1.1 200 OK
+Cache-Control: public, max-age=0
+Content-Type: image/webp

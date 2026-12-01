@@ -1,5 +1,7 @@
+import type { ProjectId } from "@/data/projects";
 import { HERO } from "@/data/site";
 import { u } from "@/lib/scene";
+import { AboutPanel } from "./AboutPanel";
 import { HeroRule } from "./HeroRule";
 import { LAB_ZONES } from "@/data/zones";
 import { StationPanel } from "./StationPanel";
@@ -11,8 +13,12 @@ import { StationPanel } from "./StationPanel";
  * is selected, the heading block fades out and that station's info fades in
  * at the same position (see .lab-hero-heading / .lab-station-info). The
  * eyebrow stays.
+ *
+ * `projectPages` (M1.4L.2, `/lab-v2` only): projects whose "Open project"
+ * links to a page. Without it (the homepage) every project keeps its own
+ * `href`, and "Coming soon" where it has none.
  */
-export function LabHero() {
+export function LabHero({ projectPages }: { projectPages?: Partial<Record<ProjectId, string>> } = {}) {
   return (
     <section
       id="lab-intro"
@@ -36,10 +42,11 @@ export function LabHero() {
           >
             {HERO.lines.map((line, i) => (
               <span key={line} className="block">
-                {line}
+                {/* M1.4Z: the last line's space is part of its text ("and "), not a text node of its own: Chrome's
+                    accessibility tree drops a whitespace-only node, which made the heading's name "…tools andideas." */}
+                {i === HERO.lines.length - 1 ? `${line} ` : line}
                 {i === HERO.lines.length - 1 ? (
                   <>
-                    {" "}
                     <span
                       className="font-medium"
                       style={{
@@ -62,8 +69,11 @@ export function LabHero() {
         </div>
 
         {LAB_ZONES.map((zone) => (
-          <StationPanel key={zone.id} zoneId={zone.id} />
+          // Passed only when set, so the homepage's server payload stays exactly as before.
+          <StationPanel key={zone.id} zoneId={zone.id} {...(projectPages ? { projectPages } : null)} />
         ))}
+        {/* M1.5F: About, in the same slot. */}
+        <AboutPanel />
       </div>
     </section>
   );

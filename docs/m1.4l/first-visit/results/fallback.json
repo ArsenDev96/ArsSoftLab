@@ -1,0 +1,43 @@
+{
+ "route": "/lab-v2",
+ "net": "12-70",
+ "collectedAt": "2026-11-28T12:40:20.249Z",
+ "results": [
+  {
+   "trial": 0,
+   "gateOpenMs": 4246,
+   "bgBytesAtOpen": 1892307,
+   "bgBytesAtEarlyShot": 2290946,
+   "bgTotal": 2290946,
+   "bgCompleteAtOpen": false,
+   "height": 928,
+   "rowsDiffering": 0,
+   "firstDifferingRow": null,
+   "meanDiff": 0
+  },
+  {
+   "trial": 1,
+   "gateOpenMs": 4213,
+   "bgBytesAtOpen": 1854807,
+   "bgBytesAtEarlyShot": 2290946,
+   "bgTotal": 2290946,
+   "bgCompleteAtOpen": false,
+   "height": 928,
+   "rowsDiffering": 169,
+   "firstDifferingRow": 759,
+   "meanDiff": 22.25
+  },
+  {
+   "trial": 2,
+   "gateOpenMs": 4218,
+   "bgBytesAtOpen": 1829307,
+   "bgBytesAtEarlyShot": 2290946,
+   "bgTotal": 2290946,
+   "bgCompleteAtOpen": false,
+   "height": 928,
+   "rowsDiffering": 184,
+   "firstDifferingRow": 744,
+   "meanDiff": 23.4
+  }
+ ]
+}

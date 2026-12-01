@@ -1,0 +1,65 @@
+{
+ "reducedMotion": true,
+ "steps": [
+  {
+   "name": "Tab to Engineering",
+   "tabs": 13,
+   "url": "/",
+   "focus": "Engineering",
+   "ring": true,
+   "running": 7
+  },
+  {
+   "name": "Enter",
+   "url": "/?station=engineering",
+   "focus": "Engineering",
+   "ring": true,
+   "running": 0
+  },
+  {
+   "name": "Tab to SQLOrbit",
+   "tabs": 1,
+   "url": "/?station=engineering",
+   "focus": "SQLOrbit",
+   "ring": true,
+   "running": 0
+  },
+  {
+   "name": "Enter",
+   "url": "/?station=engineering&project=sqlorbit",
+   "focus": "SQLOrbit",
+   "ring": true,
+   "running": 0
+  },
+  {
+   "name": "Tab to Open project",
+   "tabs": 2,
+   "url": "/?station=engineering&project=sqlorbit",
+   "focus": "Open project SQLOrbit",
+   "ring": true,
+   "running": 0
+  },
+  {
+   "name": "Enter (project page)",
+   "url": "/lab-v2/projects/sqlorbit",
+   "focus": "(globalThi [\"TURBOPACK\"] || (globalThi [",
+   "ring": false,
+   "running": 0
+  },
+  {
+   "name": "Browser Back",
+   "url": "/?station=engineering&project=sqlorbit",
+   "focus": "Engineering",
+   "ring": true,
+   "running": 0
+  },
+  {
+   "name": "Escape",
+   "url": "/",
+   "focus": "Engineering",
+   "ring": true,
+   "running": 0
+  }
+ ],
+ "errors": []
+}

@@ -1,0 +1,1213 @@
+{
+ "method": "MV_HEADLESS: headless Chrome on the computer emulating the phone's portrait viewport (360 x 691, DPR 2, Android user agent); DevTools touch events (automated, not human touch); landscape by viewport emulation. Not a device test",
+ "passed": 40,
+ "total": 40,
+ "results": [
+  {
+   "name": "lab loads in station mode: dock shown, no horizontal overflow, no zoom",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2",
+    "sheet": null,
+    "dockTop": 619,
+    "selectedDock": null,
+    "focus": "BODY",
+    "renderer": "station",
+    "cinematicMounted": false,
+    "canvases": 0,
+    "selector": "none",
+    "selectorMode": "full",
+    "view": {
+     "station": "lab",
+     "sprite": null,
+     "views": 1,
+     "box": null,
+     "boxInView": null
+    },
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "mainScroll": 0,
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "station view from the first response: station renderer, no Cinematic scene or canvas mounted",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2",
+    "sheet": null,
+    "dockTop": 619,
+    "selectedDock": null,
+    "focus": "BODY",
+    "renderer": "station",
+    "cinematicMounted": false,
+    "canvases": 0,
+    "selector": "none",
+    "selectorMode": "full",
+    "view": {
+     "station": "lab",
+     "sprite": null,
+     "views": 1,
+     "box": null,
+     "boxInView": null
+    },
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "mainScroll": 0,
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "Cinematic/Lite selector hidden in station mode",
+   "ok": true,
+   "info": {
+    "selector": "none"
+   }
+  },
+  {
+   "name": "dock: five buttons, each at least 44 x 44 CSS px and on top at its centre",
+   "ok": true,
+   "info": {
+    "targets": [
+     {
+      "id": "engineering",
+      "w": 63,
+      "h": 56,
+      "hitsItself": true
+     },
+     {
+      "id": "educational",
+      "w": 63,
+      "h": 56,
+      "hitsItself": true
+     },
+     {
+      "id": "playground",
+      "w": 63,
+      "h": 56,
+      "hitsItself": true
+     },
+     {
+      "id": "creative",
+      "w": 63,
+      "h": 56,
+      "hitsItself": true
+     },
+     {
+      "id": "experience",
+      "w": 63,
+      "h": 56,
+      "hitsItself": true
+     }
+    ]
+   }
+  },
+  {
+   "name": "compact header controls at least 44 CSS px tall",
+   "ok": true,
+   "info": {
+    "header": [
+     {
+      "label": "Arsen Manukyan — ArsSoft",
+      "w": 154,
+      "h": 44
+     },
+     {
+      "label": "Menu",
+      "w": 44,
+      "h": 44
+     }
+    ]
+   }
+  },
+  {
+   "name": "dock engineering: selected, URL, its panel open above the dock",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?station=engineering",
+    "sheet": {
+     "heading": "Engineering",
+     "top": 415,
+     "bottom": 609,
+     "scrollH": 194,
+     "clientH": 194
+    },
+    "dockTop": 619,
+    "selectedDock": "engineering",
+    "focus": "station-engineering-panel-title",
+    "renderer": "station",
+    "cinematicMounted": false,
+    "canvases": 0,
+    "selector": "none",
+    "selectorMode": "full",
+    "view": {
+     "station": "engineering",
+     "sprite": "engineering",
+     "views": 1,
+     "box": [
+      0,
+      146,
+      360,
+      357
+     ],
+     "boxInView": true
+    },
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "mainScroll": 0,
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "dock engineering: the view shows engineering, lit, fully above its panel; one view left",
+   "ok": true,
+   "info": {
+    "station": "engineering",
+    "sprite": "engineering",
+    "views": 1,
+    "box": [
+     0,
+     146,
+     360,
+     357
+    ],
+    "boxInView": true
+   }
+  },
+  {
+   "name": "dock engineering again: back to the lab, focus on its dock button",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2",
+    "sheet": null,
+    "dockTop": 619,
+    "selectedDock": null,
+    "focus": "dock:engineering",
+    "renderer": "station",
+    "cinematicMounted": false,
+    "canvases": 0,
+    "selector": "none",
+    "selectorMode": "full",
+    "view": {
+     "station": "lab",
+     "sprite": null,
+     "views": 1,
+     "box": null,
+     "boxInView": null
+    },
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "mainScroll": 0,
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "dock educational: selected, URL, its panel open above the dock",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?station=educational",
+    "sheet": {
+     "heading": "Educational",
+     "top": 415,
+     "bottom": 609,
+     "scrollH": 194,
+     "clientH": 194
+    },
+    "dockTop": 619,
+    "selectedDock": "educational",
+    "focus": "station-educational-panel-title",
+    "renderer": "station",
+    "cinematicMounted": false,
+    "canvases": 0,
+    "selector": "none",
+    "selectorMode": "full",
+    "view": {
+     "station": "educational",
+     "sprite": "educational",
+     "views": 1,
+     "box": [
+      0,
+      125,
+      360,
+      378
+     ],
+     "boxInView": true
+    },
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "mainScroll": 0,
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "dock educational: the view shows educational, lit, fully above its panel; one view left",
+   "ok": true,
+   "info": {
+    "station": "educational",
+    "sprite": "educational",
+    "views": 1,
+    "box": [
+     0,
+     125,
+     360,
+     378
+    ],
+    "boxInView": true
+   }
+  },
+  {
+   "name": "dock educational again: back to the lab, focus on its dock button",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2",
+    "sheet": null,
+    "dockTop": 619,
+    "selectedDock": null,
+    "focus": "dock:educational",
+    "renderer": "station",
+    "cinematicMounted": false,
+    "canvases": 0,
+    "selector": "none",
+    "selectorMode": "full",
+    "view": {
+     "station": "lab",
+     "sprite": null,
+     "views": 1,
+     "box": null,
+     "boxInView": null
+    },
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "mainScroll": 0,
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "dock playground: selected, URL, its panel open above the dock",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?station=playground",
+    "sheet": {
+     "heading": "Playground",
+     "top": 415,
+     "bottom": 609,
+     "scrollH": 194,
+     "clientH": 194
+    },
+    "dockTop": 619,
+    "selectedDock": "playground",
+    "focus": "station-playground-panel-title",
+    "renderer": "station",
+    "cinematicMounted": false,
+    "canvases": 0,
+    "selector": "none",
+    "selectorMode": "full",
+    "view": {
+     "station": "playground",
+     "sprite": "playground",
+     "views": 1,
+     "box": [
+      0,
+      113,
+      360,
+      390
+     ],
+     "boxInView": true
+    },
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "mainScroll": 0,
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "dock playground: the view shows playground, lit, fully above its panel; one view left",
+   "ok": true,
+   "info": {
+    "station": "playground",
+    "sprite": "playground",
+    "views": 1,
+    "box": [
+     0,
+     113,
+     360,
+     390
+    ],
+    "boxInView": true
+   }
+  },
+  {
+   "name": "dock playground again: back to the lab, focus on its dock button",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2",
+    "sheet": null,
+    "dockTop": 619,
+    "selectedDock": null,
+    "focus": "dock:playground",
+    "renderer": "station",
+    "cinematicMounted": false,
+    "canvases": 0,
+    "selector": "none",
+    "selectorMode": "full",
+    "view": {
+     "station": "lab",
+     "sprite": null,
+     "views": 1,
+     "box": null,
+     "boxInView": null
+    },
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "mainScroll": 0,
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "dock creative: selected, URL, its panel open above the dock",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?station=creative",
+    "sheet": {
+     "heading": "Creative Studio",
+     "top": 415,
+     "bottom": 609,
+     "scrollH": 194,
+     "clientH": 194
+    },
+    "dockTop": 619,
+    "selectedDock": "creative",
+    "focus": "station-creative-panel-title",
+    "renderer": "station",
+    "cinematicMounted": false,
+    "canvases": 0,
+    "selector": "none",
+    "selectorMode": "full",
+    "view": {
+     "station": "creative",
+     "sprite": "creative",
+     "views": 1,
+     "box": [
+      0,
+      145,
+      360,
+      358
+     ],
+     "boxInView": true
+    },
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "mainScroll": 0,
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "dock creative: the view shows creative, lit, fully above its panel; one view left",
+   "ok": true,
+   "info": {
+    "station": "creative",
+    "sprite": "creative",
+    "views": 1,
+    "box": [
+     0,
+     145,
+     360,
+     358
+    ],
+    "boxInView": true
+   }
+  },
+  {
+   "name": "dock creative again: back to the lab, focus on its dock button",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2",
+    "sheet": null,
+    "dockTop": 619,
+    "selectedDock": null,
+    "focus": "dock:creative",
+    "renderer": "station",
+    "cinematicMounted": false,
+    "canvases": 0,
+    "selector": "none",
+    "selectorMode": "full",
+    "view": {
+     "station": "lab",
+     "sprite": null,
+     "views": 1,
+     "box": null,
+     "boxInView": null
+    },
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "mainScroll": 0,
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "dock experience: selected, URL, its panel open above the dock",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?station=experience",
+    "sheet": {
+     "heading": "Experience",
+     "top": 415,
+     "bottom": 609,
+     "scrollH": 194,
+     "clientH": 194
+    },
+    "dockTop": 619,
+    "selectedDock": "experience",
+    "focus": "station-experience-panel-title",
+    "renderer": "station",
+    "cinematicMounted": false,
+    "canvases": 0,
+    "selector": "none",
+    "selectorMode": "full",
+    "view": {
+     "station": "experience",
+     "sprite": "experience",
+     "views": 1,
+     "box": [
+      0,
+      82,
+      360,
+      300
+     ],
+     "boxInView": true
+    },
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "mainScroll": 0,
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "dock experience: the view shows experience, lit, fully above its panel; one view left",
+   "ok": true,
+   "info": {
+    "station": "experience",
+    "sprite": "experience",
+    "views": 1,
+    "box": [
+     0,
+     82,
+     360,
+     300
+    ],
+    "boxInView": true
+   }
+  },
+  {
+   "name": "dock experience again: back to the lab, focus on its dock button",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2",
+    "sheet": null,
+    "dockTop": 619,
+    "selectedDock": null,
+    "focus": "dock:experience",
+    "renderer": "station",
+    "cinematicMounted": false,
+    "canvases": 0,
+    "selector": "none",
+    "selectorMode": "full",
+    "view": {
+     "station": "lab",
+     "sprite": null,
+     "views": 1,
+     "box": null,
+     "boxInView": null
+    },
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "mainScroll": 0,
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "panel content fits or scrolls inside the sheet",
+   "ok": true,
+   "info": {
+    "scrollH": 194,
+    "clientH": 194,
+    "overflows": false
+   }
+  },
+  {
+   "name": "project name: selects the project (URL)",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?station=engineering&project=sqlorbit",
+    "sheet": {
+     "heading": "Engineering",
+     "top": 319,
+     "bottom": 609,
+     "scrollH": 290,
+     "clientH": 290
+    },
+    "dockTop": 619,
+    "selectedDock": "engineering",
+    "focus": "BUTTON",
+    "renderer": "station",
+    "cinematicMounted": false,
+    "canvases": 0,
+    "selector": "none",
+    "selectorMode": "full",
+    "view": {
+     "station": "engineering",
+     "sprite": "engineering",
+     "views": 1,
+     "box": [
+      0,
+      98,
+      360,
+      309
+     ],
+     "boxInView": true
+    },
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "mainScroll": 0,
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "project selected: the station stays fully above the taller panel",
+   "ok": true,
+   "info": {
+    "station": "engineering",
+    "sprite": "engineering",
+    "views": 1,
+    "box": [
+     0,
+     98,
+     360,
+     309
+    ],
+    "boxInView": true
+   }
+  },
+  {
+   "name": "Open project link present",
+   "ok": true,
+   "info": {}
+  },
+  {
+   "name": "Open project: project page, no horizontal overflow, no zoom",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2/projects/sqlorbit",
+    "sheet": null,
+    "dockTop": null,
+    "selectedDock": null,
+    "focus": "BODY",
+    "renderer": null,
+    "cinematicMounted": false,
+    "canvases": 0,
+    "selector": null,
+    "selectorMode": null,
+    "view": null,
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "mainScroll": 0,
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "project page 'Back to the lab': the lab with the same station and project, its view",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?station=engineering&project=sqlorbit",
+    "sheet": {
+     "heading": "Engineering",
+     "top": 319,
+     "bottom": 609,
+     "scrollH": 290,
+     "clientH": 290
+    },
+    "dockTop": 619,
+    "selectedDock": "engineering",
+    "focus": "BODY",
+    "renderer": "station",
+    "cinematicMounted": false,
+    "canvases": 0,
+    "selector": "none",
+    "selectorMode": "full",
+    "view": {
+     "station": "engineering",
+     "sprite": "engineering",
+     "views": 1,
+     "box": [
+      0,
+      98,
+      360,
+      309
+     ],
+     "boxInView": true
+    },
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "mainScroll": 0,
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "browser Back: the project page again",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2/projects/sqlorbit"
+   }
+  },
+  {
+   "name": "browser Forward: the lab with the station panel and its view",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?station=engineering&project=sqlorbit",
+    "sheet": {
+     "heading": "Engineering",
+     "top": 319,
+     "bottom": 609,
+     "scrollH": 290,
+     "clientH": 290
+    },
+    "dockTop": 619,
+    "selectedDock": "engineering",
+    "focus": "BODY",
+    "renderer": "station",
+    "cinematicMounted": false,
+    "canvases": 0,
+    "selector": "none",
+    "selectorMode": "full",
+    "view": {
+     "station": "engineering",
+     "sprite": "engineering",
+     "views": 1,
+     "box": [
+      0,
+      98,
+      360,
+      309
+     ],
+     "boxInView": true
+    },
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "mainScroll": 0,
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "Back to Lab button: panel closed, URL /lab-v2, the resting view",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2",
+    "sheet": null,
+    "dockTop": 619,
+    "selectedDock": null,
+    "focus": "dock:engineering",
+    "renderer": "station",
+    "cinematicMounted": false,
+    "canvases": 0,
+    "selector": "none",
+    "selectorMode": "full",
+    "view": {
+     "station": "lab",
+     "sprite": null,
+     "views": 1,
+     "box": null,
+     "boxInView": null
+    },
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "mainScroll": 0,
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "deep link with render=lite: the station view, render=lite kept in the URL, selector hidden",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?station=engineering&render=lite",
+    "sheet": {
+     "heading": "Engineering",
+     "top": 415,
+     "bottom": 609,
+     "scrollH": 194,
+     "clientH": 194
+    },
+    "dockTop": 619,
+    "selectedDock": "engineering",
+    "focus": "BODY",
+    "renderer": "station",
+    "cinematicMounted": false,
+    "canvases": 0,
+    "selector": "none",
+    "selectorMode": "lite",
+    "view": {
+     "station": "engineering",
+     "sprite": "engineering",
+     "views": 1,
+     "box": [
+      0,
+      118,
+      360,
+      329
+     ],
+     "boxInView": true
+    },
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "mainScroll": 0,
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "render=lite: the dock selects Playground, preference kept",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?station=playground&render=lite",
+    "sheet": {
+     "heading": "Playground",
+     "top": 415,
+     "bottom": 609,
+     "scrollH": 194,
+     "clientH": 194
+    },
+    "dockTop": 619,
+    "selectedDock": "playground",
+    "focus": "station-playground-panel-title",
+    "renderer": "station",
+    "cinematicMounted": false,
+    "canvases": 0,
+    "selector": "none",
+    "selectorMode": "lite",
+    "view": {
+     "station": "playground",
+     "sprite": "playground",
+     "views": 1,
+     "box": [
+      0,
+      113,
+      360,
+      390
+     ],
+     "boxInView": true
+    },
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "mainScroll": 0,
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "landscape (emulated 800 x 360): Static Lite from the kept preference, selector shown on Lite, station kept",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?station=playground&render=lite",
+    "sheet": {
+     "heading": "Playground",
+     "top": 90,
+     "bottom": 195,
+     "scrollH": 105,
+     "clientH": 105
+    },
+    "dockTop": 0,
+    "selectedDock": "playground",
+    "focus": "station-playground-panel-title",
+    "renderer": "lite",
+    "cinematicMounted": false,
+    "canvases": 0,
+    "selector": "flex",
+    "selectorMode": "lite",
+    "view": null,
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "mainScroll": 0,
+    "zoom": 1,
+    "vw": 800,
+    "vh": 360
+   }
+  },
+  {
+   "name": "landscape: the selector switches to Cinematic, station kept",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?station=playground",
+    "sheet": {
+     "heading": "Playground",
+     "top": 90,
+     "bottom": 195,
+     "scrollH": 105,
+     "clientH": 105
+    },
+    "dockTop": 0,
+    "selectedDock": "playground",
+    "focus": "INPUT",
+    "renderer": "cinematic",
+    "cinematicMounted": true,
+    "canvases": 1,
+    "selector": "flex",
+    "selectorMode": "full",
+    "view": null,
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "mainScroll": 0,
+    "zoom": 1,
+    "vw": 800,
+    "vh": 360
+   }
+  },
+  {
+   "name": "portrait again: the station view, station kept, Cinematic scene unmounted, selector hidden",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?station=playground",
+    "sheet": {
+     "heading": "Playground",
+     "top": 415,
+     "bottom": 609,
+     "scrollH": 194,
+     "clientH": 194
+    },
+    "dockTop": 619,
+    "selectedDock": "playground",
+    "focus": "BODY",
+    "renderer": "station",
+    "cinematicMounted": false,
+    "canvases": 0,
+    "selector": "none",
+    "selectorMode": "full",
+    "view": {
+     "station": "playground",
+     "sprite": "playground",
+     "views": 1,
+     "box": [
+      4,
+      88,
+      356,
+      359
+     ],
+     "boxInView": true
+    },
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "mainScroll": 0,
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "deep link /lab-v2?station=experience: dock, panel and the station's view",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?station=experience",
+    "sheet": {
+     "heading": "Experience",
+     "top": 415,
+     "bottom": 609,
+     "scrollH": 194,
+     "clientH": 194
+    },
+    "dockTop": 619,
+    "selectedDock": "experience",
+    "focus": "BODY",
+    "renderer": "station",
+    "cinematicMounted": false,
+    "canvases": 0,
+    "selector": "none",
+    "selectorMode": "full",
+    "view": {
+     "station": "experience",
+     "sprite": "experience",
+     "views": 1,
+     "box": [
+      0,
+      68,
+      360,
+      286
+     ],
+     "boxInView": true
+    },
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "mainScroll": 0,
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "deep link /lab-v2?station=engineering&render=lite: dock, panel and the station's view",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?station=engineering&render=lite",
+    "sheet": {
+     "heading": "Engineering",
+     "top": 415,
+     "bottom": 609,
+     "scrollH": 194,
+     "clientH": 194
+    },
+    "dockTop": 619,
+    "selectedDock": "engineering",
+    "focus": "BODY",
+    "renderer": "station",
+    "cinematicMounted": false,
+    "canvases": 0,
+    "selector": "none",
+    "selectorMode": "lite",
+    "view": {
+     "station": "engineering",
+     "sprite": "engineering",
+     "views": 1,
+     "box": [
+      0,
+      118,
+      360,
+      329
+     ],
+     "boxInView": true
+    },
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "mainScroll": 0,
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "deep link /lab-v2?station=educational&project=arimap: dock, panel and the station's view",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?station=educational&project=arimap",
+    "sheet": {
+     "heading": "Educational",
+     "top": 369,
+     "bottom": 609,
+     "scrollH": 240,
+     "clientH": 240
+    },
+    "dockTop": 619,
+    "selectedDock": "educational",
+    "focus": "BODY",
+    "renderer": "station",
+    "cinematicMounted": false,
+    "canvases": 0,
+    "selector": "none",
+    "selectorMode": "full",
+    "view": {
+     "station": "educational",
+     "sprite": "educational",
+     "views": 1,
+     "box": [
+      0,
+      97,
+      360,
+      350
+     ],
+     "boxInView": true
+    },
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "mainScroll": 0,
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "compact menu opens with its entries",
+   "ok": true,
+   "info": {
+    "menu": [
+     {
+      "text": "Lab",
+      "href": "/"
+     },
+     {
+      "text": "Projects",
+      "href": "#lab-stations"
+     },
+     {
+      "text": "Experience",
+      "href": "#station-experience"
+     },
+     {
+      "text": "About",
+      "href": "#lab-intro"
+     },
+     {
+      "text": "Let’s Talk",
+      "href": "mailto:[redacted]"
+     }
+    ]
+   }
+  },
+  {
+   "name": "menu Experience: opens the Experience station and its view",
+   "ok": true,
+   "info": {
+    "url": "/lab-v2?station=experience",
+    "sheet": {
+     "heading": "Experience",
+     "top": 415,
+     "bottom": 609,
+     "scrollH": 194,
+     "clientH": 194
+    },
+    "dockTop": 619,
+    "selectedDock": "experience",
+    "focus": "station-experience-panel-title",
+    "renderer": "station",
+    "cinematicMounted": false,
+    "canvases": 0,
+    "selector": "none",
+    "selectorMode": "full",
+    "view": {
+     "station": "experience",
+     "sprite": "experience",
+     "views": 1,
+     "box": [
+      0,
+      82,
+      360,
+      300
+     ],
+     "boxInView": true
+    },
+    "hOverflow": 0,
+    "scrolled": [
+     0,
+     0
+    ],
+    "mainScroll": 0,
+    "zoom": 1,
+    "vw": 360,
+    "vh": 691
+   }
+  },
+  {
+   "name": "no console errors, warnings or uncaught exceptions",
+   "ok": true,
+   "info": {
+    "consoleErrors": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "before/engineering": {
+  "px_differing": 0,
+  "max": 0
+ },
+ "before/educational": {
+  "px_differing": 5196,
+  "max": 6
+ },
+ "before/playground": {
+  "px_differing": 5196,
+  "max": 6
+ },
+ "before/creative": {
+  "px_differing": 5196,
+  "max": 6
+ },
+ "before/experience": {
+  "px_differing": 5196,
+  "max": 6
+ },
+ "c3/engineering": {
+  "px_differing": 0,
+  "max": 0
+ },
+ "c3/educational": {
+  "px_differing": 5206,
+  "max": 6
+ },
+ "c3/playground": {
+  "px_differing": 0,
+  "max": 0
+ },
+ "c3/creative": {
+  "px_differing": 0,
+  "max": 0
+ },
+ "c3/experience": {
+  "px_differing": 0,
+  "max": 0
+ }
+}

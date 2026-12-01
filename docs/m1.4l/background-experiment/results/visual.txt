@@ -1,0 +1,30 @@
+# M1.4S.2 visual A/B: production build 028d160 (baseline, PNG) vs experimental build (lossless WebP). 10 resting cases (M1.4P capture).
+## baseline vs experiment
+home-1648            fingerprint identical (598 el)  pixels: max 0 over2 0 over12 0
+home-1920            fingerprint identical (598 el)  pixels: max 0 over2 0 over12 0
+home-exp-1648        fingerprint identical (598 el)  pixels: max 0 over2 0 over12 0
+v2-full-1648         fingerprint identical (1084 el)  pixels: max 0 over2 0 over12 0
+v2-full-1920         fingerprint identical (1084 el)  pixels: max 0 over2 0 over12 0
+v2-full-exp-1648     fingerprint identical (1084 el)  pixels: max 47 over2 7630 over12 538
+v2-lite-1648         fingerprint identical (357 el)  pixels: max 0 over2 0 over12 0
+v2-lite-exp-1648     fingerprint identical (357 el)  pixels: max 0 over2 0 over12 0
+v2-mobile-390        fingerprint identical (1084 el)  pixels: max 0 over2 0 over12 0
+v2-mobile-exp-390    fingerprint identical (1084 el)  pixels: max 0 over2 0 over12 0
+## baseline vs baseline (capture noise)
+home-1648            fingerprint identical (598 el)  pixels: max 0 over2 0 over12 0
+home-1920            fingerprint identical (598 el)  pixels: max 0 over2 0 over12 0
+home-exp-1648        fingerprint identical (598 el)  pixels: max 0 over2 0 over12 0
+v2-full-1648         fingerprint identical (1084 el)  pixels: max 0 over2 0 over12 0
+v2-full-1920         fingerprint identical (1084 el)  pixels: max 0 over2 0 over12 0
+v2-full-exp-1648     fingerprint identical (1084 el)  pixels: max 47 over2 7630 over12 538
+v2-lite-1648         fingerprint identical (357 el)  pixels: max 1 over2 0 over12 0
+v2-lite-exp-1648     fingerprint identical (357 el)  pixels: max 0 over2 0 over12 0
+v2-mobile-390        fingerprint identical (1084 el)  pixels: max 0 over2 0 over12 0
+v2-mobile-exp-390    fingerprint identical (1084 el)  pixels: max 0 over2 0 over12 0
+
+# Station hover states (reduced motion, frozen), baseline vs experiment, then baseline vs baseline
+hover engineering  pixels: max 0 over2 0 over12 0
+hover educational  pixels: max 0 over2 0 over12 0
+hover creative     pixels: max 0 over2 0 over12 0
+hover experience   pixels: max 0 over2 0 over12 0
+hover playground   pixels: max 0 over2 0 over12 0

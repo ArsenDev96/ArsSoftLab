@@ -1,0 +1,1132 @@
+{
+ "desktop": [
+  {
+   "name": "Select Engineering (in-scene title)",
+   "ok": true,
+   "url": "/?station=engineering",
+   "station": "engineering",
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "engineering",
+   "open": null,
+   "focus": "Engineering",
+   "detail": {
+    "href": null
+   }
+  },
+  {
+   "name": "Select SQLOrbit (hero)",
+   "ok": true,
+   "url": "/?station=engineering&project=sqlorbit",
+   "station": "engineering",
+   "project": "SQLOrbit",
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "engineering",
+   "open": {
+    "href": "/lab-v2/projects/sqlorbit"
+   },
+   "focus": "SQLOrbit",
+   "detail": {
+    "href": null
+   }
+  },
+  {
+   "name": "Open project: SQLOrbit",
+   "ok": true,
+   "url": "/lab-v2/projects/sqlorbit",
+   "station": null,
+   "project": null,
+   "page": "sqlorbit",
+   "h1": "SQLOrbit",
+   "panel": null,
+   "open": null,
+   "focus": "(globalThis[\"TURBOPACK\"] || (globalThis[",
+   "detail": {
+    "href": "/lab-v2/projects/sqlorbit"
+   }
+  },
+  {
+   "name": "Related: Open TableRefresh",
+   "ok": true,
+   "url": "/lab-v2/projects/tablerefresh",
+   "station": null,
+   "project": null,
+   "page": "tablerefresh",
+   "h1": "TableRefresh",
+   "panel": null,
+   "open": null,
+   "focus": "(globalThis[\"TURBOPACK\"] || (globalThis[",
+   "detail": {
+    "href": "/lab-v2/projects/tablerefresh"
+   }
+  },
+  {
+   "name": "Browser Back",
+   "ok": true,
+   "url": "/lab-v2/projects/sqlorbit",
+   "station": null,
+   "project": null,
+   "page": "sqlorbit",
+   "h1": "SQLOrbit",
+   "panel": null,
+   "open": null,
+   "focus": "(globalThis[\"TURBOPACK\"] || (globalThis["
+  },
+  {
+   "name": "Browser Back",
+   "ok": true,
+   "url": "/?station=engineering&project=sqlorbit",
+   "station": "engineering",
+   "project": "SQLOrbit",
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "engineering",
+   "open": {
+    "href": "/lab-v2/projects/sqlorbit"
+   },
+   "focus": "Engineering"
+  },
+  {
+   "name": "Browser Forward",
+   "ok": true,
+   "url": "/lab-v2/projects/sqlorbit",
+   "station": null,
+   "project": null,
+   "page": "sqlorbit",
+   "h1": "SQLOrbit",
+   "panel": null,
+   "open": null,
+   "focus": "(globalThis[\"TURBOPACK\"] || (globalThis["
+  },
+  {
+   "name": "Back to the lab (project page)",
+   "ok": true,
+   "url": "/?station=engineering&project=sqlorbit",
+   "station": "engineering",
+   "project": "SQLOrbit",
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "engineering",
+   "open": {
+    "href": "/lab-v2/projects/sqlorbit"
+   },
+   "focus": "(globalThis[\"TURBOPACK\"] || (globalThis[",
+   "detail": {
+    "href": "/?station=engineering&project=sqlorbit"
+   }
+  },
+  {
+   "name": "Back to Lab (panel)",
+   "ok": true,
+   "url": "/",
+   "station": null,
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": null,
+   "open": null,
+   "focus": "Engineering",
+   "detail": {
+    "href": null
+   }
+  },
+  {
+   "name": "Select Educational",
+   "ok": true,
+   "url": "/?station=educational",
+   "station": "educational",
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "educational",
+   "open": null,
+   "focus": "Educational",
+   "detail": {
+    "href": null
+   }
+  },
+  {
+   "name": "Select AriMap",
+   "ok": true,
+   "url": "/?station=educational&project=arimap",
+   "station": "educational",
+   "project": "AriMap",
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "educational",
+   "open": {
+    "href": "/lab-v2/projects/arimap"
+   },
+   "focus": "AriMap",
+   "detail": {
+    "href": null
+   }
+  },
+  {
+   "name": "Open project: AriMap",
+   "ok": true,
+   "url": "/lab-v2/projects/arimap",
+   "station": null,
+   "project": null,
+   "page": "arimap",
+   "h1": "AriMap",
+   "panel": null,
+   "open": null,
+   "focus": "(globalThis[\"TURBOPACK\"] || (globalThis[",
+   "detail": {
+    "href": "/lab-v2/projects/arimap"
+   }
+  },
+  {
+   "name": "Related: Open Armat",
+   "ok": true,
+   "url": "/lab-v2/projects/armat",
+   "station": null,
+   "project": null,
+   "page": "armat",
+   "h1": "Armat",
+   "panel": null,
+   "open": null,
+   "focus": "(globalThis[\"TURBOPACK\"] || (globalThis[",
+   "detail": {
+    "href": "/lab-v2/projects/armat"
+   }
+  },
+  {
+   "name": "Armat external link (read only)",
+   "ok": true,
+   "url": "/lab-v2/projects/armat",
+   "station": null,
+   "project": null,
+   "page": "armat",
+   "h1": "Armat",
+   "panel": null,
+   "open": null,
+   "focus": "(globalThis[\"TURBOPACK\"] || (globalThis[",
+   "detail": {
+    "x": 642.671875,
+    "y": 470.78125,
+    "href": "https://armat.site",
+    "target": "_blank"
+   }
+  },
+  {
+   "name": "Back to the lab (Armat)",
+   "ok": true,
+   "url": "/?station=educational&project=armat",
+   "station": "educational",
+   "project": "Armat",
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "educational",
+   "open": {
+    "href": "/lab-v2/projects/armat"
+   },
+   "focus": "(globalThis[\"TURBOPACK\"] || (globalThis[",
+   "detail": {
+    "href": "/?station=educational&project=armat"
+   }
+  },
+  {
+   "name": "Select Playground (station switch)",
+   "ok": true,
+   "url": "/?station=playground",
+   "station": "playground",
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "playground",
+   "open": null,
+   "focus": "Playground",
+   "detail": {
+    "href": null
+   }
+  },
+  {
+   "name": "Select AZIZ",
+   "ok": true,
+   "url": "/?station=playground&project=aziz",
+   "station": "playground",
+   "project": "AZIZ",
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "playground",
+   "open": {
+    "href": "/lab-v2/projects/aziz"
+   },
+   "focus": "AZIZ",
+   "detail": {
+    "href": null
+   }
+  },
+  {
+   "name": "Open project: AZIZ",
+   "ok": true,
+   "url": "/lab-v2/projects/aziz",
+   "station": null,
+   "project": null,
+   "page": "aziz",
+   "h1": "AZIZ",
+   "panel": null,
+   "open": null,
+   "focus": "(globalThis[\"TURBOPACK\"] || (globalThis[",
+   "detail": {
+    "href": "/lab-v2/projects/aziz"
+   }
+  },
+  {
+   "name": "Google Play link (read only)",
+   "ok": true,
+   "url": "/lab-v2/projects/aziz",
+   "station": null,
+   "project": null,
+   "page": "aziz",
+   "h1": "AZIZ",
+   "panel": null,
+   "open": null,
+   "focus": "(globalThis[\"TURBOPACK\"] || (globalThis[",
+   "detail": {
+    "x": 678.0546875,
+    "y": 470.296875,
+    "href": "https://play.google.com/store/apps/details?id=am.aziz.party",
+    "target": "_blank"
+   }
+  },
+  {
+   "name": "Header Lab (project page)",
+   "ok": true,
+   "url": "/",
+   "station": null,
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": null,
+   "open": null,
+   "focus": "(globalThis[\"TURBOPACK\"] || (globalThis[",
+   "detail": {
+    "href": "/"
+   }
+  },
+  {
+   "name": "Select Creative Studio",
+   "ok": true,
+   "url": "/?station=creative",
+   "station": "creative",
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "creative",
+   "open": null,
+   "focus": "Creative Studio",
+   "detail": {
+    "href": null
+   }
+  },
+  {
+   "name": "Select Wallpapers",
+   "ok": true,
+   "url": "/?station=creative&project=wallpapers",
+   "station": "creative",
+   "project": "Wallpapers",
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "creative",
+   "open": {
+    "href": "/lab-v2/projects/wallpapers"
+   },
+   "focus": "Wallpapers",
+   "detail": {
+    "href": null
+   }
+  },
+  {
+   "name": "Open project: Wallpapers",
+   "ok": true,
+   "url": "/lab-v2/projects/wallpapers",
+   "station": null,
+   "project": null,
+   "page": "wallpapers",
+   "h1": "Wallpapers",
+   "panel": null,
+   "open": null,
+   "focus": "(globalThis[\"TURBOPACK\"] || (globalThis[",
+   "detail": {
+    "href": "/lab-v2/projects/wallpapers"
+   }
+  },
+  {
+   "name": "Back to the lab (Wallpapers)",
+   "ok": true,
+   "url": "/?station=creative&project=wallpapers",
+   "station": "creative",
+   "project": "Wallpapers",
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "creative",
+   "open": {
+    "href": "/lab-v2/projects/wallpapers"
+   },
+   "focus": "(globalThis[\"TURBOPACK\"] || (globalThis[",
+   "detail": {
+    "href": "/?station=creative&project=wallpapers"
+   }
+  },
+  {
+   "name": "Header Experience",
+   "ok": true,
+   "url": "/?station=experience",
+   "station": "experience",
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "experience",
+   "open": null,
+   "focus": "Experience",
+   "detail": {
+    "href": "/?station=experience"
+   }
+  },
+  {
+   "name": "Select Koreez",
+   "ok": true,
+   "url": "/?station=experience&project=koreez",
+   "station": "experience",
+   "project": "Koreez",
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "experience",
+   "open": {
+    "text": "Open project KoreezProject page Coming soon"
+   },
+   "focus": "Koreez",
+   "detail": {
+    "href": null
+   }
+  },
+  {
+   "name": "Escape returns to the lab",
+   "ok": true,
+   "url": "/",
+   "station": null,
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": null,
+   "open": null,
+   "focus": "Experience"
+  },
+  {
+   "name": "Select Engineering again",
+   "ok": true,
+   "url": "/?station=engineering",
+   "station": "engineering",
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "engineering",
+   "open": null,
+   "focus": "Engineering",
+   "detail": {
+    "href": null
+   }
+  },
+  {
+   "name": "Header Lab, station selected (in place)",
+   "ok": true,
+   "url": "/",
+   "station": null,
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": null,
+   "open": null,
+   "focus": "Lab",
+   "detail": {
+    "href": "/"
+   }
+  },
+  {
+   "name": "Browser Back (re-selects Engineering)",
+   "ok": true,
+   "url": "/?station=engineering",
+   "station": "engineering",
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "engineering",
+   "open": null,
+   "focus": "Engineering"
+  },
+  {
+   "name": "Brand, station selected (in place)",
+   "ok": true,
+   "url": "/",
+   "station": null,
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": null,
+   "open": null,
+   "focus": "Arsen Manukyan — ArsSoftLab home",
+   "detail": {
+    "href": "/"
+   }
+  },
+  {
+   "name": "Header Projects (anchor)",
+   "ok": true,
+   "url": "/#lab-stations",
+   "station": null,
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": null,
+   "open": null,
+   "focus": "Projects",
+   "detail": {
+    "href": "#lab-stations"
+   }
+  },
+  {
+   "name": "Header Let's Talk (read only)",
+   "ok": true,
+   "url": "/#lab-stations",
+   "station": null,
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": null,
+   "open": null,
+   "focus": "Projects",
+   "detail": {
+    "x": 1550,
+    "y": 38.5,
+    "href": "mailto:arsmanukyandev@gmail.com?subject=Let's%20Talk",
+    "target": null
+   }
+  },
+  {
+   "name": "Direct visit: /lab-v2/projects/armat",
+   "ok": true,
+   "url": "/lab-v2/projects/armat",
+   "station": null,
+   "project": null,
+   "page": "armat",
+   "h1": "Armat",
+   "panel": null,
+   "open": null,
+   "focus": "Skip to contentArsen ManukyanSoftware En"
+  },
+  {
+   "name": "Refresh the project page",
+   "ok": true,
+   "url": "/lab-v2/projects/armat",
+   "station": null,
+   "project": null,
+   "page": "armat",
+   "h1": "Armat",
+   "panel": null,
+   "open": null,
+   "focus": "Skip to contentArsen ManukyanSoftware En"
+  },
+  {
+   "name": "Back to the lab from a direct visit",
+   "ok": true,
+   "url": "/?station=educational&project=armat",
+   "station": "educational",
+   "project": "Armat",
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "educational",
+   "open": {
+    "href": "/lab-v2/projects/armat"
+   },
+   "focus": "(globalThis[\"TURBOPACK\"] || (globalThis[",
+   "detail": {
+    "href": "/?station=educational&project=armat"
+   }
+  },
+  {
+   "name": "Browser Back to the project page",
+   "ok": true,
+   "url": "/lab-v2/projects/armat",
+   "station": null,
+   "project": null,
+   "page": "armat",
+   "h1": "Armat",
+   "panel": null,
+   "open": null,
+   "focus": "(globalThis[\"TURBOPACK\"] || (globalThis["
+  },
+  {
+   "name": "Browser Forward to the lab",
+   "ok": true,
+   "url": "/?station=educational&project=armat",
+   "station": "educational",
+   "project": "Armat",
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "educational",
+   "open": {
+    "href": "/lab-v2/projects/armat"
+   },
+   "focus": "(globalThis[\"TURBOPACK\"] || (globalThis["
+  },
+  {
+   "name": "Old deep link /lab-v2?station=creative&project=wallpapers",
+   "ok": true,
+   "url": "/?station=creative&project=wallpapers",
+   "station": "creative",
+   "project": "Wallpapers",
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "creative",
+   "open": {
+    "href": "/lab-v2/projects/wallpapers"
+   },
+   "focus": "Skip to lab stationsArsen ManukyanSoftwa"
+  },
+  {
+   "name": "Old link /lab-v2#lab-stations (fragment kept)",
+   "ok": true,
+   "url": "/#lab-stations",
+   "station": null,
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": null,
+   "open": null,
+   "focus": "Skip to lab stationsArsen ManukyanSoftwa"
+  },
+  {
+   "name": "Koreez deep link: still Coming soon",
+   "ok": true,
+   "url": "/?station=experience&project=koreez",
+   "station": "experience",
+   "project": "Koreez",
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "experience",
+   "open": {
+    "text": "Open project KoreezProject page Coming soon"
+   },
+   "focus": "Skip to lab stationsArsen ManukyanSoftwa"
+  }
+ ],
+ "lite": [
+  {
+   "name": "Old Lite link /lab-v2?render=lite",
+   "ok": true,
+   "url": "/?render=lite",
+   "station": null,
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": null,
+   "open": null,
+   "focus": "Skip to lab stationsArsen ManukyanSoftwa"
+  },
+  {
+   "name": "Select Playground",
+   "ok": true,
+   "url": "/?station=playground&render=lite",
+   "station": "playground",
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "playground",
+   "open": null,
+   "focus": "Playground",
+   "detail": {
+    "href": null
+   }
+  },
+  {
+   "name": "Select AZIZ",
+   "ok": true,
+   "url": "/?station=playground&project=aziz&render=lite",
+   "station": "playground",
+   "project": "AZIZ",
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "playground",
+   "open": {
+    "href": "/lab-v2/projects/aziz?render=lite"
+   },
+   "focus": "AZIZ",
+   "detail": {
+    "href": null
+   }
+  },
+  {
+   "name": "Open project: AZIZ (Lite)",
+   "ok": true,
+   "url": "/lab-v2/projects/aziz?render=lite",
+   "station": null,
+   "project": null,
+   "page": "aziz",
+   "h1": "AZIZ",
+   "panel": null,
+   "open": null,
+   "focus": "(globalThis[\"TURBOPACK\"] || (globalThis[",
+   "detail": {
+    "href": "/lab-v2/projects/aziz?render=lite"
+   }
+  },
+  {
+   "name": "Header Lab from the project page",
+   "ok": true,
+   "url": "/?render=lite",
+   "station": null,
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": null,
+   "open": null,
+   "focus": "(globalThis[\"TURBOPACK\"] || (globalThis[",
+   "detail": {
+    "href": "/?render=lite"
+   }
+  },
+  {
+   "name": "Select Creative Studio",
+   "ok": true,
+   "url": "/?station=creative&render=lite",
+   "station": "creative",
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "creative",
+   "open": null,
+   "focus": "Creative Studio",
+   "detail": {
+    "href": null
+   }
+  },
+  {
+   "name": "Header Lab, station selected, Lite (in place)",
+   "ok": true,
+   "url": "/?render=lite",
+   "station": null,
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": null,
+   "open": null,
+   "focus": "Lab",
+   "detail": {
+    "href": "/?render=lite"
+   }
+  },
+  {
+   "name": "Browser Back",
+   "ok": true,
+   "url": "/?station=creative&render=lite",
+   "station": "creative",
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "creative",
+   "open": null,
+   "focus": "Creative Studio"
+  }
+ ],
+ "phone": [
+  {
+   "name": "Dock: Engineering",
+   "ok": true,
+   "url": "/?station=engineering",
+   "station": "engineering",
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "engineering",
+   "open": null,
+   "focus": "Engineering",
+   "detail": {
+    "href": null
+   }
+  },
+  {
+   "name": "Select TableRefresh",
+   "ok": true,
+   "url": "/?station=engineering&project=tablerefresh",
+   "station": "engineering",
+   "project": "TableRefresh",
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "engineering",
+   "open": {
+    "href": "/lab-v2/projects/tablerefresh"
+   },
+   "focus": "TableRefresh",
+   "detail": {
+    "href": null
+   }
+  },
+  {
+   "name": "Open project: TableRefresh",
+   "ok": true,
+   "url": "/lab-v2/projects/tablerefresh",
+   "station": null,
+   "project": null,
+   "page": "tablerefresh",
+   "h1": "TableRefresh",
+   "panel": null,
+   "open": null,
+   "focus": "(globalThis[\"TURBOPACK\"] || (globalThis[",
+   "detail": {
+    "href": "/lab-v2/projects/tablerefresh"
+   }
+  },
+  {
+   "name": "Back to the lab (top)",
+   "ok": true,
+   "url": "/?station=engineering&project=tablerefresh",
+   "station": "engineering",
+   "project": "TableRefresh",
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "engineering",
+   "open": {
+    "href": "/lab-v2/projects/tablerefresh"
+   },
+   "focus": "(globalThis[\"TURBOPACK\"] || (globalThis[",
+   "detail": {
+    "href": "/?station=engineering&project=tablerefresh"
+   }
+  },
+  {
+   "name": "Dock: Experience",
+   "ok": true,
+   "url": "/?station=experience",
+   "station": "experience",
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "experience",
+   "open": null,
+   "focus": "Experience",
+   "detail": {
+    "href": null
+   }
+  },
+  {
+   "name": "Select Koreez",
+   "ok": true,
+   "url": "/?station=experience&project=koreez",
+   "station": "experience",
+   "project": "Koreez",
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "experience",
+   "open": {
+    "text": "Open project KoreezProject page Coming soon"
+   },
+   "focus": "Koreez",
+   "detail": {
+    "href": null
+   }
+  },
+  {
+   "name": "Back to Lab (sheet)",
+   "ok": true,
+   "url": "/",
+   "station": null,
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": null,
+   "open": null,
+   "focus": "Experience",
+   "detail": {
+    "href": null
+   }
+  },
+  {
+   "name": "Open the menu",
+   "ok": null,
+   "url": "/",
+   "station": null,
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": null,
+   "open": null,
+   "focus": "Menu",
+   "detail": {
+    "href": null
+   }
+  },
+  {
+   "name": "Menu: Let's Talk visible (read only)",
+   "ok": true,
+   "url": "/",
+   "station": null,
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": null,
+   "open": null,
+   "focus": "Menu",
+   "detail": {
+    "x": 250,
+    "y": 267,
+    "href": "mailto:arsmanukyandev@gmail.com?subject=Let's%20Talk",
+    "target": null
+   }
+  },
+  {
+   "name": "Close the menu",
+   "ok": null,
+   "url": "/",
+   "station": null,
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": null,
+   "open": null,
+   "focus": "Menu",
+   "detail": {
+    "href": null
+   }
+  },
+  {
+   "name": "Dock: Playground",
+   "ok": true,
+   "url": "/?station=playground",
+   "station": "playground",
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "playground",
+   "open": null,
+   "focus": "Playground",
+   "detail": {
+    "href": null
+   }
+  },
+  {
+   "name": "Open the menu",
+   "ok": null,
+   "url": "/?station=playground",
+   "station": "playground",
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "playground",
+   "open": null,
+   "focus": "Menu",
+   "detail": {
+    "href": null
+   }
+  },
+  {
+   "name": "Menu: Lab, station selected (in place)",
+   "ok": true,
+   "url": "/",
+   "station": null,
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": null,
+   "open": null,
+   "focus": "(globalThis[\"TURBOPACK\"] || (globalThis[",
+   "detail": {
+    "href": "/"
+   }
+  },
+  {
+   "name": "Open the menu",
+   "ok": null,
+   "url": "/",
+   "station": null,
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": null,
+   "open": null,
+   "focus": "Menu",
+   "detail": {
+    "href": null
+   }
+  },
+  {
+   "name": "Menu: Experience (dock opens it)",
+   "ok": true,
+   "url": "/?station=experience",
+   "station": "experience",
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "experience",
+   "open": null,
+   "focus": "Experience",
+   "detail": {
+    "href": "#station-experience"
+   }
+  }
+ ],
+ "landscape": [
+  {
+   "name": "Dock: Educational",
+   "ok": true,
+   "url": "/?station=educational",
+   "station": "educational",
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "educational",
+   "open": null,
+   "focus": "Educational",
+   "detail": {
+    "href": null
+   }
+  },
+  {
+   "name": "Select AriMap",
+   "ok": true,
+   "url": "/?station=educational&project=arimap",
+   "station": "educational",
+   "project": "AriMap",
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "educational",
+   "open": {
+    "href": "/lab-v2/projects/arimap"
+   },
+   "focus": "AriMap",
+   "detail": {
+    "href": null
+   }
+  },
+  {
+   "name": "Open project: AriMap",
+   "ok": true,
+   "url": "/lab-v2/projects/arimap",
+   "station": null,
+   "project": null,
+   "page": "arimap",
+   "h1": "AriMap",
+   "panel": null,
+   "open": null,
+   "focus": "(globalThis[\"TURBOPACK\"] || (globalThis[",
+   "detail": {
+    "href": "/lab-v2/projects/arimap"
+   }
+  },
+  {
+   "name": "Back to the lab",
+   "ok": true,
+   "url": "/?station=educational&project=arimap",
+   "station": "educational",
+   "project": "AriMap",
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "educational",
+   "open": {
+    "href": "/lab-v2/projects/arimap"
+   },
+   "focus": "(globalThis[\"TURBOPACK\"] || (globalThis[",
+   "detail": {
+    "href": "/?station=educational&project=arimap"
+   }
+  },
+  {
+   "name": "Dock: Educational again (returns)",
+   "ok": true,
+   "url": "/",
+   "station": null,
+   "project": null,
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": null,
+   "open": null,
+   "focus": "Educational",
+   "detail": {
+    "href": null
+   }
+  },
+  {
+   "name": "Browser Back",
+   "ok": true,
+   "url": "/?station=educational&project=arimap",
+   "station": "educational",
+   "project": "AriMap",
+   "page": null,
+   "h1": "Explore my worldof products, toolsand ideas.",
+   "panel": "educational",
+   "open": {
+    "href": "/lab-v2/projects/arimap"
+   },
+   "focus": "Educational"
+  }
+ ],
+ "errors": {
+  "desktop": [],
+  "lite": [],
+  "phone": [],
+  "landscape": []
+ },
+ "firstScreen": {
+  "brand": "Arsen ManukyanSoftware Engineer",
+  "h1": "Explore my worldof products, toolsand ideas.",
+  "eyebrow": "Inside my lab",
+  "stationsLabelled": [
+   "Educational",
+   "Engineering",
+   "Playground",
+   "Creative Studio",
+   "Experience"
+  ],
+  "cue": "Explore the Lab",
+  "nav": [
+   "Lab -> /",
+   "Projects -> #lab-stations",
+   "Experience -> /?station=experience",
+   "About -> #lab-intro"
+  ]
+ },
+ "wallpapersFacts": [
+  "Status",
+  "In design",
+  "Category",
+  "Creative / Visual design",
+  "Role",
+  "Creator & Designer",
+  "Languages",
+  "English"
+ ],
+ "liteRenderer": "lite",
+ "liteAfterLab": "lite",
+ "liteAfterInPlace": "lite",
+ "phoneFirstScreen": {
+  "h1": "Explore my worldof products, toolsand ideas.",
+  "h1Visible": true,
+  "dock": [
+   "Engineering",
+   "Educational",
+   "Playground",
+   "Creative StudioCreative",
+   "Experience"
+  ],
+  "stationView": true
+ },
+ "phoneProjectContact": 0,
+ "phoneMenu": [
+  "Lab -> /",
+  "Projects -> #lab-stations",
+  "Experience -> #station-experience",
+  "About -> #lab-intro",
+  "Let’s Talk -> mailto:arsmanukyandev@gmail.com?subject=Let's%20Talk"
+ ],
+ "phoneAfterMenu": {
+  "url": "/?station=experience",
+  "dock": true,
+  "menuOpen": false
+ },
+ "landscapeRenderer": "cinematic",
+ "failed": []
+}

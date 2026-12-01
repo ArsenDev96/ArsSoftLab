@@ -1,0 +1,2437 @@
+{
+ "method": "headless Chrome (touch emulation), DevTools touch events: automation, not a finger",
+ "runs": [
+  {
+   "size": "763x251",
+   "mode": "cinematic",
+   "id": "engineering",
+   "ok": true,
+   "before": {
+    "box": [
+     402,
+     62,
+     753,
+     185
+    ],
+    "scrollTop": 0,
+    "maxScroll": 110,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": false
+   },
+   "swipes": 2,
+   "afterSwipes": {
+    "box": [
+     402,
+     62,
+     753,
+     185
+    ],
+    "scrollTop": 110,
+    "maxScroll": 110,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "afterExtraSwipe": {
+    "box": [
+     402,
+     62,
+     753,
+     185
+    ],
+    "scrollTop": 110,
+    "maxScroll": 110,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "page": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "scrolledToEnd": true,
+   "afterBack": {
+    "url": "/lab-v2",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     763,
+     251
+    ]
+   },
+   "pageAfterSceneSwipe": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "afterDockTap": {
+    "url": "/lab-v2?station=educational",
+    "station": "educational",
+    "sheet": "Educational",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     763,
+     251
+    ]
+   }
+  },
+  {
+   "size": "763x251",
+   "mode": "cinematic",
+   "id": "educational",
+   "ok": true,
+   "before": {
+    "box": [
+     10,
+     62,
+     361,
+     185
+    ],
+    "scrollTop": 0,
+    "maxScroll": 110,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": false
+   },
+   "swipes": 2,
+   "afterSwipes": {
+    "box": [
+     10,
+     62,
+     361,
+     185
+    ],
+    "scrollTop": 110,
+    "maxScroll": 110,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "afterExtraSwipe": {
+    "box": [
+     10,
+     62,
+     361,
+     185
+    ],
+    "scrollTop": 110,
+    "maxScroll": 110,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "page": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "scrolledToEnd": true,
+   "afterBack": {
+    "url": "/lab-v2",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     763,
+     251
+    ]
+   },
+   "pageAfterSceneSwipe": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "afterDockTap": {
+    "url": "/lab-v2?station=playground",
+    "station": "playground",
+    "sheet": "Playground",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     763,
+     251
+    ]
+   }
+  },
+  {
+   "size": "763x251",
+   "mode": "cinematic",
+   "id": "playground",
+   "ok": true,
+   "before": {
+    "box": [
+     10,
+     62,
+     361,
+     185
+    ],
+    "scrollTop": 0,
+    "maxScroll": 130,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": false
+   },
+   "swipes": 2,
+   "afterSwipes": {
+    "box": [
+     10,
+     62,
+     361,
+     185
+    ],
+    "scrollTop": 130,
+    "maxScroll": 130,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "afterExtraSwipe": {
+    "box": [
+     10,
+     62,
+     361,
+     185
+    ],
+    "scrollTop": 130,
+    "maxScroll": 130,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "page": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "scrolledToEnd": true,
+   "afterBack": {
+    "url": "/lab-v2",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     763,
+     251
+    ]
+   },
+   "pageAfterSceneSwipe": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "afterDockTap": {
+    "url": "/lab-v2?station=creative",
+    "station": "creative",
+    "sheet": "Creative Studio",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     763,
+     251
+    ]
+   }
+  },
+  {
+   "size": "763x251",
+   "mode": "cinematic",
+   "id": "creative",
+   "ok": true,
+   "before": {
+    "box": [
+     402,
+     62,
+     753,
+     185
+    ],
+    "scrollTop": 0,
+    "maxScroll": 130,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": false
+   },
+   "swipes": 2,
+   "afterSwipes": {
+    "box": [
+     402,
+     62,
+     753,
+     185
+    ],
+    "scrollTop": 130,
+    "maxScroll": 130,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "afterExtraSwipe": {
+    "box": [
+     402,
+     62,
+     753,
+     185
+    ],
+    "scrollTop": 130,
+    "maxScroll": 130,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "page": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "scrolledToEnd": true,
+   "afterBack": {
+    "url": "/lab-v2",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     763,
+     251
+    ]
+   },
+   "pageAfterSceneSwipe": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "afterDockTap": {
+    "url": "/lab-v2?station=experience",
+    "station": "experience",
+    "sheet": "Experience",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     763,
+     251
+    ]
+   }
+  },
+  {
+   "size": "763x251",
+   "mode": "cinematic",
+   "id": "experience",
+   "ok": true,
+   "before": {
+    "box": [
+     10,
+     62,
+     361,
+     185
+    ],
+    "scrollTop": 0,
+    "maxScroll": 130,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": false
+   },
+   "swipes": 2,
+   "afterSwipes": {
+    "box": [
+     10,
+     62,
+     361,
+     185
+    ],
+    "scrollTop": 130,
+    "maxScroll": 130,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "afterExtraSwipe": {
+    "box": [
+     10,
+     62,
+     361,
+     185
+    ],
+    "scrollTop": 130,
+    "maxScroll": 130,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "page": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "scrolledToEnd": true,
+   "afterBack": {
+    "url": "/lab-v2",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     763,
+     251
+    ]
+   },
+   "pageAfterSceneSwipe": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "afterDockTap": {
+    "url": "/lab-v2?station=engineering",
+    "station": "engineering",
+    "sheet": "Engineering",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     763,
+     251
+    ]
+   }
+  },
+  {
+   "size": "763x251",
+   "mode": "lite",
+   "id": "engineering",
+   "ok": true,
+   "before": {
+    "box": [
+     402,
+     62,
+     753,
+     185
+    ],
+    "scrollTop": 0,
+    "maxScroll": 110,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": false
+   },
+   "swipes": 2,
+   "afterSwipes": {
+    "box": [
+     402,
+     62,
+     753,
+     185
+    ],
+    "scrollTop": 110,
+    "maxScroll": 110,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "afterExtraSwipe": {
+    "box": [
+     402,
+     62,
+     753,
+     185
+    ],
+    "scrollTop": 110,
+    "maxScroll": 110,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "page": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "scrolledToEnd": true,
+   "afterBack": {
+    "url": "/lab-v2?render=lite",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     763,
+     251
+    ]
+   },
+   "pageAfterSceneSwipe": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "afterDockTap": {
+    "url": "/lab-v2?station=educational&render=lite",
+    "station": "educational",
+    "sheet": "Educational",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     763,
+     251
+    ]
+   }
+  },
+  {
+   "size": "763x251",
+   "mode": "lite",
+   "id": "educational",
+   "ok": true,
+   "before": {
+    "box": [
+     10,
+     62,
+     361,
+     185
+    ],
+    "scrollTop": 0,
+    "maxScroll": 110,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": false
+   },
+   "swipes": 2,
+   "afterSwipes": {
+    "box": [
+     10,
+     62,
+     361,
+     185
+    ],
+    "scrollTop": 110,
+    "maxScroll": 110,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "afterExtraSwipe": {
+    "box": [
+     10,
+     62,
+     361,
+     185
+    ],
+    "scrollTop": 110,
+    "maxScroll": 110,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "page": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "scrolledToEnd": true,
+   "afterBack": {
+    "url": "/lab-v2?render=lite",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     763,
+     251
+    ]
+   },
+   "pageAfterSceneSwipe": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "afterDockTap": {
+    "url": "/lab-v2?station=playground&render=lite",
+    "station": "playground",
+    "sheet": "Playground",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     763,
+     251
+    ]
+   }
+  },
+  {
+   "size": "763x251",
+   "mode": "lite",
+   "id": "playground",
+   "ok": true,
+   "before": {
+    "box": [
+     10,
+     62,
+     361,
+     185
+    ],
+    "scrollTop": 0,
+    "maxScroll": 130,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": false
+   },
+   "swipes": 2,
+   "afterSwipes": {
+    "box": [
+     10,
+     62,
+     361,
+     185
+    ],
+    "scrollTop": 130,
+    "maxScroll": 130,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "afterExtraSwipe": {
+    "box": [
+     10,
+     62,
+     361,
+     185
+    ],
+    "scrollTop": 130,
+    "maxScroll": 130,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "page": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "scrolledToEnd": true,
+   "afterBack": {
+    "url": "/lab-v2?render=lite",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     763,
+     251
+    ]
+   },
+   "pageAfterSceneSwipe": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "afterDockTap": {
+    "url": "/lab-v2?station=creative&render=lite",
+    "station": "creative",
+    "sheet": "Creative Studio",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     763,
+     251
+    ]
+   }
+  },
+  {
+   "size": "763x251",
+   "mode": "lite",
+   "id": "creative",
+   "ok": true,
+   "before": {
+    "box": [
+     402,
+     62,
+     753,
+     185
+    ],
+    "scrollTop": 0,
+    "maxScroll": 130,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": false
+   },
+   "swipes": 2,
+   "afterSwipes": {
+    "box": [
+     402,
+     62,
+     753,
+     185
+    ],
+    "scrollTop": 130,
+    "maxScroll": 130,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "afterExtraSwipe": {
+    "box": [
+     402,
+     62,
+     753,
+     185
+    ],
+    "scrollTop": 130,
+    "maxScroll": 130,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "page": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "scrolledToEnd": true,
+   "afterBack": {
+    "url": "/lab-v2?render=lite",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     763,
+     251
+    ]
+   },
+   "pageAfterSceneSwipe": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "afterDockTap": {
+    "url": "/lab-v2?station=experience&render=lite",
+    "station": "experience",
+    "sheet": "Experience",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     763,
+     251
+    ]
+   }
+  },
+  {
+   "size": "763x251",
+   "mode": "lite",
+   "id": "experience",
+   "ok": true,
+   "before": {
+    "box": [
+     10,
+     62,
+     361,
+     185
+    ],
+    "scrollTop": 0,
+    "maxScroll": 130,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": false
+   },
+   "swipes": 2,
+   "afterSwipes": {
+    "box": [
+     10,
+     62,
+     361,
+     185
+    ],
+    "scrollTop": 130,
+    "maxScroll": 130,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "afterExtraSwipe": {
+    "box": [
+     10,
+     62,
+     361,
+     185
+    ],
+    "scrollTop": 130,
+    "maxScroll": 130,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "page": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "scrolledToEnd": true,
+   "afterBack": {
+    "url": "/lab-v2?render=lite",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     763,
+     251
+    ]
+   },
+   "pageAfterSceneSwipe": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "afterDockTap": {
+    "url": "/lab-v2?station=engineering&render=lite",
+    "station": "engineering",
+    "sheet": "Engineering",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     763,
+     251
+    ]
+   }
+  },
+  {
+   "size": "800x290",
+   "mode": "cinematic",
+   "id": "engineering",
+   "ok": true,
+   "before": {
+    "box": [
+     422,
+     62,
+     790,
+     224
+    ],
+    "scrollTop": 0,
+    "maxScroll": 71,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": false
+   },
+   "swipes": 1,
+   "afterSwipes": {
+    "box": [
+     422,
+     62,
+     790,
+     224
+    ],
+    "scrollTop": 71,
+    "maxScroll": 71,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "afterExtraSwipe": {
+    "box": [
+     422,
+     62,
+     790,
+     224
+    ],
+    "scrollTop": 71,
+    "maxScroll": 71,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "page": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "scrolledToEnd": true,
+   "afterBack": {
+    "url": "/lab-v2",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     800,
+     290
+    ]
+   },
+   "pageAfterSceneSwipe": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "afterDockTap": {
+    "url": "/lab-v2?station=educational",
+    "station": "educational",
+    "sheet": "Educational",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     800,
+     290
+    ]
+   }
+  },
+  {
+   "size": "800x290",
+   "mode": "cinematic",
+   "id": "educational",
+   "ok": true,
+   "before": {
+    "box": [
+     10,
+     62,
+     378,
+     224
+    ],
+    "scrollTop": 0,
+    "maxScroll": 71,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": false
+   },
+   "swipes": 1,
+   "afterSwipes": {
+    "box": [
+     10,
+     62,
+     378,
+     224
+    ],
+    "scrollTop": 71,
+    "maxScroll": 71,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "afterExtraSwipe": {
+    "box": [
+     10,
+     62,
+     378,
+     224
+    ],
+    "scrollTop": 71,
+    "maxScroll": 71,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "page": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "scrolledToEnd": true,
+   "afterBack": {
+    "url": "/lab-v2",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     800,
+     290
+    ]
+   },
+   "pageAfterSceneSwipe": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "afterDockTap": {
+    "url": "/lab-v2?station=playground",
+    "station": "playground",
+    "sheet": "Playground",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     800,
+     290
+    ]
+   }
+  },
+  {
+   "size": "800x290",
+   "mode": "cinematic",
+   "id": "playground",
+   "ok": true,
+   "before": {
+    "box": [
+     10,
+     62,
+     378,
+     224
+    ],
+    "scrollTop": 0,
+    "maxScroll": 71,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": false
+   },
+   "swipes": 1,
+   "afterSwipes": {
+    "box": [
+     10,
+     62,
+     378,
+     224
+    ],
+    "scrollTop": 71,
+    "maxScroll": 71,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "afterExtraSwipe": {
+    "box": [
+     10,
+     62,
+     378,
+     224
+    ],
+    "scrollTop": 71,
+    "maxScroll": 71,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "page": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "scrolledToEnd": true,
+   "afterBack": {
+    "url": "/lab-v2",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     800,
+     290
+    ]
+   },
+   "pageAfterSceneSwipe": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "afterDockTap": {
+    "url": "/lab-v2?station=creative",
+    "station": "creative",
+    "sheet": "Creative Studio",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     800,
+     290
+    ]
+   }
+  },
+  {
+   "size": "800x290",
+   "mode": "cinematic",
+   "id": "creative",
+   "ok": true,
+   "before": {
+    "box": [
+     422,
+     62,
+     790,
+     224
+    ],
+    "scrollTop": 0,
+    "maxScroll": 91,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": false
+   },
+   "swipes": 2,
+   "afterSwipes": {
+    "box": [
+     422,
+     62,
+     790,
+     224
+    ],
+    "scrollTop": 91,
+    "maxScroll": 91,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "afterExtraSwipe": {
+    "box": [
+     422,
+     62,
+     790,
+     224
+    ],
+    "scrollTop": 91,
+    "maxScroll": 91,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "page": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "scrolledToEnd": true,
+   "afterBack": {
+    "url": "/lab-v2",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     800,
+     290
+    ]
+   },
+   "pageAfterSceneSwipe": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "afterDockTap": {
+    "url": "/lab-v2?station=experience",
+    "station": "experience",
+    "sheet": "Experience",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     800,
+     290
+    ]
+   }
+  },
+  {
+   "size": "800x290",
+   "mode": "cinematic",
+   "id": "experience",
+   "ok": true,
+   "before": {
+    "box": [
+     10,
+     62,
+     378,
+     224
+    ],
+    "scrollTop": 0,
+    "maxScroll": 91,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": false
+   },
+   "swipes": 2,
+   "afterSwipes": {
+    "box": [
+     10,
+     62,
+     378,
+     224
+    ],
+    "scrollTop": 91,
+    "maxScroll": 91,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "afterExtraSwipe": {
+    "box": [
+     10,
+     62,
+     378,
+     224
+    ],
+    "scrollTop": 91,
+    "maxScroll": 91,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "page": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "scrolledToEnd": true,
+   "afterBack": {
+    "url": "/lab-v2",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     800,
+     290
+    ]
+   },
+   "pageAfterSceneSwipe": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "afterDockTap": {
+    "url": "/lab-v2?station=engineering",
+    "station": "engineering",
+    "sheet": "Engineering",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     800,
+     290
+    ]
+   }
+  },
+  {
+   "size": "800x290",
+   "mode": "lite",
+   "id": "engineering",
+   "ok": true,
+   "before": {
+    "box": [
+     422,
+     62,
+     790,
+     224
+    ],
+    "scrollTop": 0,
+    "maxScroll": 71,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": false
+   },
+   "swipes": 1,
+   "afterSwipes": {
+    "box": [
+     422,
+     62,
+     790,
+     224
+    ],
+    "scrollTop": 71,
+    "maxScroll": 71,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "afterExtraSwipe": {
+    "box": [
+     422,
+     62,
+     790,
+     224
+    ],
+    "scrollTop": 71,
+    "maxScroll": 71,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "page": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "scrolledToEnd": true,
+   "afterBack": {
+    "url": "/lab-v2?render=lite",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     800,
+     290
+    ]
+   },
+   "pageAfterSceneSwipe": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "afterDockTap": {
+    "url": "/lab-v2?station=educational&render=lite",
+    "station": "educational",
+    "sheet": "Educational",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     800,
+     290
+    ]
+   }
+  },
+  {
+   "size": "800x290",
+   "mode": "lite",
+   "id": "educational",
+   "ok": true,
+   "before": {
+    "box": [
+     10,
+     62,
+     378,
+     224
+    ],
+    "scrollTop": 0,
+    "maxScroll": 71,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": false
+   },
+   "swipes": 1,
+   "afterSwipes": {
+    "box": [
+     10,
+     62,
+     378,
+     224
+    ],
+    "scrollTop": 71,
+    "maxScroll": 71,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "afterExtraSwipe": {
+    "box": [
+     10,
+     62,
+     378,
+     224
+    ],
+    "scrollTop": 71,
+    "maxScroll": 71,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "page": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "scrolledToEnd": true,
+   "afterBack": {
+    "url": "/lab-v2?render=lite",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     800,
+     290
+    ]
+   },
+   "pageAfterSceneSwipe": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "afterDockTap": {
+    "url": "/lab-v2?station=playground&render=lite",
+    "station": "playground",
+    "sheet": "Playground",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     800,
+     290
+    ]
+   }
+  },
+  {
+   "size": "800x290",
+   "mode": "lite",
+   "id": "playground",
+   "ok": true,
+   "before": {
+    "box": [
+     10,
+     62,
+     378,
+     224
+    ],
+    "scrollTop": 0,
+    "maxScroll": 71,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": false
+   },
+   "swipes": 1,
+   "afterSwipes": {
+    "box": [
+     10,
+     62,
+     378,
+     224
+    ],
+    "scrollTop": 71,
+    "maxScroll": 71,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "afterExtraSwipe": {
+    "box": [
+     10,
+     62,
+     378,
+     224
+    ],
+    "scrollTop": 71,
+    "maxScroll": 71,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "page": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "scrolledToEnd": true,
+   "afterBack": {
+    "url": "/lab-v2?render=lite",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     800,
+     290
+    ]
+   },
+   "pageAfterSceneSwipe": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "afterDockTap": {
+    "url": "/lab-v2?station=creative&render=lite",
+    "station": "creative",
+    "sheet": "Creative Studio",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     800,
+     290
+    ]
+   }
+  },
+  {
+   "size": "800x290",
+   "mode": "lite",
+   "id": "creative",
+   "ok": true,
+   "before": {
+    "box": [
+     422,
+     62,
+     790,
+     224
+    ],
+    "scrollTop": 0,
+    "maxScroll": 91,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": false
+   },
+   "swipes": 1,
+   "afterSwipes": {
+    "box": [
+     422,
+     62,
+     790,
+     224
+    ],
+    "scrollTop": 91,
+    "maxScroll": 91,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "afterExtraSwipe": {
+    "box": [
+     422,
+     62,
+     790,
+     224
+    ],
+    "scrollTop": 91,
+    "maxScroll": 91,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "page": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "scrolledToEnd": true,
+   "afterBack": {
+    "url": "/lab-v2?render=lite",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     800,
+     290
+    ]
+   },
+   "pageAfterSceneSwipe": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "afterDockTap": {
+    "url": "/lab-v2?station=experience&render=lite",
+    "station": "experience",
+    "sheet": "Experience",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     800,
+     290
+    ]
+   }
+  },
+  {
+   "size": "800x290",
+   "mode": "lite",
+   "id": "experience",
+   "ok": true,
+   "before": {
+    "box": [
+     10,
+     62,
+     378,
+     224
+    ],
+    "scrollTop": 0,
+    "maxScroll": 91,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": false
+   },
+   "swipes": 1,
+   "afterSwipes": {
+    "box": [
+     10,
+     62,
+     378,
+     224
+    ],
+    "scrollTop": 91,
+    "maxScroll": 91,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "afterExtraSwipe": {
+    "box": [
+     10,
+     62,
+     378,
+     224
+    ],
+    "scrollTop": 91,
+    "maxScroll": 91,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "page": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "scrolledToEnd": true,
+   "afterBack": {
+    "url": "/lab-v2?render=lite",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     800,
+     290
+    ]
+   },
+   "pageAfterSceneSwipe": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "afterDockTap": {
+    "url": "/lab-v2?station=engineering&render=lite",
+    "station": "engineering",
+    "sheet": "Engineering",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     800,
+     290
+    ]
+   }
+  },
+  {
+   "size": "568x320",
+   "mode": "cinematic",
+   "id": "engineering",
+   "ok": true,
+   "before": {
+    "box": [
+     297,
+     62,
+     558,
+     254
+    ],
+    "scrollTop": 0,
+    "maxScroll": 132,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": false
+   },
+   "swipes": 2,
+   "afterSwipes": {
+    "box": [
+     297,
+     62,
+     558,
+     254
+    ],
+    "scrollTop": 132,
+    "maxScroll": 132,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "afterExtraSwipe": {
+    "box": [
+     297,
+     62,
+     558,
+     254
+    ],
+    "scrollTop": 132,
+    "maxScroll": 132,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "page": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "scrolledToEnd": true,
+   "afterBack": {
+    "url": "/lab-v2",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     568,
+     320
+    ]
+   },
+   "pageAfterSceneSwipe": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "afterDockTap": {
+    "url": "/lab-v2?station=educational",
+    "station": "educational",
+    "sheet": "Educational",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     568,
+     320
+    ]
+   }
+  },
+  {
+   "size": "568x320",
+   "mode": "cinematic",
+   "id": "educational",
+   "ok": true,
+   "before": {
+    "box": [
+     10,
+     62,
+     271,
+     254
+    ],
+    "scrollTop": 0,
+    "maxScroll": 152,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": false
+   },
+   "swipes": 2,
+   "afterSwipes": {
+    "box": [
+     10,
+     62,
+     271,
+     254
+    ],
+    "scrollTop": 152,
+    "maxScroll": 152,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "afterExtraSwipe": {
+    "box": [
+     10,
+     62,
+     271,
+     254
+    ],
+    "scrollTop": 152,
+    "maxScroll": 152,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "page": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "scrolledToEnd": true,
+   "afterBack": {
+    "url": "/lab-v2",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     568,
+     320
+    ]
+   },
+   "pageAfterSceneSwipe": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "afterDockTap": {
+    "url": "/lab-v2?station=playground",
+    "station": "playground",
+    "sheet": "Playground",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     568,
+     320
+    ]
+   }
+  },
+  {
+   "size": "568x320",
+   "mode": "cinematic",
+   "id": "playground",
+   "ok": true,
+   "before": {
+    "box": [
+     10,
+     62,
+     271,
+     254
+    ],
+    "scrollTop": 0,
+    "maxScroll": 102,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": false
+   },
+   "swipes": 2,
+   "afterSwipes": {
+    "box": [
+     10,
+     62,
+     271,
+     254
+    ],
+    "scrollTop": 102,
+    "maxScroll": 102,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "afterExtraSwipe": {
+    "box": [
+     10,
+     62,
+     271,
+     254
+    ],
+    "scrollTop": 102,
+    "maxScroll": 102,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "page": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "scrolledToEnd": true,
+   "afterBack": {
+    "url": "/lab-v2",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     568,
+     320
+    ]
+   },
+   "pageAfterSceneSwipe": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "afterDockTap": {
+    "url": "/lab-v2?station=creative",
+    "station": "creative",
+    "sheet": "Creative Studio",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     568,
+     320
+    ]
+   }
+  },
+  {
+   "size": "568x320",
+   "mode": "cinematic",
+   "id": "creative",
+   "ok": true,
+   "before": {
+    "box": [
+     297,
+     62,
+     558,
+     254
+    ],
+    "scrollTop": 0,
+    "maxScroll": 152,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": false
+   },
+   "swipes": 2,
+   "afterSwipes": {
+    "box": [
+     297,
+     62,
+     558,
+     254
+    ],
+    "scrollTop": 152,
+    "maxScroll": 152,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "afterExtraSwipe": {
+    "box": [
+     297,
+     62,
+     558,
+     254
+    ],
+    "scrollTop": 152,
+    "maxScroll": 152,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "page": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "scrolledToEnd": true,
+   "afterBack": {
+    "url": "/lab-v2",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     568,
+     320
+    ]
+   },
+   "pageAfterSceneSwipe": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "afterDockTap": {
+    "url": "/lab-v2?station=experience",
+    "station": "experience",
+    "sheet": "Experience",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     568,
+     320
+    ]
+   }
+  },
+  {
+   "size": "568x320",
+   "mode": "cinematic",
+   "id": "experience",
+   "ok": true,
+   "before": {
+    "box": [
+     10,
+     62,
+     271,
+     254
+    ],
+    "scrollTop": 0,
+    "maxScroll": 132,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": false
+   },
+   "swipes": 2,
+   "afterSwipes": {
+    "box": [
+     10,
+     62,
+     271,
+     254
+    ],
+    "scrollTop": 132,
+    "maxScroll": 132,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "afterExtraSwipe": {
+    "box": [
+     10,
+     62,
+     271,
+     254
+    ],
+    "scrollTop": 132,
+    "maxScroll": 132,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "page": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "scrolledToEnd": true,
+   "afterBack": {
+    "url": "/lab-v2",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     568,
+     320
+    ]
+   },
+   "pageAfterSceneSwipe": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "afterDockTap": {
+    "url": "/lab-v2?station=engineering",
+    "station": "engineering",
+    "sheet": "Engineering",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     568,
+     320
+    ]
+   }
+  },
+  {
+   "size": "568x320",
+   "mode": "lite",
+   "id": "engineering",
+   "ok": true,
+   "before": {
+    "box": [
+     297,
+     62,
+     558,
+     254
+    ],
+    "scrollTop": 0,
+    "maxScroll": 132,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": false
+   },
+   "swipes": 2,
+   "afterSwipes": {
+    "box": [
+     297,
+     62,
+     558,
+     254
+    ],
+    "scrollTop": 132,
+    "maxScroll": 132,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "afterExtraSwipe": {
+    "box": [
+     297,
+     62,
+     558,
+     254
+    ],
+    "scrollTop": 132,
+    "maxScroll": 132,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "page": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "scrolledToEnd": true,
+   "afterBack": {
+    "url": "/lab-v2?render=lite",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     568,
+     320
+    ]
+   },
+   "pageAfterSceneSwipe": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "afterDockTap": {
+    "url": "/lab-v2?station=educational&render=lite",
+    "station": "educational",
+    "sheet": "Educational",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     568,
+     320
+    ]
+   }
+  },
+  {
+   "size": "568x320",
+   "mode": "lite",
+   "id": "educational",
+   "ok": true,
+   "before": {
+    "box": [
+     10,
+     62,
+     271,
+     254
+    ],
+    "scrollTop": 0,
+    "maxScroll": 152,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": false
+   },
+   "swipes": 2,
+   "afterSwipes": {
+    "box": [
+     10,
+     62,
+     271,
+     254
+    ],
+    "scrollTop": 152,
+    "maxScroll": 152,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "afterExtraSwipe": {
+    "box": [
+     10,
+     62,
+     271,
+     254
+    ],
+    "scrollTop": 152,
+    "maxScroll": 152,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "page": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "scrolledToEnd": true,
+   "afterBack": {
+    "url": "/lab-v2?render=lite",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     568,
+     320
+    ]
+   },
+   "pageAfterSceneSwipe": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "afterDockTap": {
+    "url": "/lab-v2?station=playground&render=lite",
+    "station": "playground",
+    "sheet": "Playground",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     568,
+     320
+    ]
+   }
+  },
+  {
+   "size": "568x320",
+   "mode": "lite",
+   "id": "playground",
+   "ok": true,
+   "before": {
+    "box": [
+     10,
+     62,
+     271,
+     254
+    ],
+    "scrollTop": 0,
+    "maxScroll": 102,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": false
+   },
+   "swipes": 2,
+   "afterSwipes": {
+    "box": [
+     10,
+     62,
+     271,
+     254
+    ],
+    "scrollTop": 102,
+    "maxScroll": 102,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "afterExtraSwipe": {
+    "box": [
+     10,
+     62,
+     271,
+     254
+    ],
+    "scrollTop": 102,
+    "maxScroll": 102,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "page": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "scrolledToEnd": true,
+   "afterBack": {
+    "url": "/lab-v2?render=lite",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     568,
+     320
+    ]
+   },
+   "pageAfterSceneSwipe": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "afterDockTap": {
+    "url": "/lab-v2?station=creative&render=lite",
+    "station": "creative",
+    "sheet": "Creative Studio",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     568,
+     320
+    ]
+   }
+  },
+  {
+   "size": "568x320",
+   "mode": "lite",
+   "id": "creative",
+   "ok": true,
+   "before": {
+    "box": [
+     297,
+     62,
+     558,
+     254
+    ],
+    "scrollTop": 0,
+    "maxScroll": 152,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": false
+   },
+   "swipes": 2,
+   "afterSwipes": {
+    "box": [
+     297,
+     62,
+     558,
+     254
+    ],
+    "scrollTop": 152,
+    "maxScroll": 152,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "afterExtraSwipe": {
+    "box": [
+     297,
+     62,
+     558,
+     254
+    ],
+    "scrollTop": 152,
+    "maxScroll": 152,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "page": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "scrolledToEnd": true,
+   "afterBack": {
+    "url": "/lab-v2?render=lite",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     568,
+     320
+    ]
+   },
+   "pageAfterSceneSwipe": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "afterDockTap": {
+    "url": "/lab-v2?station=experience&render=lite",
+    "station": "experience",
+    "sheet": "Experience",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     568,
+     320
+    ]
+   }
+  },
+  {
+   "size": "568x320",
+   "mode": "lite",
+   "id": "experience",
+   "ok": true,
+   "before": {
+    "box": [
+     10,
+     62,
+     271,
+     254
+    ],
+    "scrollTop": 0,
+    "maxScroll": 132,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": false
+   },
+   "swipes": 2,
+   "afterSwipes": {
+    "box": [
+     10,
+     62,
+     271,
+     254
+    ],
+    "scrollTop": 132,
+    "maxScroll": 132,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "afterExtraSwipe": {
+    "box": [
+     10,
+     62,
+     271,
+     254
+    ],
+    "scrollTop": 132,
+    "maxScroll": 132,
+    "touchAction": "auto",
+    "overscroll": "contain",
+    "backVisible": true
+   },
+   "page": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "scrolledToEnd": true,
+   "afterBack": {
+    "url": "/lab-v2?render=lite",
+    "station": null,
+    "sheet": null,
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     568,
+     320
+    ]
+   },
+   "pageAfterSceneSwipe": {
+    "doc": 0,
+    "main": 0,
+    "hscroll": false
+   },
+   "afterDockTap": {
+    "url": "/lab-v2?station=engineering&render=lite",
+    "station": "engineering",
+    "sheet": "Engineering",
+    "project": null,
+    "dock": "block",
+    "hscroll": false,
+    "size": [
+     568,
+     320
+    ]
+   }
+  }
+ ],
+ "failed": 0,
+ "errors": []
+}

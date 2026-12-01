@@ -1,0 +1,227 @@
+{
+ "origin": "http://127.0.0.1:3111",
+ "tag": "base",
+ "rest_front": 0,
+ "charge_animations": [
+  [
+   "surgeMover",
+   0,
+   410
+  ],
+  [
+   "surgeMover",
+   0,
+   410
+  ],
+  [
+   "surgeMover",
+   0,
+   410
+  ],
+  [
+   "surgeMover",
+   0,
+   410
+  ],
+  [
+   "surgeTurn",
+   0,
+   410
+  ],
+  [
+   "surgeTurn",
+   0,
+   410
+  ],
+  [
+   "surgeTurn",
+   0,
+   410
+  ],
+  [
+   "surgeTurn",
+   0,
+   410
+  ],
+  [
+   "surgeHead",
+   0,
+   590
+  ],
+  [
+   "surgeHead",
+   0,
+   590
+  ],
+  [
+   "surgeHead",
+   0,
+   590
+  ],
+  [
+   "surgeHead",
+   0,
+   590
+  ],
+  [
+   "surgeTail",
+   0,
+   670
+  ],
+  [
+   "surgeTail",
+   0,
+   670
+  ],
+  [
+   "charge-dim",
+   0,
+   410
+  ],
+  [
+   "charge-content",
+   0,
+   410
+  ],
+  [
+   "charge-boost",
+   0,
+   410
+  ],
+  [
+   "charge-content",
+   0,
+   410
+  ],
+  [
+   "charge-boost",
+   0,
+   750
+  ],
+  [
+   "surgeBurst",
+   410,
+   180
+  ]
+ ],
+ "charging": {
+  "0": 0,
+  "60": 0,
+  "120": 0.0002,
+  "200": 0.203,
+  "300": 0.4478,
+  "410": 0.6932,
+  "500": 0.6932,
+  "700": 0.6932
+ },
+ "powered_front": 0.6932,
+ "drain_animations": [
+  [
+   "surgeMover",
+   0,
+   410
+  ],
+  [
+   "surgeMover",
+   0,
+   410
+  ],
+  [
+   "surgeMover",
+   0,
+   410
+  ],
+  [
+   "surgeMover",
+   0,
+   410
+  ],
+  [
+   "surgeTurn",
+   0,
+   410
+  ],
+  [
+   "surgeTurn",
+   0,
+   410
+  ],
+  [
+   "surgeTurn",
+   0,
+   410
+  ],
+  [
+   "surgeTurn",
+   0,
+   410
+  ],
+  [
+   "surgeHead",
+   0,
+   590
+  ],
+  [
+   "surgeHead",
+   0,
+   590
+  ],
+  [
+   "surgeHead",
+   0,
+   590
+  ],
+  [
+   "surgeHead",
+   0,
+   590
+  ],
+  [
+   "surgeTail",
+   0,
+   670
+  ],
+  [
+   "surgeTail",
+   0,
+   670
+  ],
+  [
+   "surge",
+   0,
+   280
+  ],
+  [
+   "charge-dim",
+   380,
+   608
+  ],
+  [
+   "charge-content",
+   380,
+   608
+  ],
+  [
+   "charge-boost",
+   380,
+   608
+  ],
+  [
+   "charge-content",
+   380,
+   608
+  ]
+ ],
+ "drain": {
+  "delay": 380,
+  "duration": 608.0677241860019
+ },
+ "draining": {
+  "0": 0.6906,
+  "1": 0,
+  "0.25": 0.5833,
+  "0.5": 0.2941,
+  "0.75": 0.0069
+ },
+ "returned_front": 0
+}

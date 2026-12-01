@@ -1,0 +1,317 @@
+{
+ "1366x768": {
+  "label": [
+   347,
+   263,
+   436,
+   280
+  ],
+  "icon": [
+   294,
+   265,
+   332,
+   292
+  ],
+  "verticalClearance": 18,
+  "horizontalClearance": 51,
+  "rows": [
+   {
+    "el": "H2 Arsen Manukyan",
+    "box": [
+     99,
+     93,
+     341,
+     135
+    ]
+   },
+   {
+    "el": "P Full-stack sof",
+    "box": [
+     99,
+     143,
+     457,
+     159
+    ]
+   },
+   {
+    "el": "P Full-stack sof",
+    "box": [
+     99,
+     163,
+     465,
+     179
+    ]
+   },
+   {
+    "el": "P Full-stack sof",
+    "box": [
+     99,
+     183,
+     386,
+     199
+    ]
+   },
+   {
+    "el": "P I also build i",
+    "box": [
+     99,
+     212,
+     479,
+     227
+    ]
+   },
+   {
+    "el": "P I also build i",
+    "box": [
+     99,
+     230,
+     401,
+     245
+    ]
+   },
+   {
+    "el": "A Email me at ar",
+    "box": [
+     118,
+     276,
+     167,
+     291
+    ]
+   },
+   {
+    "el": "A GitHub profile",
+    "box": [
+     204,
+     276,
+     243,
+     291
+    ]
+   },
+   {
+    "el": "BUTTON Back to LabEsc",
+    "box": [
+     122,
+     305,
+     186,
+     320
+    ]
+   },
+   {
+    "el": "BUTTON Back to LabEsc",
+    "box": [
+     199,
+     308,
+     213,
+     319
+    ]
+   }
+  ]
+ },
+ "1648x928": {
+  "label": [
+   419,
+   318,
+   526,
+   338
+  ],
+  "icon": [
+   354,
+   320,
+   400,
+   353
+  ],
+  "verticalClearance": 22,
+  "horizontalClearance": 61,
+  "rows": [
+   {
+    "el": "H2 Arsen Manukyan",
+    "box": [
+     119,
+     113,
+     412,
+     163
+    ]
+   },
+   {
+    "el": "P Full-stack sof",
+    "box": [
+     119,
+     173,
+     552,
+     193
+    ]
+   },
+   {
+    "el": "P Full-stack sof",
+    "box": [
+     119,
+     197,
+     562,
+     217
+    ]
+   },
+   {
+    "el": "P Full-stack sof",
+    "box": [
+     119,
+     220,
+     466,
+     240
+    ]
+   },
+   {
+    "el": "P I also build i",
+    "box": [
+     119,
+     256,
+     579,
+     275
+    ]
+   },
+   {
+    "el": "P I also build i",
+    "box": [
+     119,
+     277,
+     484,
+     296
+    ]
+   },
+   {
+    "el": "A Email me at ar",
+    "box": [
+     142,
+     334,
+     202,
+     353
+    ]
+   },
+   {
+    "el": "A GitHub profile",
+    "box": [
+     246,
+     334,
+     293,
+     353
+    ]
+   },
+   {
+    "el": "BUTTON Back to LabEsc",
+    "box": [
+     147,
+     369,
+     224,
+     388
+    ]
+   },
+   {
+    "el": "BUTTON Back to LabEsc",
+    "box": [
+     240,
+     371,
+     257,
+     385
+    ]
+   }
+  ]
+ },
+ "1672x941": {
+  "label": [
+   425,
+   323,
+   534,
+   343
+  ],
+  "icon": [
+   360,
+   325,
+   407,
+   358
+  ],
+  "verticalClearance": 23,
+  "horizontalClearance": 62,
+  "rows": [
+   {
+    "el": "H2 Arsen Manukyan",
+    "box": [
+     121,
+     114,
+     418,
+     166
+    ]
+   },
+   {
+    "el": "P Full-stack sof",
+    "box": [
+     121,
+     176,
+     560,
+     197
+    ]
+   },
+   {
+    "el": "P Full-stack sof",
+    "box": [
+     121,
+     200,
+     570,
+     221
+    ]
+   },
+   {
+    "el": "P Full-stack sof",
+    "box": [
+     121,
+     224,
+     473,
+     245
+    ]
+   },
+   {
+    "el": "P I also build i",
+    "box": [
+     121,
+     260,
+     587,
+     279
+    ]
+   },
+   {
+    "el": "P I also build i",
+    "box": [
+     121,
+     281,
+     491,
+     300
+    ]
+   },
+   {
+    "el": "A Email me at ar",
+    "box": [
+     144,
+     339,
+     205,
+     358
+    ]
+   },
+   {
+    "el": "A GitHub profile",
+    "box": [
+     250,
+     339,
+     298,
+     358
+    ]
+   },
+   {
+    "el": "BUTTON Back to LabEsc",
+    "box": [
+     149,
+     374,
+     261,
+     393
+    ]
+   }
+  ]
+ }
+}

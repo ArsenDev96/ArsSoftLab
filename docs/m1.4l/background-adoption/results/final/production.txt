@@ -1,0 +1,22 @@
+# M1.4S.4 final verification: production build of the working tree (npm run build, next start)
+## Response headers
+-- /scene/v2/environment/lab-background.webp
+HTTP/1.1 200 OK
+Cache-Control: public, max-age=86400
+Content-Type: image/webp
+Content-Length: 1713818
+-- /scene/v2/environment/lab-background.png
+HTTP/1.1 200 OK
+Cache-Control: public, max-age=86400
+Content-Type: image/png
+Content-Length: 2290946
+-- /scene/static-lite/plate.webp
+HTTP/1.1 200 OK
+Cache-Control: public, max-age=0
+Content-Type: image/webp
+Content-Length: 1657900
+## Served PNG is the original
+sha256 a51718f6b118dc796715c2b73174ffb1c7dd7fce517af3863a52a11163d1c4fe
+## /lab-v2 markup
+<link rel="preload" href="/scene/v2/environment/lab-background.webp" as="image" type="image/webp"/>
+<picture class="contents"><source type="image/webp" srcSet="/scene/v2/environment/lab-background.webp"/>

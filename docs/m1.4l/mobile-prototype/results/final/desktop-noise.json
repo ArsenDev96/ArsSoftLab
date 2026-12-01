@@ -1,0 +1,137 @@
+{
+ "method": "headless Chrome, reduced motion, production builds; [differing px, max channel delta]",
+ "rows": [
+  {
+   "case": "lab-cinematic-1648",
+   "round": 1,
+   "baseVsBase": [
+    0,
+    0
+   ],
+   "protoVsProto": [
+    0,
+    0
+   ],
+   "baseVsProto": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "case": "lab-cinematic-1648",
+   "round": 2,
+   "baseVsBase": [
+    0,
+    0
+   ],
+   "protoVsProto": [
+    0,
+    0
+   ],
+   "baseVsProto": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "case": "lab-cinematic-1648",
+   "round": 3,
+   "baseVsBase": [
+    0,
+    0
+   ],
+   "protoVsProto": [
+    0,
+    0
+   ],
+   "baseVsProto": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "case": "lab-cinematic-1920",
+   "round": 1,
+   "baseVsBase": [
+    0,
+    0
+   ],
+   "protoVsProto": [
+    0,
+    0
+   ],
+   "baseVsProto": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "case": "lab-cinematic-1920",
+   "round": 2,
+   "baseVsBase": [
+    0,
+    0
+   ],
+   "protoVsProto": [
+    0,
+    0
+   ],
+   "baseVsProto": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "case": "lab-cinematic-1920",
+   "round": 3,
+   "baseVsBase": [
+    0,
+    0
+   ],
+   "protoVsProto": [
+    0,
+    0
+   ],
+   "baseVsProto": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  }
+ ]
+}

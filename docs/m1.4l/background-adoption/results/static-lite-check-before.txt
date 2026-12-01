@@ -1,0 +1,11 @@
+$ npm run static-lite:check   (after the change, before --write)
+
+> arssoftlab@0.1.0 static-lite:check
+> node scripts/static-lite/check.mjs
+
+Lite's static images may be stale:
+  source changed: components/lab/SceneV2.tsx
+  new source: public/scene/v2/environment/lab-background.webp
+
+Re-bake them (scripts/static-lite/README.md), review the result, then run with --write.
+exit 1

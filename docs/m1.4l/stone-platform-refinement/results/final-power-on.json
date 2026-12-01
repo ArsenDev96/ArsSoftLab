@@ -1,0 +1,61 @@
+{
+ "note": "final build (:3110) against the baseline build with Candidate D served by interception (:3111); Playground arcade box x 940-1438, y 267-613 is time-based (canvas) and excluded",
+ "frames": {
+  "experience 0 ms": {
+   "px_outside_arcade": 133,
+   "px_in_arcade_box": 41807
+  },
+  "experience 560 ms": {
+   "px_outside_arcade": 0,
+   "px_in_arcade_box": 41807
+  },
+  "experience 720 ms": {
+   "px_outside_arcade": 0,
+   "px_in_arcade_box": 41807
+  },
+  "experience 800 ms": {
+   "px_outside_arcade": 0,
+   "px_in_arcade_box": 41807
+  },
+  "experience 900 ms": {
+   "px_outside_arcade": 0,
+   "px_in_arcade_box": 41807
+  },
+  "experience 1000 ms": {
+   "px_outside_arcade": 0,
+   "px_in_arcade_box": 41807
+  },
+  "experience 1200 ms": {
+   "px_outside_arcade": 0,
+   "px_in_arcade_box": 41807
+  },
+  "engineering 0 ms": {
+   "px_outside_arcade": 0,
+   "px_in_arcade_box": 41892
+  },
+  "engineering 560 ms": {
+   "px_outside_arcade": 0,
+   "px_in_arcade_box": 41892
+  },
+  "engineering 720 ms": {
+   "px_outside_arcade": 0,
+   "px_in_arcade_box": 41892
+  },
+  "engineering 800 ms": {
+   "px_outside_arcade": 0,
+   "px_in_arcade_box": 41892
+  },
+  "engineering 900 ms": {
+   "px_outside_arcade": 0,
+   "px_in_arcade_box": 41892
+  },
+  "engineering 1000 ms": {
+   "px_outside_arcade": 0,
+   "px_in_arcade_box": 41892
+  },
+  "engineering 1200 ms": {
+   "px_outside_arcade": 0,
+   "px_in_arcade_box": 41892
+  }
+ }
+}

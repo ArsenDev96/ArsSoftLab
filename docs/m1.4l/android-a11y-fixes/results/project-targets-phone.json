@@ -1,0 +1,728 @@
+{
+ "method": "physical phone (DevTools; measurement only, no taps)",
+ "origin": "http://localhost:3110",
+ "pages": [
+  {
+   "slug": "arimap",
+   "hscroll": false,
+   "links": [
+    [
+     "Lab",
+     "/lab-v2?render=lite"
+    ],
+    [
+     "Lab",
+     "/lab-v2?render=lite"
+    ],
+    [
+     "Back to the lab",
+     "/lab-v2?station=educational&project=arimap&render=lite"
+    ],
+    [
+     "Back to the lab",
+     "/lab-v2?station=educational&project=arimap&render=lite"
+    ]
+   ],
+   "targets": [
+    {
+     "name": "Arsen Manukyan — ArsSoftLab home",
+     "tag": "a",
+     "box": [
+      204,
+      36
+     ],
+     "hit": [
+      204.25,
+      44.25
+     ],
+     "beforeBox": [
+      "203.891px",
+      "44px"
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "Lab",
+     "tag": "a",
+     "box": [
+      56,
+      30
+     ],
+     "hit": [
+      56.25,
+      44.25
+     ],
+     "beforeBox": [
+      "55.75px",
+      "44px"
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "Back to the lab",
+     "tag": "a",
+     "box": [
+      127,
+      23
+     ],
+     "hit": [
+      127.25,
+      44.25
+     ],
+     "beforeBox": [
+      "126.594px",
+      "44px"
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "(view full size)",
+     "tag": "a",
+     "box": [
+      148,
+      263
+     ],
+     "hit": [
+      148.25,
+      263.5
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "(view full size)",
+     "tag": "a",
+     "box": [
+      148,
+      263
+     ],
+     "hit": [
+      148.25,
+      263.5
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "(view full size)",
+     "tag": "a",
+     "box": [
+      148,
+      263
+     ],
+     "hit": [
+      148.25,
+      263.5
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "(view full size)",
+     "tag": "a",
+     "box": [
+      148,
+      263
+     ],
+     "hit": [
+      148.25,
+      263.5
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "(view full size)",
+     "tag": "a",
+     "box": [
+      148,
+      263
+     ],
+     "hit": [
+      148.25,
+      263.75
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "Open Armat",
+     "tag": "a",
+     "box": [
+      107,
+      23
+     ],
+     "hit": [
+      278,
+      235
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "Back to the lab",
+     "tag": "a",
+     "box": [
+      127,
+      23
+     ],
+     "hit": [
+      127.25,
+      44.25
+     ],
+     "beforeBox": [
+      "126.594px",
+      "44px"
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    }
+   ],
+   "under44": []
+  },
+  {
+   "slug": "armat",
+   "hscroll": false,
+   "links": [
+    [
+     "Lab",
+     "/lab-v2?render=lite"
+    ],
+    [
+     "Lab",
+     "/lab-v2?render=lite"
+    ],
+    [
+     "Back to the lab",
+     "/lab-v2?station=educational&project=armat&render=lite"
+    ],
+    [
+     "Back to the lab",
+     "/lab-v2?station=educational&project=armat&render=lite"
+    ]
+   ],
+   "targets": [
+    {
+     "name": "Arsen Manukyan — ArsSoftLab home",
+     "tag": "a",
+     "box": [
+      204,
+      36
+     ],
+     "hit": [
+      204.25,
+      44.25
+     ],
+     "beforeBox": [
+      "203.891px",
+      "44px"
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "Lab",
+     "tag": "a",
+     "box": [
+      56,
+      30
+     ],
+     "hit": [
+      56.25,
+      44.25
+     ],
+     "beforeBox": [
+      "55.75px",
+      "44px"
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "Back to the lab",
+     "tag": "a",
+     "box": [
+      127,
+      23
+     ],
+     "hit": [
+      127.25,
+      44.25
+     ],
+     "beforeBox": [
+      "126.594px",
+      "44px"
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "armat.site (opens in a new tab)",
+     "tag": "a",
+     "box": [
+      73,
+      24
+     ],
+     "hit": [
+      74,
+      44.25
+     ],
+     "beforeBox": [
+      "73.3438px",
+      "44px"
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "Open AriMap",
+     "tag": "a",
+     "box": [
+      113,
+      23
+     ],
+     "hit": [
+      281,
+      235
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "Back to the lab",
+     "tag": "a",
+     "box": [
+      127,
+      23
+     ],
+     "hit": [
+      127.25,
+      44.25
+     ],
+     "beforeBox": [
+      "126.594px",
+      "44px"
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    }
+   ],
+   "under44": []
+  },
+  {
+   "slug": "sqlorbit",
+   "hscroll": false,
+   "links": [
+    [
+     "Lab",
+     "/lab-v2?render=lite"
+    ],
+    [
+     "Lab",
+     "/lab-v2?render=lite"
+    ],
+    [
+     "Back to the lab",
+     "/lab-v2?station=engineering&project=sqlorbit&render=lite"
+    ],
+    [
+     "Back to the lab",
+     "/lab-v2?station=engineering&project=sqlorbit&render=lite"
+    ]
+   ],
+   "targets": [
+    {
+     "name": "Arsen Manukyan — ArsSoftLab home",
+     "tag": "a",
+     "box": [
+      204,
+      36
+     ],
+     "hit": [
+      204.25,
+      44.25
+     ],
+     "beforeBox": [
+      "203.891px",
+      "44px"
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "Lab",
+     "tag": "a",
+     "box": [
+      56,
+      30
+     ],
+     "hit": [
+      56.25,
+      44.25
+     ],
+     "beforeBox": [
+      "55.75px",
+      "44px"
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "Back to the lab",
+     "tag": "a",
+     "box": [
+      127,
+      23
+     ],
+     "hit": [
+      127.25,
+      44.25
+     ],
+     "beforeBox": [
+      "126.594px",
+      "44px"
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "Open TableRefresh",
+     "tag": "a",
+     "box": [
+      151,
+      23
+     ],
+     "hit": [
+      300,
+      235
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "Back to the lab",
+     "tag": "a",
+     "box": [
+      127,
+      23
+     ],
+     "hit": [
+      127.25,
+      44.25
+     ],
+     "beforeBox": [
+      "126.594px",
+      "44px"
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    }
+   ],
+   "under44": []
+  },
+  {
+   "slug": "tablerefresh",
+   "hscroll": false,
+   "links": [
+    [
+     "Lab",
+     "/lab-v2?render=lite"
+    ],
+    [
+     "Lab",
+     "/lab-v2?render=lite"
+    ],
+    [
+     "Back to the lab",
+     "/lab-v2?station=engineering&project=tablerefresh&render=lite"
+    ],
+    [
+     "Back to the lab",
+     "/lab-v2?station=engineering&project=tablerefresh&render=lite"
+    ]
+   ],
+   "targets": [
+    {
+     "name": "Arsen Manukyan — ArsSoftLab home",
+     "tag": "a",
+     "box": [
+      204,
+      36
+     ],
+     "hit": [
+      204.25,
+      44.25
+     ],
+     "beforeBox": [
+      "203.891px",
+      "44px"
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "Lab",
+     "tag": "a",
+     "box": [
+      56,
+      30
+     ],
+     "hit": [
+      56.25,
+      44.25
+     ],
+     "beforeBox": [
+      "55.75px",
+      "44px"
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "Back to the lab",
+     "tag": "a",
+     "box": [
+      127,
+      23
+     ],
+     "hit": [
+      127.25,
+      44.25
+     ],
+     "beforeBox": [
+      "126.594px",
+      "44px"
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "(view full size)",
+     "tag": "a",
+     "box": [
+      312,
+      219
+     ],
+     "hit": [
+      312.25,
+      219.75
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "(view full size)",
+     "tag": "a",
+     "box": [
+      312,
+      219
+     ],
+     "hit": [
+      312.25,
+      219.75
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "(view full size)",
+     "tag": "a",
+     "box": [
+      312,
+      406
+     ],
+     "hit": [
+      312.25,
+      399.75
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "TableRefresh on WordPress.org (opens in ",
+     "tag": "a",
+     "box": [
+      224,
+      24
+     ],
+     "hit": [
+      224.25,
+      44.25
+     ],
+     "beforeBox": [
+      "223.547px",
+      "44px"
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "Open SQLOrbit",
+     "tag": "a",
+     "box": [
+      127,
+      23
+     ],
+     "hit": [
+      288,
+      235
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "Back to the lab",
+     "tag": "a",
+     "box": [
+      127,
+      23
+     ],
+     "hit": [
+      127.25,
+      44.25
+     ],
+     "beforeBox": [
+      "126.594px",
+      "44px"
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    }
+   ],
+   "under44": []
+  },
+  {
+   "slug": "aziz",
+   "hscroll": false,
+   "links": [
+    [
+     "Lab",
+     "/lab-v2?render=lite"
+    ],
+    [
+     "Lab",
+     "/lab-v2?render=lite"
+    ],
+    [
+     "Back to the lab",
+     "/lab-v2?station=playground&project=aziz&render=lite"
+    ],
+    [
+     "Back to the lab",
+     "/lab-v2?station=playground&project=aziz&render=lite"
+    ]
+   ],
+   "targets": [
+    {
+     "name": "Arsen Manukyan — ArsSoftLab home",
+     "tag": "a",
+     "box": [
+      204,
+      36
+     ],
+     "hit": [
+      204.25,
+      44.25
+     ],
+     "beforeBox": [
+      "203.891px",
+      "44px"
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "Lab",
+     "tag": "a",
+     "box": [
+      56,
+      30
+     ],
+     "hit": [
+      56.25,
+      44.25
+     ],
+     "beforeBox": [
+      "55.75px",
+      "44px"
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "Back to the lab",
+     "tag": "a",
+     "box": [
+      127,
+      23
+     ],
+     "hit": [
+      127.25,
+      44.25
+     ],
+     "beforeBox": [
+      "126.594px",
+      "44px"
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "AZIZ on Google Play (opens in a new tab)",
+     "tag": "a",
+     "box": [
+      144,
+      24
+     ],
+     "hit": [
+      144.75,
+      44.25
+     ],
+     "beforeBox": [
+      "144.102px",
+      "44px"
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "Open AriMap",
+     "tag": "a",
+     "box": [
+      113,
+      23
+     ],
+     "hit": [
+      281,
+      235
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    },
+    {
+     "name": "Back to the lab",
+     "tag": "a",
+     "box": [
+      127,
+      23
+     ],
+     "hit": [
+      127.25,
+      44.25
+     ],
+     "beforeBox": [
+      "126.594px",
+      "44px"
+     ],
+     "hitAtCentre": true,
+     "ok": true
+    }
+   ],
+   "under44": []
+  }
+ ],
+ "errors": []
+}

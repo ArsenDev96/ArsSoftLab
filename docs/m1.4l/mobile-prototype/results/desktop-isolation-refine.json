@@ -1,0 +1,101 @@
+{
+ "method": "refined prototype build (:3110) against the cfe3505 baseline captures saved by mv-desktop.mjs in the first M1.4V run; headless Chrome, reduced motion",
+ "rows": [
+  {
+   "name": "lab-cinematic-1648",
+   "path": "/lab-v2",
+   "renderer": "cinematic",
+   "differing": 0,
+   "maxDelta": 0,
+   "sameSize": true
+  },
+  {
+   "name": "lab-cinematic-selected-1648",
+   "path": "/lab-v2?station=engineering&project=sqlorbit",
+   "renderer": "cinematic",
+   "differing": 0,
+   "maxDelta": 0,
+   "sameSize": true
+  },
+  {
+   "name": "lab-lite-1648",
+   "path": "/lab-v2?render=lite",
+   "renderer": "lite",
+   "differing": 0,
+   "maxDelta": 0,
+   "sameSize": true
+  },
+  {
+   "name": "lab-lite-selected-1648",
+   "path": "/lab-v2?station=playground&project=aziz&render=lite",
+   "renderer": "lite",
+   "differing": 0,
+   "maxDelta": 0,
+   "sameSize": true
+  },
+  {
+   "name": "lab-cinematic-1366",
+   "path": "/lab-v2",
+   "renderer": "cinematic",
+   "differing": 27698,
+   "maxDelta": 41,
+   "sameSize": true
+  },
+  {
+   "name": "lab-cinematic-1920",
+   "path": "/lab-v2?station=playground",
+   "renderer": "cinematic",
+   "differing": 0,
+   "maxDelta": 0,
+   "sameSize": true
+  },
+  {
+   "name": "lab-landscape-compact-1024x768",
+   "path": "/lab-v2",
+   "renderer": "cinematic",
+   "differing": 0,
+   "maxDelta": 0,
+   "sameSize": true
+  },
+  {
+   "name": "lab-landscape-phone-844x390",
+   "path": "/lab-v2?render=lite",
+   "renderer": "lite",
+   "differing": 0,
+   "maxDelta": 0,
+   "sameSize": true
+  },
+  {
+   "name": "home-1648",
+   "path": "/",
+   "renderer": "cinematic",
+   "differing": 0,
+   "maxDelta": 0,
+   "sameSize": true
+  },
+  {
+   "name": "home-selected-1648",
+   "path": "/?station=educational&project=arimap",
+   "renderer": "cinematic",
+   "differing": 0,
+   "maxDelta": 0,
+   "sameSize": true
+  },
+  {
+   "name": "home-390x844",
+   "path": "/",
+   "renderer": "cinematic",
+   "differing": 0,
+   "maxDelta": 0,
+   "sameSize": true
+  },
+  {
+   "name": "project-sqlorbit-1648",
+   "path": "/lab-v2/projects/sqlorbit",
+   "renderer": null,
+   "differing": 0,
+   "maxDelta": 0,
+   "sameSize": true
+  }
+ ]
+}
