@@ -19,6 +19,19 @@ export const SITE_SEO = {
 } as const;
 
 /**
+ * M1.5H: the social-sharing image, the same on every public page: candidate B (Editorial), approved by the owner and
+ * installed unmodified (docs/m1.5h/SOCIAL-PREVIEW-DESIGN.md). Served by the site itself from public/. Platforms cache
+ * previews by URL, so a replacement image gets a new file name rather than overwriting this one.
+ */
+export const SOCIAL_IMAGE = {
+  path: "/social/arssoftlab-og-1200x630.png",
+  width: 1200,
+  height: 630,
+  type: "image/png",
+  alt: "ArsSoftLab — Arsen Manukyan, Software Engineer. An illustrated laboratory of project stations around a central hub.",
+} as const;
+
+/**
  * One entry per project with a page (data/projects.ts `projectsWithPages()`); seo.test in docs/m1.5g/scripts checks
  * that every such project has one. Koreez has no page and no entry.
  */

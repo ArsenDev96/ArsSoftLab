@@ -1,0 +1,729 @@
+{
+ "summary": {
+  "mode": "default",
+  "passed": 87,
+  "failed": 0
+ },
+ "results": [
+  {
+   "name": "/: 200",
+   "ok": true,
+   "detail": 200
+  },
+  {
+   "name": "/: one title, no development labels",
+   "ok": true,
+   "detail": [
+    "Arsen Manukyan — Software Engineer | ArsSoftLab"
+   ]
+  },
+  {
+   "name": "/: description, Open Graph and Twitter title/description agree",
+   "ok": true,
+   "detail": {
+    "d": "Explore the projects and experiments of Arsen Manukyan, a full-stack software engineer building developer tools, educational platforms and interactive products.",
+    "og": "Arsen Manukyan — Software Engineer | ArsSoftLab",
+    "tw": "summary"
+   }
+  },
+  {
+   "name": "/: og:site_name ArsSoftLab, author Arsen Manukyan",
+   "ok": true,
+   "detail": {
+    "s": "ArsSoftLab",
+    "a": "Arsen Manukyan"
+   }
+  },
+  {
+   "name": "/: robots noindex, nofollow",
+   "ok": true,
+   "detail": [
+    "noindex, nofollow"
+   ]
+  },
+  {
+   "name": "/: X-Robots-Tag noindex, nofollow",
+   "ok": true,
+   "detail": "noindex, nofollow"
+  },
+  {
+   "name": "/: no canonical or og:url without an origin",
+   "ok": true,
+   "detail": {}
+  },
+  {
+   "name": "/: no og:image or twitter:image without an origin",
+   "ok": true,
+   "detail": [
+    "theme-color",
+    "color-scheme",
+    "description",
+    "application-name",
+    "author",
+    "creator",
+    "robots",
+    "og:title",
+    "og:description",
+    "og:site_name",
+    "og:locale",
+    "og:type",
+    "twitter:card",
+    "twitter:title",
+    "twitter:description"
+   ]
+  },
+  {
+   "name": "/projects/sqlorbit: 200",
+   "ok": true,
+   "detail": 200
+  },
+  {
+   "name": "/projects/sqlorbit: one title, no development labels",
+   "ok": true,
+   "detail": [
+    "SQLOrbit — SQL query diagnostics for Node.js | ArsSoftLab"
+   ]
+  },
+  {
+   "name": "/projects/sqlorbit: description, Open Graph and Twitter title/description agree",
+   "ok": true,
+   "detail": {
+    "d": "SQLOrbit is a framework-independent Node.js developer tool, in development, for finding slow, repeated and N+1 SQL queries. A project by Arsen Manukyan.",
+    "og": "SQLOrbit — SQL query diagnostics for Node.js | ArsSoftLab",
+    "tw": "summary"
+   }
+  },
+  {
+   "name": "/projects/sqlorbit: og:site_name ArsSoftLab, author Arsen Manukyan",
+   "ok": true,
+   "detail": {
+    "s": "ArsSoftLab",
+    "a": "Arsen Manukyan"
+   }
+  },
+  {
+   "name": "/projects/sqlorbit: robots noindex, nofollow",
+   "ok": true,
+   "detail": [
+    "noindex, nofollow"
+   ]
+  },
+  {
+   "name": "/projects/sqlorbit: X-Robots-Tag noindex, nofollow",
+   "ok": true,
+   "detail": "noindex, nofollow"
+  },
+  {
+   "name": "/projects/sqlorbit: no canonical or og:url without an origin",
+   "ok": true,
+   "detail": {}
+  },
+  {
+   "name": "/projects/sqlorbit: no og:image or twitter:image without an origin",
+   "ok": true,
+   "detail": [
+    "theme-color",
+    "color-scheme",
+    "description",
+    "application-name",
+    "author",
+    "creator",
+    "robots",
+    "og:title",
+    "og:description",
+    "og:site_name",
+    "og:locale",
+    "og:type",
+    "twitter:card",
+    "twitter:title",
+    "twitter:description"
+   ]
+  },
+  {
+   "name": "/projects/tablerefresh: 200",
+   "ok": true,
+   "detail": 200
+  },
+  {
+   "name": "/projects/tablerefresh: one title, no development labels",
+   "ok": true,
+   "detail": [
+    "TableRefresh — TablePress sync for WordPress | ArsSoftLab"
+   ]
+  },
+  {
+   "name": "/projects/tablerefresh: description, Open Graph and Twitter title/description agree",
+   "ok": true,
+   "detail": {
+    "d": "TableRefresh is a WordPress plugin, published on WordPress.org, that keeps TablePress tables in sync with CSV files and Google Sheets. By Arsen Manukyan.",
+    "og": "TableRefresh — TablePress sync for WordPress | ArsSoftLab",
+    "tw": "summary"
+   }
+  },
+  {
+   "name": "/projects/tablerefresh: og:site_name ArsSoftLab, author Arsen Manukyan",
+   "ok": true,
+   "detail": {
+    "s": "ArsSoftLab",
+    "a": "Arsen Manukyan"
+   }
+  },
+  {
+   "name": "/projects/tablerefresh: robots noindex, nofollow",
+   "ok": true,
+   "detail": [
+    "noindex, nofollow"
+   ]
+  },
+  {
+   "name": "/projects/tablerefresh: X-Robots-Tag noindex, nofollow",
+   "ok": true,
+   "detail": "noindex, nofollow"
+  },
+  {
+   "name": "/projects/tablerefresh: no canonical or og:url without an origin",
+   "ok": true,
+   "detail": {}
+  },
+  {
+   "name": "/projects/tablerefresh: no og:image or twitter:image without an origin",
+   "ok": true,
+   "detail": [
+    "theme-color",
+    "color-scheme",
+    "description",
+    "application-name",
+    "author",
+    "creator",
+    "robots",
+    "og:title",
+    "og:description",
+    "og:site_name",
+    "og:locale",
+    "og:type",
+    "twitter:card",
+    "twitter:title",
+    "twitter:description"
+   ]
+  },
+  {
+   "name": "/projects/arimap: 200",
+   "ok": true,
+   "detail": 200
+  },
+  {
+   "name": "/projects/arimap: one title, no development labels",
+   "ok": true,
+   "detail": [
+    "AriMap — Interactive geography-learning game | ArsSoftLab"
+   ]
+  },
+  {
+   "name": "/projects/arimap: description, Open Graph and Twitter title/description agree",
+   "ok": true,
+   "detail": {
+    "d": "AriMap is a geography-learning game in development for Android and the web: explore maps, find countries and their neighbors, and test what you remember.",
+    "og": "AriMap — Interactive geography-learning game | ArsSoftLab",
+    "tw": "summary"
+   }
+  },
+  {
+   "name": "/projects/arimap: og:site_name ArsSoftLab, author Arsen Manukyan",
+   "ok": true,
+   "detail": {
+    "s": "ArsSoftLab",
+    "a": "Arsen Manukyan"
+   }
+  },
+  {
+   "name": "/projects/arimap: robots noindex, nofollow",
+   "ok": true,
+   "detail": [
+    "noindex, nofollow"
+   ]
+  },
+  {
+   "name": "/projects/arimap: X-Robots-Tag noindex, nofollow",
+   "ok": true,
+   "detail": "noindex, nofollow"
+  },
+  {
+   "name": "/projects/arimap: no canonical or og:url without an origin",
+   "ok": true,
+   "detail": {}
+  },
+  {
+   "name": "/projects/arimap: no og:image or twitter:image without an origin",
+   "ok": true,
+   "detail": [
+    "theme-color",
+    "color-scheme",
+    "description",
+    "application-name",
+    "author",
+    "creator",
+    "robots",
+    "og:title",
+    "og:description",
+    "og:site_name",
+    "og:locale",
+    "og:type",
+    "twitter:card",
+    "twitter:title",
+    "twitter:description"
+   ]
+  },
+  {
+   "name": "/projects/armat: 200",
+   "ok": true,
+   "detail": 200
+  },
+  {
+   "name": "/projects/armat: one title, no development labels",
+   "ok": true,
+   "detail": [
+    "Armat — Armenian culture in three languages | ArsSoftLab"
+   ]
+  },
+  {
+   "name": "/projects/armat: description, Open Graph and Twitter title/description agree",
+   "ok": true,
+   "detail": {
+    "d": "Armat is a multilingual educational website about Armenian history, literature, culture and places, in Eastern Armenian, Western Armenian and English.",
+    "og": "Armat — Armenian culture in three languages | ArsSoftLab",
+    "tw": "summary"
+   }
+  },
+  {
+   "name": "/projects/armat: og:site_name ArsSoftLab, author Arsen Manukyan",
+   "ok": true,
+   "detail": {
+    "s": "ArsSoftLab",
+    "a": "Arsen Manukyan"
+   }
+  },
+  {
+   "name": "/projects/armat: robots noindex, nofollow",
+   "ok": true,
+   "detail": [
+    "noindex, nofollow"
+   ]
+  },
+  {
+   "name": "/projects/armat: X-Robots-Tag noindex, nofollow",
+   "ok": true,
+   "detail": "noindex, nofollow"
+  },
+  {
+   "name": "/projects/armat: no canonical or og:url without an origin",
+   "ok": true,
+   "detail": {}
+  },
+  {
+   "name": "/projects/armat: no og:image or twitter:image without an origin",
+   "ok": true,
+   "detail": [
+    "theme-color",
+    "color-scheme",
+    "description",
+    "application-name",
+    "author",
+    "creator",
+    "robots",
+    "og:title",
+    "og:description",
+    "og:site_name",
+    "og:locale",
+    "og:type",
+    "twitter:card",
+    "twitter:title",
+    "twitter:description"
+   ]
+  },
+  {
+   "name": "/projects/aziz: 200",
+   "ok": true,
+   "detail": 200
+  },
+  {
+   "name": "/projects/aziz: one title, no development labels",
+   "ok": true,
+   "detail": [
+    "AZIZ — Three party games on one phone | ArsSoftLab"
+   ]
+  },
+  {
+   "name": "/projects/aziz: description, Open Graph and Twitter title/description agree",
+   "ok": true,
+   "detail": {
+    "d": "AZIZ is a collection of three party games played together on a single phone, in Armenian and English. Available on Google Play for Android.",
+    "og": "AZIZ — Three party games on one phone | ArsSoftLab",
+    "tw": "summary"
+   }
+  },
+  {
+   "name": "/projects/aziz: og:site_name ArsSoftLab, author Arsen Manukyan",
+   "ok": true,
+   "detail": {
+    "s": "ArsSoftLab",
+    "a": "Arsen Manukyan"
+   }
+  },
+  {
+   "name": "/projects/aziz: robots noindex, nofollow",
+   "ok": true,
+   "detail": [
+    "noindex, nofollow"
+   ]
+  },
+  {
+   "name": "/projects/aziz: X-Robots-Tag noindex, nofollow",
+   "ok": true,
+   "detail": "noindex, nofollow"
+  },
+  {
+   "name": "/projects/aziz: no canonical or og:url without an origin",
+   "ok": true,
+   "detail": {}
+  },
+  {
+   "name": "/projects/aziz: no og:image or twitter:image without an origin",
+   "ok": true,
+   "detail": [
+    "theme-color",
+    "color-scheme",
+    "description",
+    "application-name",
+    "author",
+    "creator",
+    "robots",
+    "og:title",
+    "og:description",
+    "og:site_name",
+    "og:locale",
+    "og:type",
+    "twitter:card",
+    "twitter:title",
+    "twitter:description"
+   ]
+  },
+  {
+   "name": "/projects/wallpapers: 200",
+   "ok": true,
+   "detail": 200
+  },
+  {
+   "name": "/projects/wallpapers: one title, no development labels",
+   "ok": true,
+   "detail": [
+    "Wallpapers — Message-led phone wallpapers | ArsSoftLab"
+   ]
+  },
+  {
+   "name": "/projects/wallpapers: description, Open Graph and Twitter title/description agree",
+   "ok": true,
+   "detail": {
+    "d": "Wallpapers is a collection of phone wallpapers in design, each one built around a short message. A creative project by Arsen Manukyan.",
+    "og": "Wallpapers — Message-led phone wallpapers | ArsSoftLab",
+    "tw": "summary"
+   }
+  },
+  {
+   "name": "/projects/wallpapers: og:site_name ArsSoftLab, author Arsen Manukyan",
+   "ok": true,
+   "detail": {
+    "s": "ArsSoftLab",
+    "a": "Arsen Manukyan"
+   }
+  },
+  {
+   "name": "/projects/wallpapers: robots noindex, nofollow",
+   "ok": true,
+   "detail": [
+    "noindex, nofollow"
+   ]
+  },
+  {
+   "name": "/projects/wallpapers: X-Robots-Tag noindex, nofollow",
+   "ok": true,
+   "detail": "noindex, nofollow"
+  },
+  {
+   "name": "/projects/wallpapers: no canonical or og:url without an origin",
+   "ok": true,
+   "detail": {}
+  },
+  {
+   "name": "/projects/wallpapers: no og:image or twitter:image without an origin",
+   "ok": true,
+   "detail": [
+    "theme-color",
+    "color-scheme",
+    "description",
+    "application-name",
+    "author",
+    "creator",
+    "robots",
+    "og:title",
+    "og:description",
+    "og:site_name",
+    "og:locale",
+    "og:type",
+    "twitter:card",
+    "twitter:title",
+    "twitter:description"
+   ]
+  },
+  {
+   "name": "/social/arssoftlab-og-1200x630.png: 200 image/png, 415039 bytes, SHA-256 578321e84f91…",
+   "ok": true,
+   "detail": {
+    "status": 200,
+    "contentType": "image/png",
+    "cacheControl": "public, max-age=0",
+    "xRobotsTag": "noindex, nofollow",
+    "bytes": 415039,
+    "sha256": "578321e84f91cdc46b1f35203e86ba0c3fbd429f3f0571d60c7d73709931baea",
+    "png": true,
+    "width": 1200,
+    "height": 630
+   }
+  },
+  {
+   "name": "/social/arssoftlab-og-1200x630.png: a PNG of 1200 x 630",
+   "ok": true,
+   "detail": [
+    true,
+    1200,
+    630
+   ]
+  },
+  {
+   "name": "/?station=engineering&project=sqlorbit: same title and canonical as /",
+   "ok": true,
+   "detail": {
+    "t": [
+     "Arsen Manukyan — Software Engineer | ArsSoftLab"
+    ]
+   }
+  },
+  {
+   "name": "/?render=lite: same title and canonical as /",
+   "ok": true,
+   "detail": {
+    "t": [
+     "Arsen Manukyan — Software Engineer | ArsSoftLab"
+    ]
+   }
+  },
+  {
+   "name": "/projects/aziz?station=playground&project=aziz: same title and canonical as /projects/aziz",
+   "ok": true,
+   "detail": {
+    "t": [
+     "AZIZ — Three party games on one phone | ArsSoftLab"
+    ]
+   }
+  },
+  {
+   "name": "Six distinct project titles and descriptions",
+   "ok": true
+  },
+  {
+   "name": "/lab-v2: 307 to /",
+   "ok": true,
+   "detail": [
+    307,
+    "/"
+   ]
+  },
+  {
+   "name": "/lab-v2?station=engineering&project=sqlorbit keeps its query",
+   "ok": true,
+   "detail": "/?station=engineering&project=sqlorbit"
+  },
+  {
+   "name": "/lab-v2/ reaches /lab-v2 first (trailing slash), then /",
+   "ok": true,
+   "detail": [
+    308,
+    "/lab-v2"
+   ]
+  },
+  {
+   "name": "/projects/aziz/ 308 to the page without the slash",
+   "ok": true,
+   "detail": [
+    308,
+    "/projects/aziz"
+   ]
+  },
+  {
+   "name": "/lab-v2/projects/sqlorbit: 307 to /projects/sqlorbit",
+   "ok": true,
+   "detail": [
+    307,
+    "/projects/sqlorbit"
+   ]
+  },
+  {
+   "name": "/lab-v2/projects/tablerefresh: 307 to /projects/tablerefresh",
+   "ok": true,
+   "detail": [
+    307,
+    "/projects/tablerefresh"
+   ]
+  },
+  {
+   "name": "/lab-v2/projects/arimap: 307 to /projects/arimap",
+   "ok": true,
+   "detail": [
+    307,
+    "/projects/arimap"
+   ]
+  },
+  {
+   "name": "/lab-v2/projects/armat: 307 to /projects/armat",
+   "ok": true,
+   "detail": [
+    307,
+    "/projects/armat"
+   ]
+  },
+  {
+   "name": "/lab-v2/projects/aziz: 307 to /projects/aziz",
+   "ok": true,
+   "detail": [
+    307,
+    "/projects/aziz"
+   ]
+  },
+  {
+   "name": "/lab-v2/projects/wallpapers: 307 to /projects/wallpapers",
+   "ok": true,
+   "detail": [
+    307,
+    "/projects/wallpapers"
+   ]
+  },
+  {
+   "name": "/lab-v2/projects/aziz?…&render=lite keeps its query",
+   "ok": true,
+   "detail": [
+    307,
+    "/projects/aziz?station=playground&project=aziz&render=lite"
+   ]
+  },
+  {
+   "name": "/lab-v2/projects/aziz/: trailing-slash 308 first, then the redirect (the only two-hop case)",
+   "ok": true,
+   "detail": [
+    308,
+    "/lab-v2/projects/aziz"
+   ]
+  },
+  {
+   "name": "/projects/koreez: 404, noindex only, no canonical",
+   "ok": true,
+   "detail": {
+    "s": 404,
+    "r": [
+     "noindex",
+     "noindex, nofollow"
+    ]
+   }
+  },
+  {
+   "name": "/projects/unknown: 404, noindex only, no canonical",
+   "ok": true,
+   "detail": {
+    "s": 404,
+    "r": [
+     "noindex",
+     "noindex, nofollow"
+    ]
+   }
+  },
+  {
+   "name": "/projects: 404, noindex only, no canonical",
+   "ok": true,
+   "detail": {
+    "s": 404,
+    "r": [
+     "noindex",
+     "noindex, nofollow"
+    ]
+   }
+  },
+  {
+   "name": "/lab-v2/projects/koreez: 404, noindex only, no canonical",
+   "ok": true,
+   "detail": {
+    "s": 404,
+    "r": [
+     "noindex",
+     "noindex, nofollow"
+    ]
+   }
+  },
+  {
+   "name": "/lab-v2/projects/unknown: 404, noindex only, no canonical",
+   "ok": true,
+   "detail": {
+    "s": 404,
+    "r": [
+     "noindex",
+     "noindex, nofollow"
+    ]
+   }
+  },
+  {
+   "name": "/lab-v2/projects: 404, noindex only, no canonical",
+   "ok": true,
+   "detail": {
+    "s": 404,
+    "r": [
+     "noindex",
+     "noindex, nofollow"
+    ]
+   }
+  },
+  {
+   "name": "/does-not-exist: 404, noindex only, no canonical",
+   "ok": true,
+   "detail": {
+    "s": 404,
+    "r": [
+     "noindex",
+     "noindex, nofollow"
+    ]
+   }
+  },
+  {
+   "name": "robots.txt disallows everything, no sitemap line",
+   "ok": true,
+   "detail": "User-Agent: *\nDisallow: /\n\n"
+  },
+  {
+   "name": "sitemap.xml lists nothing",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "No localhost or 127.0.0.1 URL in any metadata, robots.txt or sitemap",
+   "ok": true
+  },
+  {
+   "name": "No Koreez URL in the sitemap",
+   "ok": true
+  },
+  {
+   "name": "No legacy /lab-v2 URL in the sitemap or any canonical",
+   "ok": true
+  },
+  {
+   "name": "No structured data (no claims beyond the meta tags)",
+   "ok": true
+  }
+ ]
+}

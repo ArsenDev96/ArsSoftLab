@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { SITE_SEO } from "@/data/seo";
+import { SITE_SEO, SOCIAL_IMAGE } from "@/data/seo";
 import { PROFILES } from "@/data/site";
 import { siteConfig } from "./site";
 
@@ -17,8 +17,9 @@ import { siteConfig } from "./site";
  * The canonical URL never carries a query string. `/?station=…&project=…` and a project page's view parameters
  * (`?station=…&project=…&render=…`) are views of the same page, not separate pages.
  *
- * No social image yet: one is pending the owner's approval (§6). The Twitter card is `summary` until then; switch it
- * to `summary_large_image` when an image is added.
+ * M1.5H: every public page shares one social image (data/seo.ts SOCIAL_IMAGE), as `og:image` and `twitter:image` with a
+ * `summary_large_image` card. Like the canonical URL, it is emitted only with a configured origin, so metadataBase
+ * makes it absolute and it can never point to localhost. Without one, the card stays `summary` with no image.
  */
 
 export function rootMetadata(): Metadata {
@@ -51,6 +52,7 @@ export function pageMetadata({
 }): Metadata {
   const site = siteConfig();
   const fullTitle = absoluteTitle ? title : `${title} | ${SITE_SEO.name}`;
+  const image = { url: SOCIAL_IMAGE.path, alt: SOCIAL_IMAGE.alt };
   return {
     title: absoluteTitle ? { absolute: title } : title,
     description,
@@ -61,8 +63,12 @@ export function pageMetadata({
       locale: SITE_SEO.locale,
       title: fullTitle,
       description,
-      ...(site.origin ? { url: path } : null),
+      ...(site.origin
+        ? { url: path, images: [{ ...image, width: SOCIAL_IMAGE.width, height: SOCIAL_IMAGE.height, type: SOCIAL_IMAGE.type }] }
+        : null),
     },
-    twitter: { card: "summary", title: fullTitle, description },
+    twitter: site.origin
+      ? { card: "summary_large_image", title: fullTitle, description, images: [image] }
+      : { card: "summary", title: fullTitle, description },
   };
 }

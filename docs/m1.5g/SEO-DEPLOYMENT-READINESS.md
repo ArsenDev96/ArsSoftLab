@@ -9,6 +9,8 @@
 - **Cookie:** `lab-layout` gets `Secure` over HTTPS.
 - **Unchanged:** the visible design. Project pages at the new URLs are pixel-identical to the old ones (§10).
 
+**M1.5H (owner-approved):** the social-sharing image is installed and wired (§6): `public/social/arssoftlab-og-1200x630.png`, the same on the homepage and the six project pages, emitted only with a configured origin. Committed as "feat: add ArsSoftLab social sharing preview". Details: `docs/m1.5h/SOCIAL-PREVIEW-DESIGN.md`.
+
 **In short:**
 - **Metadata:** the site's public metadata is ready. It covers the titles, descriptions, Open Graph and Twitter cards, canonical URLs, `robots.txt` and `sitemap.xml`.
 - **Indexing:** all of it stays **switched off** until a production build is given the chosen domain.
@@ -63,7 +65,7 @@ The copy is in `data/seo.ts`; the builders are in `lib/seo.ts`.
 
 **Every page also carries:**
 - `og:type` website, `og:site_name` ArsSoftLab, `og:locale` en_US;
-- `twitter:card` summary (until the social image of §6 is approved);
+- with a configured origin (M1.5H): the social image of §6 as `og:image` and `twitter:image`, and `twitter:card` `summary_large_image`; without one, no image and `summary`;
 - `author` and `creator` Arsen Manukyan, with `<link rel="author">` to the approved GitHub profile;
 - `application-name` ArsSoftLab.
 
@@ -164,11 +166,20 @@ https://<origin>/projects/wallpapers
 
 ## 6. Social-sharing preview
 
-**Status: pending the owner's approval. No image was generated or installed.**
+**Status (M1.5H): installed.** The owner approved candidate B (Editorial) of `docs/m1.5h/SOCIAL-PREVIEW-DESIGN.md`. The rest of this section is the M1.5G plan, kept as written; the design changed in M1.5H (the artwork comes from the live Cinematic homepage, not `plate.webp`; the title is centred under the hub, not on a left gradient).
 
-**Today:**
+**Now:**
+- **File:** `public/social/arssoftlab-og-1200x630.png`: 1200 × 630 PNG, 415,039 bytes, SHA-256 `578321e84f91cdc46b1f35203e86ba0c3fbd429f3f0571d60c7d73709931baea`.
+- **Declared once:** `data/seo.ts` `SOCIAL_IMAGE` (path, size, type, alt text).
+- **Wired in** `lib/seo.ts` `pageMetadata`, so every public page (the homepage and six project pages) carries it, each keeping its own title, description and canonical.
+- **With a configured origin** (production, or a preview given `NEXT_PUBLIC_SITE_URL`): `og:image` on that origin with width 1200, height 630, `image/png` and alt text; `twitter:image` with alt; `twitter:card` `summary_large_image`.
+- **Without one:** no image tag and `twitter:card` `summary`, so no `localhost` image URL is ever emitted.
+- **Not used:** the file convention `app/opengraph-image.png` (see below). The 404s carry no card.
+- **Tests:** §10.
+
+**Before M1.5H:**
 - no `og:image` or `twitter:image`;
-- the card type is `summary` (text, with the site's icon on some platforms).
+- the card type was `summary` (text, with the site's icon on some platforms).
 
 **Existing assets:**
 
@@ -244,7 +255,7 @@ Measured on the three builds (`curl`, `next start`):
 - the `lab-layout` cookie;
 - the mobile first visit: the same two images at 390 × 844, with no Cinematic artwork (§10).
 
-**Metadata adds no download:** there is no social image yet, and the icons are the existing ones.
+**Metadata adds no download:** browsers never fetch `og:image`, and the icons are the existing ones. The social image (M1.5H) is fetched only by link-preview crawlers; `/social/**` gets Next's default `public, max-age=0` like `/projects/**`. A replacement image gets a new file name, never an overwrite (platforms cache by URL).
 
 **Maintenance, not a launch blocker:** a full Static Lite re-bake drifts from the approved images. An unchanged layered scene re-captures with 10,767 px of differences on raster-tile seams (M1.5C §233, M1.4AC §10). Static Lite is served exactly as approved; only a future re-bake must compare against the manifest first (`docs/performance/STATIC-LITE-INTEGRATION.md` limitation 4).
 
@@ -281,7 +292,8 @@ Measured on the three builds (`curl`, `next start`):
 | `project-nav.mjs` (M1.5G.1, production build) | **19 of 19, phone 390 (touch) and desktop 1648.** The lab's Open project; a related project; Back to the lab (station and project selected); browser Back, Back, Forward; direct visit and refresh; an old `/lab-v2/projects/armat?render=lite` bookmark landing on `/projects/armat?render=lite`, with Back to the lab keeping Lite. **0 console or hydration errors.** |
 | `cookie-secure.mjs` (M1.5G.1) | **4 of 4.** On HTTPS (served through Chrome's request interception): `lab-layout` is `Secure`. On HTTP: not. Phone and desktop alike, with the same value (`station` / `scene`), `path=/`, `SameSite=Lax` and one-year lifetime. |
 | `next dev` with the production variables (M1.5G) | `Disallow: /`, empty sitemap, `noindex, nofollow`, 307 |
-| `npm run static-lite:check` | **PASS:** current, no re-bake |
+| `npm run static-lite:check` | **PASS:** current, no re-bake (again in M1.5H) |
+| M1.5H: the social image (`seo-assert.mjs`, `site-config.test.ts`) | **No origin 87/87, preview 94/94, production 95/95; unit 7/7.** With an origin, all seven pages: one `og:image` at `https://example.com/social/arssoftlab-og-1200x630.png`, 1200 × 630, `image/png`, alt; `twitter:image` and alt; `summary_large_image`. Without one: no image tags, `summary`. The file is served 200 `image/png` with the installed bytes (SHA-256) in all three builds. Every earlier check still passes. Results: `docs/m1.5h/results/`. |
 | M1.5F About and contact checks (`af-checks.mjs`, production build, project pages at `/projects/<slug>`) | **44 of 44.** About opens and closes, focus, the email and GitHub destinations, seven responsive sizes, project-page contact at every size. **0 console or hydration errors.** |
 | Visual isolation (`seo-isolation.mjs`: before = `70c6961`, project pages then at `/lab-v2/projects/…`) | **0 differing pixels** in all six views on both the default and the production build: Cinematic and Lite at 1672, phone 390, a deep link, AZIZ at 1648 and TableRefresh at 390 (now at `/projects/…`). **Identical image requests** in every view (78 / 7 / 2 / 78 / 1 / 1). **0 errors.** |
 | `npm run visual` (homepage suite, default build) | **60 passed, 3 failed** (M1.5G.1 adds route, redirect and old-bookmark checks). The 3 are the machine-specific appearance comparisons documented in M1.5F §12, with exactly M1.5F's counts (28,406 / 15,447 / 7,909 px). Routes, redirects, deep links, navigation, history, Lite, the mobile first visit and the cookie pass. |
@@ -300,7 +312,7 @@ Measured on the three builds (`curl`, `next start`):
 
 1. **The production domain:** the value of `NEXT_PUBLIC_SITE_URL`, and which of apex or `www` is canonical (the host redirects the other).
 2. **The hosting provider** (§7).
-3. **The social preview image** (§6): approve the composition, then the image itself.
+3. ~~**The social preview image** (§6)~~: resolved in M1.5H (candidate B, installed).
 4. **The metadata copy** (§2), especially the homepage description (the candidate as given, 160 characters).
 5. **The 308 coupling** (§9): keep it automatic at launch, or switch by hand.
 6. **Optional:**
@@ -349,9 +361,10 @@ Measured on the three builds (`curl`, `next start`):
    - each page's canonical is on the domain, with no robots tag and no `X-Robots-Tag`;
    - `/lab-v2` and each `/lab-v2/projects/<slug>` are one 308, and the 404s are 404;
    - over HTTPS, the `lab-layout` cookie is `Secure`;
+   - `https://<domain>/social/arssoftlab-og-1200x630.png` answers 200 `image/png`, and each page's `og:image` and `twitter:image` point to it (M1.5H);
    - repeat with `seo-assert.mjs out.json production https://<domain>`.
 6. **Register** the domain in Google Search Console (and Bing Webmaster Tools) and submit the sitemap.
-7. **After the image is approved:** add it (§6) and redeploy.
+7. **Check the social cards** in Facebook's Sharing Debugger, LinkedIn's Post Inspector and X's composer (M1.5H).
 
 ## 14. Rollback plan
 
@@ -386,6 +399,9 @@ Measured on the three builds (`curl`, `next start`):
 | `.env.example` (new) | The two variables, documented, without values |
 | `scripts/visual/homepage.mjs` (M1.5G.1) | `npm run visual` expects `/projects/<slug>`, the old URLs' one-hop redirects, 404s at both paths, and an old bookmark's history |
 | `docs/m1.5f/scripts/af-checks.mjs`, `af-review.mjs` (M1.5G.1) | Project pages at `/projects/<slug>` |
+| `public/social/arssoftlab-og-1200x630.png` (new, M1.5H) | The approved social image (§6) |
+| `data/seo.ts`, `lib/seo.ts` (M1.5H) | `SOCIAL_IMAGE`; `pageMetadata` emits it, with `summary_large_image`, when an origin is configured |
+| `docs/m1.5g/scripts/seo-inspect.mjs`, `seo-assert.mjs`, `site-config.test.ts` (M1.5H) | Fetch and check the served image; assert the image tags with and without an origin; check `SOCIAL_IMAGE` against the file |
 | `docs/m1.5g/` (new) | This report; `scripts/` (inspect, assert, isolation, unit test, and M1.5G.1's `project-nav.mjs` and `cookie-secure.mjs`); `results/`. Not `work/` (local captures). |
 
 **Not changed:**

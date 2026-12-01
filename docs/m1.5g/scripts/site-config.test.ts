@@ -1,10 +1,11 @@
 // M1.5G: the site configuration (lib/site-config.ts), the public metadata copy (data/seo.ts) and (M1.5G.1) the
-// project pages' canonical paths (lib/lab-v2-pages.ts).
+// project pages' canonical paths (lib/lab-v2-pages.ts), and (M1.5H) the social image's declaration against the installed file.
 //   npx tsx --tsconfig tsconfig.json --test docs/m1.5g/scripts/site-config.test.ts
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { projectsWithPages, PROJECTS } from "../../../data/projects";
-import { PROJECT_SEO, SITE_SEO } from "../../../data/seo";
+import { PROJECT_SEO, SITE_SEO, SOCIAL_IMAGE } from "../../../data/seo";
 import { labV2ProjectPages, projectPageHref, projectPath } from "../../../lib/lab-v2-pages";
 import { parseSiteUrl, resolveSiteConfig } from "../../../lib/site-config";
 
@@ -106,4 +107,16 @@ test("every project page has its own metadata; Koreez has none", () => {
   }
   assert.ok(SITE_SEO.homeTitle.length <= 60);
   assert.ok(SITE_SEO.homeDescription.length <= 165);
+});
+
+test("the social image: declared as the installed file is (a PNG of its width and height), with alt text", () => {
+  assert.match(SOCIAL_IMAGE.path, /^\/social\/[a-z0-9-]+\.png$/);
+  const png = readFileSync(new URL(`../../../public${SOCIAL_IMAGE.path}`, import.meta.url));
+  assert.ok(png.subarray(0, 8).equals(Buffer.from([137, 80, 78, 71, 13, 10, 26, 10])), "PNG signature");
+  assert.equal(SOCIAL_IMAGE.type, "image/png");
+  assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [SOCIAL_IMAGE.width, SOCIAL_IMAGE.height]);
+  assert.deepEqual([SOCIAL_IMAGE.width, SOCIAL_IMAGE.height], [1200, 630]);
+  assert.ok(png.length < 500 * 1024, "under 500 KB");
+  assert.ok(SOCIAL_IMAGE.alt.length >= 20 && SOCIAL_IMAGE.alt.length <= 420);
+  assert.doesNotMatch(SOCIAL_IMAGE.alt, /lab v2|experimental|koreez/i);
 });

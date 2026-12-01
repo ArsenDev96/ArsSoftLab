@@ -1,8 +1,9 @@
 // M1.5G: what each public route tells search engines and link previews, from a running server (`next start`).
 // For every route: the status, redirect target and X-Robots-Tag header; from the HTML head, the title, description,
-// robots, canonical, Open Graph, Twitter and author tags. Also robots.txt and sitemap.xml.
+// robots, canonical, Open Graph, Twitter and author tags. Also robots.txt, sitemap.xml and (M1.5H) the social image.
 //   node docs/m1.5g/scripts/seo-inspect.mjs <origin> <out.json>
 import { writeFileSync } from "node:fs";
+import { createHash } from "node:crypto";
 
 const [ORIGIN, OUT] = process.argv.slice(2);
 const SLUGS = ["sqlorbit", "tablerefresh", "arimap", "armat", "aziz", "wallpapers"];
@@ -66,6 +67,13 @@ for (const f of ["robots.txt", "sitemap.xml"]) {
   const r = await fetch(`${ORIGIN}/${f}`);
   out[f.split(".")[0]] = { status: r.status, contentType: r.headers.get("content-type"), xRobotsTag: r.headers.get("x-robots-tag"), body: r.status === 200 ? await r.text() : null };
   console.log(`${r.status} /${f}`);
+}
+// M1.5H: the social image as the server sends it.
+{
+  const r = await fetch(`${ORIGIN}/social/arssoftlab-og-1200x630.png`);
+  const body = Buffer.from(await r.arrayBuffer());
+  out.socialImage = { status: r.status, contentType: r.headers.get("content-type"), cacheControl: r.headers.get("cache-control"), xRobotsTag: r.headers.get("x-robots-tag"), bytes: body.length, sha256: createHash("sha256").update(body).digest("hex"), png: body.subarray(0, 8).equals(Buffer.from([137, 80, 78, 71, 13, 10, 26, 10])), width: body.readUInt32BE(16), height: body.readUInt32BE(20) };
+  console.log(`${r.status} /social/arssoftlab-og-1200x630.png ${body.length} bytes`);
 }
 writeFileSync(OUT, JSON.stringify(out, null, 1) + "\n");
 process.exit(0);

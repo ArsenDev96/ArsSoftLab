@@ -1,4 +1,4 @@
-// M1.5G (M1.5G.1: project pages at /projects/<slug>): checks seo-inspect.mjs's output against the expected behaviour of one build configuration.
+// M1.5G (M1.5G.1: project pages at /projects/<slug>; M1.5H: the social image): checks seo-inspect.mjs's output against the expected behaviour of one build configuration.
 //   node docs/m1.5g/scripts/seo-assert.mjs <seo.json> <default|preview|production> [expected-origin] [out.json]
 import { readFileSync, writeFileSync } from "node:fs";
 
@@ -9,6 +9,13 @@ const SLUGS = ["sqlorbit", "tablerefresh", "arimap", "armat", "aziz", "wallpaper
 const PAGES = ["/", ...SLUGS.map((s) => `/projects/${s}`)];
 const prod = MODE === "production";
 const hasOrigin = MODE !== "default";
+// M1.5H: the shared social image (data/seo.ts SOCIAL_IMAGE), emitted with an origin only.
+const IMAGE_PATH = "/social/arssoftlab-og-1200x630.png";
+const IMAGE_URL = `${ORIGIN}${IMAGE_PATH}`;
+const IMAGE_ALT = "ArsSoftLab — Arsen Manukyan, Software Engineer. An illustrated laboratory of project stations around a central hub.";
+const IMAGE_BYTES = 415039;
+const IMAGE_SHA256 = "578321e84f91cdc46b1f35203e86ba0c3fbd429f3f0571d60c7d73709931baea";
+const CARD = hasOrigin ? "summary_large_image" : "summary";
 const results = [];
 const check = (name, ok, detail) => {
   results.push({ name, ok: !!ok, ...(detail !== undefined ? { detail } : null) });
@@ -24,16 +31,29 @@ for (const path of PAGES) {
   check(`${path}: 200`, row.status === 200, row.status);
   check(`${path}: one title, no development labels`, row.titles.length === 1 && !/lab v2|experimental/i.test(row.titles[0]), row.titles);
   check(`${path}: description, Open Graph and Twitter title/description agree`,
-    one(row, "description") && one(row, "og:title") === row.titles[0] && one(row, "og:description") === one(row, "description") && one(row, "twitter:title") === row.titles[0] && one(row, "twitter:card") === "summary",
+    one(row, "description") && one(row, "og:title") === row.titles[0] && one(row, "og:description") === one(row, "description") && one(row, "twitter:title") === row.titles[0] && one(row, "twitter:card") === CARD,
     { d: one(row, "description"), og: one(row, "og:title"), tw: one(row, "twitter:card") });
   check(`${path}: og:site_name ArsSoftLab, author Arsen Manukyan`, one(row, "og:site_name") === "ArsSoftLab" && one(row, "author") === "Arsen Manukyan", { s: one(row, "og:site_name"), a: one(row, "author") });
   check(`${path}: robots ${prod ? "tag absent (indexable by default)" : "noindex, nofollow"}`, prod ? !row.meta.robots : row.meta.robots?.length === 1 && row.meta.robots[0] === "noindex, nofollow", row.meta.robots);
   check(`${path}: X-Robots-Tag ${prod ? "absent" : "noindex, nofollow"}`, prod ? row.xRobotsTag === null : row.xRobotsTag === "noindex, nofollow", row.xRobotsTag);
   if (hasOrigin) {
     check(`${path}: canonical and og:url ${canonicalOf(path)}`, row.links.canonical?.length === 1 && row.links.canonical[0] === canonicalOf(path) && one(row, "og:url") === canonicalOf(path), { c: row.links.canonical, og: one(row, "og:url") });
+    // M1.5H: one image, the shared social image, absolute on the configured origin, with its size, type and alt text.
+    const m = row.meta;
+    check(`${path}: og:image ${IMAGE_URL}, 1200 x 630, image/png, alt`,
+      m["og:image"]?.length === 1 && m["og:image"][0] === IMAGE_URL && one(row, "og:image:width") === "1200" && one(row, "og:image:height") === "630" && one(row, "og:image:type") === "image/png" && one(row, "og:image:alt") === IMAGE_ALT,
+      { i: m["og:image"], w: one(row, "og:image:width"), h: one(row, "og:image:height"), t: one(row, "og:image:type"), a: one(row, "og:image:alt") });
+    check(`${path}: twitter:image ${IMAGE_URL}, alt`, m["twitter:image"]?.length === 1 && m["twitter:image"][0] === IMAGE_URL && one(row, "twitter:image:alt") === IMAGE_ALT, { i: m["twitter:image"], a: one(row, "twitter:image:alt") });
   } else {
     check(`${path}: no canonical or og:url without an origin`, !row.links.canonical && !one(row, "og:url"), { c: row.links.canonical, og: one(row, "og:url") });
+    check(`${path}: no og:image or twitter:image without an origin`, !Object.keys(row.meta).some((k) => /^(og|twitter):image/.test(k)), Object.keys(row.meta));
   }
+}
+// M1.5H: the image itself, as served: the installed file, byte for byte.
+{
+  const s = j.socialImage;
+  check(`${IMAGE_PATH}: 200 image/png, ${IMAGE_BYTES} bytes, SHA-256 ${IMAGE_SHA256.slice(0, 12)}…`, s?.status === 200 && s.contentType === "image/png" && s.bytes === IMAGE_BYTES && s.sha256 === IMAGE_SHA256, s);
+  check(`${IMAGE_PATH}: a PNG of 1200 x 630`, s?.png && s.width === 1200 && s.height === 630, s && [s.png, s.width, s.height]);
 }
 // View parameters share the page's canonical URL and metadata.
 for (const [path, base] of [["/?station=engineering&project=sqlorbit", "/"], ["/?render=lite", "/"], ["/projects/aziz?station=playground&project=aziz", "/projects/aziz"]]) {
