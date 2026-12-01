@@ -39,7 +39,11 @@ export function LabRendererSwitch({
   useEffect(() => {
     const layout: LabLayout = stationMode ? "station" : "scene";
     if (!document.cookie.split("; ").includes(`${LAB_LAYOUT_COOKIE}=${layout}`)) {
-      document.cookie = `${LAB_LAYOUT_COOKIE}=${layout}; path=/; max-age=31536000; samesite=lax`;
+      // M1.5G.1: `Secure` whenever the page is served over HTTPS (production), so the cookie is never sent over plain
+      // HTTP. Left off on `http://localhost`, where a Secure cookie written by the page would be refused in some
+      // browsers. Value, path, lifetime and SameSite are unchanged.
+      const secure = window.location.protocol === "https:" ? "; secure" : "";
+      document.cookie = `${LAB_LAYOUT_COOKIE}=${layout}; path=/; max-age=31536000; samesite=lax${secure}`;
       // M1.5E: the lab moved from `/lab-v2` to `/`, and so did the cookie. A browser that visited `/lab-v2` before
       // keeps that one at path=/lab-v2, which `/` never receives (or sees here); expire it whenever this one is
       // written, so the two never coexist for long. docs/m1.5e/HOMEPAGE-MIGRATION.md

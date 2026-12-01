@@ -3,9 +3,10 @@ import { NAV_ITEMS, type NavItem } from "@/data/site";
 import { LAB_HOME, labSearch, type LabLocation } from "./lab-url";
 
 /**
- * M1.4L.2: links between the lab and its project pages (`/lab-v2/projects/[slug]`). Pure functions, used on the
- * server. M1.5E: the lab, developed as `/lab-v2`, is now the homepage `/` (`/lab-v2` redirects there, next.config.ts);
- * the project pages keep their `/lab-v2/projects/…` URLs for now. The `labV2…` names are kept from M1.4L.2.
+ * M1.4L.2: links between the lab and its project pages. Pure functions, used on the server. M1.5E: the lab, developed
+ * as `/lab-v2`, is now the homepage `/` (`/lab-v2` redirects there, next.config.ts). M1.5G.1: the project pages are at
+ * `/projects/[slug]`; the old `/lab-v2/projects/[slug]` redirects there (next.config.ts). Every project link, canonical
+ * URL and sitemap entry comes from projectPath. The `labV2…` names are kept from M1.4L.2.
  *
  * The lab's view parameters travel with the visitor: `render=lite` (M1.4K.5B)
  * and an explicit `floor` (M1.4K.10) go to the project page and come back to
@@ -15,7 +16,11 @@ import { LAB_HOME, labSearch, type LabLocation } from "./lab-url";
 
 /** M1.5E: the lab's route (was `/lab-v2`, LAB_V2_PATH). */
 export const LAB_PATH = "/";
-export const LAB_V2_PROJECTS_PATH = "/lab-v2/projects";
+/** M1.5G.1: the project pages' public route (was `/lab-v2/projects`). */
+export const PROJECTS_PATH = "/projects";
+
+/** A project page's canonical path, without query: `/projects/<slug>`. */
+export const projectPath = (slug: string): string => `${PROJECTS_PATH}/${slug}`;
 
 type Query = Record<string, string | string[] | undefined>;
 
@@ -72,7 +77,7 @@ export function labV2ExperienceHref(view: string): string {
 
 /** A project page, with the view parameters kept. */
 export function projectPageHref(slug: string, view: string): string {
-  return `${LAB_V2_PROJECTS_PATH}/${slug}${view ? `?${view}` : ""}`;
+  return `${projectPath(slug)}${view ? `?${view}` : ""}`;
 }
 
 /** "Open project" destinations on the lab: only projects that have a page. */

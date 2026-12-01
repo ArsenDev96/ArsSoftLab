@@ -33,7 +33,7 @@ export interface Project {
   href?: string;
   /**
    * M1.4L.2: owner-approved content for the project's detail page. Only
-   * projects that have it get a page (`/lab-v2/projects/[slug]` for now);
+   * projects that have it get a page (`/projects/[slug]`, M1.5G.1);
    * every field but the tagline is optional and the page leaves out what is
    * missing. Never filled with placeholder or invented content.
    */

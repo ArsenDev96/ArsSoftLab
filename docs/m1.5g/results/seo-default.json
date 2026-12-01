@@ -1,0 +1,987 @@
+{
+ "origin": "http://localhost:3123",
+ "routes": {
+  "/": {
+   "status": 200,
+   "location": null,
+   "xRobotsTag": "noindex, nofollow",
+   "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+   "titles": [
+    "Arsen Manukyan — Software Engineer | ArsSoftLab"
+   ],
+   "meta": {
+    "theme-color": [
+     "#07080a"
+    ],
+    "color-scheme": [
+     "dark"
+    ],
+    "description": [
+     "Explore the projects and experiments of Arsen Manukyan, a full-stack software engineer building developer tools, educational platforms and interactive products."
+    ],
+    "application-name": [
+     "ArsSoftLab"
+    ],
+    "author": [
+     "Arsen Manukyan"
+    ],
+    "creator": [
+     "Arsen Manukyan"
+    ],
+    "robots": [
+     "noindex, nofollow"
+    ],
+    "og:title": [
+     "Arsen Manukyan — Software Engineer | ArsSoftLab"
+    ],
+    "og:description": [
+     "Explore the projects and experiments of Arsen Manukyan, a full-stack software engineer building developer tools, educational platforms and interactive products."
+    ],
+    "og:site_name": [
+     "ArsSoftLab"
+    ],
+    "og:locale": [
+     "en_US"
+    ],
+    "og:type": [
+     "website"
+    ],
+    "twitter:card": [
+     "summary"
+    ],
+    "twitter:title": [
+     "Arsen Manukyan — Software Engineer | ArsSoftLab"
+    ],
+    "twitter:description": [
+     "Explore the projects and experiments of Arsen Manukyan, a full-stack software engineer building developer tools, educational platforms and interactive products."
+    ]
+   },
+   "links": {
+    "author": [
+     "https://github.com/ArsenDev96"
+    ]
+   },
+   "jsonLd": 0
+  },
+  "/?station=engineering&project=sqlorbit": {
+   "status": 200,
+   "location": null,
+   "xRobotsTag": "noindex, nofollow",
+   "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+   "titles": [
+    "Arsen Manukyan — Software Engineer | ArsSoftLab"
+   ],
+   "meta": {
+    "theme-color": [
+     "#07080a"
+    ],
+    "color-scheme": [
+     "dark"
+    ],
+    "description": [
+     "Explore the projects and experiments of Arsen Manukyan, a full-stack software engineer building developer tools, educational platforms and interactive products."
+    ],
+    "application-name": [
+     "ArsSoftLab"
+    ],
+    "author": [
+     "Arsen Manukyan"
+    ],
+    "creator": [
+     "Arsen Manukyan"
+    ],
+    "robots": [
+     "noindex, nofollow"
+    ],
+    "og:title": [
+     "Arsen Manukyan — Software Engineer | ArsSoftLab"
+    ],
+    "og:description": [
+     "Explore the projects and experiments of Arsen Manukyan, a full-stack software engineer building developer tools, educational platforms and interactive products."
+    ],
+    "og:site_name": [
+     "ArsSoftLab"
+    ],
+    "og:locale": [
+     "en_US"
+    ],
+    "og:type": [
+     "website"
+    ],
+    "twitter:card": [
+     "summary"
+    ],
+    "twitter:title": [
+     "Arsen Manukyan — Software Engineer | ArsSoftLab"
+    ],
+    "twitter:description": [
+     "Explore the projects and experiments of Arsen Manukyan, a full-stack software engineer building developer tools, educational platforms and interactive products."
+    ]
+   },
+   "links": {
+    "author": [
+     "https://github.com/ArsenDev96"
+    ]
+   },
+   "jsonLd": 0
+  },
+  "/?render=lite": {
+   "status": 200,
+   "location": null,
+   "xRobotsTag": "noindex, nofollow",
+   "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+   "titles": [
+    "Arsen Manukyan — Software Engineer | ArsSoftLab"
+   ],
+   "meta": {
+    "theme-color": [
+     "#07080a"
+    ],
+    "color-scheme": [
+     "dark"
+    ],
+    "description": [
+     "Explore the projects and experiments of Arsen Manukyan, a full-stack software engineer building developer tools, educational platforms and interactive products."
+    ],
+    "application-name": [
+     "ArsSoftLab"
+    ],
+    "author": [
+     "Arsen Manukyan"
+    ],
+    "creator": [
+     "Arsen Manukyan"
+    ],
+    "robots": [
+     "noindex, nofollow"
+    ],
+    "og:title": [
+     "Arsen Manukyan — Software Engineer | ArsSoftLab"
+    ],
+    "og:description": [
+     "Explore the projects and experiments of Arsen Manukyan, a full-stack software engineer building developer tools, educational platforms and interactive products."
+    ],
+    "og:site_name": [
+     "ArsSoftLab"
+    ],
+    "og:locale": [
+     "en_US"
+    ],
+    "og:type": [
+     "website"
+    ],
+    "twitter:card": [
+     "summary"
+    ],
+    "twitter:title": [
+     "Arsen Manukyan — Software Engineer | ArsSoftLab"
+    ],
+    "twitter:description": [
+     "Explore the projects and experiments of Arsen Manukyan, a full-stack software engineer building developer tools, educational platforms and interactive products."
+    ]
+   },
+   "links": {
+    "author": [
+     "https://github.com/ArsenDev96"
+    ]
+   },
+   "jsonLd": 0
+  },
+  "/lab-v2": {
+   "status": 307,
+   "location": "/",
+   "xRobotsTag": null,
+   "cacheControl": null
+  },
+  "/lab-v2?station=engineering&project=sqlorbit": {
+   "status": 307,
+   "location": "/?station=engineering&project=sqlorbit",
+   "xRobotsTag": null,
+   "cacheControl": null
+  },
+  "/lab-v2/": {
+   "status": 308,
+   "location": "/lab-v2",
+   "xRobotsTag": null,
+   "cacheControl": null
+  },
+  "/projects/sqlorbit": {
+   "status": 200,
+   "location": null,
+   "xRobotsTag": "noindex, nofollow",
+   "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+   "titles": [
+    "SQLOrbit — SQL query diagnostics for Node.js | ArsSoftLab"
+   ],
+   "meta": {
+    "theme-color": [
+     "#07080a"
+    ],
+    "color-scheme": [
+     "dark"
+    ],
+    "description": [
+     "SQLOrbit is a framework-independent Node.js developer tool, in development, for finding slow, repeated and N+1 SQL queries. A project by Arsen Manukyan."
+    ],
+    "application-name": [
+     "ArsSoftLab"
+    ],
+    "author": [
+     "Arsen Manukyan"
+    ],
+    "creator": [
+     "Arsen Manukyan"
+    ],
+    "robots": [
+     "noindex, nofollow"
+    ],
+    "og:title": [
+     "SQLOrbit — SQL query diagnostics for Node.js | ArsSoftLab"
+    ],
+    "og:description": [
+     "SQLOrbit is a framework-independent Node.js developer tool, in development, for finding slow, repeated and N+1 SQL queries. A project by Arsen Manukyan."
+    ],
+    "og:site_name": [
+     "ArsSoftLab"
+    ],
+    "og:locale": [
+     "en_US"
+    ],
+    "og:type": [
+     "website"
+    ],
+    "twitter:card": [
+     "summary"
+    ],
+    "twitter:title": [
+     "SQLOrbit — SQL query diagnostics for Node.js | ArsSoftLab"
+    ],
+    "twitter:description": [
+     "SQLOrbit is a framework-independent Node.js developer tool, in development, for finding slow, repeated and N+1 SQL queries. A project by Arsen Manukyan."
+    ]
+   },
+   "links": {
+    "author": [
+     "https://github.com/ArsenDev96"
+    ]
+   },
+   "jsonLd": 0
+  },
+  "/projects/tablerefresh": {
+   "status": 200,
+   "location": null,
+   "xRobotsTag": "noindex, nofollow",
+   "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+   "titles": [
+    "TableRefresh — TablePress sync for WordPress | ArsSoftLab"
+   ],
+   "meta": {
+    "theme-color": [
+     "#07080a"
+    ],
+    "color-scheme": [
+     "dark"
+    ],
+    "description": [
+     "TableRefresh is a WordPress plugin, published on WordPress.org, that keeps TablePress tables in sync with CSV files and Google Sheets. By Arsen Manukyan."
+    ],
+    "application-name": [
+     "ArsSoftLab"
+    ],
+    "author": [
+     "Arsen Manukyan"
+    ],
+    "creator": [
+     "Arsen Manukyan"
+    ],
+    "robots": [
+     "noindex, nofollow"
+    ],
+    "og:title": [
+     "TableRefresh — TablePress sync for WordPress | ArsSoftLab"
+    ],
+    "og:description": [
+     "TableRefresh is a WordPress plugin, published on WordPress.org, that keeps TablePress tables in sync with CSV files and Google Sheets. By Arsen Manukyan."
+    ],
+    "og:site_name": [
+     "ArsSoftLab"
+    ],
+    "og:locale": [
+     "en_US"
+    ],
+    "og:type": [
+     "website"
+    ],
+    "twitter:card": [
+     "summary"
+    ],
+    "twitter:title": [
+     "TableRefresh — TablePress sync for WordPress | ArsSoftLab"
+    ],
+    "twitter:description": [
+     "TableRefresh is a WordPress plugin, published on WordPress.org, that keeps TablePress tables in sync with CSV files and Google Sheets. By Arsen Manukyan."
+    ]
+   },
+   "links": {
+    "author": [
+     "https://github.com/ArsenDev96"
+    ]
+   },
+   "jsonLd": 0
+  },
+  "/projects/arimap": {
+   "status": 200,
+   "location": null,
+   "xRobotsTag": "noindex, nofollow",
+   "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+   "titles": [
+    "AriMap — Interactive geography-learning game | ArsSoftLab"
+   ],
+   "meta": {
+    "theme-color": [
+     "#07080a"
+    ],
+    "color-scheme": [
+     "dark"
+    ],
+    "description": [
+     "AriMap is a geography-learning game in development for Android and the web: explore maps, find countries and their neighbors, and test what you remember."
+    ],
+    "application-name": [
+     "ArsSoftLab"
+    ],
+    "author": [
+     "Arsen Manukyan"
+    ],
+    "creator": [
+     "Arsen Manukyan"
+    ],
+    "robots": [
+     "noindex, nofollow"
+    ],
+    "og:title": [
+     "AriMap — Interactive geography-learning game | ArsSoftLab"
+    ],
+    "og:description": [
+     "AriMap is a geography-learning game in development for Android and the web: explore maps, find countries and their neighbors, and test what you remember."
+    ],
+    "og:site_name": [
+     "ArsSoftLab"
+    ],
+    "og:locale": [
+     "en_US"
+    ],
+    "og:type": [
+     "website"
+    ],
+    "twitter:card": [
+     "summary"
+    ],
+    "twitter:title": [
+     "AriMap — Interactive geography-learning game | ArsSoftLab"
+    ],
+    "twitter:description": [
+     "AriMap is a geography-learning game in development for Android and the web: explore maps, find countries and their neighbors, and test what you remember."
+    ]
+   },
+   "links": {
+    "author": [
+     "https://github.com/ArsenDev96"
+    ]
+   },
+   "jsonLd": 0
+  },
+  "/projects/armat": {
+   "status": 200,
+   "location": null,
+   "xRobotsTag": "noindex, nofollow",
+   "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+   "titles": [
+    "Armat — Armenian culture in three languages | ArsSoftLab"
+   ],
+   "meta": {
+    "theme-color": [
+     "#07080a"
+    ],
+    "color-scheme": [
+     "dark"
+    ],
+    "description": [
+     "Armat is a multilingual educational website about Armenian history, literature, culture and places, in Eastern Armenian, Western Armenian and English."
+    ],
+    "application-name": [
+     "ArsSoftLab"
+    ],
+    "author": [
+     "Arsen Manukyan"
+    ],
+    "creator": [
+     "Arsen Manukyan"
+    ],
+    "robots": [
+     "noindex, nofollow"
+    ],
+    "og:title": [
+     "Armat — Armenian culture in three languages | ArsSoftLab"
+    ],
+    "og:description": [
+     "Armat is a multilingual educational website about Armenian history, literature, culture and places, in Eastern Armenian, Western Armenian and English."
+    ],
+    "og:site_name": [
+     "ArsSoftLab"
+    ],
+    "og:locale": [
+     "en_US"
+    ],
+    "og:type": [
+     "website"
+    ],
+    "twitter:card": [
+     "summary"
+    ],
+    "twitter:title": [
+     "Armat — Armenian culture in three languages | ArsSoftLab"
+    ],
+    "twitter:description": [
+     "Armat is a multilingual educational website about Armenian history, literature, culture and places, in Eastern Armenian, Western Armenian and English."
+    ]
+   },
+   "links": {
+    "author": [
+     "https://github.com/ArsenDev96"
+    ]
+   },
+   "jsonLd": 0
+  },
+  "/projects/aziz": {
+   "status": 200,
+   "location": null,
+   "xRobotsTag": "noindex, nofollow",
+   "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+   "titles": [
+    "AZIZ — Three party games on one phone | ArsSoftLab"
+   ],
+   "meta": {
+    "theme-color": [
+     "#07080a"
+    ],
+    "color-scheme": [
+     "dark"
+    ],
+    "description": [
+     "AZIZ is a collection of three party games played together on a single phone, in Armenian and English. Available on Google Play for Android."
+    ],
+    "application-name": [
+     "ArsSoftLab"
+    ],
+    "author": [
+     "Arsen Manukyan"
+    ],
+    "creator": [
+     "Arsen Manukyan"
+    ],
+    "robots": [
+     "noindex, nofollow"
+    ],
+    "og:title": [
+     "AZIZ — Three party games on one phone | ArsSoftLab"
+    ],
+    "og:description": [
+     "AZIZ is a collection of three party games played together on a single phone, in Armenian and English. Available on Google Play for Android."
+    ],
+    "og:site_name": [
+     "ArsSoftLab"
+    ],
+    "og:locale": [
+     "en_US"
+    ],
+    "og:type": [
+     "website"
+    ],
+    "twitter:card": [
+     "summary"
+    ],
+    "twitter:title": [
+     "AZIZ — Three party games on one phone | ArsSoftLab"
+    ],
+    "twitter:description": [
+     "AZIZ is a collection of three party games played together on a single phone, in Armenian and English. Available on Google Play for Android."
+    ]
+   },
+   "links": {
+    "author": [
+     "https://github.com/ArsenDev96"
+    ]
+   },
+   "jsonLd": 0
+  },
+  "/projects/wallpapers": {
+   "status": 200,
+   "location": null,
+   "xRobotsTag": "noindex, nofollow",
+   "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+   "titles": [
+    "Wallpapers — Message-led phone wallpapers | ArsSoftLab"
+   ],
+   "meta": {
+    "theme-color": [
+     "#07080a"
+    ],
+    "color-scheme": [
+     "dark"
+    ],
+    "description": [
+     "Wallpapers is a collection of phone wallpapers in design, each one built around a short message. A creative project by Arsen Manukyan."
+    ],
+    "application-name": [
+     "ArsSoftLab"
+    ],
+    "author": [
+     "Arsen Manukyan"
+    ],
+    "creator": [
+     "Arsen Manukyan"
+    ],
+    "robots": [
+     "noindex, nofollow"
+    ],
+    "og:title": [
+     "Wallpapers — Message-led phone wallpapers | ArsSoftLab"
+    ],
+    "og:description": [
+     "Wallpapers is a collection of phone wallpapers in design, each one built around a short message. A creative project by Arsen Manukyan."
+    ],
+    "og:site_name": [
+     "ArsSoftLab"
+    ],
+    "og:locale": [
+     "en_US"
+    ],
+    "og:type": [
+     "website"
+    ],
+    "twitter:card": [
+     "summary"
+    ],
+    "twitter:title": [
+     "Wallpapers — Message-led phone wallpapers | ArsSoftLab"
+    ],
+    "twitter:description": [
+     "Wallpapers is a collection of phone wallpapers in design, each one built around a short message. A creative project by Arsen Manukyan."
+    ]
+   },
+   "links": {
+    "author": [
+     "https://github.com/ArsenDev96"
+    ]
+   },
+   "jsonLd": 0
+  },
+  "/projects/aziz?station=playground&project=aziz": {
+   "status": 200,
+   "location": null,
+   "xRobotsTag": "noindex, nofollow",
+   "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+   "titles": [
+    "AZIZ — Three party games on one phone | ArsSoftLab"
+   ],
+   "meta": {
+    "theme-color": [
+     "#07080a"
+    ],
+    "color-scheme": [
+     "dark"
+    ],
+    "description": [
+     "AZIZ is a collection of three party games played together on a single phone, in Armenian and English. Available on Google Play for Android."
+    ],
+    "application-name": [
+     "ArsSoftLab"
+    ],
+    "author": [
+     "Arsen Manukyan"
+    ],
+    "creator": [
+     "Arsen Manukyan"
+    ],
+    "robots": [
+     "noindex, nofollow"
+    ],
+    "og:title": [
+     "AZIZ — Three party games on one phone | ArsSoftLab"
+    ],
+    "og:description": [
+     "AZIZ is a collection of three party games played together on a single phone, in Armenian and English. Available on Google Play for Android."
+    ],
+    "og:site_name": [
+     "ArsSoftLab"
+    ],
+    "og:locale": [
+     "en_US"
+    ],
+    "og:type": [
+     "website"
+    ],
+    "twitter:card": [
+     "summary"
+    ],
+    "twitter:title": [
+     "AZIZ — Three party games on one phone | ArsSoftLab"
+    ],
+    "twitter:description": [
+     "AZIZ is a collection of three party games played together on a single phone, in Armenian and English. Available on Google Play for Android."
+    ]
+   },
+   "links": {
+    "author": [
+     "https://github.com/ArsenDev96"
+    ]
+   },
+   "jsonLd": 0
+  },
+  "/projects/aziz/": {
+   "status": 308,
+   "location": "/projects/aziz",
+   "xRobotsTag": null,
+   "cacheControl": null
+  },
+  "/lab-v2/projects/sqlorbit": {
+   "status": 307,
+   "location": "/projects/sqlorbit",
+   "xRobotsTag": null,
+   "cacheControl": null
+  },
+  "/lab-v2/projects/tablerefresh": {
+   "status": 307,
+   "location": "/projects/tablerefresh",
+   "xRobotsTag": null,
+   "cacheControl": null
+  },
+  "/lab-v2/projects/arimap": {
+   "status": 307,
+   "location": "/projects/arimap",
+   "xRobotsTag": null,
+   "cacheControl": null
+  },
+  "/lab-v2/projects/armat": {
+   "status": 307,
+   "location": "/projects/armat",
+   "xRobotsTag": null,
+   "cacheControl": null
+  },
+  "/lab-v2/projects/aziz": {
+   "status": 307,
+   "location": "/projects/aziz",
+   "xRobotsTag": null,
+   "cacheControl": null
+  },
+  "/lab-v2/projects/wallpapers": {
+   "status": 307,
+   "location": "/projects/wallpapers",
+   "xRobotsTag": null,
+   "cacheControl": null
+  },
+  "/lab-v2/projects/aziz?station=playground&project=aziz&render=lite": {
+   "status": 307,
+   "location": "/projects/aziz?station=playground&project=aziz&render=lite",
+   "xRobotsTag": null,
+   "cacheControl": null
+  },
+  "/lab-v2/projects/aziz/": {
+   "status": 308,
+   "location": "/lab-v2/projects/aziz",
+   "xRobotsTag": null,
+   "cacheControl": null
+  },
+  "/projects/koreez": {
+   "status": 404,
+   "location": null,
+   "xRobotsTag": "noindex, nofollow",
+   "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+   "titles": [
+    "Arsen Manukyan — Software Engineer | ArsSoftLab"
+   ],
+   "meta": {
+    "robots": [
+     "noindex",
+     "noindex, nofollow"
+    ],
+    "theme-color": [
+     "#07080a"
+    ],
+    "color-scheme": [
+     "dark"
+    ],
+    "description": [
+     "Explore the projects and experiments of Arsen Manukyan, a full-stack software engineer building developer tools, educational platforms and interactive products."
+    ],
+    "application-name": [
+     "ArsSoftLab"
+    ],
+    "author": [
+     "Arsen Manukyan"
+    ],
+    "creator": [
+     "Arsen Manukyan"
+    ]
+   },
+   "links": {
+    "author": [
+     "https://github.com/ArsenDev96"
+    ]
+   },
+   "jsonLd": 0
+  },
+  "/projects/unknown": {
+   "status": 404,
+   "location": null,
+   "xRobotsTag": "noindex, nofollow",
+   "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+   "titles": [
+    "Arsen Manukyan — Software Engineer | ArsSoftLab"
+   ],
+   "meta": {
+    "robots": [
+     "noindex",
+     "noindex, nofollow"
+    ],
+    "theme-color": [
+     "#07080a"
+    ],
+    "color-scheme": [
+     "dark"
+    ],
+    "description": [
+     "Explore the projects and experiments of Arsen Manukyan, a full-stack software engineer building developer tools, educational platforms and interactive products."
+    ],
+    "application-name": [
+     "ArsSoftLab"
+    ],
+    "author": [
+     "Arsen Manukyan"
+    ],
+    "creator": [
+     "Arsen Manukyan"
+    ]
+   },
+   "links": {
+    "author": [
+     "https://github.com/ArsenDev96"
+    ]
+   },
+   "jsonLd": 0
+  },
+  "/projects": {
+   "status": 404,
+   "location": null,
+   "xRobotsTag": "noindex, nofollow",
+   "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+   "titles": [
+    "Arsen Manukyan — Software Engineer | ArsSoftLab",
+    "404: This page could not be found."
+   ],
+   "meta": {
+    "robots": [
+     "noindex",
+     "noindex, nofollow"
+    ],
+    "theme-color": [
+     "#07080a"
+    ],
+    "color-scheme": [
+     "dark"
+    ],
+    "description": [
+     "Explore the projects and experiments of Arsen Manukyan, a full-stack software engineer building developer tools, educational platforms and interactive products."
+    ],
+    "application-name": [
+     "ArsSoftLab"
+    ],
+    "author": [
+     "Arsen Manukyan"
+    ],
+    "creator": [
+     "Arsen Manukyan"
+    ]
+   },
+   "links": {
+    "author": [
+     "https://github.com/ArsenDev96"
+    ]
+   },
+   "jsonLd": 0
+  },
+  "/lab-v2/projects/koreez": {
+   "status": 404,
+   "location": null,
+   "xRobotsTag": "noindex, nofollow",
+   "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+   "titles": [
+    "Arsen Manukyan — Software Engineer | ArsSoftLab",
+    "404: This page could not be found."
+   ],
+   "meta": {
+    "robots": [
+     "noindex",
+     "noindex, nofollow"
+    ],
+    "theme-color": [
+     "#07080a"
+    ],
+    "color-scheme": [
+     "dark"
+    ],
+    "description": [
+     "Explore the projects and experiments of Arsen Manukyan, a full-stack software engineer building developer tools, educational platforms and interactive products."
+    ],
+    "application-name": [
+     "ArsSoftLab"
+    ],
+    "author": [
+     "Arsen Manukyan"
+    ],
+    "creator": [
+     "Arsen Manukyan"
+    ]
+   },
+   "links": {
+    "author": [
+     "https://github.com/ArsenDev96"
+    ]
+   },
+   "jsonLd": 0
+  },
+  "/lab-v2/projects/unknown": {
+   "status": 404,
+   "location": null,
+   "xRobotsTag": "noindex, nofollow",
+   "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+   "titles": [
+    "Arsen Manukyan — Software Engineer | ArsSoftLab",
+    "404: This page could not be found."
+   ],
+   "meta": {
+    "robots": [
+     "noindex",
+     "noindex, nofollow"
+    ],
+    "theme-color": [
+     "#07080a"
+    ],
+    "color-scheme": [
+     "dark"
+    ],
+    "description": [
+     "Explore the projects and experiments of Arsen Manukyan, a full-stack software engineer building developer tools, educational platforms and interactive products."
+    ],
+    "application-name": [
+     "ArsSoftLab"
+    ],
+    "author": [
+     "Arsen Manukyan"
+    ],
+    "creator": [
+     "Arsen Manukyan"
+    ]
+   },
+   "links": {
+    "author": [
+     "https://github.com/ArsenDev96"
+    ]
+   },
+   "jsonLd": 0
+  },
+  "/lab-v2/projects": {
+   "status": 404,
+   "location": null,
+   "xRobotsTag": "noindex, nofollow",
+   "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+   "titles": [
+    "Arsen Manukyan — Software Engineer | ArsSoftLab",
+    "404: This page could not be found."
+   ],
+   "meta": {
+    "robots": [
+     "noindex",
+     "noindex, nofollow"
+    ],
+    "theme-color": [
+     "#07080a"
+    ],
+    "color-scheme": [
+     "dark"
+    ],
+    "description": [
+     "Explore the projects and experiments of Arsen Manukyan, a full-stack software engineer building developer tools, educational platforms and interactive products."
+    ],
+    "application-name": [
+     "ArsSoftLab"
+    ],
+    "author": [
+     "Arsen Manukyan"
+    ],
+    "creator": [
+     "Arsen Manukyan"
+    ]
+   },
+   "links": {
+    "author": [
+     "https://github.com/ArsenDev96"
+    ]
+   },
+   "jsonLd": 0
+  },
+  "/does-not-exist": {
+   "status": 404,
+   "location": null,
+   "xRobotsTag": "noindex, nofollow",
+   "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+   "titles": [
+    "Arsen Manukyan — Software Engineer | ArsSoftLab",
+    "404: This page could not be found."
+   ],
+   "meta": {
+    "robots": [
+     "noindex",
+     "noindex, nofollow"
+    ],
+    "theme-color": [
+     "#07080a"
+    ],
+    "color-scheme": [
+     "dark"
+    ],
+    "description": [
+     "Explore the projects and experiments of Arsen Manukyan, a full-stack software engineer building developer tools, educational platforms and interactive products."
+    ],
+    "application-name": [
+     "ArsSoftLab"
+    ],
+    "author": [
+     "Arsen Manukyan"
+    ],
+    "creator": [
+     "Arsen Manukyan"
+    ]
+   },
+   "links": {
+    "author": [
+     "https://github.com/ArsenDev96"
+    ]
+   },
+   "jsonLd": 0
+  }
+ },
+ "robots": {
+  "status": 200,
+  "contentType": "text/plain",
+  "xRobotsTag": "noindex, nofollow",
+  "body": "User-Agent: *\nDisallow: /\n\n"
+ },
+ "sitemap": {
+  "status": 200,
+  "contentType": "application/xml",
+  "xRobotsTag": "noindex, nofollow",
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n</urlset>\n"
+ }
+}

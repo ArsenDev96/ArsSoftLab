@@ -60,7 +60,7 @@ await aboutTouch(844, 390, "04-about-landscape-844x390");
 // 5, 6: project pages, top and footer.
 for (const [w, h, touch, tag] of [[1648, 928, false, "desktop-1648"], [390, 844, true, "phone-390"], [768, 1024, true, "tablet-768"]]) {
   const p = await open(w, h, touch);
-  await nav(p, ORIGIN + "/lab-v2/projects/aziz");
+  await nav(p, ORIGIN + "/projects/aziz");
   await shot(p, `0${touch ? 6 : 5}-project-aziz-top-${tag}`);
   await p.eval(`document.querySelector("footer").scrollIntoView({ block: "end" }), true`); await sleep(600);
   await shot(p, `0${touch ? 6 : 5}-project-aziz-footer-${tag}`);

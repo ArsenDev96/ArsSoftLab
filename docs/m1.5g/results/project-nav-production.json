@@ -1,0 +1,180 @@
+{
+ "summary": {
+  "passed": 19,
+  "failed": 0
+ },
+ "results": [
+  {
+   "name": "phone 390: Open project links to /projects/sqlorbit and opens it",
+   "ok": true,
+   "detail": {
+    "href": "/projects/sqlorbit",
+    "s": {
+     "url": "/projects/sqlorbit",
+     "page": "sqlorbit",
+     "station": null
+    }
+   }
+  },
+  {
+   "name": "phone 390: related project links to /projects/tablerefresh and opens it",
+   "ok": true,
+   "detail": {
+    "rel": "/projects/tablerefresh",
+    "s": {
+     "url": "/projects/tablerefresh",
+     "page": "tablerefresh",
+     "station": null
+    }
+   }
+  },
+  {
+   "name": "phone 390: Back to the lab selects Engineering / TableRefresh",
+   "ok": true,
+   "detail": {
+    "url": "/?station=engineering&project=tablerefresh",
+    "page": null,
+    "station": "engineering"
+   }
+  },
+  {
+   "name": "phone 390: Back returns to /projects/tablerefresh",
+   "ok": true,
+   "detail": {
+    "url": "/projects/tablerefresh",
+    "page": "tablerefresh",
+    "station": null
+   }
+  },
+  {
+   "name": "phone 390: Back again returns to /projects/sqlorbit",
+   "ok": true,
+   "detail": {
+    "url": "/projects/sqlorbit",
+    "page": "sqlorbit",
+    "station": null
+   }
+  },
+  {
+   "name": "phone 390: Forward returns to /projects/tablerefresh",
+   "ok": true,
+   "detail": {
+    "url": "/projects/tablerefresh",
+    "page": "tablerefresh",
+    "station": null
+   }
+  },
+  {
+   "name": "phone 390: direct visit and refresh of /projects/wallpapers",
+   "ok": true,
+   "detail": {
+    "url": "/projects/wallpapers",
+    "page": "wallpapers",
+    "station": null
+   }
+  },
+  {
+   "name": "phone 390: old /lab-v2/projects/armat?render=lite lands on /projects/armat?render=lite",
+   "ok": true,
+   "detail": {
+    "url": "/projects/armat?render=lite",
+    "page": "armat",
+    "station": null
+   }
+  },
+  {
+   "name": "phone 390: its Back to the lab keeps Lite",
+   "ok": true,
+   "detail": "/?station=educational&project=armat&render=lite"
+  },
+  {
+   "name": "desktop 1648: Open project links to /projects/sqlorbit and opens it",
+   "ok": true,
+   "detail": {
+    "href": "/projects/sqlorbit",
+    "s": {
+     "url": "/projects/sqlorbit",
+     "page": "sqlorbit",
+     "station": null
+    }
+   }
+  },
+  {
+   "name": "desktop 1648: related project links to /projects/tablerefresh and opens it",
+   "ok": true,
+   "detail": {
+    "rel": "/projects/tablerefresh",
+    "s": {
+     "url": "/projects/tablerefresh",
+     "page": "tablerefresh",
+     "station": null
+    }
+   }
+  },
+  {
+   "name": "desktop 1648: Back to the lab selects Engineering / TableRefresh",
+   "ok": true,
+   "detail": {
+    "url": "/?station=engineering&project=tablerefresh",
+    "page": null,
+    "station": "engineering"
+   }
+  },
+  {
+   "name": "desktop 1648: Back returns to /projects/tablerefresh",
+   "ok": true,
+   "detail": {
+    "url": "/projects/tablerefresh",
+    "page": "tablerefresh",
+    "station": null
+   }
+  },
+  {
+   "name": "desktop 1648: Back again returns to /projects/sqlorbit",
+   "ok": true,
+   "detail": {
+    "url": "/projects/sqlorbit",
+    "page": "sqlorbit",
+    "station": null
+   }
+  },
+  {
+   "name": "desktop 1648: Forward returns to /projects/tablerefresh",
+   "ok": true,
+   "detail": {
+    "url": "/projects/tablerefresh",
+    "page": "tablerefresh",
+    "station": null
+   }
+  },
+  {
+   "name": "desktop 1648: direct visit and refresh of /projects/wallpapers",
+   "ok": true,
+   "detail": {
+    "url": "/projects/wallpapers",
+    "page": "wallpapers",
+    "station": null
+   }
+  },
+  {
+   "name": "desktop 1648: old /lab-v2/projects/armat?render=lite lands on /projects/armat?render=lite",
+   "ok": true,
+   "detail": {
+    "url": "/projects/armat?render=lite",
+    "page": "armat",
+    "station": null
+   }
+  },
+  {
+   "name": "desktop 1648: its Back to the lab keeps Lite",
+   "ok": true,
+   "detail": "/?station=educational&project=armat&render=lite"
+  },
+  {
+   "name": "No console errors, exceptions or hydration warnings",
+   "ok": true,
+   "detail": []
+  }
+ ],
+ "errors": []
+}

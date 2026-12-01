@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { cookies, headers } from "next/headers";
 import { userAgent } from "next/server";
 import { ExploreCue } from "@/components/lab/ExploreCue";
@@ -14,11 +15,22 @@ import { RenderModeSelector } from "@/components/lab/RenderModeSelector";
 import { SiteHeader } from "@/components/ui/SiteHeader";
 import { PROJECT_PARAM, resolveLabLocation, STATION_PARAM } from "@/lib/lab-url";
 import { labCompactNav, labHomeHref, labV2Nav, labV2ProjectPages, labViewQuery } from "@/lib/lab-v2-pages";
+import { SITE_SEO } from "@/data/seo";
+import { pageMetadata } from "@/lib/seo";
 
 // M1.5E: the homepage is the laboratory developed as `/lab-v2` (M1.4D–M1.5C), moved here unchanged. `/lab-v2` redirects
-// here with its query (next.config.ts); its project pages stay at `/lab-v2/projects/[slug]`. The page keeps the root
-// layout's title and description (app/layout.tsx), as the earlier homepage did; indexing and social metadata are M1.5G's.
+// here with its query (next.config.ts). M1.5G.1: its project pages are at `/projects/[slug]` (the old
+// `/lab-v2/projects/[slug]` redirects there).
 // docs/m1.5e/HOMEPAGE-MIGRATION.md
+
+// M1.5G: title, description, canonical `/` and the social card. Every view of the lab (`?station=…`, `?project=…`,
+// `?render=lite`) shares the one canonical URL. docs/m1.5g/SEO-DEPLOYMENT-READINESS.md
+export const metadata: Metadata = pageMetadata({
+  title: SITE_SEO.homeTitle,
+  absoluteTitle: true,
+  description: SITE_SEO.homeDescription,
+  path: "/",
+});
 
 type SearchParams = Promise<Record<string, string | string[] | undefined>>;
 

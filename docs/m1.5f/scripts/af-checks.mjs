@@ -107,7 +107,7 @@ const key = async (p, k, code, kc) => { await p.key(k, code, kc); await sleep(50
   await press(p, "[data-about-panel] button", /Back to Lab/);
   s = await S(p);
   check("interactions", "Closing it drops the #about (a reload doesn't reopen it)", !s.open && s.url === "/", s);
-  await nav(p, ORIGIN + "/lab-v2/projects/armat");
+  await nav(p, ORIGIN + "/projects/armat");
   const aboutHref = await p.eval(`[...document.querySelectorAll("header a")].find((a) => a.textContent.trim() === "About")?.getAttribute("href")`);
   await press(p, "header a", /^About$/);
   await sleep(1500);
@@ -189,12 +189,12 @@ const PROJECT_MEASURE = `(() => {
 for (const slug of SLUGS) {
   for (const [w, h, touch] of slug === "aziz" ? [[320, 640, true], [390, 844, true], [768, 1024, true], [1366, 768, false], [1648, 928, false]] : [[390, 844, true], [1648, 928, false]]) {
     const p = await open({ w, h, touch });
-    await nav(p, `${ORIGIN}/lab-v2/projects/${slug}`);
+    await nav(p, `${ORIGIN}/projects/${slug}`);
     const m = await p.eval(PROJECT_MEASURE);
     const small = w < 1024;
     const footMail = m.footer.find((f) => f.href.startsWith("mailto:"));
     const footGit = m.footer.find((f) => f.href === "https://github.com/ArsenDev96");
-    const ok = m.url === `/lab-v2/projects/${slug}` && m.overflowX <= 0 && (small ? m.topTalk && m.topTalk.name === "Let’s Talk by email" && m.topTalk.h >= 44 && !m.headerTalk : m.headerTalk && !m.topTalk)
+    const ok = m.url === `/projects/${slug}` && m.overflowX <= 0 && (small ? m.topTalk && m.topTalk.name === "Let’s Talk by email" && m.topTalk.h >= 44 && !m.headerTalk : m.headerTalk && !m.topTalk)
       && footMail && /^Email me at \S+@\S+$/.test(footMail.name) && footGit && footGit.target === "_blank" && (!small || (footMail.h >= 44 && footGit.h >= 44)) && m.back.length === 2 && m.back.every((b) => b.startsWith("/?station="));
     check("projects", `${slug} ${w} x ${h}: contact at the top (${small ? "beside Back to the lab" : "header"}) and in the footer`, ok, { overflowX: m.overflowX, topTalk: m.topTalk, headerTalk: m.headerTalk, footer: m.footer.map((f) => `${f.name} ${f.w}x${f.h}`), back: m.back[0] });
     await p.close();

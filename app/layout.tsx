@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Outfit } from "next/font/google";
-import { SITE } from "@/data/site";
+import { rootMetadata } from "@/lib/seo";
 import "./globals.css";
 
 const outfit = Outfit({
@@ -9,11 +9,8 @@ const outfit = Outfit({
   display: "swap",
 });
 
-export const metadata: Metadata = {
-  title: SITE.title,
-  description: SITE.description,
-  applicationName: SITE.brand,
-};
+// M1.5G: shared by every route, the 404s included (lib/seo.ts): title template, author, and robots by build stage.
+export const metadata: Metadata = rootMetadata();
 
 export const viewport: Viewport = {
   themeColor: "#07080a",

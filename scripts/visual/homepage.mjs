@@ -11,7 +11,9 @@
 //  1. Appearance: `/` (Cinematic), `/?render=lite` and `/` on a portrait phone, at rest with reduced motion, against the
 //     approved laboratory as captured from `/lab-v2` at a028b94 before the migration (docs/m1.5e/baseline/; not
 //     regenerated from the new code). The arcade screen's canvas is left out (time-based).
-//  2. Routes: `/lab-v2` is a 307 to `/` with its query; the six project pages answer 200; Koreez and unknown slugs 404.
+//  2. Routes: `/lab-v2` is a 307 to `/` with its query; the six project pages answer 200 at `/projects/<slug>`
+//     (M1.5G.1); their old `/lab-v2/projects/<slug>` URLs are one 307 there, query kept; Koreez and unknown slugs 404
+//     directly at both paths. (A launch build makes both redirects 308: docs/m1.5g/scripts/seo-assert.mjs.)
 //  3. Deep links: the M1.3B normalization cases (urls.mjs INVALID_URLS) on `/`.
 //  4. Navigation (pointer): a station + project deep link, Open project, Back to the lab, browser Back / Forward, the
 //     header's Lab and brand returning to the resting lab in place, Back restoring the station.
@@ -112,12 +114,18 @@ const history = async (page, d) => {
     check(`/lab-v2${q} redirects (307) to /${q}`, r.status === 307 && loc?.pathname === "/" && loc.search === q, `${r.status} ${to}`);
   }
   for (const s of SLUGS) {
-    const r = await fetch(`${ORIGIN}/lab-v2/projects/${s}`, { redirect: "manual" });
-    check(`/lab-v2/projects/${s} answers 200`, r.status === 200, String(r.status));
+    const r = await fetch(`${ORIGIN}/projects/${s}`, { redirect: "manual" });
+    check(`/projects/${s} answers 200`, r.status === 200, String(r.status));
+    // M1.5G.1: the old URL, with a view query, is one redirect to the new one.
+    const old = await fetch(`${ORIGIN}/lab-v2/projects/${s}?render=lite`, { redirect: "manual" });
+    const to = old.headers.get("location") ?? "";
+    check(`/lab-v2/projects/${s}?render=lite redirects (307) to /projects/${s}?render=lite`, old.status === 307 && to === `/projects/${s}?render=lite`, `${old.status} ${to}`);
   }
   for (const s of ["koreez", "unknown"]) {
-    const r = await fetch(`${ORIGIN}/lab-v2/projects/${s}`, { redirect: "manual" });
-    check(`/lab-v2/projects/${s} answers 404`, r.status === 404, String(r.status));
+    for (const base of ["/projects", "/lab-v2/projects"]) {
+      const r = await fetch(`${ORIGIN}${base}/${s}`, { redirect: "manual" });
+      check(`${base}/${s} answers 404 (no redirect)`, r.status === 404, String(r.status));
+    }
   }
   const home = await fetch(`${ORIGIN}/`);
   check("/ answers 200 with the laboratory", home.status === 200 && (await home.text()).includes('data-lab-mobile=""'), String(home.status));
@@ -146,10 +154,11 @@ const history = async (page, d) => {
     let s = await state(page);
     check("Deep link /?station=engineering&project=sqlorbit loads selected", s.station === "engineering" && s.url === "/?station=engineering&project=sqlorbit", JSON.stringify(s));
     const openHref = await page.eval(`document.querySelector('[data-open-row="sqlorbit"] a')?.getAttribute("href") ?? null`);
-    check("Open project links to the unchanged project URL", openHref === "/lab-v2/projects/sqlorbit", openHref);
+    check("Open project links to the canonical project URL", openHref === "/projects/sqlorbit", openHref);
     await press(page, '[data-open-row="sqlorbit"] a', /Open project/);
     await until(page, `!!document.querySelector('[data-project-page="sqlorbit"]')`);
-    check("Open project opens /lab-v2/projects/sqlorbit", (await state(page)).page === "sqlorbit");
+    s = await state(page);
+    check("Open project opens /projects/sqlorbit", s.page === "sqlorbit" && s.url === "/projects/sqlorbit", JSON.stringify(s));
     await press(page, "a", /^Back to the lab$/);
     await until(page, `!!document.querySelector("[data-lab-selected]")`);
     s = await state(page);
@@ -168,15 +177,27 @@ const history = async (page, d) => {
     await press(page, "header a", /home$/);
     s = await state(page);
     check("Brand with a station selected: the resting lab, in place", s.url === "/" && !s.station, JSON.stringify(s));
-    await visit(page, `${ORIGIN}/lab-v2/projects/aziz`);
+    await visit(page, `${ORIGIN}/projects/aziz`);
     check("Direct visit to a project page", (await state(page)).page === "aziz");
     await page.send("Page.reload");
     await sleep(2500);
-    check("Refreshing a project page", (await state(page)).page === "aziz");
+    s = await state(page);
+    check("Refreshing a project page", s.page === "aziz" && s.url === "/projects/aziz", JSON.stringify(s));
     await press(page, "header a", /^Lab$/);
     await until(page, `location.pathname === "/" && !!document.querySelector("[data-lab-mobile]")`);
     s = await state(page);
     check("Header Lab on a project page: the resting lab at /", s.url === "/" && !s.station, JSON.stringify(s));
+    // M1.5G.1: an old bookmark lands on the canonical URL, query kept; the redirect leaves no history entry.
+    await visit(page, `${ORIGIN}/lab-v2/projects/tablerefresh?render=lite`);
+    s = await state(page);
+    check("Old project URL /lab-v2/projects/tablerefresh?render=lite lands on /projects/tablerefresh?render=lite", s.page === "tablerefresh" && s.url === "/projects/tablerefresh?render=lite", JSON.stringify(s));
+    await press(page, "a", /^Back to the lab$/);
+    await until(page, `!!document.querySelector("[data-lab-selected]")`);
+    s = await state(page);
+    check("Back to the lab from it: TableRefresh selected, still Lite", s.station === "engineering" && s.renderer === "lite" && /project=tablerefresh/.test(s.url) && /render=lite/.test(s.url), JSON.stringify(s));
+    await history(page, -1);
+    s = await state(page);
+    check("Browser Back returns to the canonical project URL, not the old one", s.page === "tablerefresh" && s.url === "/projects/tablerefresh?render=lite", JSON.stringify(s));
   } finally {
     page.flushErrors();
     await page.close();

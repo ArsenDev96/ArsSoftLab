@@ -7,9 +7,7 @@ export const SITE = {
   brand: "ArsSoftLab",
   owner: "Arsen Manukyan",
   role: "Software Engineer",
-  title: "Arsen Manukyan — Inside My Lab | ArsSoftLab",
-  description:
-    "Explore the lab of software engineer Arsen Manukyan: products, tools and ideas across education, engineering, play, creative work and experience.",
+  // M1.5G: the site's title and description moved to data/seo.ts, with the project pages' and the social metadata.
   /** Email link used by the header's Let’s Talk button (and, M1.5F, every other contact action). */
   contactHref: "mailto:arsmanukyandev@gmail.com?subject=Let's%20Talk",
 } as const;
