@@ -1,6 +1,7 @@
 import type { ProjectId } from "@/data/projects";
 import { HERO } from "@/data/site";
 import { u } from "@/lib/scene";
+import { AboutPanel } from "./AboutPanel";
 import { HeroRule } from "./HeroRule";
 import { LAB_ZONES } from "@/data/zones";
 import { StationPanel } from "./StationPanel";
@@ -71,6 +72,8 @@ export function LabHero({ projectPages }: { projectPages?: Partial<Record<Projec
           // Passed only when set, so the homepage's server payload stays exactly as before.
           <StationPanel key={zone.id} zoneId={zone.id} {...(projectPages ? { projectPages } : null)} />
         ))}
+        {/* M1.5F: About, in the same slot. */}
+        <AboutPanel />
       </div>
     </section>
   );

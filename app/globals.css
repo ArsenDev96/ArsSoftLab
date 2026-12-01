@@ -178,6 +178,54 @@ div:has(> .lab-camera) {
     visibility 0s linear 280ms;
 }
 
+/* M1.5F: the About panel (AboutPanel, a .lab-station-info) takes the heading's slot the same way. */
+.lab-hero:has(.lab-about[data-open]) .lab-hero-heading,
+main:has(.lab-about[data-open]) .lab-explore {
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 280ms ease,
+    visibility 0s linear 280ms;
+}
+
+/* M1.5F: on the desktop scene, a soft shadow behind the About panel, so its text reads over the left window and the
+   servers; it fades with the panel and isn't painted while About is closed. Station mode and landscape phones show
+   About as the station sheet instead (no shadow; see below). Fixed, inside the hero's stacking context: above the
+   scene, under the panel and the header. */
+.lab-about-scrim {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  /* In reference px (the hero's own unit), so it stays under the text at every size: one ellipse for the wide lines,
+     one for the narrow rows below them, both fading out before the Engineering label. */
+  background:
+    radial-gradient(
+      calc(var(--u) * 440) calc(var(--u) * 190) at calc(var(--u) * 270) calc(var(--u) * 210),
+      rgb(7 8 10 / 0.82),
+      rgb(7 8 10 / 0.6) 50%,
+      rgb(7 8 10 / 0) 100%
+    ),
+    radial-gradient(
+      calc(var(--u) * 215) calc(var(--u) * 100) at calc(var(--u) * 190) calc(var(--u) * 368),
+      rgb(7 8 10 / 0.84),
+      rgb(7 8 10 / 0.62) 50%,
+      rgb(7 8 10 / 0) 100%
+    );
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 200ms ease,
+    visibility 0s linear 200ms;
+}
+main:has(.lab-about[data-open]) .lab-about-scrim {
+  opacity: 1;
+  visibility: visible;
+  transition:
+    opacity 300ms var(--ease-ui) 120ms,
+    visibility 0s linear 0s;
+}
+
 /* Station info: fades in as the heading (or the previous station's info)
    leaves, out quickly on return or switch. */
 .lab-station-info {
@@ -853,6 +901,13 @@ div:has(> .lab-camera) {
   [data-lab-mobile] .lab-station-info > button {
     min-height: 44px;
     margin-top: 2px !important;
+  }
+  /* M1.5F: About's contact links, 44 px tall like the panel's other actions; the sheet is About's backdrop here. */
+  [data-lab-mobile] .lab-about-links a {
+    min-height: 44px;
+  }
+  [data-lab-mobile] .lab-about-scrim {
+    display: none;
   }
   /* No Escape key to hint at on touch screens. */
   [data-lab-mobile] .lab-station-info kbd {

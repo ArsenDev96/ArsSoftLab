@@ -43,10 +43,21 @@ export async function launch({ width = 1648, height = 928, reducedMotion = false
     `--window-size=${width},${height}`,
     "--no-first-run",
     "--no-default-browser-check",
+    // A fresh profile makes Chrome install its default extensions (Docs Offline, Acrobat, ...) on
+    // every launch; skip them, and the component updater, since the checks need neither.
+    "--disable-extensions",
+    "--disable-default-apps",
+    "--disable-component-update",
     ...(gpu ? ["--enable-gpu", "--ignore-gpu-blocklist"] : []),
     "about:blank",
   ];
-  const proc = spawn(findChrome(), args, { stdio: "ignore" });
+  // Chrome unpacks installs into %TEMP%\scoped_dir* and leaves them when it is killed. Point its
+  // temp folder into the profile, so close() removes those too instead of filling the system Temp.
+  const proc = spawn(findChrome(), args, {
+    stdio: "ignore",
+    env: { ...process.env, TEMP: profile, TMP: profile, TMPDIR: profile },
+  });
+  const exited = new Promise((resolve) => proc.once("exit", resolve));
 
   // Chrome writes the chosen port to DevToolsActivePort. Allow a slow cold
   // start (over 12 s has been seen on a busy Windows machine).
@@ -194,8 +205,10 @@ export async function launch({ width = 1648, height = 928, reducedMotion = false
       await sleep(300);
       ws.close();
       proc.kill();
+      // Wait for Chrome to let go of its files, or the removal fails and the profile stays behind.
+      await Promise.race([exited, sleep(5000)]);
       try {
-        rmSync(profile, { recursive: true, force: true });
+        rmSync(profile, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 });
       } catch {}
     },
   };

@@ -1,0 +1,38 @@
+[
+ {
+  "element": "H2 Arsen Manukyan",
+  "color": "rgb(228, 228, 230)",
+  "contrast_worst": 7.98,
+  "contrast_median": 15.48
+ },
+ {
+  "element": "P Full-stack software engineer w",
+  "color": "rgb(255, 255, 255)",
+  "contrast_worst": 9.89,
+  "contrast_median": 19.53
+ },
+ {
+  "element": "P I also design and build my own",
+  "color": "rgb(210, 211, 213)",
+  "contrast_worst": 8.66,
+  "contrast_median": 12.8
+ },
+ {
+  "element": "A Email me at arsmanukyandev@gma",
+  "color": "rgb(255, 197, 108)",
+  "contrast_worst": 9.81,
+  "contrast_median": 12.08
+ },
+ {
+  "element": "A GitHub profile (opens in a new",
+  "color": "rgb(255, 197, 108)",
+  "contrast_worst": 10.4,
+  "contrast_median": 12.56
+ },
+ {
+  "element": "BUTTON Back to LabEsc",
+  "color": "rgb(210, 211, 213)",
+  "contrast_worst": 7.87,
+  "contrast_median": 12.64
+ }
+]

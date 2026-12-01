@@ -135,8 +135,7 @@ const NAV_ICONS: Record<NavIconName, typeof HomeIcon> = {
 
 /**
  * The lab's header on narrow and portrait screens. Same destinations as SiteHeader (its four entries and Let's Talk,
- * in a disclosure menu), the brand, and the Cinematic/Lite selector. Not the search: it is still a placeholder that
- * only takes focus (SearchTrigger), and a second one would compete for its Ctrl+K shortcut.
+ * in a disclosure menu), the brand, and the Cinematic/Lite selector. No search (M1.5F: the header has none either).
  */
 export function LabCompactHeader({
   mode,
@@ -223,7 +222,7 @@ export function LabCompactHeader({
           <li>
             <a href={SITE.contactHref} onClick={() => setOpen(false)} className="lab-compact-menu-link lab-compact-talk">
               <SendIcon className="size-5 text-[#fbcf86]" />
-              Let&rsquo;s Talk
+              Let&rsquo;s Talk<span className="sr-only"> by email</span>
             </a>
           </li>
         </ul>
