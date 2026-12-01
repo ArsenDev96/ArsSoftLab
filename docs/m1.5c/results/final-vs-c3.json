@@ -1,0 +1,113 @@
+{
+ "frames_compared": 71,
+ "differing": {
+  "creative-p035.png": {
+   "px": 5294,
+   "max": 251
+  },
+  "creative-p065.png": {
+   "px": 653,
+   "max": 251
+  },
+  "creative-p100.png": {
+   "px": 653,
+   "max": 251
+  },
+  "educational-live-1100.png": {
+   "px": 119,
+   "max": 249
+  },
+  "educational-live-1400.png": {
+   "px": 119,
+   "max": 249
+  },
+  "educational-p035-noground.png": {
+   "px": 119,
+   "max": 249
+  },
+  "educational-p035.png": {
+   "px": 2644,
+   "max": 251
+  },
+  "educational-p065.png": {
+   "px": 3453,
+   "max": 161
+  },
+  "educational-p100-noground.png": {
+   "px": 119,
+   "max": 249
+  },
+  "educational-p100.png": {
+   "px": 1627,
+   "max": 251
+  },
+  "engineering-live-0900.png": {
+   "px": 119,
+   "max": 249
+  },
+  "engineering-live-1400.png": {
+   "px": 72,
+   "max": 103
+  },
+  "engineering-p035-noground.png": {
+   "px": 119,
+   "max": 249
+  },
+  "engineering-p035.png": {
+   "px": 6971,
+   "max": 251
+  },
+  "engineering-p065.png": {
+   "px": 1599,
+   "max": 251
+  },
+  "engineering-p100-noground.png": {
+   "px": 82,
+   "max": 209
+  },
+  "engineering-p100.png": {
+   "px": 7657,
+   "max": 249
+  },
+  "experience-live-1100.png": {
+   "px": 119,
+   "max": 249
+  },
+  "experience-p035.png": {
+   "px": 2868,
+   "max": 251
+  },
+  "experience-p100.png": {
+   "px": 2831,
+   "max": 219
+  },
+  "playground-live-1100.png": {
+   "px": 57,
+   "max": 1
+  },
+  "playground-live-1400.png": {
+   "px": 176,
+   "max": 249
+  },
+  "playground-live-2200.png": {
+   "px": 57,
+   "max": 1
+  },
+  "playground-p035.png": {
+   "px": 1664,
+   "max": 251
+  },
+  "playground-p065-noground.png": {
+   "px": 562,
+   "max": 48
+  },
+  "playground-p065.png": {
+   "px": 5451,
+   "max": 251
+  },
+  "playground-p100.png": {
+   "px": 1613,
+   "max": 251
+  }
+ }
+}

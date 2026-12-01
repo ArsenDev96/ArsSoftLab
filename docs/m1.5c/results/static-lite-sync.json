@@ -1,0 +1,115 @@
+{
+ "rects": [
+  [
+   261,
+   526,
+   340,
+   143
+  ],
+  [
+   682,
+   484,
+   316,
+   130
+  ],
+  [
+   96,
+   736,
+   407,
+   160
+  ],
+  [
+   1200,
+   731,
+   462,
+   171
+  ]
+ ],
+ "plate.webp": {
+  "px_changed": 108843,
+  "outside_rects": 0,
+  "max_darkening": 65,
+  "sha256": "550cf4a842eba6740c4acc80673b9088ae95bb9e90065f333b9f11edae498a12",
+  "bytes": 1654620
+ },
+ "on-engineering.webp": {
+  "box": {
+   "x": 238,
+   "y": 390,
+   "w": 546,
+   "h": 281
+  },
+  "px_changed": 19881,
+  "composite_error": 1,
+  "mask_px": 41385,
+  "mask_px_gained": 0,
+  "unmasked_powered_px_over_noise": 0,
+  "masked_px_equal_to_rest": 78,
+  "sha256": "566002dc209ca6e5005cd4848b9efe2fc3ed9ba1c90276c514e627e4206f3bf6",
+  "bytes": 171516
+ },
+ "on-educational.webp": {
+  "box": {
+   "x": 663,
+   "y": 269,
+   "w": 351,
+   "h": 311
+  },
+  "px_changed": 12216,
+  "composite_error": 1,
+  "mask_px": 44553,
+  "mask_px_gained": 13,
+  "unmasked_powered_px_over_noise": 0,
+  "masked_px_equal_to_rest": 51,
+  "sha256": "7d85b1c8c99c6c3c92294d5388379de3e73a41843fde09130b7df0c27f47c341",
+  "bytes": 145806
+ },
+ "on-playground.webp": {
+  "box": {
+   "x": 887,
+   "y": 371,
+   "w": 502,
+   "h": 229
+  },
+  "px_changed": 952,
+  "composite_error": 0,
+  "mask_px": 19026,
+  "mask_px_gained": 0,
+  "unmasked_powered_px_over_noise": 0,
+  "masked_px_equal_to_rest": 0,
+  "sha256": "97a0cd5971180f88555b3381cc028f84e9d91528ab9537c27d2cb36d7372cfb0",
+  "bytes": 136916
+ },
+ "on-creative.webp": {
+  "box": {
+   "x": 51,
+   "y": 549,
+   "w": 675,
+   "h": 325
+  },
+  "px_changed": 11378,
+  "composite_error": 1,
+  "mask_px": 37447,
+  "mask_px_gained": 0,
+  "unmasked_powered_px_over_noise": 0,
+  "masked_px_equal_to_rest": 92,
+  "sha256": "ed0b44f51abbda55d8e5e9fc35eaf270dc25e397e89eb7446e84fd9b6495633e",
+  "bytes": 250862
+ },
+ "on-experience.webp": {
+  "box": {
+   "x": 958,
+   "y": 567,
+   "w": 714,
+   "h": 330
+  },
+  "px_changed": 18489,
+  "composite_error": 1,
+  "mask_px": 43853,
+  "mask_px_gained": 0,
+  "unmasked_powered_px_over_noise": 0,
+  "masked_px_equal_to_rest": 147,
+  "sha256": "f463765723cd1136e48882aee7f1135a9b5ba438a9675db4c6614e82850e2461",
+  "bytes": 275390
+ }
+}

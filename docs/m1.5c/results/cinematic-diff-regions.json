@@ -1,0 +1,27 @@
+{
+ "lab-cinematic-1648": {
+  "differing": 104593,
+  "outside_occlusion_rects": 0,
+  "prototype_lighter_px": 0
+ },
+ "lab-cinematic-selected-1648": {
+  "differing": 103053,
+  "outside_occlusion_rects": 0,
+  "prototype_lighter_px": 0
+ },
+ "lab-cinematic-1366": {
+  "differing": 72755,
+  "outside_occlusion_rects": 0,
+  "prototype_lighter_px": 0
+ },
+ "lab-cinematic-1920": {
+  "differing": 142529,
+  "outside_occlusion_rects": 6413,
+  "prototype_lighter_px": 3300
+ },
+ "lab-landscape-compact-1024x768": {
+  "differing": 60981,
+  "outside_occlusion_rects": 0,
+  "prototype_lighter_px": 0
+ }
+}

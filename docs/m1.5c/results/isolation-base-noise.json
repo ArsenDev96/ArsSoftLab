@@ -1,0 +1,52 @@
+{
+ "cases": [
+  {
+   "name": "lab-cinematic-1648",
+   "path": "/lab-v2",
+   "size": "1648x928",
+   "renderer": [
+    "cinematic",
+    "cinematic"
+   ],
+   "elements": [
+    1100,
+    1100
+   ],
+   "fingerprintRowsDiffering": 0,
+   "imagesSame": true,
+   "preloadsSame": true,
+   "canvases": [
+    1,
+    1
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "cookieWritten": "lab-layout=scene"
+  },
+  {
+   "name": "lab-cinematic-1920",
+   "path": "/lab-v2?station=playground",
+   "size": "1920x945",
+   "renderer": [
+    "cinematic",
+    "cinematic"
+   ],
+   "elements": [
+    1100,
+    1100
+   ],
+   "fingerprintRowsDiffering": 0,
+   "imagesSame": true,
+   "preloadsSame": true,
+   "canvases": [
+    1,
+    1
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "cookieWritten": "lab-layout=scene"
+  }
+ ]
+}

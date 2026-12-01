@@ -4,6 +4,7 @@ import { CHARGE_ROUTES } from "./charge-routes";
 import { CONNECTION_LAYERS } from "./scene-25d-data";
 import { STATION_LAYOUT, type HotspotShape } from "./scene-layout";
 import { SceneImage } from "./SceneImage";
+import { GroundAmbient, GroundOcclusion } from "./station-ground";
 import { contactOnly, frameMask, liftCss, liftReducedCss, type LiftSpec } from "./station-lift";
 
 /**
@@ -79,16 +80,6 @@ const STEP_OFF = "min(1, var(--dl) * 4)";
  * lowest stone in each column of the artwork) is this ellipse, to about 0.5 px.
  */
 const FOOT = { cx: 839.5, cy: 486.3, rx: 156.5, ry: 10.3 };
-const FOOT_BOX: SceneRect = { x: 663, y: 464, w: 353, h: 46 };
-/**
- * Its soft shadow: the ellipse, drawn in steps from 8 px inside it to 8 px
- * outside (across; 1.3 times that along), each a little of the whole. A blur
- * filter would be drawn again every frame of the lift, which halves the frame
- * rate on an old GPU.
- */
-const SHADOW = 0.3;
-const SHADOW_STEPS = [-8, -5.6, -3.9, -2.4, -1, 0.4, 1.9, 3.4, 5.2, 8];
-const STEP_ALPHA = +(1 - (1 - SHADOW) ** (1 / SHADOW_STEPS.length)).toFixed(4);
 
 /**
  * M1.4AA: grounding at rest. Educational stands in the window's sheen, which on the floor came back within 4-6 px of
@@ -106,9 +97,8 @@ const REFLECT_BOX: SceneRect = { x: FOOT.cx - FOOT.rx - 2, y: FOOT.cy - FOOT.ry 
 
 /**
  * Under the platform. The tight contact shadow (M1.4G's own) gives way as the
- * platform leaves the floor; a soft one of the platform's own footprint takes
- * over, a little wider and lower with height. Both are light enough for the
- * floor's texture to show.
+ * platform leaves the floor; M1.5C: Playground's soft shadow (GroundAmbient), on
+ * this platform's own foot and rise, takes over.
  */
 export function EducationalGround() {
   return (
@@ -151,25 +141,21 @@ export function EducationalGround() {
         className="edu-rise pointer-events-none absolute inset-0 h-full w-full max-w-none select-none"
         style={{ ...contactOnly(UNDER), opacity: `calc(${LEAVES} * ${STEP_OFF} * (1 - var(--dl)))` }}
       />
-      <svg
-        aria-hidden="true"
-        data-v2-ground={ID}
-        className="pointer-events-none absolute overflow-visible"
-        style={{
-          left: u(FOOT_BOX.x),
-          top: u(FOOT_BOX.y),
-          width: u(FOOT_BOX.w),
-          height: u(FOOT_BOX.h),
-          transformOrigin: `${u(FOOT.cx - FOOT_BOX.x)} ${u(FOOT.cy - FOOT_BOX.y)}`,
-          transform: "translateY(calc(var(--u) * 1.5 * var(--dl))) scale(calc(0.985 + 0.03 * var(--dl)), calc(0.96 + 0.12 * var(--dl)))",
-          fillOpacity: `calc(${STEP_ALPHA} * var(--dl))`,
-        }}
-        viewBox={`${FOOT_BOX.x} ${FOOT_BOX.y} ${FOOT_BOX.w} ${FOOT_BOX.h}`}
-      >
-        {SHADOW_STEPS.map((d) => (
-          <ellipse key={d} cx={FOOT.cx} cy={FOOT.cy} rx={+(FOOT.rx + 1.3 * d).toFixed(2)} ry={+(FOOT.ry + d).toFixed(2)} fill="rgb(5 4 3)" />
-        ))}
-      </svg>
+      {/* M1.5C: Playground's soft shadow, on this plinth's own foot and rise. */}
+      <GroundAmbient id={ID} rise={L.rise} v="--dl" />
+    </EducationalLift>
+  );
+}
+
+/**
+ * M1.5C: the floor's sheen dimmed in front of its foot (Playground's occlusion), under the floor's light (SceneV2).
+ * It adds only what REFLECT (as rendered) and the contact band leave short of the reference (scripts/m15c-ground.py),
+ * so REFLECT stays exactly as M1.4AA set it.
+ */
+export function EducationalOcclusion() {
+  return (
+    <EducationalLift>
+      <GroundOcclusion id={ID} rise={L.rise} v="--dl" />
     </EducationalLift>
   );
 }

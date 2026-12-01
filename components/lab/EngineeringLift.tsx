@@ -5,6 +5,7 @@ import { CHARGE_ROUTES } from "./charge-routes";
 import { CONNECTION_LAYERS } from "./scene-25d-data";
 import { STATION_LAYOUT, type HotspotShape } from "./scene-layout";
 import { SceneImage } from "./SceneImage";
+import { GroundAmbient, GroundOcclusion } from "./station-ground";
 import { contactOnly } from "./station-lift";
 
 /**
@@ -100,15 +101,7 @@ export function EngineeringLift({ children }: { children: ReactNode }) {
 /** Engineering's share of M1.4G's contact shadows: nothing else of them lies in here. */
 export const ENG_CONTACT: SceneRect = { x: 250, y: 515, w: 370, h: 56 };
 
-/**
- * Where the platform stands: its ground contour (the lowest stone in each
- * column of the artwork), closed under the station.
- */
-const FOOT =
-  "M262 530L266 538.5L276 542L288 544L300 546L312 548L336 549.5L372 550.5L420 551.5L456 550.5L480 550L492 549L504 547L516 545.5L528 544L540 543L562 541L572 539.5L584 537.5L594 534.5L599 528" +
-  "L600 516L560 508L430 504L300 508L264 518Z";
-const FOOT_BOX: SceneRect = { x: 232, y: 486, w: 398, h: 96 };
-const FOOT_CENTRE = { x: 431, y: 528 };
+/* M1.5C: where the platform stands (its ground contour) is in scripts/m15c-ground.py, which draws its grounding. */
 
 /**
  * The ring's lit disc (M1.4G) was recovered up to the resting stone's edge
@@ -123,9 +116,8 @@ export const ENG_DISC_FADE: CSSProperties = (() => {
 
 /**
  * On the floor, never lifted. The tight contact shadow (M1.4G's own) gives way
- * as the platform leaves it; a soft one of the platform's own footprint takes
- * over, a little wider and lower with height. Both are light enough for the
- * floor's texture to show.
+ * as the platform leaves it; M1.5C: Playground's soft shadow (GroundAmbient),
+ * on this platform's own foot and rise, takes over.
  */
 export function EngineeringGround({ line, lite = false }: { line: readonly LineStroke[]; lite?: boolean }) {
   return (
@@ -137,29 +129,17 @@ export function EngineeringGround({ line, lite = false }: { line: readonly LineS
         style={{ ...contactOnly(ENG_CONTACT), opacity: "calc(1 - 0.7 * var(--el))" }}
       />
       {/* M1.4K.4 lite: no lift, so the soft shadow it spreads (transparent on the floor) is not mounted. */}
-      {lite ? null : (
-        <svg
-          aria-hidden="true"
-          data-v2-ground={ID}
-          className="pointer-events-none absolute overflow-visible"
-          style={{
-            left: u(FOOT_BOX.x),
-            top: u(FOOT_BOX.y),
-            width: u(FOOT_BOX.w),
-            height: u(FOOT_BOX.h),
-            transformOrigin: `${u(FOOT_CENTRE.x - FOOT_BOX.x)} ${u(FOOT_CENTRE.y - FOOT_BOX.y)}`,
-            transform: "translateY(calc(var(--u) * 1.5 * var(--el))) scale(calc(0.985 + 0.03 * var(--el)), calc(0.96 + 0.12 * var(--el)))",
-            opacity: "calc(0.3 * var(--el))",
-          }}
-          viewBox={`${FOOT_BOX.x} ${FOOT_BOX.y} ${FOOT_BOX.w} ${FOOT_BOX.h}`}
-        >
-          <filter id="eng-foot-soft" filterUnits="userSpaceOnUse" x={FOOT_BOX.x} y={FOOT_BOX.y} width={FOOT_BOX.w} height={FOOT_BOX.h}>
-            <feGaussianBlur stdDeviation="6 4.5" />
-          </filter>
-          <path d={FOOT} fill="rgb(5 4 3)" filter="url(#eng-foot-soft)" />
-        </svg>
-      )}
+      {lite ? null : <GroundAmbient id={ID} rise={L.rise} v="--el" />}
       <EngineeringLineEnd strokes={line} />
+    </EngineeringLift>
+  );
+}
+
+/** M1.5C: the floor's sheen dimmed in front of its foot (Playground's occlusion), under the floor's light (SceneV2). */
+export function EngineeringOcclusion() {
+  return (
+    <EngineeringLift>
+      <GroundOcclusion id={ID} rise={L.rise} v="--el" />
     </EngineeringLift>
   );
 }

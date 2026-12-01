@@ -1,0 +1,37 @@
+{
+ "lab-lite-1648": {
+  "px": 106672,
+  "px_with_any_channel_lighter": 0,
+  "lighter_by_more_than_1": 0
+ },
+ "lab-lite-selected-1648": {
+  "px": 104320,
+  "px_with_any_channel_lighter": 0,
+  "lighter_by_more_than_1": 0
+ },
+ "lab-tablet-portrait-768x1024": {
+  "px": 33983,
+  "px_with_any_channel_lighter": 0,
+  "lighter_by_more_than_1": 0
+ },
+ "lab-portrait-360x691": {
+  "px": 9577,
+  "px_with_any_channel_lighter": 0,
+  "lighter_by_more_than_1": 0
+ },
+ "lab-portrait-selected-360x691": {
+  "px": 29563,
+  "px_with_any_channel_lighter": 0,
+  "lighter_by_more_than_1": 0
+ },
+ "lab-portrait-selected-412x915": {
+  "px": 32600,
+  "px_with_any_channel_lighter": 0,
+  "lighter_by_more_than_1": 0
+ },
+ "lab-landscape-phone-844x390": {
+  "px": 26544,
+  "px_with_any_channel_lighter": 0,
+  "lighter_by_more_than_1": 0
+ }
+}

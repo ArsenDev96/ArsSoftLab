@@ -3,13 +3,13 @@ import { preload } from "react-dom";
 import { SCENE, u } from "@/lib/scene";
 import { ArcadeScreen } from "./ArcadeScreen";
 import { BOOST_STROKES } from "./ChargeLine";
-import { CRE_CONTACT, CRE_LIFT_CSS, CreativeFront, CreativeGround } from "./CreativeLift";
+import { CRE_CONTACT, CRE_LIFT_CSS, CreativeFront, CreativeGround, CreativeOcclusion } from "./CreativeLift";
 import { CreativeFloor, CreativeV2 } from "./CreativeV2";
-import { EDU_CONTACT, EDU_LIFT_CSS, EducationalGround } from "./EducationalLift";
+import { EDU_CONTACT, EDU_LIFT_CSS, EducationalGround, EducationalOcclusion } from "./EducationalLift";
 import { EducationalFloor, EducationalV2 } from "./EducationalV2";
-import { ENG_CONTACT, ENG_LIFT_CSS, EngineeringGround, EngineeringLift } from "./EngineeringLift";
+import { ENG_CONTACT, ENG_LIFT_CSS, EngineeringGround, EngineeringLift, EngineeringOcclusion } from "./EngineeringLift";
 import { EngineeringFloor, EngineeringV2 } from "./EngineeringV2";
-import { EXP_CONTACT, EXP_LIFT_CSS, ExperienceGround } from "./ExperienceLift";
+import { EXP_CONTACT, EXP_LIFT_CSS, ExperienceGround, ExperienceOcclusion } from "./ExperienceLift";
 import { ExperienceFloor, ExperienceV2 } from "./ExperienceV2";
 import { SceneImage } from "./SceneImage";
 import { contactWithout } from "./station-lift";
@@ -384,6 +384,11 @@ export function SceneV2({ floorTone = false, lite = false }: { floorTone?: boole
       </picture>
       {/* M1.4G: the floor's tone (optional), rings and reflections, contact shadows. The hub carries its approved contact. */}
       {floorTone && <FloorTone />}
+      {/* M1.5C: the recovered stations' occlusion of the floor's sheen (Playground's), under the floor's own light. */}
+      <EngineeringOcclusion />
+      <EducationalOcclusion />
+      <CreativeOcclusion />
+      <ExperienceOcclusion />
       <FloorLayer src={`${M14H4}/floor-light.png`} name="light" blend="plus-lighter" />
       <style>{ENG_LIFT_CSS + EDU_LIFT_CSS + CRE_LIFT_CSS + EXP_LIFT_CSS}</style>
       {lite ? <style>{PG_LITE_CSS}</style> : null}
