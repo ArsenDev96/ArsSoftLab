@@ -3,7 +3,7 @@
 //   node scripts/static-lite/bake.mjs [--captures <dir>]   -> <dir>/{rest,rest-2,on-<station>}.png, then bake.py
 // Default <dir>: <os temp>/arssoftlab-static-lite. BASE overrides the server (default http://localhost:3002).
 //
-// The source is `/lab-v2?render=lite&lite=layered`: the layered Lite scene (LabScene `lite`), kept for this purpose.
+// The source is `/?render=lite&lite=layered`: the layered Lite scene (LabScene `lite`), kept for this purpose.
 // The viewport is the scene's own 1672 x 941, so the stage is drawn at scale 1 and each capture is exactly the composited
 // scene. Everything that stays live HTML in Lite is hidden first: the header, the hero and explore cue, and the station
 // labels and chips (opacity 0, so they still take the pointer: hovering a station's title powers it for its capture).
@@ -25,7 +25,7 @@ const HIDE = [
 ].join("");
 
 const page = await launch({ width: 1672, height: 941 });
-await page.goto(`${BASE}/lab-v2?render=lite&lite=layered`);
+await page.goto(`${BASE}/?render=lite&lite=layered`);
 if (!(await page.eval(`!!document.querySelector('[data-lab-render="lite"] [data-scene-variant="v2"]')`))) {
   throw new Error("Not the layered Lite scene: is this a development server (next dev)?");
 }

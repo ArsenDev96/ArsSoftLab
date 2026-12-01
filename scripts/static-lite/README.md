@@ -1,6 +1,6 @@
 # Lite's static images
 
-Lite mode (`/lab-v2?render=lite`, `components/lab/LabSceneStatic.tsx`) draws the laboratory from six images in `public/scene/static-lite/`:
+Lite mode (`/?render=lite`, `components/lab/LabSceneStatic.tsx`) draws the laboratory from six images in `public/scene/static-lite/`:
 - `plate.webp`: the whole scene at rest;
 - `on-<station>.webp`: each station's powered pixels.
 
@@ -25,7 +25,7 @@ It needs Node only and reads files only: no browser, and it is not part of `next
 
 ## Re-baking (development only; never automatic)
 
-1. Start a development server. The layered source scene, `/lab-v2?render=lite&lite=layered`, exists only in development:
+1. Start a development server. The layered source scene, `/?render=lite&lite=layered`, exists only in development:
 
    ```bash
    npx next dev -p 3002

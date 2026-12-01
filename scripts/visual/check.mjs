@@ -2,9 +2,14 @@
 // ArsSoftLab visual + interaction checks (M1.3A: five-station interaction;
 // M1.3B part 2: URL deep links, section 12).
 //
+// M1.5E: this suite describes the retired homepage (M1.1-M1.3B: LabScene's `plate` variant, compared with the M1.1
+// baseline docs/m1.1/homepage-1648x928.png). Since M1.5E `/` is the laboratory and no route serves that homepage, so
+// this suite no longer applies to `/`. It is kept as `npm run visual:retired-home` for its interaction checks, which a later
+// milestone may port. `npm run visual` is now scripts/visual/homepage.mjs (docs/m1.5e/HOMEPAGE-MIGRATION.md).
+//
 // Usage (against a running build, e.g. `npm run build && npm run start`):
-//   npm run visual
-//   npm run visual -- --url http://localhost:3000 --out docs/m1.3a
+//   npm run visual:retired-home
+//   npm run visual:retired-home -- --url http://localhost:3000 --out docs/m1.3a
 //
 // Options:
 //   --url <url>         app URL                      (default http://localhost:3000)

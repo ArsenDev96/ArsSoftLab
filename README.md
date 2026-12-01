@@ -2,6 +2,14 @@
 
 Personal portfolio of **Arsen Manukyan**, built with Next.js (App Router), TypeScript and Tailwind CSS v4.
 
+> **Routes (M1.5E, [`docs/m1.5e/HOMEPAGE-MIGRATION.md`](docs/m1.5e/HOMEPAGE-MIGRATION.md)).** `/` is the laboratory
+> developed as `/lab-v2` (Cinematic, Static Lite and the mobile station view). `/lab-v2` redirects to `/` with its query.
+> Project pages stay at `/lab-v2/projects/[slug]`. The earlier homepage (M1.1–M1.3, `LabScene`'s `plate` variant) is no
+> longer served. `npm run visual` now runs `scripts/visual/homepage.mjs` against a production build: the laboratory's
+> appearance against the approved references in `docs/m1.5e/baseline/`, plus routes, deep links, navigation, Lite and the
+> mobile first visit. The M1.1–M1.3 suite described below is `npm run visual:retired-home`. It, and the M1.2–M1.3 evidence
+> scripts, describe the earlier homepage and no longer apply to `/`.
+
 Current milestone: **M1.3A, five-station interaction system**: every station can be hovered, focused and selected, shows its information and projects in the hero slot, and returns to the lab.
 M1.1 (the static recreation) is the approved baseline. Idle must keep matching it, which `npm run visual` checks.
 Earlier milestones: M1.2 / M1.2.1 (ambient animation), M1.2.2 (Engineering as an independent layer).

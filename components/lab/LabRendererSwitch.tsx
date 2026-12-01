@@ -6,9 +6,9 @@ import { LAB_LAYOUT_COOKIE, type LabLayout } from "./lab-layout";
 import { STATION_MODE_QUERY } from "./MobileLab";
 
 /**
- * M1.4V (`/lab-v2` only): mounts exactly one renderer. In station mode (portrait and near-square screens, the dock's
- * own media query) it is `station`, the mobile station view; otherwise `scene`, the approved Cinematic or Static Lite
- * scene. The other one is never mounted, so its images, animations and loops don't exist.
+ * M1.4V (the lab, `/`; developed as `/lab-v2`): mounts exactly one renderer. In station mode (portrait and near-square
+ * screens, the dock's own media query) it is `station`, the mobile station view; otherwise `scene`, the approved
+ * Cinematic or Static Lite scene. The other one is never mounted, so its images, animations and loops don't exist.
  *
  * The server renders its guess (`serverStationMode`, see lab-layout.ts); hydration keeps it, then the media query
  * decides, and keeps deciding when the screen turns or the window is resized. The server leaves `scene` out when it
@@ -39,7 +39,11 @@ export function LabRendererSwitch({
   useEffect(() => {
     const layout: LabLayout = stationMode ? "station" : "scene";
     if (!document.cookie.split("; ").includes(`${LAB_LAYOUT_COOKIE}=${layout}`)) {
-      document.cookie = `${LAB_LAYOUT_COOKIE}=${layout}; path=/lab-v2; max-age=31536000; samesite=lax`;
+      document.cookie = `${LAB_LAYOUT_COOKIE}=${layout}; path=/; max-age=31536000; samesite=lax`;
+      // M1.5E: the lab moved from `/lab-v2` to `/`, and so did the cookie. A browser that visited `/lab-v2` before
+      // keeps that one at path=/lab-v2, which `/` never receives (or sees here); expire it whenever this one is
+      // written, so the two never coexist for long. docs/m1.5e/HOMEPAGE-MIGRATION.md
+      document.cookie = `${LAB_LAYOUT_COOKIE}=; path=/lab-v2; max-age=0; samesite=lax`;
     }
     if (sceneMissing) router.refresh();
   }, [stationMode, sceneMissing, router]);

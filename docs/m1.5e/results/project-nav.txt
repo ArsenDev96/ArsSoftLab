@@ -1,0 +1,26 @@
+M1.5E: the M1.4L project-navigation scripts (docs/m1.4l/work/<project>-nav.mjs), run unmodified except for the lab's path
+(/lab-v2 -> / in their URLs and expectations; project URLs untouched), from scratch copies so their tracked results stay as recorded,
+against the production build of the M1.5E tree. Failure details are summarized, not copied.
+
+sqlorbit: 20 passed, 5 failed
+  FAIL  lab-v2: TableRefresh keeps the disabled Coming soon action
+  FAIL  /lab-v2/projects/tablerefresh -> 404
+  FAIL  Tab order reaches skip link, Back to the lab and the related project
+  FAIL  /: SQLOrbit's Open project is still disabled with Coming soon
+  FAIL  /: header navigation unchanged
+tablerefresh: 41 passed, 2 failed
+  FAIL  /: TableRefresh's Open project is still disabled with Coming soon
+  FAIL  /: header navigation unchanged
+arimap: 29 passed, 2 failed
+  FAIL  /: AriMap's Open project is still disabled with Coming soon
+  FAIL  /: header navigation unchanged
+armat: 51 passed, 2 failed
+  FAIL  /: Armat's Open project is still disabled with Coming soon
+  FAIL  /: header navigation unchanged
+aziz: 52 passed, 2 failed
+  FAIL  /: AZIZ's Open project is still disabled with Coming soon
+  FAIL  /: header navigation unchanged
+
+Expected by the approved migration (10): "/: <project>'s Open project is still disabled with Coming soon" and "/: header navigation unchanged" assert that the retired homepage stays as it was; / is now the laboratory.
+Stale before M1.5E (3, SQLOrbit's M1.4L.2 script): TableRefresh has had a page since M1.4L.4B, so "keeps Coming soon", "-> 404" and the Tab order's "View TableRefresh in the lab" no longer hold.
+Unmodified copies (lab at /lab-v2): AZIZ 25 and Armat 23 checks pass, then stop at the Back to the lab link, which they expect at /lab-v2?... .

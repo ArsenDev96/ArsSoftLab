@@ -1,0 +1,548 @@
+{
+ "note": "Desktop Chrome with device emulation (headless); no physical device.",
+ "loading": [
+  {
+   "name": "phone-portrait-390x844",
+   "lab-v2 (a028b94)": {
+    "html": {
+     "bytes": 60449,
+     "sceneRefs": 1,
+     "imagePreloads": 0
+    },
+    "firstVisit": {
+     "images": 1,
+     "imageKB": 1616,
+     "sceneImages": 0,
+     "liteImages": 1,
+     "rscRefetches": 2,
+     "documents": [
+      "200 /lab-v2"
+     ]
+    },
+    "state": {
+     "url": "/lab-v2",
+     "renderer": "station",
+     "dock": true,
+     "canvases": 0,
+     "running": 0,
+     "infinite": 0
+    },
+    "cookies": [
+     "lab-layout=station; path=/lab-v2; 365 days"
+    ],
+    "tapDock": {
+     "images": 1,
+     "imageKB": 168,
+     "sceneImages": 0,
+     "liteImages": 1,
+     "rscRefetches": 0,
+     "documents": [],
+     "selected": "engineering",
+     "url": "/lab-v2?station=engineering"
+    },
+    "errors": []
+   },
+   "/ (new)": {
+    "html": {
+     "bytes": 59849,
+     "sceneRefs": 1,
+     "imagePreloads": 0
+    },
+    "firstVisit": {
+     "images": 1,
+     "imageKB": 1616,
+     "sceneImages": 0,
+     "liteImages": 1,
+     "rscRefetches": 0,
+     "documents": [
+      "200 /"
+     ]
+    },
+    "state": {
+     "url": "/",
+     "renderer": "station",
+     "dock": true,
+     "canvases": 0,
+     "running": 0,
+     "infinite": 0
+    },
+    "cookies": [
+     "lab-layout=station; path=/; 365 days"
+    ],
+    "tapDock": {
+     "images": 1,
+     "imageKB": 168,
+     "sceneImages": 0,
+     "liteImages": 1,
+     "rscRefetches": 0,
+     "documents": [],
+     "selected": "engineering",
+     "url": "/?station=engineering"
+    },
+    "errors": []
+   }
+  },
+  {
+   "name": "phone-portrait-360x691",
+   "lab-v2 (a028b94)": {
+    "html": {
+     "bytes": 60449,
+     "sceneRefs": 1,
+     "imagePreloads": 0
+    },
+    "firstVisit": {
+     "images": 1,
+     "imageKB": 1616,
+     "sceneImages": 0,
+     "liteImages": 1,
+     "rscRefetches": 2,
+     "documents": [
+      "200 /lab-v2"
+     ]
+    },
+    "state": {
+     "url": "/lab-v2",
+     "renderer": "station",
+     "dock": true,
+     "canvases": 0,
+     "running": 0,
+     "infinite": 0
+    },
+    "cookies": [
+     "lab-layout=station; path=/lab-v2; 365 days"
+    ],
+    "tapDock": {
+     "images": 1,
+     "imageKB": 245,
+     "sceneImages": 0,
+     "liteImages": 1,
+     "rscRefetches": 0,
+     "documents": [],
+     "selected": "creative",
+     "url": "/lab-v2?station=creative"
+    },
+    "errors": []
+   },
+   "/ (new)": {
+    "html": {
+     "bytes": 59849,
+     "sceneRefs": 1,
+     "imagePreloads": 0
+    },
+    "firstVisit": {
+     "images": 1,
+     "imageKB": 1616,
+     "sceneImages": 0,
+     "liteImages": 1,
+     "rscRefetches": 0,
+     "documents": [
+      "200 /"
+     ]
+    },
+    "state": {
+     "url": "/",
+     "renderer": "station",
+     "dock": true,
+     "canvases": 0,
+     "running": 0,
+     "infinite": 0
+    },
+    "cookies": [
+     "lab-layout=station; path=/; 365 days"
+    ],
+    "tapDock": {
+     "images": 1,
+     "imageKB": 245,
+     "sceneImages": 0,
+     "liteImages": 1,
+     "rscRefetches": 0,
+     "documents": [],
+     "selected": "creative",
+     "url": "/?station=creative"
+    },
+    "errors": []
+   }
+  },
+  {
+   "name": "phone-landscape-844x390",
+   "lab-v2 (a028b94)": {
+    "html": {
+     "bytes": 60449,
+     "sceneRefs": 1,
+     "imagePreloads": 0
+    },
+    "firstVisit": {
+     "images": 103,
+     "imageKB": 6748,
+     "sceneImages": 89,
+     "liteImages": 1,
+     "rscRefetches": 3,
+     "documents": [
+      "200 /lab-v2"
+     ]
+    },
+    "state": {
+     "url": "/lab-v2",
+     "renderer": "cinematic",
+     "dock": true,
+     "canvases": 1,
+     "running": 0,
+     "infinite": 0
+    },
+    "cookies": [
+     "lab-layout=scene; path=/lab-v2; 365 days"
+    ],
+    "tapDock": {
+     "images": 0,
+     "imageKB": 0,
+     "sceneImages": 0,
+     "liteImages": 0,
+     "rscRefetches": 0,
+     "documents": [],
+     "selected": "playground",
+     "url": "/lab-v2?station=playground"
+    },
+    "errors": []
+   },
+   "/ (new)": {
+    "html": {
+     "bytes": 59849,
+     "sceneRefs": 1,
+     "imagePreloads": 0
+    },
+    "firstVisit": {
+     "images": 103,
+     "imageKB": 6748,
+     "sceneImages": 89,
+     "liteImages": 1,
+     "rscRefetches": 1,
+     "documents": [
+      "200 /"
+     ]
+    },
+    "state": {
+     "url": "/",
+     "renderer": "cinematic",
+     "dock": true,
+     "canvases": 1,
+     "running": 0,
+     "infinite": 0
+    },
+    "cookies": [
+     "lab-layout=scene; path=/; 365 days"
+    ],
+    "tapDock": {
+     "images": 0,
+     "imageKB": 0,
+     "sceneImages": 0,
+     "liteImages": 0,
+     "rscRefetches": 0,
+     "documents": [],
+     "selected": "playground",
+     "url": "/?station=playground"
+    },
+    "errors": []
+   }
+  },
+  {
+   "name": "tablet-portrait-768x1024",
+   "lab-v2 (a028b94)": {
+    "html": {
+     "bytes": 696317,
+     "sceneRefs": 796,
+     "imagePreloads": 14
+    },
+    "firstVisit": {
+     "images": 103,
+     "imageKB": 6748,
+     "sceneImages": 89,
+     "liteImages": 1,
+     "rscRefetches": 2,
+     "documents": [
+      "200 /lab-v2"
+     ]
+    },
+    "state": {
+     "url": "/lab-v2",
+     "renderer": "station",
+     "dock": true,
+     "canvases": 0,
+     "running": 0,
+     "infinite": 0
+    },
+    "cookies": [
+     "lab-layout=station; path=/lab-v2; 365 days"
+    ],
+    "tapDock": {
+     "images": 1,
+     "imageKB": 269,
+     "sceneImages": 0,
+     "liteImages": 1,
+     "rscRefetches": 0,
+     "documents": [],
+     "selected": "experience",
+     "url": "/lab-v2?station=experience"
+    },
+    "errors": []
+   },
+   "/ (new)": {
+    "html": {
+     "bytes": 695661,
+     "sceneRefs": 796,
+     "imagePreloads": 14
+    },
+    "firstVisit": {
+     "images": 103,
+     "imageKB": 6748,
+     "sceneImages": 89,
+     "liteImages": 1,
+     "rscRefetches": 0,
+     "documents": [
+      "200 /"
+     ]
+    },
+    "state": {
+     "url": "/",
+     "renderer": "station",
+     "dock": true,
+     "canvases": 0,
+     "running": 0,
+     "infinite": 0
+    },
+    "cookies": [
+     "lab-layout=station; path=/; 365 days"
+    ],
+    "tapDock": {
+     "images": 1,
+     "imageKB": 269,
+     "sceneImages": 0,
+     "liteImages": 1,
+     "rscRefetches": 0,
+     "documents": [],
+     "selected": "experience",
+     "url": "/?station=experience"
+    },
+    "errors": []
+   }
+  },
+  {
+   "name": "desktop-1672x941",
+   "lab-v2 (a028b94)": {
+    "html": {
+     "bytes": 696317,
+     "sceneRefs": 796,
+     "imagePreloads": 14
+    },
+    "firstVisit": {
+     "images": 102,
+     "imageKB": 5132,
+     "sceneImages": 89,
+     "liteImages": 0,
+     "rscRefetches": 3,
+     "documents": [
+      "200 /lab-v2"
+     ]
+    },
+    "state": {
+     "url": "/lab-v2",
+     "renderer": "cinematic",
+     "dock": false,
+     "canvases": 1,
+     "running": 0,
+     "infinite": 0
+    },
+    "cookies": [
+     "lab-layout=scene; path=/lab-v2; 365 days"
+    ],
+    "tapDock": null,
+    "errors": []
+   },
+   "/ (new)": {
+    "html": {
+     "bytes": 695661,
+     "sceneRefs": 796,
+     "imagePreloads": 14
+    },
+    "firstVisit": {
+     "images": 102,
+     "imageKB": 5132,
+     "sceneImages": 89,
+     "liteImages": 0,
+     "rscRefetches": 1,
+     "documents": [
+      "200 /"
+     ]
+    },
+    "state": {
+     "url": "/",
+     "renderer": "cinematic",
+     "dock": false,
+     "canvases": 1,
+     "running": 0,
+     "infinite": 0
+    },
+    "cookies": [
+     "lab-layout=scene; path=/; 365 days"
+    ],
+    "tapDock": null,
+    "errors": []
+   }
+  }
+ ],
+ "cookie": [
+  {
+   "name": "fresh phone, first visit to /",
+   "cookies": [
+    "lab-layout=station; path=/; 365 days"
+   ],
+   "url": "/",
+   "renderer": "station",
+   "dock": true,
+   "canvases": 0,
+   "running": 0,
+   "infinite": 0,
+   "images": 1,
+   "imageKB": 1616,
+   "sceneImages": 0,
+   "liteImages": 1,
+   "rscRefetches": 0,
+   "documents": [
+    "200 /"
+   ]
+  },
+  {
+   "name": "same phone, reload (returning visitor)",
+   "cookies": [
+    "lab-layout=station; path=/; 365 days"
+   ],
+   "url": "/",
+   "renderer": "station",
+   "dock": true,
+   "canvases": 0,
+   "running": 0,
+   "infinite": 0,
+   "images": 1,
+   "imageKB": 0,
+   "sceneImages": 0,
+   "liteImages": 1,
+   "rscRefetches": 0,
+   "documents": [
+    "200 /"
+   ]
+  },
+  {
+   "name": "same phone, a project page",
+   "cookies": [
+    "lab-layout=station; path=/; 365 days"
+   ]
+  },
+  {
+   "name": "errors",
+   "errors": []
+  },
+  {
+   "name": "fresh landscape phone, first visit to / (guess: station, corrected to scene)",
+   "cookies": [
+    "lab-layout=scene; path=/; 365 days"
+   ],
+   "url": "/",
+   "renderer": "cinematic",
+   "dock": true,
+   "canvases": 1,
+   "running": 0,
+   "infinite": 0,
+   "images": 103,
+   "imageKB": 6748,
+   "sceneImages": 89,
+   "liteImages": 1,
+   "rscRefetches": 1,
+   "documents": [
+    "200 /"
+   ]
+  },
+  {
+   "name": "same landscape phone, reload",
+   "cookies": [
+    "lab-layout=scene; path=/; 365 days"
+   ],
+   "url": "/",
+   "renderer": "cinematic",
+   "dock": true,
+   "canvases": 1,
+   "running": 0,
+   "infinite": 0,
+   "images": 102,
+   "imageKB": 3,
+   "sceneImages": 89,
+   "liteImages": 0,
+   "rscRefetches": 0,
+   "documents": [
+    "200 /"
+   ]
+  },
+  {
+   "name": "errors",
+   "errors": []
+  },
+  {
+   "name": "phone visits the approved lab at /lab-v2 (a028b94): the old cookie",
+   "cookies": [
+    "lab-layout=station; path=/lab-v2; 365 days"
+   ]
+  },
+  {
+   "name": "same phone, /lab-v2?station=educational on the new build (redirect to /)",
+   "cookies": [
+    "lab-layout=station; path=/; 365 days"
+   ],
+   "url": "/?station=educational",
+   "renderer": "station",
+   "dock": true,
+   "canvases": 0,
+   "running": 0,
+   "infinite": 0,
+   "images": 2,
+   "imageKB": 1759,
+   "sceneImages": 0,
+   "liteImages": 2,
+   "rscRefetches": 1,
+   "documents": [
+    "200 /?station=educational"
+   ]
+  },
+  {
+   "name": "errors",
+   "errors": []
+  },
+  {
+   "name": "desktop visits the approved lab in Lite (a028b94)",
+   "cookies": [
+    "lab-layout=scene; path=/lab-v2; 365 days"
+   ]
+  },
+  {
+   "name": "same desktop, /lab-v2?render=lite on the new build",
+   "cookies": [
+    "lab-layout=scene; path=/; 365 days"
+   ],
+   "url": "/?render=lite",
+   "renderer": "lite",
+   "dock": false,
+   "canvases": 0,
+   "running": 0,
+   "infinite": 0,
+   "images": 6,
+   "imageKB": 2575,
+   "sceneImages": 0,
+   "liteImages": 6,
+   "rscRefetches": 2,
+   "documents": [
+    "200 /?render=lite"
+   ]
+  },
+  {
+   "name": "errors",
+   "errors": []
+  }
+ ]
+}

@@ -1,0 +1,802 @@
+{
+ "baseline": "http://localhost:3121 (a028b94, /lab-v2)",
+ "candidate": "http://localhost:3120 (working tree, /)",
+ "cases": [
+  {
+   "name": "desktop-cinematic",
+   "size": "1672x941",
+   "urls": [
+    "/lab-v2",
+    "/"
+   ],
+   "renderer": [
+    "cinematic",
+    "cinematic"
+   ],
+   "titles": [
+    "Lab v2 (experimental)",
+    "Arsen Manukyan — Inside My Lab | ArsSoftLab"
+   ],
+   "elements": [
+    1086,
+    1086
+   ],
+   "fingerprintRowsDiffering": 3,
+   "fingerprintSamples": [
+    [
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3121/scene/v2/m14h2/educational-light.png\")|",
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3120/scene/v2/m14h2/educational-light.png\")|"
+    ],
+    [
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3121/scene/v2/m14h3/creative-glints.png\")|",
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3120/scene/v2/m14h3/creative-glints.png\")|"
+    ],
+    [
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3121/scene/v2/m14h4/experience-light.png\")|",
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3120/scene/v2/m14h4/experience-light.png\")|"
+    ]
+   ],
+   "imagesSame": true,
+   "preloadsSame": true,
+   "timingSame": true,
+   "animations": [
+    0,
+    0
+   ],
+   "canvases": [
+    1,
+    1
+   ],
+   "linkChanges": [
+    "/lab-v2?station=experience -> /?station=experience"
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "outsideBox": null
+  },
+  {
+   "name": "desktop-cinematic-engineering",
+   "size": "1672x941",
+   "urls": [
+    "/lab-v2?station=engineering",
+    "/?station=engineering"
+   ],
+   "renderer": [
+    "cinematic",
+    "cinematic"
+   ],
+   "titles": [
+    "Lab v2 (experimental)",
+    "Arsen Manukyan — Inside My Lab | ArsSoftLab"
+   ],
+   "elements": [
+    1086,
+    1086
+   ],
+   "fingerprintRowsDiffering": 3,
+   "fingerprintSamples": [
+    [
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3121/scene/v2/m14h2/educational-light.png\")|",
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3120/scene/v2/m14h2/educational-light.png\")|"
+    ],
+    [
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3121/scene/v2/m14h3/creative-glints.png\")|",
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3120/scene/v2/m14h3/creative-glints.png\")|"
+    ],
+    [
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3121/scene/v2/m14h4/experience-light.png\")|",
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3120/scene/v2/m14h4/experience-light.png\")|"
+    ]
+   ],
+   "imagesSame": true,
+   "preloadsSame": true,
+   "timingSame": true,
+   "animations": [
+    0,
+    0
+   ],
+   "canvases": [
+    1,
+    1
+   ],
+   "linkChanges": [
+    "/lab-v2?station=experience -> /?station=experience"
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "outsideBox": null
+  },
+  {
+   "name": "desktop-cinematic-creative",
+   "size": "1672x941",
+   "urls": [
+    "/lab-v2?station=creative&project=wallpapers",
+    "/?station=creative&project=wallpapers"
+   ],
+   "renderer": [
+    "cinematic",
+    "cinematic"
+   ],
+   "titles": [
+    "Lab v2 (experimental)",
+    "Arsen Manukyan — Inside My Lab | ArsSoftLab"
+   ],
+   "elements": [
+    1094,
+    1094
+   ],
+   "fingerprintRowsDiffering": 3,
+   "fingerprintSamples": [
+    [
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3121/scene/v2/m14h2/educational-light.png\")|",
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3120/scene/v2/m14h2/educational-light.png\")|"
+    ],
+    [
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3121/scene/v2/m14h3/creative-glints.png\")|",
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3120/scene/v2/m14h3/creative-glints.png\")|"
+    ],
+    [
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3121/scene/v2/m14h4/experience-light.png\")|",
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3120/scene/v2/m14h4/experience-light.png\")|"
+    ]
+   ],
+   "imagesSame": true,
+   "preloadsSame": true,
+   "timingSame": true,
+   "animations": [
+    0,
+    0
+   ],
+   "canvases": [
+    1,
+    1
+   ],
+   "linkChanges": [
+    "/lab-v2?station=experience -> /?station=experience"
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "outsideBox": null
+  },
+  {
+   "name": "desktop-cinematic-motion",
+   "size": "1672x941",
+   "urls": [
+    "/lab-v2",
+    "/"
+   ],
+   "renderer": [
+    "cinematic",
+    "cinematic"
+   ],
+   "titles": [
+    "Lab v2 (experimental)",
+    "Arsen Manukyan — Inside My Lab | ArsSoftLab"
+   ],
+   "elements": [
+    1086,
+    1086
+   ],
+   "fingerprintRowsDiffering": 3,
+   "fingerprintSamples": [
+    [
+     "DIV|656|296|352|150|block|visible|0|none|url(\"http://localhost:3121/scene/v2/m14h2/educational-light.png\")|",
+     "DIV|656|296|352|150|block|visible|0|none|url(\"http://localhost:3120/scene/v2/m14h2/educational-light.png\")|"
+    ],
+    [
+     "DIV|164|540|268|152|block|visible|0|none|url(\"http://localhost:3121/scene/v2/m14h3/creative-glints.png\")|",
+     "DIV|164|540|268|152|block|visible|0|none|url(\"http://localhost:3120/scene/v2/m14h3/creative-glints.png\")|"
+    ],
+    [
+     "DIV|1386|530|184|192|block|visible|0|none|url(\"http://localhost:3121/scene/v2/m14h4/experience-light.png\")|",
+     "DIV|1386|530|184|192|block|visible|0|none|url(\"http://localhost:3120/scene/v2/m14h4/experience-light.png\")|"
+    ]
+   ],
+   "imagesSame": true,
+   "preloadsSame": true,
+   "timingSame": true,
+   "animations": [
+    0,
+    0
+   ],
+   "canvases": [
+    1,
+    1
+   ],
+   "linkChanges": [
+    "/lab-v2?station=experience -> /?station=experience"
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "outsideBox": null
+  },
+  {
+   "name": "desktop-cinematic-engineering-motion",
+   "size": "1672x941",
+   "urls": [
+    "/lab-v2?station=engineering&project=sqlorbit",
+    "/?station=engineering&project=sqlorbit"
+   ],
+   "renderer": [
+    "cinematic",
+    "cinematic"
+   ],
+   "titles": [
+    "Lab v2 (experimental)",
+    "Arsen Manukyan — Inside My Lab | ArsSoftLab"
+   ],
+   "elements": [
+    1094,
+    1094
+   ],
+   "fingerprintRowsDiffering": 3,
+   "fingerprintSamples": [
+    [
+     "DIV|715|314|384|164|block|visible|0|none|url(\"http://localhost:3121/scene/v2/m14h2/educational-light.png\")|",
+     "DIV|715|314|384|164|block|visible|0|none|url(\"http://localhost:3120/scene/v2/m14h2/educational-light.png\")|"
+    ],
+    [
+     "DIV|179|580|292|166|block|visible|0|none|url(\"http://localhost:3121/scene/v2/m14h3/creative-glints.png\")|",
+     "DIV|179|580|292|166|block|visible|0|none|url(\"http://localhost:3120/scene/v2/m14h3/creative-glints.png\")|"
+    ],
+    [
+     "DIV|1511|569|201|209|block|visible|0|none|url(\"http://localhost:3121/scene/v2/m14h4/experience-light.png\")|",
+     "DIV|1511|569|201|209|block|visible|0|none|url(\"http://localhost:3120/scene/v2/m14h4/experience-light.png\")|"
+    ]
+   ],
+   "imagesSame": true,
+   "preloadsSame": true,
+   "timingSame": true,
+   "animations": [
+    1,
+    1
+   ],
+   "canvases": [
+    1,
+    1
+   ],
+   "linkChanges": [
+    "/lab-v2?station=experience -> /?station=experience"
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "outsideBox": null
+  },
+  {
+   "name": "desktop-lite",
+   "size": "1672x941",
+   "urls": [
+    "/lab-v2?render=lite",
+    "/?render=lite"
+   ],
+   "renderer": [
+    "lite",
+    "lite"
+   ],
+   "titles": [
+    "Lab v2 (experimental)",
+    "Arsen Manukyan — Inside My Lab | ArsSoftLab"
+   ],
+   "elements": [
+    356,
+    356
+   ],
+   "fingerprintRowsDiffering": 0,
+   "fingerprintSamples": [],
+   "imagesSame": true,
+   "preloadsSame": true,
+   "timingSame": true,
+   "animations": [
+    0,
+    0
+   ],
+   "canvases": [
+    0,
+    0
+   ],
+   "linkChanges": [
+    "/ -> /?render=lite",
+    "/lab-v2?station=experience&render=lite -> /?station=experience&render=lite"
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "outsideBox": null
+  },
+  {
+   "name": "desktop-lite-playground",
+   "size": "1672x941",
+   "urls": [
+    "/lab-v2?station=playground&project=aziz&render=lite",
+    "/?station=playground&project=aziz&render=lite"
+   ],
+   "renderer": [
+    "lite",
+    "lite"
+   ],
+   "titles": [
+    "Lab v2 (experimental)",
+    "Arsen Manukyan — Inside My Lab | ArsSoftLab"
+   ],
+   "elements": [
+    364,
+    364
+   ],
+   "fingerprintRowsDiffering": 0,
+   "fingerprintSamples": [],
+   "imagesSame": true,
+   "preloadsSame": true,
+   "timingSame": true,
+   "animations": [
+    0,
+    0
+   ],
+   "canvases": [
+    0,
+    0
+   ],
+   "linkChanges": [
+    "/ -> /?render=lite",
+    "/lab-v2?station=experience&render=lite -> /?station=experience&render=lite"
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "outsideBox": null
+  },
+  {
+   "name": "laptop-1366-experience",
+   "size": "1366x768",
+   "urls": [
+    "/lab-v2?station=experience",
+    "/?station=experience"
+   ],
+   "renderer": [
+    "cinematic",
+    "cinematic"
+   ],
+   "titles": [
+    "Lab v2 (experimental)",
+    "Arsen Manukyan — Inside My Lab | ArsSoftLab"
+   ],
+   "elements": [
+    1086,
+    1086
+   ],
+   "fingerprintRowsDiffering": 3,
+   "fingerprintSamples": [
+    [
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3121/scene/v2/m14h2/educational-light.png\")|",
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3120/scene/v2/m14h2/educational-light.png\")|"
+    ],
+    [
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3121/scene/v2/m14h3/creative-glints.png\")|",
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3120/scene/v2/m14h3/creative-glints.png\")|"
+    ],
+    [
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3121/scene/v2/m14h4/experience-light.png\")|",
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3120/scene/v2/m14h4/experience-light.png\")|"
+    ]
+   ],
+   "imagesSame": true,
+   "preloadsSame": true,
+   "timingSame": true,
+   "animations": [
+    0,
+    0
+   ],
+   "canvases": [
+    1,
+    1
+   ],
+   "linkChanges": [
+    "/lab-v2?station=experience -> /?station=experience"
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "outsideBox": null
+  },
+  {
+   "name": "compact-1024x768",
+   "size": "1024x768",
+   "urls": [
+    "/lab-v2",
+    "/"
+   ],
+   "renderer": [
+    "cinematic",
+    "cinematic"
+   ],
+   "titles": [
+    "Lab v2 (experimental)",
+    "Arsen Manukyan — Inside My Lab | ArsSoftLab"
+   ],
+   "elements": [
+    1086,
+    1086
+   ],
+   "fingerprintRowsDiffering": 3,
+   "fingerprintSamples": [
+    [
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3121/scene/v2/m14h2/educational-light.png\")|",
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3120/scene/v2/m14h2/educational-light.png\")|"
+    ],
+    [
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3121/scene/v2/m14h3/creative-glints.png\")|",
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3120/scene/v2/m14h3/creative-glints.png\")|"
+    ],
+    [
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3121/scene/v2/m14h4/experience-light.png\")|",
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3120/scene/v2/m14h4/experience-light.png\")|"
+    ]
+   ],
+   "imagesSame": true,
+   "preloadsSame": true,
+   "timingSame": true,
+   "animations": [
+    0,
+    0
+   ],
+   "canvases": [
+    1,
+    1
+   ],
+   "linkChanges": [
+    "/lab-v2?station=experience -> /?station=experience"
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "outsideBox": null
+  },
+  {
+   "name": "tablet-768x1024",
+   "size": "768x1024",
+   "urls": [
+    "/lab-v2",
+    "/"
+   ],
+   "renderer": [
+    "station",
+    "station"
+   ],
+   "titles": [
+    "Lab v2 (experimental)",
+    "Arsen Manukyan — Inside My Lab | ArsSoftLab"
+   ],
+   "elements": [
+    282,
+    282
+   ],
+   "fingerprintRowsDiffering": 0,
+   "fingerprintSamples": [],
+   "imagesSame": true,
+   "preloadsSame": true,
+   "timingSame": true,
+   "animations": [
+    0,
+    0
+   ],
+   "canvases": [
+    0,
+    0
+   ],
+   "linkChanges": [
+    "/lab-v2?station=experience -> /?station=experience"
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "outsideBox": null
+  },
+  {
+   "name": "phone-390x844",
+   "size": "390x844",
+   "urls": [
+    "/lab-v2",
+    "/"
+   ],
+   "renderer": [
+    "station",
+    "station"
+   ],
+   "titles": [
+    "Lab v2 (experimental)",
+    "Arsen Manukyan — Inside My Lab | ArsSoftLab"
+   ],
+   "elements": [
+    282,
+    282
+   ],
+   "fingerprintRowsDiffering": 0,
+   "fingerprintSamples": [],
+   "imagesSame": true,
+   "preloadsSame": true,
+   "timingSame": true,
+   "animations": [
+    0,
+    0
+   ],
+   "canvases": [
+    0,
+    0
+   ],
+   "linkChanges": [
+    "/lab-v2?station=experience -> /?station=experience"
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "outsideBox": null
+  },
+  {
+   "name": "phone-390x844-engineering",
+   "size": "390x844",
+   "urls": [
+    "/lab-v2?station=engineering&project=sqlorbit",
+    "/?station=engineering&project=sqlorbit"
+   ],
+   "renderer": [
+    "station",
+    "station"
+   ],
+   "titles": [
+    "Lab v2 (experimental)",
+    "Arsen Manukyan — Inside My Lab | ArsSoftLab"
+   ],
+   "elements": [
+    293,
+    293
+   ],
+   "fingerprintRowsDiffering": 0,
+   "fingerprintSamples": [],
+   "imagesSame": true,
+   "preloadsSame": true,
+   "timingSame": true,
+   "animations": [
+    0,
+    0
+   ],
+   "canvases": [
+    0,
+    0
+   ],
+   "linkChanges": [
+    "/lab-v2?station=experience -> /?station=experience"
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "outsideBox": null
+  },
+  {
+   "name": "phone-390x844-lite-creative",
+   "size": "390x844",
+   "urls": [
+    "/lab-v2?station=creative&render=lite",
+    "/?station=creative&render=lite"
+   ],
+   "renderer": [
+    "station",
+    "station"
+   ],
+   "titles": [
+    "Lab v2 (experimental)",
+    "Arsen Manukyan — Inside My Lab | ArsSoftLab"
+   ],
+   "elements": [
+    285,
+    285
+   ],
+   "fingerprintRowsDiffering": 0,
+   "fingerprintSamples": [],
+   "imagesSame": true,
+   "preloadsSame": true,
+   "timingSame": true,
+   "animations": [
+    0,
+    0
+   ],
+   "canvases": [
+    0,
+    0
+   ],
+   "linkChanges": [
+    "/ -> /?render=lite",
+    "/lab-v2?station=experience&render=lite -> /?station=experience&render=lite"
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "outsideBox": null
+  },
+  {
+   "name": "landscape-phone-844x390",
+   "size": "844x390",
+   "urls": [
+    "/lab-v2",
+    "/"
+   ],
+   "renderer": [
+    "cinematic",
+    "cinematic"
+   ],
+   "titles": [
+    "Lab v2 (experimental)",
+    "Arsen Manukyan — Inside My Lab | ArsSoftLab"
+   ],
+   "elements": [
+    1086,
+    1086
+   ],
+   "fingerprintRowsDiffering": 3,
+   "fingerprintSamples": [
+    [
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3121/scene/v2/m14h2/educational-light.png\")|",
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3120/scene/v2/m14h2/educational-light.png\")|"
+    ],
+    [
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3121/scene/v2/m14h3/creative-glints.png\")|",
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3120/scene/v2/m14h3/creative-glints.png\")|"
+    ],
+    [
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3121/scene/v2/m14h4/experience-light.png\")|",
+     "DIV|0|0|0|0|block|visible|0|none|url(\"http://localhost:3120/scene/v2/m14h4/experience-light.png\")|"
+    ]
+   ],
+   "imagesSame": true,
+   "preloadsSame": true,
+   "timingSame": true,
+   "animations": [
+    0,
+    0
+   ],
+   "canvases": [
+    1,
+    1
+   ],
+   "linkChanges": [
+    "/lab-v2?station=experience -> /?station=experience"
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "outsideBox": null
+  },
+  {
+   "name": "landscape-phone-844x390-lite-playground",
+   "size": "844x390",
+   "urls": [
+    "/lab-v2?station=playground&render=lite",
+    "/?station=playground&render=lite"
+   ],
+   "renderer": [
+    "lite",
+    "lite"
+   ],
+   "titles": [
+    "Lab v2 (experimental)",
+    "Arsen Manukyan — Inside My Lab | ArsSoftLab"
+   ],
+   "elements": [
+    356,
+    356
+   ],
+   "fingerprintRowsDiffering": 0,
+   "fingerprintSamples": [],
+   "imagesSame": true,
+   "preloadsSame": true,
+   "timingSame": true,
+   "animations": [
+    0,
+    0
+   ],
+   "canvases": [
+    0,
+    0
+   ],
+   "linkChanges": [
+    "/ -> /?render=lite",
+    "/lab-v2?station=experience&render=lite -> /?station=experience&render=lite"
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "outsideBox": null
+  },
+  {
+   "name": "project-sqlorbit-desktop",
+   "size": "1672x941",
+   "urls": [
+    "/lab-v2/projects/sqlorbit",
+    "/lab-v2/projects/sqlorbit"
+   ],
+   "renderer": [
+    null,
+    null
+   ],
+   "titles": [
+    "SQLOrbit — Lab v2 (experimental)",
+    "SQLOrbit — Lab v2 (experimental)"
+   ],
+   "elements": [
+    183,
+    183
+   ],
+   "fingerprintRowsDiffering": 0,
+   "fingerprintSamples": [],
+   "imagesSame": true,
+   "preloadsSame": true,
+   "timingSame": true,
+   "animations": [
+    0,
+    0
+   ],
+   "canvases": [
+    0,
+    0
+   ],
+   "linkChanges": [
+    "/lab-v2 -> /",
+    "/lab-v2#lab-stations -> /#lab-stations",
+    "/lab-v2?station=experience -> /?station=experience",
+    "/lab-v2#lab-intro -> /#lab-intro",
+    "/lab-v2?station=engineering&project=sqlorbit -> /?station=engineering&project=sqlorbit"
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "outsideBox": null
+  },
+  {
+   "name": "project-aziz-phone",
+   "size": "390x844",
+   "urls": [
+    "/lab-v2/projects/aziz",
+    "/lab-v2/projects/aziz"
+   ],
+   "renderer": [
+    null,
+    null
+   ],
+   "titles": [
+    "AZIZ — Lab v2 (experimental)",
+    "AZIZ — Lab v2 (experimental)"
+   ],
+   "elements": [
+    232,
+    232
+   ],
+   "fingerprintRowsDiffering": 0,
+   "fingerprintSamples": [],
+   "imagesSame": true,
+   "preloadsSame": true,
+   "timingSame": true,
+   "animations": [
+    0,
+    0
+   ],
+   "canvases": [
+    0,
+    0
+   ],
+   "linkChanges": [
+    "/lab-v2 -> /",
+    "/lab-v2#lab-stations -> /#lab-stations",
+    "/lab-v2?station=experience -> /?station=experience",
+    "/lab-v2#lab-intro -> /#lab-intro",
+    "/lab-v2?station=playground&project=aziz -> /?station=playground&project=aziz"
+   ],
+   "pixelsDiffering": 0,
+   "pixelsDifferingOutsideArcade": 0,
+   "maxChannelDelta": 0,
+   "outsideBox": null
+  }
+ ]
+}

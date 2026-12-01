@@ -46,7 +46,7 @@ docs/**/*.npy
 # Station/line masks read by v2-fit.py, m14a-preview.py, playground-contact-unlit.py, hybrid-floor.py
 !docs/m1.3i/masks/*.png
 docs/m1.3i/masks/preview.png
-# Visual-check baselines (defaults of npm run visual / visual:lift / visual:arcade / visual:playground)
+# Visual-check baselines (defaults of npm run visual:retired-home / visual:lift / visual:arcade / visual:playground)
 !docs/m1.1/homepage-1648x928.png
 !docs/m1.2.1/idle.png
 !docs/m1.3d/idle.png
@@ -59,3 +59,5 @@ docs/m1.3i/masks/preview.png
 !docs/m1.4g1/work/captures/after/pg-lifted-3x.png
 # M1.4H.1 review sheets (awaiting owner review; the .webm stays local)
 !docs/m1.4h1/*.png
+# M1.5E: npm run visual's references, the approved laboratory captured from /lab-v2 at a028b94
+!docs/m1.5e/baseline/*.png

@@ -5,10 +5,11 @@ import { projectBySlug, projectsWithPages } from "@/data/projects";
 import { labViewQuery } from "@/lib/lab-v2-pages";
 
 /**
- * M1.4L.2: project pages of the experimental lab, `/lab-v2/projects/[slug]`.
- * Only projects with approved detail content have one (SQLOrbit for now);
- * every other slug is a 404. Not linked from the homepage and not indexed,
- * like `/lab-v2` itself. The 3D scene is not mounted here.
+ * M1.4L.2: project pages of the lab, `/lab-v2/projects/[slug]`. Only projects
+ * with approved detail content have one; every other slug is a 404. The 3D
+ * scene is not mounted here. M1.5E: the lab itself moved to `/` (its "Open
+ * project" links here; every way back leads to `/`), and these pages keep
+ * their URLs and, until M1.5G, their noindex metadata and titles.
  */
 
 export const dynamicParams = false;

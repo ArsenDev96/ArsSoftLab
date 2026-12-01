@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useId, useRef, useState, type CSSProperties } from "react";
 import { Monogram } from "@/components/ui/Monogram";
 import { ExperienceIcon, HomeIcon, ProjectsIcon, SendIcon, UserIcon } from "@/components/ui/icons";
-import { NAV_ITEMS, SITE, type NavIconName } from "@/data/site";
+import { NAV_ITEMS, SITE, type NavIconName, type NavItem } from "@/data/site";
 import { getZone, type ZoneId } from "@/data/zones";
 import { LANDSCAPE_PHONE_QUERY } from "./landscape-dock";
 import { stationPanelId, useLabState } from "./LabState";
@@ -138,7 +138,16 @@ const NAV_ICONS: Record<NavIconName, typeof HomeIcon> = {
  * in a disclosure menu), the brand, and the Cinematic/Lite selector. Not the search: it is still a placeholder that
  * only takes focus (SearchTrigger), and a second one would compete for its Ctrl+K shortcut.
  */
-export function LabCompactHeader({ mode, activeHref = "/" }: { mode: RenderMode; activeHref?: string }) {
+export function LabCompactHeader({
+  mode,
+  activeHref = "/",
+  nav = NAV_ITEMS,
+}: {
+  mode: RenderMode;
+  activeHref?: string;
+  /** M1.5E: the entries (labCompactNav on the lab: Lab keeps the view parameters); the site's by default. */
+  nav?: readonly NavItem[];
+}) {
   const [open, setOpen] = useState(false);
   const menuId = useId();
   const root = useRef<HTMLElement>(null);
@@ -157,6 +166,8 @@ export function LabCompactHeader({ mode, activeHref = "/" }: { mode: RenderMode;
   return (
     <header
       ref={root}
+      // M1.5E: its Lab and brand return to the lab in place (HeaderStationLinks).
+      data-lab-header-stations=""
       className="lab-compact-header"
       onKeyDown={(e) => {
         // Escape closes the menu first (and doesn't also leave a selected station: LabState skips handled keys).
@@ -197,7 +208,7 @@ export function LabCompactHeader({ mode, activeHref = "/" }: { mode: RenderMode;
 
       <nav id={menuId} aria-label="Primary" hidden={!open} className="lab-compact-menu">
         <ul>
-          {NAV_ITEMS.map((item) => {
+          {nav.map((item) => {
             const Icon = NAV_ICONS[item.icon];
             const active = item.href === activeHref;
             return (
