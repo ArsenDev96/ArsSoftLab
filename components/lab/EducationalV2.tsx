@@ -43,6 +43,18 @@ const M14F1 = "/scene/v2/m14f1";
  * replaced in place (M1.4R, docs/m1.4l/SCENE-CACHE-PROTOTYPE.md); the originals stay where they were.
  */
 const M14AB = "/scene/v2/m14ab";
+/**
+ * M1.5J.2 (scripts/m15j-platform-seams.mjs, docs/m1.5j/PLATFORM-SEAM-CORRECTIONS.md): at rest only, the front
+ * strip's cover is a textured recess (the approved one, m14ab/educational-strip-off.png, was a flat grey bar), and the
+ * light pool's two ends on the lower course fall off round the dark tube instead of ending in vertical lines
+ * (educational-rest-ends.png, each end drawn with its strip part's own front, so it goes as the strip lights).
+ */
+const M15J = "/scene/v2/m15j";
+/** The rest-ends image's two masks' boxes (scene px), and the strip part each end belongs to. */
+const REST_ENDS = [
+  { part: 0, box: { x: 734, y: 469, w: 34, h: 29 } },
+  { part: 1, box: { x: 905, y: 469, w: 39, h: 29 } },
+] as const;
 const ID = "educational";
 const ON = `:is([data-lab-hover="${ID}"],[data-lab-selected="${ID}"])`;
 
@@ -387,7 +399,12 @@ function Station({ lite }: { lite: boolean }) {
       {/* The strips: unpowered ahead of each front (PowerPart, the established fronts), a pulse riding it. */}
       {PARTS.map((k) => (
         <PowerPart key={`off-${k}`} id={ID} index={k} side="dim" className="edu-rise">
-          <Frame src={`${M14AB}/educational-strip-off.png`} box={PLATFORM_POWER[ID].parts[k].box} />
+          <Frame src={`${M15J}/educational-strip-off.png`} box={PLATFORM_POWER[ID].parts[k].box} />
+        </PowerPart>
+      ))}
+      {REST_ENDS.map(({ part, box }) => (
+        <PowerPart key={`rest-end-${part}`} id={ID} index={part} side="dim" outer={box} className="edu-rise">
+          <Frame src={`${M15J}/educational-rest-ends.png`} box={box} />
         </PowerPart>
       ))}
       {lite ? null : PARTS.map((k) => <Pulse key={`pulse-${k}`} index={k} />)}

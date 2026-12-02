@@ -46,6 +46,18 @@ const M14F1 = "/scene/v2/m14f1";
  * docs/m1.4l/SCENE-CACHE-PROTOTYPE.md); M1.4AB's version stays at m14ab/engineering-strip-off.png.
  */
 const M14AC = "/scene/v2/m14ac";
+/**
+ * M1.5J.2 (scripts/m15j-platform-seams.mjs, docs/m1.5j/PLATFORM-SEAM-CORRECTIONS.md): at rest only, the light
+ * pool's two ends on the face fall off round the dark tube instead of ending in vertical lines. Both belong to the
+ * front strip (part 1) and go with its own front. The M1.4AC slot is unchanged.
+ */
+const M15J = "/scene/v2/m15j";
+/** The rest-ends image's two masks' boxes (scene px). */
+const REST_ENDS = [
+  { x: 337, y: 509, w: 39, h: 49 },
+  { x: 450, y: 509, w: 49, h: 49 },
+] as const;
+const REST_ENDS_PART = 1;
 const ID = "engineering";
 const ON = `:is([data-lab-hover="${ID}"],[data-lab-selected="${ID}"])`;
 
@@ -320,6 +332,11 @@ export function EngineeringV2({ lite = false }: { lite?: boolean } = {}) {
       {STRIP_PARTS.map((k) => (
         <PowerPart key={`off-${k}`} id={ID} index={k} side="dim" className="eng-rise">
           <Frame src={`${M14AC}/engineering-strip-off.png`} box={PLATFORM_POWER[ID].parts[k].box} />
+        </PowerPart>
+      ))}
+      {REST_ENDS.map((box, k) => (
+        <PowerPart key={`rest-end-${k}`} id={ID} index={REST_ENDS_PART} side="dim" outer={box} className="eng-rise">
+          <Frame src={`${M15J}/engineering-rest-ends.png`} box={box} />
         </PowerPart>
       ))}
       {lite ? null : STRIP_PARTS.map((k) => <Pulse key={`pulse-${k}`} index={k} />)}

@@ -89,12 +89,24 @@ export const partBox = (box: SceneRect, pad = 0): SceneRect => (pad ? { x: box.x
  * front is the same: its angle is near vertical, so the box's height hardly
  * moves it).
  */
+/**
+ * M1.5J.2: where a part's front lies, along its gradient, in another box. A linear gradient's line runs through its
+ * box's centre in direction d = (sin a, -cos a), with length L = |w sin a| + |h cos a|, so a point at distance p along
+ * it in the part's own box lies at p + (L1 - L0) / 2 + d . (c0 - c1) in `outer`.
+ */
+function frontShift(angle: number, b0: SceneRect, b1: SceneRect): number {
+  const a = (angle * Math.PI) / 180, dx = Math.sin(a), dy = -Math.cos(a);
+  const len = (b: SceneRect) => Math.abs(b.w * dx) + Math.abs(b.h * dy);
+  return (len(b1) - len(b0)) / 2 + dx * (b0.x + b0.w / 2 - (b1.x + b1.w / 2)) + dy * (b0.y + b0.h / 2 - (b1.y + b1.h / 2));
+}
+
 export function PowerPart({
   id,
   index,
   side,
   origin = { x: 0, y: 0 },
   pad = 0,
+  outer,
   className = "",
   children,
 }: {
@@ -103,12 +115,23 @@ export function PowerPart({
   side: "dim" | "powered";
   origin?: ScenePoint;
   pad?: number;
+  /**
+   * M1.5J.2: draw in this box (scene px) instead of the part's, unclipped, with the part's own front exactly where it
+   * is in the part's box. What lies beyond the part's two ends follows the run's ends: all on the unpowered side at
+   * rest (--pw 0), all on the powered side once the run is over (--pw 1); between them, the front as for the part.
+   */
+  outer?: SceneRect;
   className?: string;
   children: ReactNode;
 }) {
   const p = PLATFORM_POWER[id].parts[index];
-  const box = partBox(p.box, pad);
-  const at = (offset: number) => `calc(var(--u) * ${+offset.toFixed(2)} + var(--u) * ${p.span} * var(--pw))`;
+  const box = outer ?? partBox(p.box, pad);
+  const shift = outer ? frontShift(p.angle, p.box, outer) : 0;
+  // Further than anything in `outer` can lie along the gradient: -m at --pw 0, +m at --pw 1, 0 in between.
+  const m = outer ? Math.ceil(outer.w + outer.h) : 0;
+  const ends = m ? ` + ${m} * min(1, var(--pw) * 1000) - ${m} + ${m} * max(0, var(--pw) * 1000 - 999)` : "";
+  const at = (offset: number) =>
+    m ? `calc(var(--u) * (${+(offset + shift).toFixed(2)} + ${p.span} * var(--pw)${ends}))` : `calc(var(--u) * ${+offset.toFixed(2)} + var(--u) * ${p.span} * var(--pw))`;
   const front = at(p.f0);
   const behind = at(p.f0 - POWER_FRONT);
   const mask = `linear-gradient(${p.angle}deg, ${side === "powered" ? `#000 ${behind}, transparent ${front}` : `transparent ${behind}, #000 ${front}`})`;
@@ -120,7 +143,7 @@ export function PowerPart({
       data-power={id}
       data-part={index}
       className={`lab-power ${side === "dim" ? "lab-power-dim" : "lab-power-on"} pointer-events-none absolute overflow-hidden${className && ` ${className}`}`}
-      style={{ ...rel(box, origin), clipPath: pad ? undefined : clip, maskImage: mask, WebkitMaskImage: mask }}
+      style={{ ...rel(box, origin), clipPath: pad || outer ? undefined : clip, maskImage: mask, WebkitMaskImage: mask }}
     >
       {children}
     </div>

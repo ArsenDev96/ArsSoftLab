@@ -44,6 +44,7 @@ SOURCES = [
     # Engineering
     "/scene/v2/m14h1/engineering-strip-floor.png",
     "/scene/v2/m14ac/engineering-strip-off.png",  # M1.4AC (M1.4AB: m14ab/; was m14h1/)
+    "/scene/v2/m15j/engineering-rest-ends.png",  # M1.5J.2 (scripts/m15j-platform-seams.mjs writes it and its crop)
     "/scene/v2/m14h1/engineering-strip-light.png",
     "/scene/v2/m14h1/engineering-screen-bars.png",
     "/scene/v2/m14h1/engineering-chart.png",
@@ -58,6 +59,8 @@ SOURCES = [
     "/scene/v2/m14h2/educational-orbit-light.png",
     "/scene/v2/m14h2/educational-strip-floor.png",
     "/scene/v2/m14ab/educational-strip-off.png",  # M1.4AB (was m14h2/)
+    "/scene/v2/m15j/educational-strip-off.png",  # M1.5J.2
+    "/scene/v2/m15j/educational-rest-ends.png",  # M1.5J.2
     "/scene/v2/m14h2/educational-strip-light.png",
     "/scene/v2/m14h2/educational-base.png",
     "/scene/v2/m14h2/educational-flare.png",

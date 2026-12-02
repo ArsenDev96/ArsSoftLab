@@ -339,7 +339,13 @@ function PlaygroundGround({ lite = false }: { lite?: boolean }) {
  * station lowers first, then the strips go dark. M1.4K.7: their timing is
  * the ring's (--pgl, PG_POWER_CSS).
  */
-const PG_STRIP_OFF = "/scene/v2/m14e1/playground-strip-off.png";
+/**
+ * M1.5J.2 (scripts/m15j-platform-seams.mjs, docs/m1.5j/PLATFORM-SEAM-CORRECTIONS.md): the same overlay, re-made
+ * where it was a flat band (now a textured recess in the course joint, the joint running through) and where the light
+ * pool ended in vertical lines (now falling off round the dark tube). Unchanged elsewhere, and still at rest only. The
+ * approved overlay stays at m14e1/playground-strip-off.png.
+ */
+const PG_STRIP_OFF = "/scene/v2/m15j/playground-strip-off.png";
 
 /**
  * M1.4K.4 lite mode (/lab-v2?render=lite): Playground answers as with reduced motion, whatever the preference: it
