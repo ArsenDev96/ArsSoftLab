@@ -2,7 +2,10 @@
 
 **Date:** 2 December 2026
 **Branch:** `feat/lab-v2`, starting from `30a0836`
-**Status:** approved by the owner from native-resolution and enlarged before/after images of Educational, Engineering and Playground.
+**Status:** **visually rejected (3 December 2026).**
+- **History:** the corrections were approved from before/after images and committed in `6fcb950`. On later review, the owner rejected the resulting platform-front design.
+- **What's needed:** a layered rest/powered solution (see `docs/m1.5j/HANDOFF.md`), not further patching.
+- **Today:** the code and artwork described below are still on `feat/lab-v2`, and have not been reverted or deployed. §8 explains how to roll them back.
 
 **Scope:**
 - **Changed:** the resting (unpowered) state of three platform fronts only.
