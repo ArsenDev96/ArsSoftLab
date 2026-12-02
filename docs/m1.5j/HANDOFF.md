@@ -8,7 +8,7 @@
 | Item | State |
 |---|---|
 | `6fcb950` "fix: blend resting platform seams into stone" (M1.5J.2) | Committed and pushed. **Visually rejected by the owner** (below) |
-| M1.5J.3 visual quality audit | Done: `docs/m1.5j/VISUAL-QUALITY-AUDIT.md`. Evidence: `docs/m1.5j/evidence/visual-audit-top-findings.png` |
+| M1.5J.3 visual quality audit | Done: `docs/m1.5j/VISUAL-QUALITY-AUDIT.md`. Evidence (local only; the repository keeps screenshots out of git, `.gitignore`): `docs/m1.5j/work/visual-audit/evidence/` |
 | Static Lite | Current (`npm run static-lite:check`). It contains the M1.5J.2 resting fronts |
 | Deployment | None since before M1.5J |
 

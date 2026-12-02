@@ -13,7 +13,7 @@ Evidence and scripts are in `docs/m1.5j/work/visual-audit/` (not for committing)
 - `results/`: measurements;
 - `motion/`: frame sequences.
 
-One comparison sheet of the top four findings is committed, at `docs/m1.5j/evidence/visual-audit-top-findings.png`.
+Screenshots stay local by repository policy (`.gitignore`: `docs/**/*.png`). The comparison sheet of the top four findings is `work/visual-audit/evidence/00-top-findings.png`.
 
 ## 1. Executive summary
 
