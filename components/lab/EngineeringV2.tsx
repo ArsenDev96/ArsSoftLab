@@ -4,7 +4,7 @@ import { ENG_BARS, ENG_CHART_BOX } from "./engineering-v2";
 import { ENG_DISC_FADE, ENG_LIFT_REDUCED_CSS, EngineeringLift } from "./EngineeringLift";
 import { ENG_DISPLAY_CLIP, EngineeringScreenLayer } from "./EngineeringScreen";
 import { PLATFORM_POWER, POWER_FRONT } from "./platform-power";
-import { partFrame, PowerPart, powerCss, powerLiteCss } from "./PlatformPower";
+import { bandShapes, partFrame, PowerPart, powerCss, powerLiteCss } from "./PlatformPower";
 import { SceneImage } from "./SceneImage";
 
 /**
@@ -41,23 +41,25 @@ import { SceneImage } from "./SceneImage";
 const M14H1 = "/scene/v2/m14h1";
 const M14F1 = "/scene/v2/m14f1";
 /**
- * M1.4AC: the unpowered strip (a textured recess, 0.28 darker than the stone; scripts/m14ac-stone-refine.py), under its
- * own path. Files under /scene/v2 are cached for a day in production and never replaced in place (M1.4R,
- * docs/m1.4l/SCENE-CACHE-PROTOTYPE.md); M1.4AB's version stays at m14ab/engineering-strip-off.png.
+ * M1.5J.5 (scripts/m15j5-layered-platforms.mjs, docs/m1.5j/LAYERED-PLATFORMS.md): the strips' resting layer. On the
+ * face (the front strip, part 1) it is the face's own stone with the tube's light divided out and the tube itself
+ * rebuilt as stone: at rest there is no slot, no strip and no pool. Elsewhere it is M1.4AC's unpowered strip
+ * (m14ac/engineering-strip-off.png, unchanged: the corner strip, part 0). The station's artwork under it is the
+ * powered state, so each part's own front uncovers the light as the energy runs along it, and powered nothing changes.
+ * Under its own path: files under /scene/v2 are never replaced in place (M1.4R, docs/m1.4l/SCENE-CACHE-PROTOTYPE.md).
  */
-const M14AC = "/scene/v2/m14ac";
+const M15J5 = "/scene/v2/m15j5";
+const REST = `${M15J5}/engineering-rest.png`;
+/** The face's resting stone is drawn by the front strip's part in this box (scene px), larger than the part's own. */
+const REST_BOXES: Readonly<Partial<Record<number, SceneRect>>> = { 1: { x: 329, y: 503, w: 174, h: 50 } };
 /**
- * M1.5J.2 (scripts/m15j-platform-seams.mjs, docs/m1.5j/PLATFORM-SEAM-CORRECTIONS.md): at rest only, the light
- * pool's two ends on the face fall off round the dark tube instead of ending in vertical lines. Both belong to the
- * front strip (part 1) and go with its own front. The M1.4AC slot is unchanged.
+ * The box is drawn in three shares (bandShapes): the tube's rows keep the part's own front, the stone above and below
+ * a front widened by REST_SOFTEN px each way (narrowing to the part's own as the run ends), so the pool brightens
+ * softly round the tube's tip (as Educational's).
  */
-const M15J = "/scene/v2/m15j";
-/** The rest-ends image's two masks' boxes (scene px). */
-const REST_ENDS = [
-  { x: 337, y: 509, w: 39, h: 49 },
-  { x: 450, y: 509, w: 49, h: 49 },
-] as const;
-const REST_ENDS_PART = 1;
+const TUBE_YC = (x: number) => 534.34 + 2.9634e-4 * (x - 414) - 4.2009e-4 * (x - 414) ** 2;
+const REST_SOFTEN = 24;
+const REST_SHARES = Object.fromEntries(Object.entries(REST_BOXES).map(([k, box]) => [k, bandShapes(box!, TUBE_YC, 6.5, 7.5)]));
 const ID = "engineering";
 const ON = `:is([data-lab-hover="${ID}"],[data-lab-selected="${ID}"])`;
 
@@ -329,16 +331,22 @@ export function EngineeringV2({ lite = false }: { lite?: boolean } = {}) {
       {/* On the floor: it stays. */}
       <EngineeringFloor src={`${M14H1}/engineering-strip-floor.png`} name="strip-floor" standby={0} />
       {/* The strips: unpowered ahead of each front (PowerPart, the established fronts), a pulse riding it. */}
-      {STRIP_PARTS.map((k) => (
-        <PowerPart key={`off-${k}`} id={ID} index={k} side="dim" className="eng-rise">
-          <Frame src={`${M14AC}/engineering-strip-off.png`} box={PLATFORM_POWER[ID].parts[k].box} />
-        </PowerPart>
-      ))}
-      {REST_ENDS.map((box, k) => (
-        <PowerPart key={`rest-end-${k}`} id={ID} index={REST_ENDS_PART} side="dim" outer={box} className="eng-rise">
-          <Frame src={`${M15J}/engineering-rest-ends.png`} box={box} />
-        </PowerPart>
-      ))}
+      {STRIP_PARTS.map((k) => {
+        const outer = REST_BOXES[k], shares = REST_SHARES[k];
+        const frame = <Frame src={REST} box={outer ?? PLATFORM_POWER[ID].parts[k].box} />;
+        if (!outer || !shares)
+          return (
+            <PowerPart key={`off-${k}`} id={ID} index={k} side="dim" className="eng-rise">
+              {frame}
+            </PowerPart>
+          );
+        // The stone first, the band over it.
+        return (["above", "below", "band"] as const).map((share) => (
+          <PowerPart key={`off-${k}-${share}`} id={ID} index={k} side="dim" outer={outer} shape={shares[share]} soften={share === "band" ? 0 : REST_SOFTEN} className="eng-rise">
+            {frame}
+          </PowerPart>
+        ));
+      })}
       {lite ? null : STRIP_PARTS.map((k) => <Pulse key={`pulse-${k}`} index={k} />)}
       {/* The display: standby, then the scan's shade, then (above) the bars painted on it. */}
       <div

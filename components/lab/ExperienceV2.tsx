@@ -3,7 +3,7 @@ import { SCENE, u, type SceneRect } from "@/lib/scene";
 import { EXP_BOX, EXP_CLOCK, EXP_GRID, EXP_STEPS } from "./experience-v2";
 import { PLATFORM_POWER, POWER_FRONT } from "./platform-power";
 import { EXP_LIFT_REDUCED_CSS, ExperienceLift, M14J4 } from "./ExperienceLift";
-import { partFrame, PowerPart, powerCss, powerLiteCss } from "./PlatformPower";
+import { bandShapes, partFrame, polyline, PowerPart, powerCss, powerLiteCss } from "./PlatformPower";
 import { SceneImage } from "./SceneImage";
 import { cycleCss, cycleReducedCss } from "./station-cycle";
 
@@ -49,6 +49,34 @@ const M14F = "/scene/v2/m14f";
  * production and never replaced in place (M1.4R). M1.4AA's version stays at m14aa/, the original at m14h4/.
  */
 const M14AC = "/scene/v2/m14ac";
+/**
+ * M1.5J.6 (scripts/m15j6-layered-platforms.mjs, docs/m1.5j/LAYERED-PLATFORMS.md): the strips' resting layer, in place of
+ * M1.4AC's unpowered strips (M14AC, no longer drawn). It is the stone's own pixels with the strips' light divided out,
+ * and the strips and the ledge they light replaced by the platform's own unlit foot (its dark recess and edge, as where
+ * no strip runs): at rest the front is continuous stone, with no cover and no light pool. The station's artwork under
+ * it is the powered state, so each part's own front uncovers the light as the energy runs along the strips, and
+ * powered nothing changes.
+ */
+const M15J6 = "/scene/v2/m15j6";
+const REST = `${M15J6}/experience-rest.png`;
+/** Each strip part draws the resting stone in its box (scene px): larger than its own, so the light pool goes with it. */
+const REST_BOXES: Readonly<Partial<Record<number, SceneRect>>> = {
+  0: { x: 1188, y: 708, w: 247, h: 78 },
+  3: { x: 1562, y: 717, w: 107, h: 68 },
+};
+/**
+ * The rows the generator rebuilt at the foot (the band) start on these lines (scene px), down to the silhouette. The
+ * band keeps the part's own front, so the strip lights exactly as before; the stone above takes a front widened by
+ * REST_SOFTEN px each way (narrowing to the part's own as the run ends), so the pool brightens softly round the strip's
+ * tip rather than as a column with the strip's edge (as Educational's, M1.5J.5).
+ */
+const BAND_TOP: Readonly<Partial<Record<number, (x: number) => number>>> = {
+  0: polyline([[1206, 724], [1218, 737.5], [1230, 742.5], [1242, 746.5], [1254, 748.5], [1266, 751], [1278, 753.5], [1290, 755.5], [1302, 759.5], [1314, 761], [1326, 762.5], [1338, 764.5], [1350, 766], [1362, 767.5], [1374, 768.5], [1386, 770], [1398, 771.5], [1410, 771.5], [1422, 772.5], [1434, 772.5]]),
+  3: polyline([[1562, 773], [1574, 771.5], [1586, 769.5], [1598, 768], [1610, 766], [1622, 764], [1634, 761], [1646, 752], [1658, 741.5]]),
+};
+const REST_SOFTEN = 24;
+/** The band's share reaches past the silhouette (nothing of the layer lies below it), so a part draws two shares. */
+const REST_SHARES = Object.fromEntries(Object.entries(REST_BOXES).map(([k, box]) => [k, bandShapes(box!, BAND_TOP[+k]!, 1.5, 40)]));
 const ID = "experience";
 const ON = `:is([data-lab-hover="${ID}"],[data-lab-selected="${ID}"])`;
 
@@ -253,11 +281,21 @@ function Station({ lite }: { lite: boolean }) {
         <Full src={`${M14J4}/experience-light-edge.png`} name="light-stable-edge" add swap="stable" />
       </div>
       {/* The strips: unpowered ahead of each front (PowerPart, the established fronts), a pulse riding it. */}
-      {STRIP_PARTS.map((k) => (
-        <PowerPart key={`off-${k}`} id={ID} index={k} side="dim" className="exp-rise">
-          <Frame src={`${M14AC}/experience-strip-off.png`} box={PLATFORM_POWER[ID].parts[k].box} />
-        </PowerPart>
-      ))}
+      {/* M1.5J.6: the resting stone, its band over the stone above. */}
+      {STRIP_PARTS.map((k) => {
+        const outer = REST_BOXES[k], shares = REST_SHARES[k];
+        if (!outer || !shares)
+          return (
+            <PowerPart key={`off-${k}`} id={ID} index={k} side="dim" className="exp-rise">
+              <Frame src={`${M14AC}/experience-strip-off.png`} box={PLATFORM_POWER[ID].parts[k].box} />
+            </PowerPart>
+          );
+        return (["above", "band"] as const).map((share) => (
+          <PowerPart key={`off-${k}-${share}`} id={ID} index={k} side="dim" outer={outer} shape={shares[share]} soften={share === "band" ? 0 : REST_SOFTEN} className="exp-rise">
+            <Frame src={REST} box={outer} />
+          </PowerPart>
+        ));
+      })}
       {lite ? null : STRIP_PARTS.map((k) => <Pulse key={`pulse-${k}`} index={k} />)}
       {/* Standby: the dim route and the terrain without its light, removed along the route by the journey. */}
       <div data-exp="standby" className="exp-rise absolute inset-0" style={{ ...revealMask(), ...CLIP }}>

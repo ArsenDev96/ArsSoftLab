@@ -5,7 +5,8 @@
 **Status:** **visually rejected (3 December 2026).**
 - **History:** the corrections were approved from before/after images and committed in `6fcb950`. On later review, the owner rejected the resulting platform-front design.
 - **What's needed:** a layered rest/powered solution (see `docs/m1.5j/HANDOFF.md`), not further patching.
-- **Today:** the code and artwork described below are still on `feat/lab-v2`, and have not been reverted or deployed. §8 explains how to roll them back.
+- **Superseded (approved and committed, 3 December 2026):** the layered resting fronts (M1.5J.5, M1.5J.6, M1.5J.6.1) replace the artwork and wiring described here on `feat/lab-v2`; the covers, rest-end overlays and `scripts/m15j-platform-seams.mjs` are deleted. `PowerPart`'s `outer` and `splice.mjs` are kept. See `docs/m1.5j/LAYERED-PLATFORMS.md`.
+- **Kept as history:** this document describes the rejected treatment. §8's rollback applies only to the tree as it was at `6fcb950`.
 
 **Scope:**
 - **Changed:** the resting (unpowered) state of three platform fronts only.

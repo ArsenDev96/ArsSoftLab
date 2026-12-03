@@ -3,7 +3,7 @@ import { SCENE, u, type SceneRect } from "@/lib/scene";
 import { EDU_LIGHT_BOX, EDU_LIGHT_GRID, EDU_LIGHT_STEPS, EDU_LIGHT_TAIL, EDU_RING_LENGTH, EDU_RING_PATH, EDU_WAVE_BOX, EDU_WAVE_STEPS } from "./educational-v2";
 import { EDU_LIFT_REDUCED_CSS, EducationalLift } from "./EducationalLift";
 import { PLATFORM_POWER, POWER_FRONT } from "./platform-power";
-import { partFrame, PowerPart, powerCss, powerLiteCss } from "./PlatformPower";
+import { bandShapes, partFrame, PowerPart, powerCss, powerLiteCss } from "./PlatformPower";
 import { SceneImage, SceneImageInSvg } from "./SceneImage";
 import { cycleCss, cycleReducedCss } from "./station-cycle";
 import { frameMask } from "./station-lift";
@@ -44,17 +44,32 @@ const M14F1 = "/scene/v2/m14f1";
  */
 const M14AB = "/scene/v2/m14ab";
 /**
- * M1.5J.2 (scripts/m15j-platform-seams.mjs, docs/m1.5j/PLATFORM-SEAM-CORRECTIONS.md): at rest only, the front
- * strip's cover is a textured recess (the approved one, m14ab/educational-strip-off.png, was a flat grey bar), and the
- * light pool's two ends on the lower course fall off round the dark tube instead of ending in vertical lines
- * (educational-rest-ends.png, each end drawn with its strip part's own front, so it goes as the strip lights).
+ * M1.5J.5 (scripts/m15j5-layered-platforms.mjs, docs/m1.5j/LAYERED-PLATFORMS.md): the strips' resting layer. On the
+ * front face it is the face's own stone with the tube's light divided out, and the tube rebuilt as the course joint it
+ * lies in: at rest the face is continuous stone, with no bar and no light pool. Elsewhere it is M1.4AB's unpowered
+ * strips (m14ab/educational-strip-off.png, unchanged: the corner strips). The station's artwork under it is the powered
+ * state, so each part's own front uncovers the light as the energy runs out from the middle, and powered nothing
+ * changes.
  */
-const M15J = "/scene/v2/m15j";
-/** The rest-ends image's two masks' boxes (scene px), and the strip part each end belongs to. */
-const REST_ENDS = [
-  { part: 0, box: { x: 734, y: 469, w: 34, h: 29 } },
-  { part: 1, box: { x: 905, y: 469, w: 39, h: 29 } },
-] as const;
+const M15J5 = "/scene/v2/m15j5";
+const REST = `${M15J5}/educational-rest.png`;
+/**
+ * The face's resting stone is drawn by the front strip's two parts in these boxes (scene px), split where the energy
+ * arrives (x 839); each is larger than its part's own, so the light pool goes with the tube.
+ */
+const REST_BOXES: Readonly<Partial<Record<number, SceneRect>>> = {
+  0: { x: 729, y: 437, w: 110, h: 62 },
+  1: { x: 839, y: 437, w: 102, h: 62 },
+};
+/**
+ * Each box is drawn in three shares (bandShapes): the tube's rows (its centre line, and the rows the generator rebuilt
+ * round it) keep the part's own front, so the tube lights exactly as before; the stone above and below takes a front
+ * widened by REST_SOFTEN px each way (narrowing to the part's own as the run ends), so the pool brightens softly round
+ * the tube's tip rather than as a column with the tube's edge.
+ */
+const TUBE_YC = (x: number) => 460.26 + 1.5007e-3 * (x - 837.5) - 3.6093e-4 * (x - 837.5) ** 2;
+const REST_SOFTEN = 24;
+const REST_SHARES = Object.fromEntries(Object.entries(REST_BOXES).map(([k, box]) => [k, bandShapes(box!, TUBE_YC, 7.5, 7.5)]));
 const ID = "educational";
 const ON = `:is([data-lab-hover="${ID}"],[data-lab-selected="${ID}"])`;
 
@@ -397,16 +412,22 @@ function Station({ lite }: { lite: boolean }) {
         ))}
       </div>
       {/* The strips: unpowered ahead of each front (PowerPart, the established fronts), a pulse riding it. */}
-      {PARTS.map((k) => (
-        <PowerPart key={`off-${k}`} id={ID} index={k} side="dim" className="edu-rise">
-          <Frame src={`${M15J}/educational-strip-off.png`} box={PLATFORM_POWER[ID].parts[k].box} />
-        </PowerPart>
-      ))}
-      {REST_ENDS.map(({ part, box }) => (
-        <PowerPart key={`rest-end-${part}`} id={ID} index={part} side="dim" outer={box} className="edu-rise">
-          <Frame src={`${M15J}/educational-rest-ends.png`} box={box} />
-        </PowerPart>
-      ))}
+      {PARTS.map((k) => {
+        const outer = REST_BOXES[k], shares = REST_SHARES[k];
+        const frame = <Frame src={REST} box={outer ?? PLATFORM_POWER[ID].parts[k].box} />;
+        if (!outer || !shares)
+          return (
+            <PowerPart key={`off-${k}`} id={ID} index={k} side="dim" className="edu-rise">
+              {frame}
+            </PowerPart>
+          );
+        // The stone first, the band over it.
+        return (["above", "below", "band"] as const).map((share) => (
+          <PowerPart key={`off-${k}-${share}`} id={ID} index={k} side="dim" outer={outer} shape={shares[share]} soften={share === "band" ? 0 : REST_SOFTEN} className="edu-rise">
+            {frame}
+          </PowerPart>
+        ));
+      })}
       {lite ? null : PARTS.map((k) => <Pulse key={`pulse-${k}`} index={k} />)}
       {lite ? null : (
         <>

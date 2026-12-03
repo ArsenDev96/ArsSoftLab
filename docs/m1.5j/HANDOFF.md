@@ -7,10 +7,13 @@
 
 | Item | State |
 |---|---|
-| `6fcb950` "fix: blend resting platform seams into stone" (M1.5J.2) | Committed and pushed. **Visually rejected by the owner** (below) |
+| `6fcb950` "fix: blend resting platform seams into stone" (M1.5J.2) | Committed and pushed. **Visually rejected by the owner** (below), and **superseded** by the layered fronts (next rows) |
 | M1.5J.3 visual quality audit | Done: `docs/m1.5j/VISUAL-QUALITY-AUDIT.md`. Evidence (local only; the repository keeps screenshots out of git, `.gitignore`): `docs/m1.5j/work/visual-audit/evidence/` |
-| Static Lite | Current (`npm run static-lite:check`). It contains the M1.5J.2 resting fronts |
+| Static Lite | Current (`npm run static-lite:check`). It contains the layered resting fronts, by targeted splices (no re-bake) |
 | Deployment | None since before M1.5J |
+| M1.5J.5 layered platform fronts | **Approved and committed**: `docs/m1.5j/LAYERED-PLATFORMS.md`. It replaces `6fcb950`'s fronts in place (not a wholesale revert). Evidence (local only): `docs/m1.5j/work/layered-platforms/review/` |
+| M1.5J.6 layered fronts, Creative Studio and Experience | **Approved and committed**: `docs/m1.5j/LAYERED-PLATFORMS.md` §10. Educational, Engineering and Playground unchanged from M1.5J.5. Evidence (local only): `docs/m1.5j/work/layered-platforms/review-remaining/` |
+| M1.5J.6.1 Experience resting foot | Creative Studio approved. Experience's near-black front foot is refined: it is now shaded stone with a contact shadow, and its powered frame is unchanged. **Approved and committed**: `docs/m1.5j/LAYERED-PLATFORMS.md` §11. Evidence (local only): `docs/m1.5j/work/layered-platforms/review-final/` |
 
 ## Decision: the platform-front design is rejected
 
@@ -30,7 +33,7 @@
 - no full Static Lite re-bake without approval (use a targeted update, as `scripts/static-lite/splice.mjs` does);
 - new artwork goes under new versioned paths.
 
-**Not done yet:** nothing has been reverted. `6fcb950` is still on `feat/lab-v2`. Its rollback steps are in `PLATFORM-SEAM-CORRECTIONS.md` §8 (a `git revert` restores the previous scene and Static Lite exactly). Whether to revert first, or replace it directly with the layered design, is the next decision.
+**Done (M1.5J.5–M1.5J.6.1):** the layered design replaced `6fcb950`'s fronts in place, without reverting it. All five stations now have a natural resting-stone layer over the unchanged powered artwork, uncovered by the existing power fronts. The M1.5J.2 covers, rest-end overlays and their generator are deleted; `PowerPart`'s `outer` and `splice.mjs` are kept. Details: `docs/m1.5j/LAYERED-PLATFORMS.md`.
 
 ## Open audit findings (`VISUAL-QUALITY-AUDIT.md`)
 
@@ -46,15 +49,15 @@
 
 ## Suggested next steps
 
-1. **The platform front:** decide revert-then-redesign or redesign-in-place, then specify the layered rest/powered artwork per platform.
-2. **Audit fixes:** VQA-03, VQA-01 and VQA-02. They are small and independent of the platform work.
-3. **Owner decisions:** VQA-05, then VQA-04 if approved.
+1. **Audit fixes:** VQA-03, VQA-01 and VQA-02. They are small and independent of the platform work.
+2. **Owner decisions:** VQA-05, then VQA-04 if approved.
 
 ## Local, uncommitted material
 
 These folders are untracked on purpose (screenshots, captures, intermediate artwork, scratch scripts); none of it is needed to build the site:
 - `docs/m1.5j/work/platform-seams/`: the M1.5J.1–2 diagnosis, masks, candidates, captures and verification scripts. This is where the pre-splice Static Lite files (`lite-before/`) are.
 - `docs/m1.5j/work/visual-audit/`: the audit's captures, annotated sheets, motion frames and measurement scripts.
+- `docs/m1.5j/work/layered-platforms/`: the M1.5J.5–6.1 review sheets, captures, candidates, backups of the replaced assets and Lite files, and verification scripts.
 - `docs/m1.5f/work/refine/`, `docs/m1.5g/work/` and `docs/m1.5h/work/`: earlier milestones' working material.
 
 The local branch `chore/cdp-chrome-hygiene` (unpushed) holds separate CDP maintenance work. Keep it.
