@@ -81,6 +81,10 @@ SOURCES = [
     "/scene/v2/m15j6/creative-fill-rest.png",  # M1.5J.6
     "/scene/v2/m14j3/creative-books.png",
     "/scene/v2/m14j3/creative-steam.png",
+    "/scene/v2/m15j7/creative-steam.png",  # M1.5J.7 (scripts/m14j3-creative.py --whole-steam)
+    "/scene/v2/m15j7/creative-fill.png",  # M1.5J.7
+    "/scene/v2/m15j7/creative-rest-aloft.png",  # M1.5J.7
+    "/scene/v2/m15j7/creative-steam-top.png",  # M1.5J.7
     "/scene/v2/m14j3/creative-light-edge.png",
     "/scene/v2/m14j3/creative-light-spill.png",
     "/scene/v2/m14j3/creative-floor-edge.png",

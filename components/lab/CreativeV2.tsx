@@ -1,6 +1,6 @@
 import type { CSSProperties } from "react";
 import { SCENE, u, type SceneRect } from "@/lib/scene";
-import { CRE_LIFT_REDUCED_CSS, CreativeLift, M14J3, OFF_FLOOR } from "./CreativeLift";
+import { CRE_LIFT_REDUCED_CSS, CreativeLift, M14J3, M15J7, OFF_FLOOR } from "./CreativeLift";
 import { CRE_BOX, CRE_GLINT_GRID, CRE_GLINT_STEPS, CRE_GRID, CRE_SUNRISE_STEPS } from "./creative-v2";
 import { PLATFORM_POWER, POWER_FRONT } from "./platform-power";
 import { bandShapes, partFrame, polyline, PowerPart, powerCss, powerLiteCss } from "./PlatformPower";
@@ -59,6 +59,12 @@ const M14AA = "/scene/v2/m14aa";
 const M15J6 = "/scene/v2/m15j6";
 const REST = `${M15J6}/creative-rest.png`;
 const REST_FILL = `${M15J6}/creative-fill-rest.png`;
+/**
+ * M1.5J.7: REST holds the steam the station holds over the left strip's stone (x 243-262), and the left strip stays at
+ * rest while the station rises (and is at rest again before it is down): off the floor, that stretch without it, over
+ * REST, so the steam does not rise with the stone. The mug's steam that stays (CreativeFront) is all of it there.
+ */
+const REST_ALOFT = `${M15J7}/creative-rest-aloft.png`;
 /** Each strip part draws the resting stone in its box (scene px): larger than its own, so the light pool goes with it. */
 const REST_BOXES: Readonly<Partial<Record<number, SceneRect>>> = {
   0: { x: 366, y: 674, w: 147, h: 101 },
@@ -196,8 +202,8 @@ function Full({ src, name, add, swap, className = "", style }: { src: string; na
 }
 
 /** A full-frame image placed in a box (the box clips it). */
-function Frame({ src, box }: { src: string; box: SceneRect }) {
-  return <SceneImage src={src} className="absolute max-w-none select-none" style={partFrame(box)} />;
+function Frame({ src, box, className = "", style }: { src: string; box: SceneRect; className?: string; style?: CSSProperties }) {
+  return <SceneImage src={src} className={`absolute max-w-none select-none ${className}`} style={{ ...partFrame(box), ...style }} />;
 }
 
 /** Frame k (0 to `steps`, following `value`) of a grid sprite: its size, and its position when frame 0 lies at `at`. */
@@ -272,7 +278,7 @@ function Station({ lite }: { lite: boolean }) {
       {/* The recovered station itself (M1.4F's file), always. M1.4J.3: off the floor, its stone continued behind the books
           and without the steam. */}
       <Full src={`${M14F}/creative.png`} name="station" className="cre-rise" />
-      <Full src={`${M14J3}/creative-fill.png`} name="fill" className="cre-rise cre-aloft" style={{ opacity: OFF_FLOOR }} />
+      <Full src={`${M15J7}/creative-fill.png`} name="fill" className="cre-rise cre-aloft" style={{ opacity: OFF_FLOOR }} />
       {/* The strips' light on the floor (M1.4G.1's creative-light), behind the fronts, then whole. M1.4J.3: off the
           floor, its edge, on the strips themselves, rises with them; the spill stays. */}
       <div data-cre-swap="anim" className="absolute inset-0" style={{ ...SPILL_CLIP, mixBlendMode: "plus-lighter" }}>
@@ -299,6 +305,7 @@ function Station({ lite }: { lite: boolean }) {
         return (["above", "band"] as const).map((share) => (
           <PowerPart key={`off-${k}-${share}`} id={ID} index={k} side="dim" outer={outer} shape={shares[share]} soften={share === "band" ? 0 : REST_SOFTEN} className="cre-rise">
             <Frame src={REST} box={outer} />
+            {k === LEFT_STRIP ? <Frame src={REST_ALOFT} box={outer} className="cre-aloft" style={{ opacity: OFF_FLOOR }} /> : null}
           </PowerPart>
         ));
       })}
