@@ -1526,6 +1526,99 @@
    "lossless": true
   },
   {
+   "source": "/scene/v2/m15j71/creative-steam.png",
+   "crop": "/scene/v2/m14i2/m15j71-creative-steam.png",
+   "canvas": [
+    1672,
+    941
+   ],
+   "rect": {
+    "x": 241,
+    "y": 714,
+    "w": 90,
+    "h": 82
+   },
+   "visible_bbox": {
+    "x": 243,
+    "y": 716,
+    "w": 86,
+    "h": 78
+   },
+   "alpha_coverage_pct": 0.358,
+   "visible_px": 5640,
+   "decoded_mb": [
+    6.002,
+    0.028
+   ],
+   "bytes": [
+    23945,
+    14681
+   ],
+   "lossless": true
+  },
+  {
+   "source": "/scene/v2/m15j71/creative-stone.png",
+   "crop": "/scene/v2/m14i2/m15j71-creative-stone.png",
+   "canvas": [
+    1672,
+    941
+   ],
+   "rect": {
+    "x": 238,
+    "y": 698,
+    "w": 96,
+    "h": 82
+   },
+   "visible_bbox": {
+    "x": 240,
+    "y": 700,
+    "w": 92,
+    "h": 78
+   },
+   "alpha_coverage_pct": 0.446,
+   "visible_px": 7025,
+   "decoded_mb": [
+    6.002,
+    0.03
+   ],
+   "bytes": [
+    21107,
+    12547
+   ],
+   "lossless": true
+  },
+  {
+   "source": "/scene/v2/m15j71/creative-rest.png",
+   "crop": "/scene/v2/m14i2/m15j71-creative-rest.png",
+   "canvas": [
+    1672,
+    941
+   ],
+   "rect": {
+    "x": 174,
+    "y": 680,
+    "w": 330,
+    "h": 102
+   },
+   "visible_bbox": {
+    "x": 176,
+    "y": 682,
+    "w": 326,
+    "h": 98
+   },
+   "alpha_coverage_pct": 0.591,
+   "visible_px": 9305,
+   "decoded_mb": [
+    6.002,
+    0.128
+   ],
+   "bytes": [
+    33917,
+    24726
+   ],
+   "lossless": true
+  },
+  {
    "source": "/scene/v2/m14j3/creative-light-edge.png",
    "crop": "/scene/v2/m14i2/m14j3-creative-light-edge.png",
    "canvas": [

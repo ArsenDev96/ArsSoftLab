@@ -14,7 +14,8 @@
 | M1.5J.5 layered platform fronts | **Approved and committed**: `docs/m1.5j/LAYERED-PLATFORMS.md`. It replaces `6fcb950`'s fronts in place (not a wholesale revert). Evidence (local only): `docs/m1.5j/work/layered-platforms/review/` |
 | M1.5J.6 layered fronts, Creative Studio and Experience | **Approved and committed**: `docs/m1.5j/LAYERED-PLATFORMS.md` §10. Educational, Engineering and Playground unchanged from M1.5J.5. Evidence (local only): `docs/m1.5j/work/layered-platforms/review-remaining/` |
 | M1.5J.6.1 Experience resting foot | Creative Studio approved. Experience's near-black front foot is refined: it is now shaded stone with a contact shadow, and its powered frame is unchanged. **Approved and committed**: `docs/m1.5j/LAYERED-PLATFORMS.md` §11. Evidence (local only): `docs/m1.5j/work/layered-platforms/review-final/` |
-| M1.5J.7 Creative Studio steam | Committed as a **review checkpoint**, not yet visually approved: `docs/m1.5j/CREATIVE-STEAM.md`. The mug's steam no longer rises with the lifted station. Evidence (local only): `docs/m1.5j/work/layered-platforms/review-smoke/` |
+| M1.5J.7 Creative Studio steam | Committed as a **review checkpoint**, not visually approved (the owner saw the steam change on hover): `docs/m1.5j/CREATIVE-STEAM.md`. Evidence (local only): `docs/m1.5j/work/layered-platforms/review-smoke/` |
+| M1.5J.7.1 Creative Studio steam, one layer | **Approved and committed:** `docs/m1.5j/CREATIVE-STEAM.md` § M1.5J.7.1. One steam layer, the same in every state, over a steam-free stone. Evidence (local only): `docs/m1.5j/work/steam-fix/evidence/` |
 
 ## Decision: the platform-front design is rejected
 

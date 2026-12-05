@@ -470,7 +470,7 @@ export function SceneV2({ floorTone = false, lite = false }: { floorTone?: boole
       {/* M1.4E: foreground details from the approved artwork, in front of every station; they never move. */}
       <div className="pointer-events-none absolute inset-0" data-v2-foreground="">
         {/* M1.4J.3: the steam and the books stand before Creative Studio's stone, which holds some of them. */}
-        <CreativeFront className="pointer-events-none absolute inset-0 h-full w-full max-w-none select-none" />
+        <CreativeFront lite={lite} className="pointer-events-none absolute inset-0 h-full w-full max-w-none select-none" />
         {FOREGROUND.map((l) => (
           <Recovered key={l.id} src={l.src} light={l.light} name={l.id} />
         ))}

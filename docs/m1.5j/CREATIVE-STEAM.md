@@ -1,6 +1,113 @@
 # M1.5J.7 — Creative Studio's coffee steam stays with the cup
 
-**Status:** committed on `feat/lab-v2` (on top of `60549a4`) as a **review checkpoint**. Not yet visually approved.
+**Status:** M1.5J.7 (below the next section) was committed as `83d665e` and **not approved**: the owner's screenshots showed the steam still changing when the station was hovered or activated. **M1.5J.7.1** replaces its approach. It is **visually approved and committed**.
+
+## M1.5J.7.1 — one steam layer, the same in every state
+
+### Root cause (measured)
+
+Synchronized captures were taken on production builds of `83d665e` and of the fix:
+- the same 1672 × 941 pixel grid;
+- every looping animation held at the same time;
+- for transitional states, every transition held at the same time after the pointer event.
+
+Each state was captured three ways: the scene; the scene without the steam layers; and the steam layers alone, over black.
+
+- **The steam had no animation of its own.** Two rest captures 3 s apart are identical. Every change came from the station's state.
+- **The steam was two different pictures.**
+  - At rest, most of the plume is in the station's artwork (`m14f/creative.png`), which rises. M1.4E's `fg-steam` holds the rest.
+  - As soon as the station left the floor (`--cl` ≈ 0.05, a few percent into the lift), the code swapped to a second split. The foreground layer changed (5,067 px, up to 154 levels), and a `steam-top` extension faded in with `--cl`.
+- **The second split's stone still carried the steam.** M1.5J.7's fill was a smooth row profile plus the plate's own fine grain, `clip(whole − blur(whole), −5, 4)`, clamped to the plate (`min(whole, …)`). Both carry the steam's structure: its fine edges, and its dark gaps wherever the plate was darker than the estimate.
+  - That steam-shaped texture rose 10 px with the stone.
+  - The plume's crisp detail moved up while its soft body stayed, so the steam's shape changed.
+  - The ghost is plain in the "no steam" captures: `work/steam-fix/evidence/03-…`, top row.
+- **The left strip's resting layer** (`m15j6/creative-rest.png`) held a de-lit slice of the plume at x 243–262. It was swapped as the strip powered.
+- **Not the cause:** the camera. The cup and the steam are in the same camera group and scale together. With the camera held, the selected state is identical to the hovered one.
+
+### Correction
+
+A new generator, `scripts/m15j71-creative-steam.mjs` (Node and sharp), writes three layers under `public/scene/v2/m15j71/`, with lossless crops in `m14i2/`:
+
+| File | What it is | Drawn |
+|---|---|---|
+| `creative-stone.png` | The stone under the steam, without it. Per row, it is the stone beside the steam, lowered 3 levels: the left strip's light pool from the left side (fading out by x 285), the unlit stone from the right side. It is never brighter than the station. No structure of the steam is in it. Its top 16 rows below the ridge, which are uncovered when lifted, carry the stone's own grain, mirrored from right of the steam. | Over the station, always. It rises with it (`.cre-rise`). |
+| `creative-steam.png` | Everything the plate holds over that stone: the station's share and M1.4E's. | In the foreground, always. Plus-lighter, clipped to its box. No opacity, transform or state of any kind. |
+| `creative-rest.png` | M1.5J.6's resting layer, with the steam it holds divided out as the stone's is. | In place of `m15j6/creative-rest.png`. |
+
+The plate's steam has two edges that are really the stone's. Left in place, each would stay behind as a line when the stone rises:
+- **The top:** the ridge cut the plume. The steam now fades out over 6 rows below the ridge. Lifted, the plume ends there, softly. There is no extension.
+- **The foot:** the plate's steam is about twice as bright over the stone as over the floor. The step sits exactly on the stone's foot line. It is bridged across the station's dark foot line, then smoothed vertically (σ 4 rows, ±9 rows).
+
+Neither edge is put back into the stone, where it would rise. So on the floor the picture differs from the plate only there: 645 px under the ridge and 974 px across the foot, nothing elsewhere (generator report).
+
+Wiring:
+- **`CreativeLift.tsx`:**
+  - `CreativeFront` draws the one steam layer;
+  - the `fg-steam` ↔ `steam-lifted` cross-fade and `steam-lifted-top` are gone;
+  - `M15J71` added.
+- **`CreativeV2.tsx`:**
+  - the stone layer, after M1.5J.7's fill (still drawn aloft, for the stone behind the books);
+  - the resting layer without the steam;
+  - `REST_ALOFT` removed;
+  - `Frame` back to its earlier signature.
+- **`SceneV2.tsx`:** passes `lite` to `CreativeFront`.
+- **Lite** (never lifts) keeps its layers exactly: `fg-steam`, `m15j6/creative-rest`, no stone layer.
+- **`scene-crops.ts`, `scripts/m14i2-crop.py`, `docs/m1.4i2/crop-map.json`:** the three crops, added only.
+
+M1.5J.7's `creative-steam`, `creative-steam-top` and `creative-rest-aloft` are no longer drawn (their files and crop entries are left in place). Its `creative-fill` still is.
+
+### Verification
+
+Production builds: `83d665e` on :3000 and this tree on :3100, synchronized captures (`work/steam-fix/capture.mjs`, `analyze.mjs`, `fullframe.mjs`). The steam box is x 230–346, y 696–810. The steam layer alone, against rest:
+
+| State | `83d665e` | M1.5J.7.1 |
+|---|---|---|
+| Rest, 3 s later | 0 px | 0 px |
+| Hover (energy charging) | 0 px | 0 px |
+| Lift start (`--cl` 0.003) | 0 px | 0 px |
+| Mid-lift (`--cl` 0.70) | 4,983 px, max 154 | **0 px** |
+| Full lift, powered, selected (camera held) | 5,067 px, max 154 | **0 px** |
+| Leaving, mid-way (`--cl` 0.48) | 4,538 px, max 138 | **0 px** |
+| Back at rest | 0 px | 0 px |
+
+The scene, this tree against `83d665e`, with Playground's animated arcade screen excluded:
+
+| Scope | Result |
+|---|---|
+| Outside the steam box, every state | 0 px |
+| Leaving, mid-way | The stone layer's top row (82 px, row 695) |
+| Selected with the camera | The zoomed steam box itself |
+
+| Check | Result |
+|---|---|
+| `tsc`, production build | Pass |
+| Layered Lite bake captures (rest, rest-2, each station powered) vs `83d665e`'s | 0 px, all 7 |
+| Pointer: over the steam and stone, at 5 points, hover powers Creative, click selects, Escape clears | Same as `83d665e`; the new layers are `pointer-events: none` and not focusable |
+| Interaction (`platform-seams/interaction-check.mjs`), keyboard (`keyboard-check.mjs`) | Identical output to `83d665e` |
+| `static-lite:check` | Current (249 sources), after `check.mjs --write` on approval: source records only, no re-bake. The six Lite images are byte-identical (SHA-256) and their manifest entries are unchanged. |
+
+Evidence (local only): `docs/m1.5j/work/steam-fix/evidence/`:
+- `01-…`: the scene, before and after;
+- `02-…`: the steam layer alone;
+- `03-…`: the stone behind it;
+- `04-…`: rest and full lift, 5×.
+
+### Remaining imperfections
+
+- On the floor, the plume now thins out over the 6 rows under the ridge, so a thin, slightly darker band of stone shows there. The foot step is softened, so the plume's base is a little dimmer over the stone and a little brighter just below it.
+- Lifted, the stone under the plume is a smooth estimate. Under the steam it is hardly seen, but the plate's own stone grain stays in the steam layer (at most a few levels) and does not move with the stone.
+- Lifted, the plume's top ends about 10 px below the raised ridge (bare stone between). This is by design: there is no extension.
+
+### Rollback
+
+1. In `CreativeFront`, draw `fg-steam` again (and M1.5J.7's layers, if wanted).
+2. Remove the stone layer, and point the resting layer back at `M15J6`.
+3. Remove the three `m15j71` crop entries.
+4. Delete `public/scene/v2/m15j71/` and `public/scene/v2/m14i2/m15j71-*`, and run `node scripts/static-lite/check.mjs --write`.
+
+---
+
+# M1.5J.7 (superseded)
 
 ## The problem
 

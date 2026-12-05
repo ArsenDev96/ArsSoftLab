@@ -32,8 +32,15 @@ export const M14J3 = "/scene/v2/m14j3";
  * M1.5J.7 (scripts/m14j3-creative.py --whole-steam): M1.4J.3's raised fill and steam, re-split so that all of the steam on
  * the stone is in the steam, which stays: M1.4J.3's fill kept part of it (the top of the plume and its foot), and that
  * part rose with the station. On the floor neither is drawn, so the resting picture is as before.
+ * M1.5J.7.1: only its fill is still drawn (for the stone behind the books); over the steam, M15J71's stone covers it.
  */
 export const M15J7 = "/scene/v2/m15j7";
+/**
+ * M1.5J.7.1 (scripts/m15j71-creative-steam.mjs): one split of the plate into the stone under the steam (it rises, and
+ * holds none of the steam) and the steam (it stays), drawn in every state, so nothing of the steam changes with the
+ * station. Lite (which never lifts) keeps the plate's own split.
+ */
+export const M15J71 = "/scene/v2/m15j71";
 
 export const CRE_LIFT: LiftSpec = {
   rise: 10,
@@ -127,26 +134,29 @@ export function CreativeOcclusion() {
 /**
  * In the foreground (SceneV2), which never moves.
  *
- * The mug's steam: M1.4E's layer is what the plate has over this station, which
- * keeps a little of the steam itself; off the floor the stone rises without it
- * (CreativeV2's fill) and the steam that stays is the whole of it (M1.5J.7: all of
- * it; none rises with the stone).
- * That one is clipped to where it is: full-frame, it would cost the page one
- * more composited layer. (M1.4E's is not: a clip resamples it.)
+ * The mug's steam (M1.5J.7.1): one layer, the same in every state. It is the
+ * plate's steam over the stone CreativeV2 draws under it (m15j71/creative-stone,
+ * which rises and holds none of it) and M1.4E's off the stone. Nothing about it
+ * follows the station: no opacity, no transform, no layer that comes or goes.
+ * It is clipped to where it is: full-frame, it would cost the page one more
+ * composited layer.
+ *
+ * Lite never lifts: there the plate's own split (the station holds part of the
+ * steam, M1.4E's layer the rest), as before.
  *
  * The books' pixels in the station stay with the books.
  */
 const STEAM: SceneRect = { x: 236, y: 704, w: 106, h: 102 };
 const STEAM_CLIP = `inset(${u(STEAM.y)} ${u(SCENE.width - STEAM.x - STEAM.w)} ${u(SCENE.height - STEAM.y - STEAM.h)} ${u(STEAM.x)})`;
-export function CreativeFront({ className }: { className: string }) {
-  const steam = (opacity: string): CSSProperties => ({ mixBlendMode: "plus-lighter", opacity });
+export function CreativeFront({ className, lite = false }: { className: string; lite?: boolean }) {
+  const add: CSSProperties = { mixBlendMode: "plus-lighter" };
   return (
     <CreativeLift>
-      <SceneImage src={`${M14E}/fg-steam.png`} data-v2-recovered="steam" className={className} style={steam(`calc(1 - ${OFF_FLOOR})`)} />
-      <SceneImage src={`${M15J7}/creative-steam.png`} data-v2-recovered="steam-lifted" className={`cre-aloft ${className}`} style={{ ...steam(OFF_FLOOR), clipPath: STEAM_CLIP }} />
-      {/* M1.5J.7: on the floor the plume runs up into the stone's ridge; as the stone rises, its top rows come out from
-          under it, and the plume's top continues over them, as far as the station has risen. */}
-      <SceneImage src={`${M15J7}/creative-steam-top.png`} data-v2-recovered="steam-lifted-top" className={`cre-aloft ${className}`} style={{ ...steam(`calc(${OFF_FLOOR} * var(--cl))`), clipPath: STEAM_CLIP }} />
+      {lite ? (
+        <SceneImage src={`${M14E}/fg-steam.png`} data-v2-recovered="steam" className={className} style={add} />
+      ) : (
+        <SceneImage src={`${M15J71}/creative-steam.png`} data-v2-recovered="steam" className={className} style={{ ...add, clipPath: STEAM_CLIP }} />
+      )}
       <SceneImage src={`${M14J3}/creative-books.png`} data-cre="books" className={`cre-aloft ${className}`} style={{ opacity: OFF_FLOOR }} />
     </CreativeLift>
   );

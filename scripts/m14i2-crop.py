@@ -85,6 +85,9 @@ SOURCES = [
     "/scene/v2/m15j7/creative-fill.png",  # M1.5J.7
     "/scene/v2/m15j7/creative-rest-aloft.png",  # M1.5J.7
     "/scene/v2/m15j7/creative-steam-top.png",  # M1.5J.7
+    "/scene/v2/m15j71/creative-steam.png",  # M1.5J.7.1 (scripts/m15j71-creative-steam.mjs writes it and its crop)
+    "/scene/v2/m15j71/creative-stone.png",  # M1.5J.7.1
+    "/scene/v2/m15j71/creative-rest.png",  # M1.5J.7.1
     "/scene/v2/m14j3/creative-light-edge.png",
     "/scene/v2/m14j3/creative-light-spill.png",
     "/scene/v2/m14j3/creative-floor-edge.png",
