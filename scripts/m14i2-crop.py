@@ -88,6 +88,12 @@ SOURCES = [
     "/scene/v2/m15j71/creative-steam.png",  # M1.5J.7.1 (scripts/m15j71-creative-steam.mjs writes it and its crop)
     "/scene/v2/m15j71/creative-stone.png",  # M1.5J.7.1
     "/scene/v2/m15j71/creative-rest.png",  # M1.5J.7.1
+    "/scene/v2/m15j74/creative-stone.png",  # M1.5J.7.4 (scripts/m15j74-creative-steam.mjs writes it and its crop; its steam was rejected)
+    "/scene/v2/m15j74/creative-rest.png",  # M1.5J.7.4
+    "/scene/v2/m15j75/creative-steam.png",  # M1.5J.7.5 (scripts/m15j75-creative-steam.mjs writes it and its crop)
+    "/scene/v2/m15j76/fg-table.png",  # M1.5J.7.6 (scripts/m15j76-mug-rim.mjs writes it and its crop)
+    "/scene/v2/m15j78/fg-table.png",  # M1.5J.7.8 (scripts/m15j78-mug-left.mjs writes it and its crop)
+    "/scene/v2/m15j77/creative-floor-rest.png",  # M1.5J.7.7 (scripts/m15j77-floor-reflection.mjs writes it and its crop)
     "/scene/v2/m14j3/creative-light-edge.png",
     "/scene/v2/m14j3/creative-light-spill.png",
     "/scene/v2/m14j3/creative-floor-edge.png",

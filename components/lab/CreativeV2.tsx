@@ -1,6 +1,6 @@
 import type { CSSProperties } from "react";
 import { SCENE, u, type SceneRect } from "@/lib/scene";
-import { CRE_LIFT_REDUCED_CSS, CreativeLift, M14J3, M15J7, M15J71, OFF_FLOOR } from "./CreativeLift";
+import { CRE_LIFT_REDUCED_CSS, CreativeLift, M14J3, M15J7, M15J74, OFF_FLOOR } from "./CreativeLift";
 import { CRE_BOX, CRE_GLINT_GRID, CRE_GLINT_STEPS, CRE_GRID, CRE_SUNRISE_STEPS } from "./creative-v2";
 import { PLATFORM_POWER, POWER_FRONT } from "./platform-power";
 import { bandShapes, partFrame, polyline, PowerPart, powerCss, powerLiteCss } from "./PlatformPower";
@@ -64,9 +64,12 @@ const REST_FILL = `${M15J6}/creative-fill-rest.png`;
  * (x 243-262). This is REST with that steam divided out as the stone's (STONE), in every state: the mug's steam is all
  * in CreativeFront's one layer. Lite keeps REST (it draws the plate's own split).
  */
-const REST_STEAMLESS = `${M15J71}/creative-rest.png`;
-/** M1.5J.7.1: the station's stone under the mug's steam, without it. Over the station (and M1.5J.7's fill) always. */
-const STONE = `${M15J71}/creative-stone.png`;
+const REST_STEAMLESS = `${M15J74}/creative-rest.png`; // M1.5J.7.4: over M15J74's stone
+/**
+ * M1.5J.7.1: the station's stone under the mug's steam, without it. Over the station (and M1.5J.7's fill) always.
+ * M1.5J.7.4: with the stone's grain throughout (the steam over it no longer carries the plate's).
+ */
+const STONE = `${M15J74}/creative-stone.png`;
 /** Each strip part draws the resting stone in its box (scene px): larger than its own, so the light pool goes with it. */
 const REST_BOXES: Readonly<Partial<Record<number, SceneRect>>> = {
   0: { x: 366, y: 674, w: 147, h: 101 },
@@ -422,19 +425,27 @@ function FloorParts({ src, name, standby, full, rise, soften = 0 }: { src: strin
  * station (SceneV2): the ring, spill and strip reflections follow its strips;
  * what mirrors the lit objects on the platform follows the painting.
  */
+/**
+ * M1.5J.7.7 (scripts/m15j77-floor-reflection.mjs): the floor's reflection of the strip's left end ran out in a
+ * vertical edge at x 229, immediately left of the mug's rim, where the plate's own steam had covered the floor (none of
+ * the floor's light was recovered under it). M1.5J.7.5's plume no longer covers that end, so outside lite the
+ * reflection is continued and fades out by x 254. Lite keeps M1.4J.3's layer (the plate's steam still covers it there).
+ */
+const FLOOR_REFLECTION_TAPERED = "/scene/v2/m15j77/creative-floor-rest.png";
+
 /** Its floor light in this cycle's wrapper (station-cycle.ts). */
-export const CreativeFloor = () => (
+export const CreativeFloor = ({ lite = false }: { lite?: boolean } = {}) => (
   <div data-zone={ID} className="cre-cycle contents">
     <CreativeLift>
-      <Floor />
+      <Floor lite={lite} />
     </CreativeLift>
   </div>
 );
 
-function Floor() {
+function Floor({ lite }: { lite: boolean }) {
   return (
     <div aria-hidden="true" data-zone={ID} data-v2-floor="creative-floor" className="cre-seq pointer-events-none absolute inset-0">
-      <FloorParts src={`${M14J3}/creative-floor-rest.png`} name="floor" standby={FLOOR_STANDBY} />
+      <FloorParts src={lite ? `${M14J3}/creative-floor-rest.png` : FLOOR_REFLECTION_TAPERED} name="floor" standby={FLOOR_STANDBY} />
       {/* M1.4J.3: the strip's end round the right corner, and what is left of the strips along the stone's outline. */}
       <FloorParts src={`${M14J3}/creative-floor-edge.png`} name="floor-edge" standby={FLOOR_STANDBY} rise soften={END_SOFTEN} />
       <div className="cre-floor-top absolute inset-0" style={{ ...clipTo({ x: 26, y: 800, w: 550, h: 104 }), mixBlendMode: "plus-lighter" }}>

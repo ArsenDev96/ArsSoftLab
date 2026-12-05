@@ -9,13 +9,19 @@
 |---|---|
 | `6fcb950` "fix: blend resting platform seams into stone" (M1.5J.2) | Committed and pushed. **Visually rejected by the owner** (below), and **superseded** by the layered fronts (next rows) |
 | M1.5J.3 visual quality audit | Done: `docs/m1.5j/VISUAL-QUALITY-AUDIT.md`. Evidence (local only; the repository keeps screenshots out of git, `.gitignore`): `docs/m1.5j/work/visual-audit/evidence/` |
-| Static Lite | Current (`npm run static-lite:check`). It contains the layered resting fronts, by targeted splices (no re-bake) |
+| Static Lite | Current (`npm run static-lite:check`). It contains the layered resting fronts, by targeted splices (no re-bake). Its source record was refreshed for M1.5J.7.5–7.8 (Lite draws none of their layers; its six images are unchanged) |
 | Deployment | None since before M1.5J |
 | M1.5J.5 layered platform fronts | **Approved and committed**: `docs/m1.5j/LAYERED-PLATFORMS.md`. It replaces `6fcb950`'s fronts in place (not a wholesale revert). Evidence (local only): `docs/m1.5j/work/layered-platforms/review/` |
 | M1.5J.6 layered fronts, Creative Studio and Experience | **Approved and committed**: `docs/m1.5j/LAYERED-PLATFORMS.md` §10. Educational, Engineering and Playground unchanged from M1.5J.5. Evidence (local only): `docs/m1.5j/work/layered-platforms/review-remaining/` |
 | M1.5J.6.1 Experience resting foot | Creative Studio approved. Experience's near-black front foot is refined: it is now shaded stone with a contact shadow, and its powered frame is unchanged. **Approved and committed**: `docs/m1.5j/LAYERED-PLATFORMS.md` §11. Evidence (local only): `docs/m1.5j/work/layered-platforms/review-final/` |
 | M1.5J.7 Creative Studio steam | Committed as a **review checkpoint**, not visually approved (the owner saw the steam change on hover): `docs/m1.5j/CREATIVE-STEAM.md`. Evidence (local only): `docs/m1.5j/work/layered-platforms/review-smoke/` |
 | M1.5J.7.1 Creative Studio steam, one layer | **Approved and committed:** `docs/m1.5j/CREATIVE-STEAM.md` § M1.5J.7.1. One steam layer, the same in every state, over a steam-free stone. Evidence (local only): `docs/m1.5j/work/steam-fix/evidence/` |
+| M1.5J.7.2, M1.5J.7.3 steam corrections | **Visually rejected**, not committed. Their artwork was moved out of `public/` to `docs/m1.5j/work/rejected-public/` (local only). Backups (local only): `docs/m1.5j/work/steam-backup-7.2-7.3/`, `docs/m1.5j/work/steam-backup-7.3-rejected/` |
+| M1.5J.7.4 steam as a clean matte | Steam **visually rejected** (a cut above the cup), not committed. Its steam-free stone and resting layer (`m15j74/creative-stone`, `creative-rest`) are committed with M1.5J.7.5, which draws over them. Its steam image was moved to `docs/m1.5j/work/rejected-public/`. Backup (local only): `docs/m1.5j/work/steam-backup-7.4-rejected/`. Evidence: `docs/m1.5j/work/steam-replace/` |
+| M1.5J.7.5 procedural steam | **Approved and committed** with M1.5J.7.6–7.8 (`fix: finalize Creative Studio steam and mug artwork`). Owner saw a cut at the mug rim (fixed in M1.5J.7.6). Backup (local only): `docs/m1.5j/work/steam-backup-7.5/`. Evidence: `docs/m1.5j/work/steam-synth/` |
+| M1.5J.7.6 mug layer follows the rim | **Approved and committed** with M1.5J.7.5: `docs/m1.5j/CREATIVE-STEAM.md` § M1.5J.7.6. Evidence (local only): `docs/m1.5j/work/steam-rim/` |
+| M1.5J.7.7 floor reflection left of the mug tapers out | **Approved and committed** with M1.5J.7.5: the edge left of the rim was a baked end in Creative Studio's floor light, not the steam. `docs/m1.5j/CREATIVE-STEAM.md` § M1.5J.7.7. Evidence (local only): `docs/m1.5j/work/steam-left/` |
+| M1.5J.7.8 fragment left of the mug's rim cleared | **Approved and committed** with M1.5J.7.5: a block of baked fill in the mug layer, between the rim's tip and the handle, given a flat top by 7.6. `docs/m1.5j/CREATIVE-STEAM.md` § M1.5J.7.8. Evidence (local only): `docs/m1.5j/work/mug-left/` |
 
 ## Decision: the platform-front design is rejected
 

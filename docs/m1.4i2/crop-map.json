@@ -1619,6 +1619,192 @@
    "lossless": true
   },
   {
+   "source": "/scene/v2/m15j74/creative-stone.png",
+   "crop": "/scene/v2/m14i2/m15j74-creative-stone.png",
+   "canvas": [
+    1672,
+    941
+   ],
+   "rect": {
+    "x": 238,
+    "y": 698,
+    "w": 96,
+    "h": 82
+   },
+   "visible_bbox": {
+    "x": 240,
+    "y": 700,
+    "w": 92,
+    "h": 78
+   },
+   "alpha_coverage_pct": 0.446,
+   "visible_px": 7025,
+   "decoded_mb": [
+    6.002,
+    0.03
+   ],
+   "bytes": [
+    26131,
+    16849
+   ],
+   "lossless": true
+  },
+  {
+   "source": "/scene/v2/m15j74/creative-rest.png",
+   "crop": "/scene/v2/m14i2/m15j74-creative-rest.png",
+   "canvas": [
+    1672,
+    941
+   ],
+   "rect": {
+    "x": 174,
+    "y": 680,
+    "w": 330,
+    "h": 102
+   },
+   "visible_bbox": {
+    "x": 176,
+    "y": 682,
+    "w": 326,
+    "h": 98
+   },
+   "alpha_coverage_pct": 0.591,
+   "visible_px": 9305,
+   "decoded_mb": [
+    6.002,
+    0.128
+   ],
+   "bytes": [
+    34618,
+    25264
+   ],
+   "lossless": true
+  },
+  {
+   "source": "/scene/v2/m15j75/creative-steam.png",
+   "crop": "/scene/v2/m14i2/m15j75-creative-steam.png",
+   "canvas": [
+    1672,
+    941
+   ],
+   "rect": {
+    "x": 237,
+    "y": 711,
+    "w": 103,
+    "h": 94
+   },
+   "visible_bbox": {
+    "x": 237,
+    "y": 711,
+    "w": 103,
+    "h": 94
+   },
+   "alpha_coverage_pct": 0.554,
+   "visible_px": 8713,
+   "decoded_mb": [
+    6.002,
+    0.037
+   ],
+   "bytes": [
+    20907,
+    9852
+   ],
+   "lossless": true
+  },
+  {
+   "source": "/scene/v2/m15j76/fg-table.png",
+   "crop": "/scene/v2/m14i2/m15j76-fg-table.png",
+   "canvas": [
+    1672,
+    941
+   ],
+   "rect": {
+    "x": 0,
+    "y": 731,
+    "w": 450,
+    "h": 210
+   },
+   "visible_bbox": {
+    "x": 0,
+    "y": 733,
+    "w": 448,
+    "h": 208
+   },
+   "alpha_coverage_pct": 4.133,
+   "visible_px": 65033,
+   "decoded_mb": [
+    6.002,
+    0.36
+   ],
+   "bytes": [
+    135960,
+    119556
+   ],
+   "lossless": true
+  },
+  {
+   "source": "/scene/v2/m15j77/creative-floor-rest.png",
+   "crop": "/scene/v2/m14i2/m15j77-creative-floor-rest.png",
+   "canvas": [
+    1672,
+    941
+   ],
+   "rect": {
+    "x": 49,
+    "y": 669,
+    "w": 507,
+    "h": 147
+   },
+   "visible_bbox": {
+    "x": 51,
+    "y": 671,
+    "w": 503,
+    "h": 143
+   },
+   "alpha_coverage_pct": 0.466,
+   "visible_px": 7329,
+   "decoded_mb": [
+    6.002,
+    0.284
+   ],
+   "bytes": [
+    24279,
+    17038
+   ],
+   "lossless": true
+  },
+  {
+   "source": "/scene/v2/m15j78/fg-table.png",
+   "crop": "/scene/v2/m14i2/m15j78-fg-table.png",
+   "canvas": [
+    1672,
+    941
+   ],
+   "rect": {
+    "x": 0,
+    "y": 731,
+    "w": 450,
+    "h": 210
+   },
+   "visible_bbox": {
+    "x": 0,
+    "y": 733,
+    "w": 448,
+    "h": 208
+   },
+   "alpha_coverage_pct": 4.125,
+   "visible_px": 64899,
+   "decoded_mb": [
+    6.002,
+    0.36
+   ],
+   "bytes": [
+    135965,
+    119556
+   ],
+   "lossless": true
+  },
+  {
    "source": "/scene/v2/m14j3/creative-light-edge.png",
    "crop": "/scene/v2/m14i2/m14j3-creative-light-edge.png",
    "canvas": [

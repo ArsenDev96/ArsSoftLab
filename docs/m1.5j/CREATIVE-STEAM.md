@@ -1,6 +1,170 @@
 # M1.5J.7 — Creative Studio's coffee steam stays with the cup
 
-**Status:** M1.5J.7 (below the next section) was committed as `83d665e` and **not approved**: the owner's screenshots showed the steam still changing when the station was hovered or activated. **M1.5J.7.1** replaces its approach. It is **visually approved and committed**.
+**Status:** M1.5J.7 (below the next section) was committed as `83d665e` and **not approved**: the owner's screenshots showed the steam still changing when the station was hovered or activated. **M1.5J.7.1** replaces its approach. It is **visually approved and committed**. **M1.5J.7.5 to M1.5J.7.8** (the procedural plume, the mug layer following the rim, the floor reflection's taper and the fragment left of the rim) are **approved and committed together** (`fix: finalize Creative Studio steam and mug artwork`). M1.5J.7.2 to M1.5J.7.4's steam was rejected and is not in the repository; 7.4's stone and resting layer are, because 7.5 is drawn over them.
+
+## M1.5J.7.8 — the fragment left of the mug's rim is cleared (committed)
+
+**Status:** committed with M1.5J.7.5–7.7, on top of M1.5J.7.7. The steam, the floor-reflection correction, the platform and the animations are unchanged.
+
+**What the defect was:** a small block left of the mug's outline, at x 227–236, y 800–814, between the rim's left tip and the handle's top arc. It was in the mug layer (`m15j76/fg-table.png`, made from M1.4E's `m14e/fg-table.png`).
+- **It isn't the mug:** the wall's lit edge is at x 237–238, just inside the rim's tip, as x 317–320 is on the right side, where the layer ends at x 322.
+- **It is baked fill:** flat brown, luma 38–55, over a floor of 23–30, with rows 806–811 near copies of each other.
+- **How 7.6 made it worse:** clearing the plate's strip above it down to the rim tip's level left the block with a flat top at y 800, a small horizontal fragment beside the rim.
+- **Not the steam:** hiding the steam doesn't change it.
+
+**Correction:** `scripts/m15j78-mug-left.mjs` writes `public/scene/v2/m15j78/fg-table.png` and its crop at the same rect.
+- **What changes:** M1.5J.7.6's layer, with only that block's alpha cleared. It keeps a one-pixel soft edge at x 236 (against the wall) and y 814 (against the handle).
+- **Size of the change:** 135 pixels' alpha changed, in x 227–236, y 800–814. No colour changed.
+- **Wiring:** `SceneV2`'s `MUG_RIM_TABLE` points to it. Lite keeps `m14e/fg-table`. Static Lite is not rebaked.
+- **Isolated layer, before and after:** `docs/m1.5j/work/mug-left/gen/layer-isolated-*.png`.
+
+**Verification** (`docs/m1.5j/work/mug-left/`; annotated comparison: `mug-left-rim-before-after.png`):
+- **Only the block changed:** in all eleven captured states, the scene differs from M1.5J.7.7 only within x 227–236, y 800–814. The exceptions are animations at x > 1000, and the zoomed camera state.
+- **The steam is unchanged:** the steam layer alone is identical in every state.
+- **Served layers:** the page serves `m14i2/m15j78-fg-table.png`, HTTP 200.
+- **Checks:** `tsc` and `next build` pass.
+
+**Rollback:** set `MUG_RIM_TABLE` back to `/scene/v2/m15j76/fg-table.png`.
+
+## M1.5J.7.7 — the floor reflection left of the mug tapers out (committed)
+
+**Status:** committed with M1.5J.7.5–7.8, on top of M1.5J.7.6. The steam, the mug layer, the stone, the platform and the animations are unchanged.
+
+**How the source was found:** each drawn element was hidden in turn, at rest and at full lift, and the change in the region left of the rim was measured (`docs/m1.5j/work/steam-left/probe.mjs`, results `probe/*-layers.json`).
+- **Hiding the steam leaves the edge:** the steam is not the source.
+- **Hiding Creative Studio's floor light removes it:** that layer is `m14j3/creative-floor-rest.png`, drawn by the power-front part and, at 20 %, by its standby copy.
+
+**Root cause:** a baked edge in that floor light.
+- **What the image holds:** the glossy floor's reflection of the strip's left end, a set of vertical streaks at x 185–229, y 781–809.
+- **Where it ends:** its brightest streak is its last one (x 222–226). After it, the light falls from 37 to 0 within x 226–231.
+- **Why it ends there:** the plate's own steam lay over the floor from there on, so none of the floor's light was recovered under it (M1.4H.3's share, split again in M1.4J.3).
+- **Why it now shows:** the plate's wider steam hid that end. M1.5J.7.5's plume starts narrower (x ≈ 262 at the rim), so the reflection ended in a vertical edge immediately left of the rim.
+- **Strength:** 68 → 27 luma in 5 px in every powered state (full lift, powered, selected), and 30 → 21 at rest through the standby copy.
+
+**Correction:** `scripts/m15j77-floor-reflection.mjs` writes `public/scene/v2/m15j77/creative-floor-rest.png` and its crop at the same rect (17 KB).
+- **What changes:** each row continues the reflection with the mean of its last columns (x 218–226, premultiplied), faded out by a cosine from x 227 to x 254. A pixel keeps its own light where that is brighter.
+- **Size of the change:** 646 pixels in x 227–252, y 782–809. Every other byte is the source's.
+- **Wiring:** `CreativeFloor` takes `lite`. Outside lite it draws this layer; lite keeps `m14j3/creative-floor-rest` (there the plate's steam still covers the end). Static Lite is not rebaked.
+
+**Verification** (`docs/m1.5j/work/steam-left/`; comparison: `floor-reflection-before-after.png`):
+- **The edge is gone:** across x 220–250, rows 783–795, powered luma now runs 62 → 57 → 54 → 51 → 46 → 42 → 37 → 34 → 32, where before it dropped from 62 to 36 within 3 px. At rest it runs 30 → 27 → 26 → 25 (before, 30 → 23).
+- **Only that area changed:** in all eleven captured states, the scene differs from M1.5J.7.6 only within x 227–250, y 782–804. The exceptions are animations elsewhere, and the zoomed camera state, where the same area appears magnified and the central emblem's glow was caught at a different moment.
+- **Served layers:** the page serves `m14i2/m15j77-creative-floor-rest.png`, HTTP 200.
+- **Checks:** `tsc` and `next build` pass.
+
+**Rollback:** in `CreativeV2.tsx`'s `Floor`, draw `${M14J3}/creative-floor-rest.png` in every mode.
+
+**Not changed:** at full lift, the platform's orange light strip ends at x ≈ 230, about 30 px above the rim, with dark stone between it and the plume. The plate's steam used to cover part of that gap too. It was not touched, because it is not the edge at rim height.
+
+## M1.5J.7.6 — the mug layer's top follows the rim (committed)
+
+**Status:** committed with M1.5J.7.5–7.8, on top of M1.5J.7.5 (whose plume is unchanged). M1.5J.7.8 draws a layer made from this one; this one stays for rollback and as that script's input. M1.5J.7.5's patch, generator and images are backed up in `docs/m1.5j/work/steam-backup-7.5/`.
+
+**Root cause: the mug layer covered the plume, not the plume itself.**
+- **The mug layer's top is straight:** `m14e/fg-table.png`, the mug and books cut from the plate in M1.4E and drawn over the steam, goes from transparent to fully opaque in one row, along a nearly straight line at y 791–793.
+- **The rim is lower and curved:** its highlight is an ellipse, at y 795 in the middle and 801–802 at the ends. A strip of the plate 2–9 px tall, its own floor and faint baked steam, therefore lay over the plume's base and ended it in a horizontal line.
+- **The plume was fine:** its opacity is smooth through those rows (0.52 at y 782, 0.42 at y 792).
+
+**Correction:** `scripts/m15j76-mug-rim.mjs` writes `public/scene/v2/m15j76/fg-table.png` and its crop, 120 KB at the same rect.
+- **The same image, with only alpha changed:** in that strip only, above an ellipse fitted to the rim's highlight (69 columns, rms 0.56 px), the layer is clear, with a 1.4 px antialiased edge set 1.2 px above the highlight.
+- **The left end:** at x 228–237 the strip runs on past the rim's tip, over the mug's outer wall, so there the edge stays at the tip's level.
+- **Size of the change:** 331 pixels' alpha changed, in x 229–319, y 791–801. No colour changed.
+- **Wiring:** `SceneV2`'s foreground uses this layer outside Lite. Lite keeps `m14e/fg-table`, because its steam is the plate's own, which the strip matches.
+
+**Verification** (`docs/m1.5j/work/steam-rim/`; comparison: `mug-rim-before-after.png`):
+- **Only the strip changed:** in all ten captured states, the rendered scene differs from M1.5J.7.5 only within x 229–319, y 791–801, apart from another station's animation at x > 1000.
+- **The steam is still fixed:** the steam layer alone is identical across states. Selected differs by at most 4 levels.
+- **Requests:** 102, all HTTP 200, including `m14i2/m15j76-fg-table.png`.
+- **Checks:** `tsc` and `next build` pass.
+
+**Rollback:** in `SceneV2.tsx`, drop `cinematic: MUG_RIM_TABLE` from the table entry.
+
+## M1.5J.7.5 — a procedural plume (committed)
+
+**Status:** committed with M1.5J.7.6–7.8. M1.5J.7.4 (below) was **visually rejected**: a horizontal cut was still visible above the cup. Its steam is not in the repository (its uncommitted patch and generator are kept locally in `docs/m1.5j/work/steam-backup-7.4-rejected/`); its stone and resting layer, `public/scene/v2/m15j74/creative-stone.png` and `creative-rest.png`, are committed, because this plume is drawn over them.
+
+### Why M1.5J.7.4 still showed a cut
+
+The stone's foot crosses the plume about 20 px above the cup's rim (y 779 at rest, y 772 at full lift). M1.5J.7.4's steam came from the plate's pixels, so the plume was thinner exactly there: the steam's mass per row fell from about 30 to 20 over y 764–776. As a result, the foot behind it read as a cut through the steam.
+
+### What changed
+
+- **The steam is generated, not extracted:** `scripts/m15j75-creative-steam.mjs` draws it from a few rising wisps, a soft haze, some soft billows, a curl at the top and vertically stretched noise. None of the plate's pixels are used.
+  - **One smooth envelope:** every term varies smoothly with height, so no row of the plume differs from the one next to it.
+  - **Densest over the foot:** the plume is densest just above the rim, where it crosses the foot, and it fades upward as one piece.
+  - **The plate's silhouette:** the centre is at about x 280 at the rim and the plume leans right, reaching ±37 px at y 740, with the curl at the top on the right.
+  - **The plate's colour:** from (196,146,120) where the steam is thin to (236,194,168) where it is dense. Opacity is at most 0.74.
+- **Files:** one image, `public/scene/v2/m15j75/creative-steam.png`, served as its 9.9 KB lossless crop, `m14i2/m15j75-creative-steam.png` (103×94 at 237,711).
+- **Drawing:** in `CreativeFront`, with normal blending and the same clip as before. M1.5J.7.4's steam-free stone and resting layer are unchanged.
+- **Unchanged:** the mug (`m14e/fg-table`, drawn over the plume's base), the station, its lighting and Static Lite.
+
+### Verification
+
+Captures are in `docs/m1.5j/work/steam-synth/after/` (`npm run build`, served on :3100). The comparison is `docs/m1.5j/work/steam-synth/steam-before-after.png`: 0d736ce, M1.5J.7.4 and M1.5J.7.5, at rest and at full lift, at 1× and 4×.
+
+| Check | Result |
+|---|---|
+| Steam layer alone, in rest, rest later, hover, lift start, lift mid, full lift, powered, selected, return mid and returned | Identical (0 difference). The selected-camera view differs only because the whole view zooms. |
+| Outside the steam box, compared with M1.5J.7.4 | Identical, apart from other stations' animations caught at different moments (x 1060–1377, y 319–548; the connection line's light pulse at return mid) and the camera view |
+| Largest row-to-row brightness jump in the plume's core (x 262–298, y 745–791) | 0d736ce: 8.8 at rest and 12.8 at full lift. M1.5J.7.4: 9.4 and 7.6. **M1.5J.7.5: 4.4 and 4.5**, and these are the stone's foot seen through the steam. |
+| Image requests (rest, hover, selected) | 102, all HTTP 200, no broken images |
+| `tsc --noEmit`, `next build` | Pass |
+
+### Remaining imperfections
+
+- At 4×, the stone's foot shows faintly through the plume's thin edges, where it continues on either side of the plume. Through the core it doesn't show. At 1× no horizontal division is visible.
+- The plume is smoother and slightly more uniform than the plate's painted swirls, and a little lighter.
+
+### Rollback
+
+- **To 0d736ce:** run `git checkout 0d736ce -- components/lab docs/m1.4i2/crop-map.json scripts/m14i2-crop.py`.
+
+## M1.5J.7.4 — the steam as a clean matte (steam rejected; stone and resting layer kept)
+
+**Status:** the steam was visually rejected (see M1.5J.7.5) and is not committed. The stone and resting layer are committed with M1.5J.7.5, which draws over them; `scripts/m15j74-creative-steam.mjs --install` writes only those two. M1.5J.7.2 and M1.5J.7.3 (uncommitted, both visually rejected) are kept outside the repository's history, in `docs/m1.5j/work/steam-backup-7.2-7.3/` and `docs/m1.5j/work/steam-backup-7.3-rejected/`.
+
+### Why the plume looked sliced
+
+Every earlier layer was "the plate minus what lies behind it": added light (M1.5J.7.1), or a translucent copy of the plate (M1.5J.7.3). Whatever lay behind the steam in the plate came with it:
+- **The stone's foot:** a dark line over a bright band of floor, which showed as a horizontal cut. When the station lifted, it stayed behind.
+- **The plate's floor:** it is warmer and brighter than the scene's (about 45 against 24). It showed as a lighter slab in the plume's lower half, with straight edges against the scene's floor.
+
+### Correction
+
+`scripts/m15j74-creative-steam.mjs` writes three layers to `public/scene/v2/m15j74/`. M1.5J.7.1's layers stay in `m15j71/` for rollback.
+
+- **creative-steam:** a matte, made from the plate alone. It is one steam colour (smoothly varying, as the plate's is) and its coverage, drawn with normal blending, in the foreground, the same in every state.
+  - **Coverage:** what the plume adds over the plate's own background. That background is estimated in one model across the whole plume: each row comes from the plate beside the plume, along the stone's slope above the foot and along the floor below it.
+  - **The foot:** its pattern (the dark line and the bright floor band) is in that estimate at one fitted strength (0.6) and row offset (+1 row). These are the values that leave the coverage smoothest across the foot. Under the plume the plate shows much less of the foot than beside it.
+  - **Softening:** the coverage is softened slightly (σ 0.8 px).
+  - **The mug:** behind the mug it continues straight down; beside it, below the rim, it fades out. What the plate holds there is the floor's reflection of the mug.
+- **creative-stone:** M1.5J.7.1's stone under the steam, with the stone's grain throughout, not only under the ridge. It rises with the station.
+- **creative-rest:** M1.5J.6's resting layer, with the steam over the left strip's stone divided out as the stone's.
+
+Lite is unchanged: it never lifts, and it keeps the plate's own split.
+
+### Verification
+
+| Check | Result |
+|---|---|
+| Steam layer alone, 10 states with a fixed camera (rest, rest later, hover, lift start, lift mid, full lift, powered, selected, return mid, returned) | Identical to rest, apart from 3 levels in "selected" |
+| Largest row-to-row brightness step across the foot, plume core (x 262–295) | Rest: 4.3 (`0d736ce`: 8.7). Full lift: 5.5 (`0d736ce`: 13.0) |
+| Outside the steam box, all states | Unchanged from `0d736ce`, apart from the run-to-run animation difference in x 1060–1377, y 319–548 (also seen between two captures of the same build) |
+| Image requests, rest, hover and selected | 102, all HTTP 200 |
+| TypeScript, production build | Pass |
+| `static-lite:check` | "may be stale": the changed sources and new images. Lite's images are unchanged; not re-baked |
+
+Evidence (local only): `docs/m1.5j/work/steam-replace/`. The comparison sheet is `steam-previous-vs-replacement.png`.
+
+### Remaining imperfections
+
+- At rest the plume is a little softer than the plate's, and its colour varies less. Over the stone it is within about 9 levels of the plate on average.
+- Below the stone's foot the plume lies over the scene's own floor, which is darker than the plate's. So the plume's base is darker than in the plate, as steam over that floor would be.
+- At full lift, the raised stone's foot is seen through the thinner parts of the plume. It is the real edge, behind the steam.
+
+### Rollback
+
+To M1.5J.7.1: point `CreativeFront` and `CreativeV2` back at `M15J71`, and restore plus-lighter on the steam.
 
 ## M1.5J.7.1 — one steam layer, the same in every state
 

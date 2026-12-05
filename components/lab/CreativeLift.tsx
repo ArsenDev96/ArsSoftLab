@@ -41,6 +41,19 @@ export const M15J7 = "/scene/v2/m15j7";
  * station. Lite (which never lifts) keeps the plate's own split.
  */
 export const M15J71 = "/scene/v2/m15j71";
+/**
+ * M1.5J.7.4 (scripts/m15j74-creative-steam.mjs; M1.5J.7.1's layers stay in m15j71/ for rollback): the stone under the
+ * steam with the stone's grain throughout, and the resting layer without the steam. M1.5J.7.1's added-light steam
+ * carried the stone's foot (a horizontal cut) and the plate's lit floor (a lighter slab below it). 7.4's own steam, a
+ * matte from the plate, was visually rejected and is not kept; M1.5J.7.5's plume is drawn over these two.
+ */
+export const M15J74 = "/scene/v2/m15j74";
+/**
+ * M1.5J.7.5 (scripts/m15j75-creative-steam.mjs; M1.5J.7.1's steam stays in m15j71/ for rollback): the steam is drawn
+ * procedurally (rising wisps, a soft haze and noise, smooth in y), with no pixel of the plate in it, so the stone's
+ * foot can't come with it as a cut. Only the steam is new: M1.5J.7.4's steam-free stone and resting layer stay.
+ */
+export const M15J75 = "/scene/v2/m15j75";
 
 export const CRE_LIFT: LiftSpec = {
   rise: 10,
@@ -134,9 +147,10 @@ export function CreativeOcclusion() {
 /**
  * In the foreground (SceneV2), which never moves.
  *
- * The mug's steam (M1.5J.7.1): one layer, the same in every state. It is the
- * plate's steam over the stone CreativeV2 draws under it (m15j71/creative-stone,
- * which rises and holds none of it) and M1.4E's off the stone. Nothing about it
+ * The mug's steam (M1.5J.7.1): one layer, the same in every state. M1.5J.7.5: a
+ * procedural plume (m15j75/creative-steam), drawn over the stone
+ * CreativeV2 draws under it (m15j74/creative-stone, which rises and holds none of
+ * it) and over the floor, with normal blending. Nothing about it
  * follows the station: no opacity, no transform, no layer that comes or goes.
  * It is clipped to where it is: full-frame, it would cost the page one more
  * composited layer.
@@ -155,7 +169,7 @@ export function CreativeFront({ className, lite = false }: { className: string; 
       {lite ? (
         <SceneImage src={`${M14E}/fg-steam.png`} data-v2-recovered="steam" className={className} style={add} />
       ) : (
-        <SceneImage src={`${M15J71}/creative-steam.png`} data-v2-recovered="steam" className={className} style={{ ...add, clipPath: STEAM_CLIP }} />
+        <SceneImage src={`${M15J75}/creative-steam.png`} data-v2-recovered="steam" className={className} style={{ clipPath: STEAM_CLIP }} />
       )}
       <SceneImage src={`${M14J3}/creative-books.png`} data-cre="books" className={`cre-aloft ${className}`} style={{ opacity: OFF_FLOOR }} />
     </CreativeLift>
