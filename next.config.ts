@@ -60,6 +60,9 @@ export default function config(phase: string): NextConfig {
         // M1.5G: a production build that isn't the launched site (a preview) asks search engines not to index any
         // response, images and other files included, on top of the pages' robots meta and robots.txt.
         ...(launch ? [] : [{ source: "/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] }]),
+        // M2.1: the Lab V3 night prototype is never indexed, the launched build included (its page also says so in its
+        // robots meta). Last, so nothing above can replace it. docs/m2.1/work/night-prototype/NOTES.md
+        { source: "/lab-v3", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] },
       ];
     },
   };

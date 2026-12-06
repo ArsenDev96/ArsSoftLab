@@ -1,0 +1,84 @@
+# Lab V3 desktop checkpoint (M2.1–M2.3.7)
+
+**Status:** approved by the owner through M2.3.7, including the stray-dot removal. Branch `feat/lab-v3`, based on `e374fa6`. Not merged into `main` and not deployed.
+
+## What it is
+
+`/lab-v3` is the laboratory at night. It is an isolated prototype beside the homepage, and `/` is unchanged.
+- **Reuses V2 unchanged.** It reuses V2's components and artwork without modifying them.
+- **Adds V3-only layers and CSS** over that artwork.
+- **Never indexed:**
+  - `noindex, nofollow` in the page's robots meta;
+  - an `X-Robots-Tag` header for `/lab-v3` in `next.config.ts`, on every build, the launched one included;
+  - no canonical URL and no social card;
+  - not in the sitemap;
+  - not linked from production navigation.
+- **Desktop scene is Cinematic only.** `?render=lite` shows V2's Static Lite, and the mobile station view is V2's.
+
+| Milestone | Change |
+|---|---|
+| M2.1, M2.2 | Night environment and per-station night lighting (ambient and glow maps) |
+| M2.3 | Energy connections invisible at rest. A station lights up as its energy arrives and returns to night as the line drains |
+| M2.3 hub | Hub floor colour corrected behind the A. The hub's and the hub light's overflow beyond the rim is masked |
+| M2.3.3–M2.3.5 | The energy passes behind the glass rings (occlusion mask), and the rings get a front light above the energy |
+| M2.3.6, M2.3.7 | The complete visible hoops are lit (arcs and lower sections). Each hoop side is one smooth path through the rim |
+| A dot | V2's stray bright dot to the right of the A is covered by a 42 px patch (V3 only; V2 keeps it) |
+
+## Code
+
+| File | Role |
+|---|---|
+| `app/lab-v3/page.tsx` | The route: `app/page.tsx`'s page over `LabSceneV3`, with robots metadata |
+| `lib/lab-v3-pages.ts` | Header links that stay on `/lab-v3` |
+| `components/lab-v3/LabSceneV3.tsx` | The scene shell, and each station's power numbers (`--v3-<key>`, `--v3-<key>-g`) |
+| `components/lab-v3/SceneV3.tsx` | Places V2's layers and V3's layers: environment, maps, floor patch, dot patch, ring front |
+| `components/lab-v3/night.ts` | Asset paths, grades, timings, masks and the generated night CSS |
+| `next.config.ts` | The `/lab-v3` `X-Robots-Tag` header |
+
+## Assets and their generators
+
+All the generators below use Node and sharp. Each reads V2's artwork read-only. Without `--install`, each writes previews to its `docs/m2.x/work/…/gen/` folder.
+
+| Asset (`public/scene/v3/`) | Generator (`node scripts/…`) |
+|---|---|
+| `m22/environment-night.webp` | `m22-night-environment.mjs --install` |
+| `m22/<station>-ambient.webp`, `-glow.webp` | `m22-station-light-maps.mjs --install` |
+| `m23/hub-floor.webp` | `v3-hub-floor-patch.mjs --install` (reads `m22/environment-night.webp`) |
+| `m237/hub-rings-front-a.webp`, `hub-rings-occlusion-a.webp` | `v3-hub-ring-front.mjs --candidate a --install` |
+| `a-dot/hub-dot-patch.webp` | `v3-hub-dot-patch.mjs --install` |
+
+**Ring generator inputs:** `v3-hub-ring-front.mjs` also reads local captures for its no-pure-white headroom. These are `docs/m2.3/work/ring-depth/plate/` and `docs/m2.3/work/connection-depth/after/`. They aren't committed, because screenshots stay local. To regenerate elsewhere, recapture them first.
+
+## Rollback
+
+- **M2.1's environment:** `scripts/m21-night-environment.mjs --install` writes `public/scene/v3/m21/` again. Then point `NIGHT_ENVIRONMENT` back to it.
+- **Earlier ring states:**
+  - `v3-hub-ring-front.mjs --upper-only` reproduces M2.3.5's arcs only.
+  - `--candidate b` writes M2.3.5's other candidate.
+  - M2.3.6's version of the script is kept locally as `docs/m2.3/work/ring-junction/v3-hub-ring-front.m236.mjs`.
+- **The A dot:** to bring the dot back, remove the `hub-dot-patch` line in `SceneV3.tsx`.
+
+**Retired at this checkpoint.** These files were unused and are not committed. They are kept locally in `docs/m2.3/work/retired/`:
+- `public/scene/v3/m21/`, `m233/`, `m234/`, `m235/` and `m236/`
+- `scripts/v3-hub-ring-highlight.mjs` (M2.3.4) and `scripts/v3-hub-ring-occlusion.mjs` (M2.3.3)
+
+Both scripts are superseded by `v3-hub-ring-front.mjs`.
+
+## Verification at this checkpoint
+
+| Check | Result |
+|---|---|
+| `tsc --noEmit`, `next build` | Pass |
+| `npm run static-lite:check` | Current (baked at `0d736ce`); not rebaked |
+| V3 interaction checks | 75 of 75. No console errors, hydration errors or failed requests |
+| `/` against earlier captures | Rest: 0 px. Powered: only the arcade's idle animation, plus 2–3 px at 1 level at its edge |
+| Launch-mode build (`NEXT_PUBLIC_SITE_ENV=production`) | `/lab-v3` is `noindex, nofollow` (meta and header) with no canonical URL, and it isn't in the sitemap. `/` is indexable as before |
+
+The working notes, captures and review sheets for each milestone are in local, uncommitted `docs/m2.x/work/` folders. The code comments refer to them.
+
+## Outstanding
+
+- **Mobile and tablet V3.** The station view is still V2's.
+- **Static Lite night variant.** `?render=lite` shows V2's daytime Lite.
+- **Performance pass** on lower-end desktops, for the added layers and masks.
+- **Promotion plan.** V3 is not yet linked from or merged into the homepage.
