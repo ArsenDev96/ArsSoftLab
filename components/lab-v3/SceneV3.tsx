@@ -11,10 +11,12 @@ import { ENG_CONTACT, ENG_LIFT_CSS, EngineeringGround, EngineeringLift, Engineer
 import { EngineeringFloor, EngineeringV2 } from "@/components/lab/EngineeringV2";
 import { EXP_CONTACT, EXP_LIFT_CSS, ExperienceGround, ExperienceLift, ExperienceOcclusion } from "@/components/lab/ExperienceLift";
 import { ExperienceFloor, ExperienceV2 } from "@/components/lab/ExperienceV2";
+import { bandShapes, partFrame, PowerPart } from "@/components/lab/PlatformPower";
 import { SceneImage } from "@/components/lab/SceneImage";
 import { contactWithout } from "@/components/lab/station-lift";
 import { V2_OBJECTS, V2_PLAYGROUND_SCREEN, type V2Object } from "@/components/lab/scene-v2-data";
-import { NIGHT_ENVIRONMENT, NIGHT_HUB_DOT_PATCH, NIGHT_HUB_FLOOR, STATION_NIGHT, type FixedRole } from "./night";
+import type { SceneRect } from "@/lib/scene";
+import { NIGHT_EDU_CHANNEL, NIGHT_ENVIRONMENT, NIGHT_HUB_DOT_PATCH, NIGHT_HUB_FLOOR, STATION_NIGHT, type FixedRole } from "./night";
 
 /**
  * M2.2 (Lab V3, /lab-v3 only): the scene at night.
@@ -276,6 +278,49 @@ function PlaygroundGround() {
 const PG_STRIP_OFF = "/scene/v2/m15j5/playground-rest.png";
 
 // ---------------------------------------------------------------------------------------------------------------------
+// M2.3.9: Educational's front face without its empty channel (night.ts NIGHT_EDU_CHANNEL)
+
+/**
+ * Repeated from EducationalV2 (module-private there): the boxes its resting stone is drawn in over the face, one per
+ * strip part (split where the energy arrives), the tube's centre line, and how far the stone's front is widened.
+ * Keep them equal.
+ */
+const EDU_REST_BOXES: readonly SceneRect[] = [
+  { x: 729, y: 437, w: 110, h: 62 },
+  { x: 839, y: 437, w: 102, h: 62 },
+];
+const EDU_TUBE_YC = (x: number) => 460.26 + 1.5007e-3 * (x - 837.5) - 3.6093e-4 * (x - 837.5) ** 2;
+const EDU_REST_SOFTEN = 24;
+
+/**
+ * Over the station, as V2 composes the face: each strip part's front (V2's own --pw, through the same boxes and
+ * shares as its resting stone) shows the powered stone behind it and the resting stone ahead of it, so the patch
+ * powers, drains and rises (edu-rise, inside V2's lift scope) exactly with the face under it. Both sides are placed
+ * the same way (in the part's box), so they snap to the same device pixels through the lift: a full-frame powered
+ * patch under them showed its top row as a lit line over the resting stone while the platform came down. Only the
+ * tube's band and the stone below it reach the channel; above the band the patches are empty and are not drawn.
+ */
+function EducationalChannel() {
+  return (
+    <EducationalLift>
+      <div aria-hidden="true" data-v3-edu-channel="" className="contents">
+        {(["powered", "dim"] as const).flatMap((side) =>
+          EDU_REST_BOXES.flatMap((outer, k) => {
+            const shapes = bandShapes(outer, EDU_TUBE_YC, 7.5, 7.5);
+            const src = side === "powered" ? NIGHT_EDU_CHANNEL.powered : NIGHT_EDU_CHANNEL.rest;
+            return (["below", "band"] as const).map((share) => (
+              <PowerPart key={`${side}-${k}-${share}`} id="educational" index={k} side={side} outer={outer} shape={shapes[share]} soften={share === "band" ? 0 : EDU_REST_SOFTEN} className="edu-rise">
+                <SceneImage src={src} data-v3-edu-channel={side === "powered" ? "powered" : "rest"} className="absolute max-w-none select-none" style={partFrame(outer)} />
+              </PowerPart>
+            ));
+          }),
+        )}
+      </div>
+    </EducationalLift>
+  );
+}
+
+// ---------------------------------------------------------------------------------------------------------------------
 
 /** Cinematic only (the page shows V2's Static Lite for `?render=lite`), with SceneV2's floor tone on, as M2.1's. */
 export function SceneV3() {
@@ -386,7 +431,12 @@ function StationAtNight({ o }: { o: V2Object }) {
       station = <EngineeringV2 />;
       break;
     case "educational":
-      station = <EducationalV2 />;
+      station = (
+        <>
+          <EducationalV2 />
+          <EducationalChannel />
+        </>
+      );
       break;
     case "creative":
       station = <CreativeV2 />;

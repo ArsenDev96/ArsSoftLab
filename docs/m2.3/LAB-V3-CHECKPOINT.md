@@ -1,6 +1,6 @@
-# Lab V3 desktop checkpoint (M2.1–M2.3.7)
+# Lab V3 desktop checkpoint (M2.1–M2.3.10)
 
-**Status:** approved by the owner through M2.3.7, including the stray-dot removal. Branch `feat/lab-v3`, based on `e374fa6`. Not merged into `main` and not deployed.
+**Status:** approved by the owner through M2.3.10, including the stray-dot removal and Educational's lighting fixes. Branch `feat/lab-v3`, based on `e374fa6`. Not merged into `main` and not deployed.
 
 ## What it is
 
@@ -23,6 +23,8 @@
 | M2.3.3–M2.3.5 | The energy passes behind the glass rings (occlusion mask), and the rings get a front light above the energy |
 | M2.3.6, M2.3.7 | The complete visible hoops are lit (arcs and lower sections). Each hoop side is one smooth path through the rim |
 | A dot | V2's stray bright dot to the right of the A is covered by a 42 px patch (V3 only; V2 keeps it) |
+| M2.3.9 | Educational's blurry vertical streak, from the strip to the A. The empty channel in the stone's front face is patched with the face's own stone, rest and powered, drawn through V2's strip power parts. The floor light's two reflection streaks beside the line are masked to a faint, grainy residue |
+| M2.3.10 | Educational's powered connection line: its glow stroke narrowed from 7 px to 3.2 px (`NIGHT_EDU_LINE_GLOW`), so the core reads as the line. Its core, colours and animation are unchanged |
 
 ## Code
 
@@ -31,7 +33,7 @@
 | `app/lab-v3/page.tsx` | The route: `app/page.tsx`'s page over `LabSceneV3`, with robots metadata |
 | `lib/lab-v3-pages.ts` | Header links that stay on `/lab-v3` |
 | `components/lab-v3/LabSceneV3.tsx` | The scene shell, and each station's power numbers (`--v3-<key>`, `--v3-<key>-g`) |
-| `components/lab-v3/SceneV3.tsx` | Places V2's layers and V3's layers: environment, maps, floor patch, dot patch, ring front |
+| `components/lab-v3/SceneV3.tsx` | Places V2's layers and V3's layers: environment, maps, floor patch, dot patch, ring front, Educational's channel patch |
 | `components/lab-v3/night.ts` | Asset paths, grades, timings, masks and the generated night CSS |
 | `next.config.ts` | The `/lab-v3` `X-Robots-Tag` header |
 
@@ -46,6 +48,7 @@ All the generators below use Node and sharp. Each reads V2's artwork read-only. 
 | `m23/hub-floor.webp` | `v3-hub-floor-patch.mjs --install` (reads `m22/environment-night.webp`) |
 | `m237/hub-rings-front-a.webp`, `hub-rings-occlusion-a.webp` | `v3-hub-ring-front.mjs --candidate a --install` |
 | `a-dot/hub-dot-patch.webp` | `v3-hub-dot-patch.mjs --install` |
+| `edu-streak/edu-channel-powered.webp`, `edu-channel-rest.webp`, `edu-floor-mask.webp` | `v3-edu-streak.mjs --install` (also reads `m22/environment-night.webp`). It is tuned by `RESIDUE`, `TAIL` and `GRAIN_K` |
 
 **Ring generator inputs:** `v3-hub-ring-front.mjs` also reads local captures for its no-pure-white headroom. These are `docs/m2.3/work/ring-depth/plate/` and `docs/m2.3/work/connection-depth/after/`. They aren't committed, because screenshots stay local. To regenerate elsewhere, recapture them first.
 
@@ -57,6 +60,8 @@ All the generators below use Node and sharp. Each reads V2's artwork read-only. 
   - `--candidate b` writes M2.3.5's other candidate.
   - M2.3.6's version of the script is kept locally as `docs/m2.3/work/ring-junction/v3-hub-ring-front.m236.mjs`.
 - **The A dot:** to bring the dot back, remove the `hub-dot-patch` line in `SceneV3.tsx`.
+- **Educational's streak (M2.3.9):** remove `<EducationalChannel />` in `SceneV3.tsx` and the floor-mask rule in `night.ts`.
+- **Educational's line glow (M2.3.10):** remove its rule in `night.ts`.
 
 **Retired at this checkpoint.** These files were unused and are not committed. They are kept locally in `docs/m2.3/work/retired/`:
 - `public/scene/v3/m21/`, `m233/`, `m234/`, `m235/` and `m236/`

@@ -41,6 +41,25 @@ export const NIGHT_HUB_FLOOR = { src: "/scene/v3/m23/hub-floor.webp", x: 776, y:
  */
 export const NIGHT_HUB_DOT_PATCH = "/scene/v3/a-dot/hub-dot-patch.webp";
 /**
+ * M2.3.9: the blurry vertical streak under Educational's strip, down to the A (scripts/v3-edu-streak.mjs; V2 keeps it).
+ *   channel  the front face's empty channel (x 834-842, the tube to the stone's foot), painted into the powered art
+ *            and the resting stone: V2 ran the line up it, and since M1.4AA's foot mask it is empty, read lit as a
+ *            hard-edged column. Two full-scene patches of the face's own stone (transparent elsewhere), drawn over the
+ *            station as V2 draws its resting stone over the powered art (SceneV3's EducationalChannel)
+ *   floor    the floor light's two reflection streaks beside the line (m14h2/educational-floor.png, x 822-858, y
+ *            497-556; the dusk plate's glow of the line, cut away where the line was): with the line between them, a
+ *            uniform beam. A full-scene mask for Educational's floor share, keeping a residue there, falling off
+ *            towards the A and broken up by the night floor's grain
+ */
+export const NIGHT_EDU_CHANNEL = { powered: "/scene/v3/edu-streak/edu-channel-powered.webp", rest: "/scene/v3/edu-streak/edu-channel-rest.webp" };
+export const NIGHT_EDU_FLOOR_MASK = "/scene/v3/edu-streak/edu-floor-mask.webp";
+/**
+ * M2.3.10: the width (scene px) of the glow stroke of Educational's powered line in V3. V2 draws a flat 7 px glow (BOOST,
+ * 34 %) under the 1.8 px core; on this short vertical run from the stone's foot to the A, seen head-on over the dark
+ * floor, that band read as a blurred golden column. Narrowed, the core reads as the line, with a thin warm edge.
+ */
+export const NIGHT_EDU_LINE_GLOW = 3.2;
+/**
  * The hub's glass rings in front of the energy (scripts/v3-hub-ring-front.mjs, candidate A of M2.3.5, the owner's
  * choice): the rings' front light (core, a narrow luminous edge and a controlled glow; drawn plus-lighter above the
  * energy, in NIGHT_RING_FRONT's box, in scene px) and the energy's ring mask (full scene: opaque except under the
@@ -184,6 +203,12 @@ export const NIGHT_CSS =
   `.v3-fixed[data-v3-fixed="hub"] ${LEAVES}{mask-image:${HUB_MASK};-webkit-mask-image:${HUB_MASK};mask-size:100% 100%;-webkit-mask-size:100% 100%;mask-repeat:no-repeat;-webkit-mask-repeat:no-repeat}` +
   // The hub's light cut to its glass rings above the rim (the dusk floor around them removed).
   `.v3-fixed[data-v3-fixed="hubLight"] ${LEAVES}{mask-image:${DOME_MASK};-webkit-mask-image:${DOME_MASK};mask-size:100% 100%;-webkit-mask-size:100% 100%;mask-repeat:no-repeat;-webkit-mask-repeat:no-repeat}` +
+  // M2.3.9: Educational's floor share without the streaks beside its line. The mask makes the share's box (the
+  // scene) one group; every layer in it is added (plus-lighter), so the group is added to the floor as they were.
+  `.v3-floor[data-v3-station="educational"] [data-v2-floor="educational-floor"]{mask-image:url(${NIGHT_EDU_FLOOR_MASK});-webkit-mask-image:url(${NIGHT_EDU_FLOOR_MASK});` +
+  `mask-size:100% 100%;-webkit-mask-size:100% 100%;mask-repeat:no-repeat;-webkit-mask-repeat:no-repeat;mix-blend-mode:plus-lighter}` +
+  // M2.3.10: Educational's powered line with a narrow glow (its first stroke; the core is unchanged).
+  `[data-lab-v3] [data-charge-window="educational"][data-charge-kind="boost"] [data-v2-line="educational"]>path:first-child{stroke-width:${NIGHT_EDU_LINE_GLOW}px}` +
   // M2.3: the connections. Unpowered traces never drawn; powered lines shown while hovered or selected, faded on leaving.
   `[data-lab-v3] :is(.lab-charge-unpowered,[data-v2-line-kind="dim"]){opacity:0!important}` +
   // The fade is on each segment's wrapper (.lab-charge-dim) and on Playground's line's <svg>: EnergySurge cancels every
