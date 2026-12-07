@@ -22,8 +22,8 @@ import { SceneV3 } from "./SceneV3";
  *
  * The same stage as the homepage's (LabScene variant "v2": camera, hotspots, labels, connections, energy timing, lifts
  * and selection), composed here so that no V2 file changes. M2.2: the scene is SceneV3 (V2's layers over the night
- * environment only, with V3's lighting elements), lit by NIGHT_CSS. Cinematic only: the page shows V2's Static Lite
- * for `?render=lite`.
+ * environment only, with V3's lighting elements), lit by NIGHT_CSS. Cinematic only: for `?render=lite` the page shows
+ * V3's Night Lite (LabSceneStaticV3, M2.4A), captured from this scene.
  *
  * Each station's numbers (night.ts) are carried by a box-less wrapper around the scene, so every V3 element of it can
  * follow; the energy and labels, above the scene, are outside them.

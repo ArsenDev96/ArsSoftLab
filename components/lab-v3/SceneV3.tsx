@@ -322,7 +322,7 @@ function EducationalChannel() {
 
 // ---------------------------------------------------------------------------------------------------------------------
 
-/** Cinematic only (the page shows V2's Static Lite for `?render=lite`), with SceneV2's floor tone on, as M2.1's. */
+/** Cinematic only (`?render=lite` shows Night Lite, captured from this scene), with SceneV2's floor tone on, as M2.1's. */
 export function SceneV3() {
   return (
     <div className="absolute inset-0" data-scene-variant="v2" data-v3-scene="">
