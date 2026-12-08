@@ -1,6 +1,9 @@
 import type { ZoneId } from "@/data/zones";
+import { EDU_FOOT_EDGE, EDU_HUB_RUN, EDU_LIFT } from "@/components/lab/EducationalLift";
 import { PLATFORM_POWER } from "@/components/lab/platform-power";
+import { CONNECTION_LAYERS } from "@/components/lab/scene-25d-data";
 import { ENERGY_BOX, SURGE_ARRIVE_MS } from "@/components/lab/scene-fx";
+import { GROUND } from "@/components/lab/station-ground-data";
 import { SCENE } from "@/lib/scene";
 
 /**
@@ -59,6 +62,43 @@ export const NIGHT_EDU_FLOOR_MASK = "/scene/v3/edu-streak/edu-floor-mask.webp";
  * floor, that band read as a blurred golden column. Narrowed, the core reads as the line, with a thin warm edge.
  */
 export const NIGHT_EDU_LINE_GLOW = 3.2;
+
+/**
+ * M2.4B: Educational's line under the lifted platform's shadow. V2 hides the line where the stone covers it
+ * (eduFootMask: its edge is the stone's foot, moved by the same --dl as the stone, so it meets the stone's underside in
+ * every frame), and shows it on the floor uncovered beneath the raised stone. But the line is drawn above the floor's
+ * shadows: in the soft shadow that opens under the platform as it climbs (GroundAmbient, m15c/educational-ambient.png),
+ * where the floor goes nearly black, the line kept its full brightness and read as painted on the stone's face.
+ *
+ * Here the line is masked by that shadow as well, with the shadow's own image, placement, lift transform (translate
+ * by rise x (--dl - 1), horizontal scale about its centre) and opacity (--dl): it is darkened exactly as the floor
+ * under it, so it runs on, continuous and dimmed, into the shadow up to the stone. V2's foot and hub edges are kept.
+ * On the floor (--dl 0) the shadow is transparent and the line is V2's. Layers, top first: V2's mask; then
+ * 1 - dl x shadow (a full layer excluding dl x the shadow's alpha).
+ */
+function eduLineShadowMask(): string {
+  const box = CONNECTION_LAYERS.educational.box;
+  const { ambient: a, centre: c, spread } = GROUND.educational;
+  const rise = EDU_LIFT.rise;
+  const dl = "var(--dl, 0)";
+  const px = (e: string | number) => `calc(var(--u) * (${e}))`;
+  const at = (y: number, rises: boolean) => px(`${+(y - box.y).toFixed(2)}${rises ? ` - ${rise} * ${dl}` : ""}`);
+  const foot =
+    `linear-gradient(to bottom, transparent ${at(EDU_FOOT_EDGE.from, true)}, #000 ${at(EDU_FOOT_EDGE.to, true)}, ` +
+    `#000 ${at(EDU_HUB_RUN.edge.from, false)}, transparent ${at(EDU_HUB_RUN.edge.to, false)})`;
+  const sx = `(1 - ${spread} * (1 - ${dl}))`;
+  const layers = [foot, "linear-gradient(#000,#000)", `linear-gradient(rgb(0 0 0 / ${dl}),rgb(0 0 0 / ${dl}))`, "url(/scene/v2/m15c/educational-ambient.png)"];
+  const size = ["100% 100%", "100% 100%", "100% 100%", `${px(`${a.w} * ${sx}`)} ${px(a.h)}`];
+  const pos = ["0 0", "0 0", "0 0", `${px(`${+(c.x - box.x).toFixed(2)} + ${+(a.x - c.x).toFixed(2)} * ${sx}`)} ${px(`${a.y - box.y} + ${rise} * (${dl} - 1)`)}`];
+  const both = (prop: string, value: string) => `${prop}:${value}!important;-webkit-${prop}:${value}!important;`;
+  return (
+    both("mask-image", layers.join(",")) +
+    both("mask-size", size.join(",")) +
+    both("mask-position", pos.join(",")) +
+    both("mask-repeat", "no-repeat") +
+    "mask-composite:intersect,exclude,intersect,add!important;-webkit-mask-composite:source-in,xor,source-in,source-over!important;"
+  );
+}
 /**
  * The hub's glass rings in front of the energy (scripts/v3-hub-ring-front.mjs, candidate A of M2.3.5, the owner's
  * choice): the rings' front light (core, a narrow luminous edge and a controlled glow; drawn plus-lighter above the
@@ -209,6 +249,8 @@ export const NIGHT_CSS =
   `mask-size:100% 100%;-webkit-mask-size:100% 100%;mask-repeat:no-repeat;-webkit-mask-repeat:no-repeat;mix-blend-mode:plus-lighter}` +
   // M2.3.10: Educational's powered line with a narrow glow (its first stroke; the core is unchanged).
   `[data-lab-v3] [data-charge-window="educational"][data-charge-kind="boost"] [data-v2-line="educational"]>path:first-child{stroke-width:${NIGHT_EDU_LINE_GLOW}px}` +
+  // M2.4B: and under the lifted platform's shadow (eduLineShadowMask; it replaces the line's inline foot mask).
+  `[data-lab-v3] svg[data-v2-line="educational"]{${eduLineShadowMask()}}` +
   // M2.3: the connections. Unpowered traces never drawn; powered lines shown while hovered or selected, faded on leaving.
   `[data-lab-v3] :is(.lab-charge-unpowered,[data-v2-line-kind="dim"]){opacity:0!important}` +
   // The fade is on each segment's wrapper (.lab-charge-dim) and on Playground's line's <svg>: EnergySurge cancels every

@@ -1,17 +1,18 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { cookies, headers } from "next/headers";
 import { userAgent } from "next/server";
 import { ExploreCue } from "@/components/lab/ExploreCue";
 import { HeaderStationLinks } from "@/components/lab/HeaderStationLinks";
 import { LabHero } from "@/components/lab/LabHero";
-import { LAB_LAYOUT_COOKIE } from "@/components/lab/lab-layout";
-import { LabRendererSwitch } from "@/components/lab/LabRendererSwitch";
 import { LabStateProvider } from "@/components/lab/LabState";
 import { LabCompactHeader, LabStationDock } from "@/components/lab/MobileLab";
-import { MobileStationScene } from "@/components/lab/MobileStationScene";
 import { RenderModeSelector } from "@/components/lab/RenderModeSelector";
+import { LabRendererSwitchV3 } from "@/components/lab-v3/LabRendererSwitchV3";
 import { LabSceneStaticV3 } from "@/components/lab-v3/LabSceneStaticV3";
 import { LabSceneV3 } from "@/components/lab-v3/LabSceneV3";
+import { MOBILE_NIGHT_CSS, stillForViewport, V3_LAYOUT_COOKIE } from "@/components/lab-v3/mobile-night";
+import { NightStationScene } from "@/components/lab-v3/NightStationScene";
+import { V3BrandHome } from "@/components/lab-v3/V3BrandHome";
 import { SiteHeader } from "@/components/ui/SiteHeader";
 import { PROJECT_PARAM, resolveLabLocation, STATION_PARAM } from "@/lib/lab-url";
 import { labV2ProjectPages, labViewQuery } from "@/lib/lab-v2-pages";
@@ -27,13 +28,31 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false, nocache: true, googleBot: { index: false, follow: false } },
 };
 
+// M2.4B: the night artwork reaches the screen's edges, under a notch or the home indicator; the header, the dock, the
+// sheets and the hero keep clear of them with env(safe-area-inset-*) (globals.css "M1.4N.2", mobile-night.ts). Merged
+// with the root layout's viewport (theme colour, colour scheme); `/` keeps its own.
+export const viewport: Viewport = { viewportFit: "cover" };
+
 type SearchParams = Promise<Record<string, string | string[] | undefined>>;
 
-/** As app/page.tsx: whether this request is probably in station mode (portrait). */
-async function guessStationMode(): Promise<boolean> {
-  const layout = (await cookies()).get(LAB_LAYOUT_COOKIE)?.value;
-  if (layout === "station" || layout === "scene") return layout === "station";
+/**
+ * M2.4B: whether this request probably wants the night still view (components/lab-v3/mobile-night.ts): portrait and
+ * near-square screens, and landscape phones. Only a guess (LabRendererSwitchV3 follows the media query once the page
+ * runs), but it decides what the first response references: the scene's artwork only when the scene is rendered.
+ *   1. This browser's own last answer on `/lab-v3` (V3_LAYOUT_COOKIE), written by the client on every load and before
+ *      it asks the server for the scene, so the server never disagrees with the client's latest decision.
+ *   2. On a first visit, the viewport itself: Sec-CH-Viewport-Width and -Height (Chromium; requested for `/lab-v3` with
+ *      Accept-CH and Critical-CH, next.config.ts), decided as the media query would be. A portrait tablet then gets the
+ *      still view without loading the scene first.
+ *   3. Otherwise the request's mobile flag, as app/page.tsx: the Sec-CH-UA-Mobile hint, or the user agent's device type.
+ */
+async function guessStillView(): Promise<boolean> {
+  const layout = (await cookies()).get(V3_LAYOUT_COOKIE)?.value;
+  if (layout === "still" || layout === "scene") return layout === "still";
   const requestHeaders = await headers();
+  const width = Number(requestHeaders.get("sec-ch-viewport-width"));
+  const height = Number(requestHeaders.get("sec-ch-viewport-height"));
+  if (width > 0 && height > 0) return stillForViewport(width, height);
   const mobileHint = requestHeaders.get("sec-ch-ua-mobile");
   if (mobileHint) return mobileHint === "?1";
   return userAgent({ headers: requestHeaders }).device.type === "mobile";
@@ -45,7 +64,7 @@ export default async function LabV3Page({ searchParams }: { searchParams: Search
   const view = labViewQuery(query);
   // M2.4A: Lite is V3's own Night Lite (LabSceneStaticV3: images captured from V3 Cinematic, scripts/v3-night-lite/).
   const lite = query.render === "lite";
-  const stationGuess = await guessStationMode();
+  const stillGuess = await guessStillView();
   const scene = lite ? <LabSceneStaticV3 /> : <LabSceneV3 />;
   const home = labV3Href({ station: null, project: null }, view);
 
@@ -61,13 +80,16 @@ export default async function LabV3Page({ searchParams }: { searchParams: Search
         <SiteHeader activeHref={home} nav={labV3Nav(view)} utilities={<RenderModeSelector mode={lite ? "lite" : "full"} />} />
       </div>
       <LabCompactHeader mode={lite ? "lite" : "full"} activeHref={home} nav={labV3CompactNav(view)} />
+      <style>{MOBILE_NIGHT_CSS}</style>
       <main data-lab-mobile="" data-lab-version="v3" className="relative h-svh w-full overflow-clip bg-lab-ink">
         <LabStateProvider initial={initial}>
-          <LabRendererSwitch serverStationMode={stationGuess} scene={stationGuess ? null : scene} station={<MobileStationScene />} />
+          {/* M2.4B: phones and portrait tablets get the night still view (V3's artwork; V2's daytime one before). */}
+          <LabRendererSwitchV3 serverStill={stillGuess} scene={stillGuess ? null : scene} still={<NightStationScene />} />
           <LabHero projectPages={labV2ProjectPages(view)} />
           <ExploreCue />
           <LabStationDock />
           <HeaderStationLinks />
+          <V3BrandHome />
         </LabStateProvider>
       </main>
     </>

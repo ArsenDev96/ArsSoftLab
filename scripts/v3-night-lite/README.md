@@ -45,6 +45,12 @@ The source is V3 Cinematic itself, on a production build, so Lite cannot drift f
    node scripts/v3-night-lite/check.mjs --write
    ```
 
+   Then (M2.4B) remake the mobile derivatives, the lossy copies that phones and portrait tablets load (`public/scene/v3/night-lite/mobile/`, `NightStationView`); `check.mjs` reports them if they were made from older images:
+
+   ```bash
+   node scripts/v3-night-lite/mobile.mjs
+   ```
+
    `build.mjs` fails if the two rest frames differ by more than 1 level, or if a station changes anything outside its box. It also fails unless each sprite over the plate gives back its powered frame exactly.
 
 4. Review the result against Cinematic before committing: rest, each station hovered, and a selection. New images change Lite's appearance and need the same approval as artwork.

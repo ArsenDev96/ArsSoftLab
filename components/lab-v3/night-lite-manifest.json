@@ -4,7 +4,7 @@
     "renderer": "V3 Cinematic, /lab-v3 on a production build, reduced motion emulated, every animation held at 5000 ms, at rest and with each station hovered (scripts/v3-night-lite/capture.mjs)",
     "viewport": "1672x941",
     "bakedOn": "2026-12-07",
-    "commit": "ee10fabf4545c28e312db50cd298a6a9ff63358f"
+    "commit": "8ff37736f2a4f8b7e817e23d3cb67a33a0bdaffb"
   },
   "assets": {
     "plate.webp": {
@@ -65,7 +65,7 @@
   "sources": {
     "components/lab-v3/LabSceneV3.tsx": "79593eb501a04f08c096495bbd902774c784ed96eb8cb6ce605144ebc6a10bde",
     "components/lab-v3/SceneV3.tsx": "c2fce19f169cd289d6cdaaeb485a453dc0d215b8c9ff9d3b8a7db4bc0c5c5444",
-    "components/lab-v3/night.ts": "415e7efea84c53f3e23c9ec7b319783b6107602360cc5107a73784b42da88a6f",
+    "components/lab-v3/night.ts": "9cec517142aa500d1c08970bcd6930089e60c77ef5a660fa367a139660dfc641",
     "components/lab/ArcadeScreen.tsx": "fbb0ce3e283c7c98b83d7eafa16c9f78fbd16a47dc3f03f017ec0bde1ebc4322",
     "components/lab/ChargeLine.tsx": "aacc69ad40315ef57e6ca5927f125aa398bf5623eaf5c75211e8d69ec888c46c",
     "components/lab/CreativeLift.tsx": "7064bad243e92f8b8ea758cbc43784f1f4fcd25411e471acdef23e6a82276864",
@@ -343,5 +343,40 @@
     "public/scene/v3/m23/hub-floor.webp": "1ebe9ec5f532447fc821eeea03f85c024fe23589a864350c6cda0382b0dff2b8",
     "public/scene/v3/m237/hub-rings-front-a.webp": "088f1a9adf3fb09b7cab4ac0e669070406a6fe57921e5fcbef034121704bb82e",
     "public/scene/v3/m237/hub-rings-occlusion-a.webp": "d9f44681cd24e1763610f71784092e3ce15840e499674e8323bea694b9dab272"
+  },
+  "mobile": {
+    "quality": 90,
+    "assets": {
+      "plate.webp": {
+        "sha256": "b8797b71e064e3714a2fc049aa0e8c790733419ee6d76fb777e2a4a0dc9ad9cb",
+        "bytes": 223756,
+        "from": "79b3702ae7ad92e17d97f4c7bedbc1804054f7c33175410fa10bb729f674e070"
+      },
+      "on-engineering.webp": {
+        "sha256": "4e13e63646796fee44b72bd44ca34129018812f9f4f7c49a099a43df915f2e4b",
+        "bytes": 19390,
+        "from": "3524c35588ecb9858dcdbb856ee358d711a6b750e8c31a7d7ab5004d723006fd"
+      },
+      "on-educational.webp": {
+        "sha256": "bfc88af9d74fd95526ea97bd88e1a71944b416214ca6d8cfffe37d0502753cfa",
+        "bytes": 29386,
+        "from": "a6431b6da3f4e284afa40032c81c2e860f7c616a53abd08cfec61b33d0c8fe97"
+      },
+      "on-playground.webp": {
+        "sha256": "8e6170661ebf8a4f2994b5333adbba6b938408ad04568d79557e19ff5300cde4",
+        "bytes": 25648,
+        "from": "1cafe8cfbb95fecf1bad119c79c109b8027d5ee0316b7eb6db472c2675276a76"
+      },
+      "on-creative.webp": {
+        "sha256": "531b0ef3cd1fc8a6d8112552e6fc7c52b302c5c8c698e6fd5665e01fa7543946",
+        "bytes": 28564,
+        "from": "fe3ad4efadbe8b9ca88a6630cb1776411fac4a643c1d00ff34f6ffdd424847b9"
+      },
+      "on-experience.webp": {
+        "sha256": "45c0065ad0325278c6db707d2d127cbd44cc4a8cd2a6c43ef01e327b7afb2d4b",
+        "bytes": 38756,
+        "from": "1aef9d1bd857888e5dc486b9a72ebab1711c72332e5448865caf75abbf72f69e"
+      }
+    }
   }
 }
