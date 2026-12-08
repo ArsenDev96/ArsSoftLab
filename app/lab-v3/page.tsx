@@ -15,8 +15,8 @@ import { NightStationScene } from "@/components/lab-v3/NightStationScene";
 import { V3BrandHome } from "@/components/lab-v3/V3BrandHome";
 import { SiteHeader } from "@/components/ui/SiteHeader";
 import { PROJECT_PARAM, resolveLabLocation, STATION_PARAM } from "@/lib/lab-url";
-import { labV2ProjectPages, labViewQuery } from "@/lib/lab-v2-pages";
-import { labV3CompactNav, labV3Href, labV3Nav } from "@/lib/lab-v3-pages";
+import { labViewQuery } from "@/lib/lab-v2-pages";
+import { labV3CompactNav, labV3Href, labV3Nav, labV3ProjectPages } from "@/lib/lab-v3-pages";
 
 // M2.1 (Lab V3, experimental): the laboratory at night, beside the homepage (`/`, unchanged). The same page as `/`
 // (app/page.tsx: deep links resolved on the server, the mobile station view, About, the header) over LabSceneV3.
@@ -44,7 +44,11 @@ type SearchParams = Promise<Record<string, string | string[] | undefined>>;
  *   2. On a first visit, the viewport itself: Sec-CH-Viewport-Width and -Height (Chromium; requested for `/lab-v3` with
  *      Accept-CH and Critical-CH, next.config.ts), decided as the media query would be. A portrait tablet then gets the
  *      still view without loading the scene first.
- *   3. Otherwise the request's mobile flag, as app/page.tsx: the Sec-CH-UA-Mobile hint, or the user agent's device type.
+ *   3. Otherwise the request's mobile flag, as app/page.tsx: the Sec-CH-UA-Mobile hint (Chromium).
+ *   4. M2.5: without any hint (Safari, Firefox), the user agent: phones and tablets, and also a Mac, because an iPad
+ *      reports itself as a Mac and Safari sends no viewport hints. The still view is light (two images, 220 KiB); on a
+ *      wide screen the client finds the scene missing and fetches it once (LabRendererSwitchV3), and from then on the
+ *      cookie decides. So a portrait iPad never downloads the scene, and a Mac's first visit costs one extra request.
  */
 async function guessStillView(): Promise<boolean> {
   const layout = (await cookies()).get(V3_LAYOUT_COOKIE)?.value;
@@ -55,7 +59,8 @@ async function guessStillView(): Promise<boolean> {
   if (width > 0 && height > 0) return stillForViewport(width, height);
   const mobileHint = requestHeaders.get("sec-ch-ua-mobile");
   if (mobileHint) return mobileHint === "?1";
-  return userAgent({ headers: requestHeaders }).device.type === "mobile";
+  const ua = userAgent({ headers: requestHeaders });
+  return ua.device.type === "mobile" || ua.device.type === "tablet" || /\bMacintosh\b/.test(ua.ua);
 }
 
 export default async function LabV3Page({ searchParams }: { searchParams: SearchParams }) {
@@ -85,7 +90,7 @@ export default async function LabV3Page({ searchParams }: { searchParams: Search
         <LabStateProvider initial={initial}>
           {/* M2.4B: phones and portrait tablets get the night still view (V3's artwork; V2's daytime one before). */}
           <LabRendererSwitchV3 serverStill={stillGuess} scene={stillGuess ? null : scene} still={<NightStationScene />} />
-          <LabHero projectPages={labV2ProjectPages(view)} />
+          <LabHero projectPages={labV3ProjectPages(view)} />
           <ExploreCue />
           <LabStationDock />
           <HeaderStationLinks />

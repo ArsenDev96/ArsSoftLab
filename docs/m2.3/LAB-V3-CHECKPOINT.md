@@ -1,4 +1,4 @@
-# Lab V3 checkpoint (M2.1–M2.4B)
+# Lab V3 checkpoint (M2.1–M2.5)
 
 **Status:** approved by the owner through M2.4B, including:
 - the stray-dot removal;
@@ -33,6 +33,7 @@
 | M2.4A | Nighttime Static Lite: a plate and five station sprites captured from V3 Cinematic itself (reduced motion, animations held), drawn by V3's own Lite renderer. V2's Static Lite is untouched |
 | M2.4B | Educational's line is masked by the lifted platform's own ground shadow (`eduLineShadowMask` in `night.ts`), so it no longer reads as painted on the stone |
 | M2.4B mobile | The night still view, chosen by viewport, not device: for portrait and near-square screens, and for landscape phones (≤1023 × ≤500 px). It is V2's station-view pattern with Night Lite's plate and sprites, and it serves Cinematic and Lite alike. Landscape phones get the dock along the bottom and the details panel beside the station. 1024 × 768 and wider keep the scene. `viewport-fit=cover` turns on the safe-area insets. The header logo returns to `/lab-v3` |
+| M2.5 | Release candidate. A first visit with no viewport hints (Safari, Firefox) and a Mac, iPad or tablet user agent gets the still view first, and a wide screen then fetches the scene once. A portrait iPad no longer downloads the scene. Project pages opened from `/lab-v3` carry `lab=v3`, and their ways back lead to `/lab-v3` at the project's station; from `/` or on direct entry they are unchanged |
 | M2.4B.1 | Portrait details panel: a lighter top and a soft shade above its edge, against the A hub. Landscape panel: narrower (`min(350px, 43vw)`) and tighter, with 44 px targets kept |
 
 ## Code
@@ -40,7 +41,8 @@
 | File | Role |
 |---|---|
 | `app/lab-v3/page.tsx` | The route: `app/page.tsx`'s page over `LabSceneV3` (or `LabSceneStaticV3` for `?render=lite`), with robots metadata |
-| `lib/lab-v3-pages.ts` | Header links that stay on `/lab-v3` |
+| `lib/lab-v3-pages.ts` | Header links that stay on `/lab-v3`, and (M2.5) project links marked `lab=v3` (`labV3ProjectPages`, `fromLabV3`) |
+| `components/project/ProjectDetail.tsx` | The shared project page. With `fromV3`, every way back leads to `/lab-v3`; without it, as before |
 | `components/lab-v3/LabSceneV3.tsx` | The scene shell, and each station's power numbers (`--v3-<key>`, `--v3-<key>-g`) |
 | `components/lab-v3/SceneV3.tsx` | Places V2's layers and V3's layers: environment, maps, floor patch, dot patch, ring front, Educational's channel patch |
 | `components/lab-v3/night.ts` | Asset paths, grades, timings, masks and the generated night CSS |
@@ -107,6 +109,7 @@ The working notes, captures and review sheets for each milestone are in local, u
 
 ## Outstanding
 
-- **Real devices.** M2.4B was verified in emulated Chromium only. Portrait iPads on a first visit render the scene before switching: Safari sends no viewport hints and reports a desktop user agent. The still view has no animation.
+- **Real devices.** M2.4B and M2.5 were verified in emulated Chromium only; Safari was simulated with its user agent and no client hints. On a Mac, the first visit to `/lab-v3` shows the still view for about half a second before the scene arrives. The still view has no animation.
+- **Project page brand.** The header brand on a project page still links to `/`, the site's home, also for V3 visitors.
 - **Performance pass** on lower-end desktops, for the added layers and masks.
 - **Promotion plan.** V3 is not yet linked from or merged into the homepage.

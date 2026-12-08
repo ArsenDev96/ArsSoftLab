@@ -10,8 +10,9 @@ import { SiteHeader } from "@/components/ui/SiteHeader";
 import { getProject, projectSummary, type Project, type ProjectDetail as Detail } from "@/data/projects";
 import { NAV_ITEMS, SITE, type NavItem } from "@/data/site";
 import { getZone, type StationAccent } from "@/data/zones";
-import { LAB_HOME } from "@/lib/lab-url";
-import { LAB_PATH, labV2ExperienceHref, labV2Href, projectPageHref } from "@/lib/lab-v2-pages";
+import { LAB_HOME, type LabLocation } from "@/lib/lab-url";
+import { LAB_PATH, labV2Href, projectPageHref } from "@/lib/lab-v2-pages";
+import { LAB_V3_PATH, labV3Href, withLabV3Origin } from "@/lib/lab-v3-pages";
 
 /**
  * M1.4L.2: a project's detail page, in the lab's visual language without the
@@ -23,7 +24,8 @@ import { LAB_PATH, labV2ExperienceHref, labV2Href, projectPageHref } from "@/lib
  * animation beyond the shared colour transitions (off with reduced motion).
  *
  * `view` is the lab's view query (render, floor) the visitor came with, so
- * every way back to the lab returns to the same mode.
+ * every way back to the lab returns to the same mode. M2.5: `fromV3` (the page was opened from Lab V3, `?lab=v3`):
+ * every way back leads to `/lab-v3` instead, and links to other project pages keep the mark.
  */
 /** The eyebrow's dot in the station's accent (M1.4L.3B; Engineering's cyan as before). */
 const ACCENT_DOT: Record<StationAccent, string> = {
@@ -40,11 +42,16 @@ const ACCENT_DOT: Record<StationAccent, string> = {
 const TOUCH_44 =
   "relative max-lg:before:absolute max-lg:before:inset-x-0 max-lg:before:top-1/2 max-lg:before:h-11 max-lg:before:-translate-y-1/2";
 
-export function ProjectDetail({ project, view }: { project: Project & { detail: Detail }; view: string }) {
+export function ProjectDetail({ project, view, fromV3 = false }: { project: Project & { detail: Detail }; view: string; fromV3?: boolean }) {
   const { detail } = project;
   const zone = getZone(project.zone);
-  const backHref = labV2Href({ station: project.zone, project: project.id }, view);
-  const labHref = labV2Href(LAB_HOME, view);
+  const lab: LabLink = {
+    href: (loc) => (fromV3 ? labV3Href(loc, view) : labV2Href(loc, view)),
+    path: fromV3 ? LAB_V3_PATH : LAB_PATH,
+    pageView: fromV3 ? withLabV3Origin(view) : view,
+  };
+  const backHref = lab.href({ station: project.zone, project: project.id });
+  const labHref = lab.href(LAB_HOME);
 
   const sections: { id: string; title: string; body: ReactNode; wide?: ReactNode }[] = [];
   // M1.4L.3B: extra text sections, after the Overview, the contributions or (M1.4L.4B) the stack; one of them may hold
@@ -87,7 +94,7 @@ export function ProjectDetail({ project, view }: { project: Project & { detail: 
     sections.push({
       id: "related",
       title: related.length > 1 ? "Related projects" : "Related project",
-      body: <Related projects={related} view={view} />,
+      body: <Related projects={related} lab={lab} />,
     });
   }
 
@@ -99,8 +106,8 @@ export function ProjectDetail({ project, view }: { project: Project & { detail: 
       item.href === "/"
         ? labHref
         : item.icon === "experience"
-          ? labV2ExperienceHref(view)
-          : `${LAB_PATH}${view ? `?${view}` : ""}${item.href}`,
+          ? lab.href({ station: "experience", project: null })
+          : `${lab.path}${view ? `?${view}` : ""}${item.href}`,
   }));
   const projectsNav = nav.find((item) => item.icon === "projects")?.href;
 
@@ -700,17 +707,20 @@ function Links({ items }: { items: NonNullable<Detail["links"]> }) {
   );
 }
 
+/** Where the page's ways back lead (M2.5): the lab it was opened from, with the visitor's view parameters. */
+type LabLink = { href: (loc: LabLocation) => string; path: string; pageView: string };
+
 /**
  * Related projects: to their page if they have one, otherwise to the project
  * in the lab (its one-sentence preview), which is what exists today.
  */
-function Related({ projects, view }: { projects: Project[]; view: string }) {
+function Related({ projects, lab }: { projects: Project[]; lab: LabLink }) {
   return (
     <ul className="grid gap-5 md:grid-cols-2">
       {projects.map((p) => {
         const zone = getZone(p.zone);
         const hasPage = Boolean(p.detail);
-        const href = hasPage ? projectPageHref(p.slug, view) : labV2Href({ station: p.zone, project: p.id }, view);
+        const href = hasPage ? projectPageHref(p.slug, lab.pageView) : lab.href({ station: p.zone, project: p.id });
         return (
           <li
             key={p.id}
