@@ -22,18 +22,27 @@ On the floor, fill + books + steam are the station + fg-steam, and each split ad
 Dependencies: numpy, Pillow (scripts/requirements.txt).
 """
 import os
+import sys
 
 import numpy as np
 from PIL import Image, ImageFilter
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SRC = os.path.join(ROOT, "public", "scene", "v2")
-OUT = os.path.join(SRC, "m14j3")
+#: M1.5J.7: python scripts/m14j3-creative.py --whole-steam writes public/scene/v2/m15j7/ instead (m14j3/ is untouched):
+#: creative-fill and creative-steam with all of the steam on the stone moved into the steam, which stays, so none of it
+#: rises with the station; creative-steam-top, its top continued over the stone the lift uncovers; and
+#: creative-rest-aloft, M1.5J.6's resting layer without the steam the station holds.
+#: Without the flag, the output is M1.4J.3's, byte for byte.
+WHOLE_STEAM = "--whole-steam" in sys.argv
+OUT = os.path.join(SRC, "m15j7" if WHOLE_STEAM else "m14j3")
 W, H = 1672, 941
 load = lambda n: np.asarray(Image.open(os.path.join(SRC, *n.split("/"))).convert("RGBA")).astype(float)
 
 
 def save(name, rgb, alpha):
+    if WHOLE_STEAM and name not in ("creative-fill", "creative-steam", "creative-rest-aloft", "creative-steam-top"):
+        return
     a = np.clip(np.rint(alpha), 0, 255)
     o = np.dstack([np.clip(np.rint(rgb), 0, 255), a]).astype(np.uint8)
     o[a == 0] = 0
@@ -149,9 +158,15 @@ fine = np.clip(whole - blur(whole, 1.2), -5, 4)
 clean = np.minimum(whole, np.maximum(0, base + fine))
 # Full strength inside; nothing at the sides, above the ridge, or where there is no steam.
 # At the top it comes in slowly, so the steam thins out where the raised stone carries its own haze.
-w = smooth((xx - ZX0) / 8) * smooth((ZX1 - 1 - xx) / 8) * smooth((yy - ridge[None, :] - 1.5) / 36) * zone
-# At the foot it eases towards the steam over the floor (weaker there); the stone keeps that little.
-w = w * (1 - 0.4 * smooth((yy - foot[None, :] + 14) / 13))
+if WHOLE_STEAM:
+    # M1.5J.7: all of it, so the raised stone carries none of the steam (it would rise with the station). The steam lies
+    # in x 244-327: the sides come in over 2 px, outside it. Below the ridge it comes in over 6 px from 4 px down: the
+    # ridge's lit lower edge is stone (in the steam, it would stay behind as a bright line when the station rises).
+    w = smooth((xx - ZX0) / 2) * smooth((ZX1 - 1 - xx) / 2) * smooth((yy - ridge[None, :] - 4) / 6) * zone
+else:
+    w = smooth((xx - ZX0) / 8) * smooth((ZX1 - 1 - xx) / 8) * smooth((yy - ridge[None, :] - 1.5) / 36) * zone
+    # At the foot it eases towards the steam over the floor (weaker there); the stone keeps that little.
+    w = w * (1 - 0.4 * smooth((yy - foot[None, :] + 14) / 13))
 stone = whole - w[..., None] * (whole - clean)
 changed = zone & ((np.abs(stone - st[..., :3]).max(-1) > 0.5) | (np.abs(whole - st[..., :3]).max(-1) > 0.5))
 grow = np.asarray(Image.fromarray(changed.astype(np.uint8) * 255).filter(ImageFilter.MaxFilter(3))) > 0
@@ -180,6 +195,31 @@ save("creative-steam", new, (new.max(-1) > 0) * 255.0)
 left = np.abs((np.where(keep[..., None], stone8, st[..., :3]) + new) - np.where(opaque[..., None], whole, st[..., :3] + pm)).max(-1)
 left[~(opaque | (pm.max(-1) > 0))] = 0
 print(f"stone + steam against station + fg-steam: max {left.max():.0f}, {int((left > 2).sum())} px above 2 (the foot line)")
+if WHOLE_STEAM:
+    # M1.5J.7: M1.5J.6's resting layer (m15j6/creative-rest.png) is the station's own stone, the left strip's light
+    # divided out, so it holds the steam the station holds (x 242-262), and rises with it while that strip is at rest.
+    # Off the floor, the same layer without it: the station's pixels there scaled as the fill has them (the de-lighting
+    # kept), only where the layer is opaque and the left part draws it (its box ends at x 262).
+    rest = load("m15j6/creative-rest.png")
+    held = np.clip(st[..., :3] - stone8, 0, None)
+    patch = keep & (rest[..., 3] == 255) & (held.max(-1) > 0) & (xx <= 262)
+    scale = np.where(st[..., :3] > 0, (st[..., :3] - held) / np.maximum(st[..., :3], 1), 1)
+    save("creative-rest-aloft", np.where(patch[..., None], rest[..., :3] * scale, 0), patch * 255.0)
+    # The steam's top: on the floor the plume runs up into the ridge, so it is cut there (above it the ridge and the
+    # deck are stone). Raised, the stone's top rows come out from under it, bare, a dark gap below the ridge. Its rows
+    # TOP_AT px below the ridge continued up to TOP_TO px above it, thinning, as far as the station has risen (--cl,
+    # CreativeFront): only what it adds to the steam already there.
+    TOP_AT, TOP_TO = 10, 8
+    ext = np.zeros((H, W, 3))
+    for x in range(ZX0, ZX1):
+        r = int(np.ceil(ridge[x]))
+        src = new[r + TOP_AT : r + TOP_AT + 3, x].mean(0)
+        for y in range(r - TOP_TO, r + TOP_AT):
+            ext[y, x] = src * smooth((y - (r - TOP_TO)) / (TOP_AT + TOP_TO))
+    extra = np.clip(blur(np.maximum(ext, new) - new, 1.5), 0, 255)
+    extra = np.rint(extra) * (yy < (ridge[None, :] + TOP_AT))[..., None]
+    save("creative-steam-top", extra, (extra.max(-1) > 0) * 255.0)
+    sys.exit(0)
 
 # ---------------------------------------------------------------- the strips' light
 solid = (st[..., 3] >= 128) & ~books

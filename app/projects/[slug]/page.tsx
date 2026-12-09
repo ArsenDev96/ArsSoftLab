@@ -4,6 +4,7 @@ import { ProjectDetail } from "@/components/project/ProjectDetail";
 import { projectBySlug, projectsWithPages } from "@/data/projects";
 import { PROJECT_SEO } from "@/data/seo";
 import { labViewQuery, projectPath } from "@/lib/lab-v2-pages";
+import { fromLabV3 } from "@/lib/lab-v3-pages";
 import { pageMetadata } from "@/lib/seo";
 
 /**
@@ -14,7 +15,7 @@ import { pageMetadata } from "@/lib/seo";
  * (data/seo.ts), a canonical URL without the view parameters, and robots by
  * build stage (lib/seo.ts). M1.5G.1: the route is `/projects/[slug]`, moved
  * unchanged from `/lab-v2/projects/[slug]`, which redirects here
- * (next.config.ts).
+ * (next.config.ts). M2.5: reached from Lab V3 (`?lab=v3`, lib/lab-v3-pages.ts), its ways back lead to `/lab-v3`.
  */
 
 export const dynamicParams = false;
@@ -37,5 +38,6 @@ export async function generateMetadata({ params }: PageProps<"/projects/[slug]">
 export default async function ProjectPage({ params, searchParams }: PageProps<"/projects/[slug]">) {
   const project = projectBySlug((await params).slug);
   if (!project?.detail) notFound();
-  return <ProjectDetail project={{ ...project, detail: project.detail }} view={labViewQuery(await searchParams)} />;
+  const query = await searchParams;
+  return <ProjectDetail project={{ ...project, detail: project.detail }} view={labViewQuery(query)} fromV3={fromLabV3(query)} />;
 }

@@ -245,8 +245,18 @@ const HUB = [
   { src: `${M14E}/hub.png`, light: false },
   { src: "/scene/v2/m14ab/hub-light.png", light: true },
 ];
+/**
+ * M1.5J.7.6 (scripts/m15j76-mug-rim.mjs): the same mug layer, with its top following the rim. M1.4E's is opaque from
+ * a straight line 2-9 px above the rim, a strip of the plate (floor, faint steam) that cut the steam's base off in a
+ * horizontal line. Only that strip's alpha differs. Lite keeps M1.4E's: its steam is the plate's own, which the strip
+ * matches.
+ * M1.5J.7.8 (scripts/m15j78-mug-left.mjs; M1.5J.7.6's layer stays in m15j76/ for rollback): the same, and the block of
+ * baked fill left of the mug's outline, between the rim's tip and the handle (x 227-236, y 800-814), cleared. 7.6 had
+ * left it with a flat top: a small horizontal fragment beside the rim.
+ */
+const MUG_RIM_TABLE = "/scene/v2/m15j78/fg-table.png";
 const FOREGROUND = [
-  { id: "table", src: `${M14E}/fg-table.png`, light: false },
+  { id: "table", src: `${M14E}/fg-table.png`, cinematic: MUG_RIM_TABLE, light: false },
   { id: "plant", src: `${M14E}/fg-plant.png`, light: false },
 ];
 
@@ -339,7 +349,14 @@ function PlaygroundGround({ lite = false }: { lite?: boolean }) {
  * station lowers first, then the strips go dark. M1.4K.7: their timing is
  * the ring's (--pgl, PG_POWER_CSS).
  */
-const PG_STRIP_OFF = "/scene/v2/m14e1/playground-strip-off.png";
+/**
+ * M1.5J.5 (scripts/m15j5-layered-platforms.mjs, docs/m1.5j/LAYERED-PLATFORMS.md): the resting layer. On the front
+ * face it is the station's own stone with the tube's light divided out, and the tube rebuilt as the stone and course
+ * joint under it: at rest the face is continuous stone, with no band and no light pool. Elsewhere it is M1.4E.1's
+ * overlay (m14e1/playground-strip-off.png, unchanged). The station under it is the powered state; the same cross-fade
+ * (1 - --pgl) uncovers the light once the energy arrives.
+ */
+const PG_STRIP_OFF = "/scene/v2/m15j5/playground-rest.png";
 
 /**
  * M1.4K.4 lite mode (/lab-v2?render=lite): Playground answers as with reduced motion, whatever the preference: it
@@ -396,7 +413,7 @@ export function SceneV2({ floorTone = false, lite = false }: { floorTone?: boole
         <EngineeringFloor />
       </EngineeringLift>
       <EducationalFloor />
-      <CreativeFloor />
+      <CreativeFloor lite={lite} />
       <ExperienceFloor />
       <PlaygroundRing />
       <PlaygroundReflection />
@@ -463,9 +480,9 @@ export function SceneV2({ floorTone = false, lite = false }: { floorTone?: boole
       {/* M1.4E: foreground details from the approved artwork, in front of every station; they never move. */}
       <div className="pointer-events-none absolute inset-0" data-v2-foreground="">
         {/* M1.4J.3: the steam and the books stand before Creative Studio's stone, which holds some of them. */}
-        <CreativeFront className="pointer-events-none absolute inset-0 h-full w-full max-w-none select-none" />
+        <CreativeFront lite={lite} className="pointer-events-none absolute inset-0 h-full w-full max-w-none select-none" />
         {FOREGROUND.map((l) => (
-          <Recovered key={l.id} src={l.src} light={l.light} name={l.id} />
+          <Recovered key={l.id} src={(!lite && l.cinematic) || l.src} light={l.light} name={l.id} />
         ))}
       </div>
     </div>

@@ -1,9 +1,9 @@
 import type { CSSProperties } from "react";
 import { SCENE, u, type SceneRect } from "@/lib/scene";
-import { CRE_LIFT_REDUCED_CSS, CreativeLift, M14J3, OFF_FLOOR } from "./CreativeLift";
+import { CRE_LIFT_REDUCED_CSS, CreativeLift, M14J3, M15J7, M15J74, OFF_FLOOR } from "./CreativeLift";
 import { CRE_BOX, CRE_GLINT_GRID, CRE_GLINT_STEPS, CRE_GRID, CRE_SUNRISE_STEPS } from "./creative-v2";
 import { PLATFORM_POWER, POWER_FRONT } from "./platform-power";
-import { partFrame, PowerPart, powerCss, powerLiteCss } from "./PlatformPower";
+import { bandShapes, partFrame, polyline, PowerPart, powerCss, powerLiteCss } from "./PlatformPower";
 import { SceneImage } from "./SceneImage";
 import { cycleCss, cycleReducedCss } from "./station-cycle";
 
@@ -48,6 +48,46 @@ const M14G1 = "/scene/v2/m14g1";
  * day in production and never replaced in place, M1.4R); the original is back at m14h3/creative-strip-off.png.
  */
 const M14AA = "/scene/v2/m14aa";
+/**
+ * M1.5J.6 (scripts/m15j6-layered-platforms.mjs, docs/m1.5j/LAYERED-PLATFORMS.md): the strips' resting layer, in place of
+ * M1.4AA's unpowered strips (M14AA, no longer drawn). It is the stone's own pixels with the strips' light divided out,
+ * and the strips themselves replaced by the platform's own unlit foot: at rest the front is continuous stone, with no
+ * bar and no light pool. The station's artwork under it is the powered state, so each part's own front uncovers the
+ * light as the energy runs along the strips, and powered nothing changes. REST_FILL is the same for the left strip's
+ * end the books hide, seen only while the station is raised (it replaces M1.4J.3's creative-fill-off).
+ */
+const M15J6 = "/scene/v2/m15j6";
+const REST = `${M15J6}/creative-rest.png`;
+const REST_FILL = `${M15J6}/creative-fill-rest.png`;
+/**
+ * M1.5J.7.1 (scripts/m15j71-creative-steam.mjs): REST holds the steam the station holds over the left strip's stone
+ * (x 243-262). This is REST with that steam divided out as the stone's (STONE), in every state: the mug's steam is all
+ * in CreativeFront's one layer. Lite keeps REST (it draws the plate's own split).
+ */
+const REST_STEAMLESS = `${M15J74}/creative-rest.png`; // M1.5J.7.4: over M15J74's stone
+/**
+ * M1.5J.7.1: the station's stone under the mug's steam, without it. Over the station (and M1.5J.7's fill) always.
+ * M1.5J.7.4: with the stone's grain throughout (the steam over it no longer carries the plate's).
+ */
+const STONE = `${M15J74}/creative-stone.png`;
+/** Each strip part draws the resting stone in its box (scene px): larger than its own, so the light pool goes with it. */
+const REST_BOXES: Readonly<Partial<Record<number, SceneRect>>> = {
+  0: { x: 366, y: 674, w: 147, h: 101 },
+  2: { x: 176, y: 704, w: 87, h: 77 },
+};
+/**
+ * The rows the generator rebuilt at the foot (the band) start on these lines (scene px), down to the silhouette. The
+ * band keeps the part's own front, so the strip lights exactly as before; the stone above takes a front widened by
+ * REST_SOFTEN px each way (narrowing to the part's own as the run ends), so the pool brightens softly round the strip's
+ * tip rather than as a column with the strip's edge (as Educational's, M1.5J.5).
+ */
+const BAND_TOP: Readonly<Partial<Record<number, (x: number) => number>>> = {
+  0: polyline([[366, 768.5], [378, 768], [390, 767], [402, 765], [414, 763], [426, 760.5], [438, 758.5], [450, 756], [462, 753.5], [474, 750.5], [486, 746], [498, 738]]),
+  2: polyline([[188, 774], [200, 774.5], [224, 774.5], [236, 773], [248, 772.5], [260, 772]]),
+};
+const REST_SOFTEN = 24;
+/** The band's share reaches past the silhouette (nothing of the layer lies below it), so a part draws two shares. */
+const REST_SHARES = Object.fromEntries(Object.entries(REST_BOXES).map(([k, box]) => [k, bandShapes(box!, BAND_TOP[+k]!, 1.5, 40)]));
 const ID = "creative";
 const ON = `:is([data-lab-hover="${ID}"],[data-lab-selected="${ID}"])`;
 
@@ -243,7 +283,9 @@ function Station({ lite }: { lite: boolean }) {
       {/* The recovered station itself (M1.4F's file), always. M1.4J.3: off the floor, its stone continued behind the books
           and without the steam. */}
       <Full src={`${M14F}/creative.png`} name="station" className="cre-rise" />
-      <Full src={`${M14J3}/creative-fill.png`} name="fill" className="cre-rise cre-aloft" style={{ opacity: OFF_FLOOR }} />
+      <Full src={`${M15J7}/creative-fill.png`} name="fill" className="cre-rise cre-aloft" style={{ opacity: OFF_FLOOR }} />
+      {/* M1.5J.7.1: the stone under the mug's steam, without it, on the floor and off it (CreativeFront: the steam). */}
+      {lite ? null : <Full src={STONE} name="stone" className="cre-rise" />}
       {/* The strips' light on the floor (M1.4G.1's creative-light), behind the fronts, then whole. M1.4J.3: off the
           floor, its edge, on the strips themselves, rises with them; the spill stays. */}
       <div data-cre-swap="anim" className="absolute inset-0" style={{ ...SPILL_CLIP, mixBlendMode: "plus-lighter" }}>
@@ -257,16 +299,26 @@ function Station({ lite }: { lite: boolean }) {
       <div className="cre-rise cre-aloft absolute inset-0" style={{ ...SPILL_CLIP, opacity: LEFT_FLOOR, mixBlendMode: "plus-lighter" }}>
         <Full src={`${M14J3}/creative-light-edge.png`} name="light-stable-edge" add swap="stable" />
       </div>
-      {/* The strips: unpowered ahead of each front (PowerPart, the established fronts), a pulse riding it. */}
-      {STRIP_PARTS.map((k) => (
-        <PowerPart key={`off-${k}`} id={ID} index={k} side="dim" className="cre-rise">
-          <Frame src={`${M14AA}/creative-strip-off.png`} box={PLATFORM_POWER[ID].parts[k].box} />
-        </PowerPart>
-      ))}
-      {/* M1.4J.3: the left strip's end, which the second book hides at rest, unpowered until the front is there. */}
+      {/* The strips: at rest ahead of each front (PowerPart, the established fronts), a pulse riding it. M1.5J.6: the
+          resting stone, its band over the stone above. */}
+      {STRIP_PARTS.map((k) => {
+        const outer = REST_BOXES[k], shares = REST_SHARES[k];
+        if (!outer || !shares)
+          return (
+            <PowerPart key={`off-${k}`} id={ID} index={k} side="dim" className="cre-rise">
+              <Frame src={`${M14AA}/creative-strip-off.png`} box={PLATFORM_POWER[ID].parts[k].box} />
+            </PowerPart>
+          );
+        return (["above", "band"] as const).map((share) => (
+          <PowerPart key={`off-${k}-${share}`} id={ID} index={k} side="dim" outer={outer} shape={shares[share]} soften={share === "band" ? 0 : REST_SOFTEN} className="cre-rise">
+            <Frame src={lite ? REST : REST_STEAMLESS} box={outer} />
+          </PowerPart>
+        ));
+      })}
+      {/* M1.4J.3: the left strip's end, which the second book hides at rest, at rest until the front is there. */}
       <div className="cre-aloft absolute inset-0">
-        <div data-zone={ID} data-power={ID} data-part={LEFT_STRIP} className="lab-power cre-rise absolute inset-0" style={{ ...clipTo({ x: 172, y: 762, w: 14, h: 20 }), opacity: `calc(${OFF_FLOOR} * min(1, (1 - var(--pw)) * 8))` }}>
-          <Full src={`${M14J3}/creative-fill-off.png`} name="fill-off" />
+        <div data-zone={ID} data-power={ID} data-part={LEFT_STRIP} className="lab-power cre-rise absolute inset-0" style={{ ...clipTo({ x: 166, y: 742, w: 21, h: 39 }), opacity: `calc(${OFF_FLOOR} * min(1, (1 - var(--pw)) * 8))` }}>
+          <Full src={REST_FILL} name="fill-off" />
         </div>
       </div>
       {lite ? null : STRIP_PARTS.map((k) => <Pulse key={`pulse-${k}`} index={k} />)}
@@ -373,19 +425,27 @@ function FloorParts({ src, name, standby, full, rise, soften = 0 }: { src: strin
  * station (SceneV2): the ring, spill and strip reflections follow its strips;
  * what mirrors the lit objects on the platform follows the painting.
  */
+/**
+ * M1.5J.7.7 (scripts/m15j77-floor-reflection.mjs): the floor's reflection of the strip's left end ran out in a
+ * vertical edge at x 229, immediately left of the mug's rim, where the plate's own steam had covered the floor (none of
+ * the floor's light was recovered under it). M1.5J.7.5's plume no longer covers that end, so outside lite the
+ * reflection is continued and fades out by x 254. Lite keeps M1.4J.3's layer (the plate's steam still covers it there).
+ */
+const FLOOR_REFLECTION_TAPERED = "/scene/v2/m15j77/creative-floor-rest.png";
+
 /** Its floor light in this cycle's wrapper (station-cycle.ts). */
-export const CreativeFloor = () => (
+export const CreativeFloor = ({ lite = false }: { lite?: boolean } = {}) => (
   <div data-zone={ID} className="cre-cycle contents">
     <CreativeLift>
-      <Floor />
+      <Floor lite={lite} />
     </CreativeLift>
   </div>
 );
 
-function Floor() {
+function Floor({ lite }: { lite: boolean }) {
   return (
     <div aria-hidden="true" data-zone={ID} data-v2-floor="creative-floor" className="cre-seq pointer-events-none absolute inset-0">
-      <FloorParts src={`${M14J3}/creative-floor-rest.png`} name="floor" standby={FLOOR_STANDBY} />
+      <FloorParts src={lite ? `${M14J3}/creative-floor-rest.png` : FLOOR_REFLECTION_TAPERED} name="floor" standby={FLOOR_STANDBY} />
       {/* M1.4J.3: the strip's end round the right corner, and what is left of the strips along the stone's outline. */}
       <FloorParts src={`${M14J3}/creative-floor-edge.png`} name="floor-edge" standby={FLOOR_STANDBY} rise soften={END_SOFTEN} />
       <div className="cre-floor-top absolute inset-0" style={{ ...clipTo({ x: 26, y: 800, w: 550, h: 104 }), mixBlendMode: "plus-lighter" }}>

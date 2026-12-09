@@ -83,18 +83,62 @@ export const partFrame = (box: SceneRect): CSSProperties => ({ left: u(-box.x), 
 export const partBox = (box: SceneRect, pad = 0): SceneRect => (pad ? { x: box.x, y: box.y - pad, w: box.w, h: box.h + 2 * pad } : box);
 
 /**
+ * M1.5J.5: a resting layer's box (scene px) split about a tube's centre line yc(x): the band (the tube's rows, `up`
+ * and `down` px about yc) and the stone above and below it. The stone's shares reach `overlap` px into the band, so
+ * their antialiased edges leave no gap: the band is drawn over them. Clip-paths in the box's own px.
+ */
+export function bandShapes(box: SceneRect, yc: (x: number) => number, up: number, down: number, overlap = 1.5) {
+  const x0 = box.x - 2, x1 = box.x + box.w + 2, y0 = box.y - 2, y1 = box.y + box.h + 2;
+  const xs = [x0];
+  for (let x = box.x; x < box.x + box.w; x += 6) xs.push(x);
+  xs.push(box.x + box.w, x1);
+  const pt = (x: number, y: number) => `calc(var(--u) * ${+(x - box.x).toFixed(2)}) calc(var(--u) * ${+(y - box.y).toFixed(2)})`;
+  const line = (d: number, order: number[]) => order.map((x) => pt(x, yc(x) + d));
+  const back = [...xs].reverse();
+  const poly = (pts: string[]) => `polygon(${pts.join(", ")})`;
+  return {
+    band: poly([...line(-up, xs), ...line(down, back)]),
+    above: poly([pt(x0, y0), pt(x1, y0), ...line(-up + overlap, back)]),
+    below: poly([...line(down - overlap, xs), pt(x1, y1), pt(x0, y1)]),
+  };
+}
+
+/** M1.5J.6: a line through [x, y] knots (scene px, x ascending), straight between them and level beyond its ends. */
+export function polyline(pts: readonly (readonly [number, number])[]) {
+  return (x: number) => {
+    if (x <= pts[0][0]) return pts[0][1];
+    for (let i = 1; i < pts.length; i++) if (x <= pts[i][0]) return pts[i - 1][1] + ((pts[i][1] - pts[i - 1][1]) * (x - pts[i - 1][0])) / (pts[i][0] - pts[i - 1][0]);
+    return pts[pts.length - 1][1];
+  };
+}
+
+/**
  * One part of a station's strips: clipped to its polygon, and masked to the
  * unpowered side ("dim") or the powered side ("powered") of its front.
  * M1.3I: with `pad`, its box is widened up and down and not clipped (the
  * front is the same: its angle is near vertical, so the box's height hardly
  * moves it).
  */
+/**
+ * M1.5J.2: where a part's front lies, along its gradient, in another box. A linear gradient's line runs through its
+ * box's centre in direction d = (sin a, -cos a), with length L = |w sin a| + |h cos a|, so a point at distance p along
+ * it in the part's own box lies at p + (L1 - L0) / 2 + d . (c0 - c1) in `outer`.
+ */
+function frontShift(angle: number, b0: SceneRect, b1: SceneRect): number {
+  const a = (angle * Math.PI) / 180, dx = Math.sin(a), dy = -Math.cos(a);
+  const len = (b: SceneRect) => Math.abs(b.w * dx) + Math.abs(b.h * dy);
+  return (len(b1) - len(b0)) / 2 + dx * (b0.x + b0.w / 2 - (b1.x + b1.w / 2)) + dy * (b0.y + b0.h / 2 - (b1.y + b1.h / 2));
+}
+
 export function PowerPart({
   id,
   index,
   side,
   origin = { x: 0, y: 0 },
   pad = 0,
+  outer,
+  soften = 0,
+  shape,
   className = "",
   children,
 }: {
@@ -103,14 +147,36 @@ export function PowerPart({
   side: "dim" | "powered";
   origin?: ScenePoint;
   pad?: number;
+  /**
+   * M1.5J.2: draw in this box (scene px) instead of the part's, unclipped, with the part's own front exactly where it
+   * is in the part's box. What lies beyond the part's two ends follows the run's ends: all on the unpowered side at
+   * rest (--pw 0), all on the powered side once the run is over (--pw 1); between them, the front as for the part.
+   */
+  outer?: SceneRect;
+  /**
+   * M1.5J.5: widen the front by this many px each way, narrowing to the part's own front as the run ends (--pw 1):
+   * light spread over stone arrives softly round the tube's tip instead of as a column with the tube's edge.
+   */
+  soften?: number;
+  /** M1.5J.5: a clip-path for the box (with `outer`: the share of the box this layer draws, see bandShapes). */
+  shape?: string;
   className?: string;
   children: ReactNode;
 }) {
   const p = PLATFORM_POWER[id].parts[index];
-  const box = partBox(p.box, pad);
-  const at = (offset: number) => `calc(var(--u) * ${+offset.toFixed(2)} + var(--u) * ${p.span} * var(--pw))`;
-  const front = at(p.f0);
-  const behind = at(p.f0 - POWER_FRONT);
+  const box = outer ?? partBox(p.box, pad);
+  const shift = outer ? frontShift(p.angle, p.box, outer) : 0;
+  // Further than anything in `outer` can lie along the gradient: -m at --pw 0, +m at --pw 1, 0 in between.
+  const m = outer ? Math.ceil(outer.w + outer.h) : 0;
+  const ends = m ? ` + ${m} * min(1, var(--pw) * 1000) - ${m} + ${m} * max(0, var(--pw) * 1000 - 999)` : "";
+  const at = (offset: number, extra = "") =>
+    m
+      ? `calc(var(--u) * (${+(offset + shift).toFixed(2)} + ${p.span} * var(--pw)${ends}${extra}))`
+      : extra
+        ? `calc(var(--u) * (${+offset.toFixed(2)} + ${p.span} * var(--pw)${extra}))`
+        : `calc(var(--u) * ${+offset.toFixed(2)} + var(--u) * ${p.span} * var(--pw))`;
+  const front = at(p.f0, soften ? ` + ${soften} * (1 - var(--pw))` : "");
+  const behind = at(p.f0 - POWER_FRONT, soften ? ` - ${soften} * (1 - var(--pw))` : "");
   const mask = `linear-gradient(${p.angle}deg, ${side === "powered" ? `#000 ${behind}, transparent ${front}` : `transparent ${behind}, #000 ${front}`})`;
   const clip = `polygon(${p.poly.map(([x, y]) => `calc(var(--u) * ${x}) calc(var(--u) * ${y})`).join(", ")})`;
   return (
@@ -120,7 +186,7 @@ export function PowerPart({
       data-power={id}
       data-part={index}
       className={`lab-power ${side === "dim" ? "lab-power-dim" : "lab-power-on"} pointer-events-none absolute overflow-hidden${className && ` ${className}`}`}
-      style={{ ...rel(box, origin), clipPath: pad ? undefined : clip, maskImage: mask, WebkitMaskImage: mask }}
+      style={{ ...rel(box, origin), clipPath: shape ?? (pad || outer ? undefined : clip), maskImage: mask, WebkitMaskImage: mask }}
     >
       {children}
     </div>
